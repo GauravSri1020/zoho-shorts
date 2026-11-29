@@ -24,3 +24,10 @@ No news topic passed the 2-source rule today (searched Zoho news, UAE FTA, ZATCA
 Not verified -> not used: whether a bill can be paid before approval (pages silent; do not claim, except Simple Approval line quoted above), self-approval, edit after approval, value limits, any plan/price info, any Zoho Books UAE/KSA specifics.
 Other screens usable: books/bills_list, books/bill_new (Save as Draft / Save as Open buttons), books/bill_custom_fields (Approver custom field idea - label as an idea, not a Zoho feature).
 Real channel videos to point to: zoho-books-credit-notes (27 Nov), zoho-books-automation (21 Nov).
+
+## Script plan
+- Structure: comparison-verdict (approval types: Simple vs Multi-Level vs Custom, verdict per team type). WHY: the fact table is a choice between approval types plus a setup; last 4 longs were before-after-demo, timeline-update, rapid-faq, mistakes-to-avoid.
+- Hook type: question ("Who checks a vendor bill before your team pays it?"); last long used mistake. Loop opened: the Final Approve bypass, closed in chapter 3.
+- Title options: (1) Zoho Books Bill Approval: Simple vs Multi-Level Setup [chosen] (2) Zoho Books Purchase Approval: Set It Up Step by Step (3) Approve Vendor Bills in Zoho Books: 4 Types Compared
+- Thumbnail: BILL / APPROVAL / SET UP, pill "SIMPLE vs MULTI".
+- Not claimed: bill payment blocked before approval (only the quoted Simple line), self-approval, limits, plans. Approver custom field labelled as channel idea.

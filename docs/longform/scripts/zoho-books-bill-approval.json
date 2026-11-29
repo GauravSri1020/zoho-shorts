@@ -1,0 +1,1049 @@
+{
+ "id": "zoho-books-bill-approval",
+ "title": "Zoho Books Bill Approval: Simple vs Multi-Level Setup",
+ "structure": "comparison-verdict",
+ "hook_type": "question",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-bill-approval.md",
+ "intro_chapter": "Who checks bills?",
+ "chapters": [
+  "The four approval types",
+  "Turn it on",
+  "Multi-level and the bypass",
+  "Submit, approve, reject",
+  "Test it and tag it",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "BILL",
+  "l2": "APPROVAL",
+  "l3": "SET UP",
+  "pill": "SIMPLE vs MULTI",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books bill approval",
+  "Zoho Books purchase approval",
+  "Zoho Books approvals",
+  "Zoho Books multi-level approval",
+  "approve vendor bills",
+  "Zoho Books tutorial",
+  "Zoho Books bills",
+  "Zoho Books for beginners",
+  "Zoho Books how to",
+  "Zoho Books 2026",
+  "Zoho accounting",
+  "vendor bill approval"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books KB: Enable purchase transaction approval",
+   "url": "https://www.zoho.com/books/kb/transaction-approval/enable-purchase-transaction-approval.html"
+  },
+  {
+   "name": "Zoho Books help: Enable transaction approval",
+   "url": "https://www.zoho.com/books/help/transaction-approval/enable-transaction-approval.html"
+  },
+  {
+   "name": "Zoho Books KB: Enable approval for a module",
+   "url": "https://www.zoho.com/en-fr/books/kb/transaction-approval/enable-approval-for-a-module.html"
+  },
+  {
+   "name": "Zoho Books help: Transaction approval workflow",
+   "url": "https://www.zoho.com/ae/books/help/transaction-approval/transaction-approval-workflow.html"
+  }
+ ],
+ "description": "Zoho Books bill approval: how to set up purchase approval so a vendor bill is checked before your team acts on it. This video compares the approval types (Simple, Multi-Level, Custom), shows Settings > Organization > Approvals > Purchase Approval, multi-level approvers, the Final Approve bypass, and how to submit, approve, reject and resubmit a bill. Amounts in the video are round examples only.\n\nChapters\n{chapters}\n\nSources (checked 29 Nov 2026)\n- Zoho Books KB - Enable purchase transaction approval: https://www.zoho.com/books/kb/transaction-approval/enable-purchase-transaction-approval.html\n- Zoho Books help - Enable transaction approval: https://www.zoho.com/books/help/transaction-approval/enable-transaction-approval.html\n- Zoho Books KB - Enable approval for a module: https://www.zoho.com/en-fr/books/kb/transaction-approval/enable-approval-for-a-module.html\n- Zoho Books help - Transaction approval workflow: https://www.zoho.com/ae/books/help/transaction-approval/transaction-approval-workflow.html\n\nThe Approver custom field is an idea from this channel, not a Zoho feature.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#ZohoBooks #BillApproval #Accounting #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Who checked this vendor bill?",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "4",
+      "label": "approval types in Zoho Books",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "10",
+      "label": "approval levels, at most",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Bill Approval",
+      "sub": "Simple vs Multi-Level vs Custom",
+      "chips": [
+       "Pick",
+       "Enable",
+       "Submit",
+       "Test"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Who checks a vendor bill in Zoho Books before your team pays it? If the honest answer is nobody, this video fixes that today.",
+    "Zoho Books has four approval types, and up to ten approval levels. Picking the wrong one is how a bill slips through.",
+    "I will compare the types, show you the real settings screens, and then run a bill through the whole flow.",
+    "And near the end, I will show you the one option that lets an admin skip the whole chain. Stay for that."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own help pages"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 29 Nov 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Example amounts only",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I checked on the twenty ninth of November, twenty twenty six.",
+    "Zoho gives no money amounts, so every amount I use is a round example.",
+    "Where the pages do not say something, I will tell you, instead of guessing."
+   ]
+  },
+  {
+   "id": "s01b",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "checklist",
+    "title": "What you will get",
+    "items": [
+     "Which approval type fits you",
+     "Where to switch it on",
+     "How to build a multi-level chain",
+     "How to submit and approve a bill",
+     "A five minute test"
+    ]
+   },
+   "lines": [
+    "Here is what you get in the next few minutes.",
+    "Which approval type fits your team.",
+    "Exactly where to switch it on.",
+    "How to build a chain with several approvers.",
+    "How a bill is submitted, approved or rejected, and a five minute test so you can trust the setup."
+   ]
+  },
+  {
+   "id": "s02b",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Bill arrives: AED 12,000"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Who looked at it?"
+     },
+     {
+      "pose": "cheer",
+      "prop": "chart_up",
+      "text": "With approval: a named checker"
+     }
+    ]
+   },
+   "lines": [
+    "Picture a normal Monday. A vendor bill for twelve thousand dirhams lands in your system.",
+    "Without approval, there is no named person whose job it is to look at it before your team moves on.",
+    "With approval on, every bill has a status, a checker, and a trail of who approved it. That is what we are building."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "The four approval types"
+   },
+   "lines": [
+    "First, the decision. Which approval type do you need?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Four approval types",
+    "steps": [
+     [
+      "No Approval",
+      "nothing to check"
+     ],
+     [
+      "Simple",
+      "any admin or approver"
+     ],
+     [
+      "Multi-Level",
+      "up to 10 levels"
+     ],
+     [
+      "Custom",
+      "criteria-based"
+     ]
+    ],
+    "footer": "Zoho Books KB: Enable approval for a module"
+   },
+   "lines": [
+    "Here are the four types in the newer per module setup.",
+    "No Approval means bills are not checked at all.",
+    "Simple means any admin or approver can approve.",
+    "Multi-Level means a chain, with up to ten levels.",
+    "And Custom means the approval depends on criteria that you set."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Simple vs Multi-Level",
+    "left": {
+     "title": "Simple",
+     "items": [
+      "Any admin or approver",
+      "One approval is enough",
+      "Fast for small teams"
+     ]
+    },
+    "right": {
+     "title": "Multi-Level",
+     "items": [
+      "Up to 10 levels",
+      "Each level approves in turn",
+      "Any one rejection rejects it"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Round one, Simple against Multi-Level.",
+    "With Simple, any admin or approver can approve the bill. One person is enough.",
+    "Zoho says further actions can be performed only after the transaction is approved.",
+    "With Multi-Level, the bill goes through up to ten levels, and any single rejection rejects it, even if earlier approvers said yes."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "stand",
+      "prop": "doc",
+      "text": "Example: bill AED 12,000"
+     },
+     {
+      "pose": "point",
+      "prop": "stack",
+      "text": "Small team: Simple"
+     },
+     {
+      "pose": "present",
+      "prop": "chart_up",
+      "text": "Bigger team: Multi-Level"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Rule by bill: Custom"
+     }
+    ]
+   },
+   "lines": [
+    "Now the verdict, with an example. A vendor bill for twelve thousand dirhams arrives.",
+    "If you are a small team with one owner and one accountant, Simple is usually enough.",
+    "If a manager must check it first and the finance head must check it next, you want Multi-Level.",
+    "Custom is for when the rule depends on the bill itself, and Zoho describes it as criteria-based."
+   ]
+  },
+  {
+   "id": "s05b",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Ask yourself 4 questions",
+    "items": [
+     "How many people touch a bill?",
+     "Who has the final say?",
+     "Does the rule depend on the bill?",
+     "Who must be told?",
+     "Then pick the type"
+    ]
+   },
+   "lines": [
+    "Before you pick, ask yourself four questions.",
+    "How many people touch a vendor bill today? If it is one or two, keep it simple.",
+    "Who has the final say on paying it? That person belongs at the last level.",
+    "Does the rule depend on the bill itself, such as the amount? That points to Custom, which Zoho calls criteria-based. I will not guess the exact criteria, so open it on your screen.",
+    "And who needs to be told when a bill is waiting? That decides your notification settings."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Which type for you?",
+    "items": [
+     {
+      "source": "Verdict",
+      "date": "Owner plus accountant",
+      "text": "Simple: one approval, any admin or approver",
+      "color": "teal"
+     },
+     {
+      "source": "Verdict",
+      "date": "Manager then finance",
+      "text": "Multi-Level: a chain of up to 10 levels",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "So the verdict. One checker is enough? Choose Simple.",
+    "You need a chain of checkers? Choose Multi-Level."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Turn it on"
+   },
+   "lines": [
+    "Now let us switch it on, on the real screen."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Settings",
+     "Organization",
+     "Approvals"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_approval_settings",
+      "target": "Approvals (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Purchase Approval tab",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Enable Purchase Approval",
+      "zoom": 2.0
+     },
+     {
+      "cue": 3,
+      "target": "Migrate Now",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Click Settings at the top right, then Organization, then Approvals.",
+    "Open the Purchase Approval tab. Next to it you also see Sales and Inventory.",
+    "Click Enable Purchase Approval. Zoho says this covers purchase orders, bills and vendor credits together.",
+    "You may also see a banner with Migrate Now. That moves you to the newer per module flow, where the Bills module has its own Approvals tab with the four types."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Enable purchase approval",
+    "steps": [
+     [
+      "Settings",
+      "top right"
+     ],
+     [
+      "Organization",
+      "Approvals"
+     ],
+     [
+      "Purchase Approval",
+      "tab"
+     ],
+     [
+      "Enable",
+      "button"
+     ],
+     [
+      "Pick preference",
+      "then Save"
+     ]
+    ],
+    "footer": "Zoho Books KB: Enable purchase approval"
+   },
+   "lines": [
+    "Here is the path again.",
+    "Settings, then Organization, then Approvals.",
+    "Purchase Approval tab.",
+    "Click Enable Purchase Approval.",
+    "Choose your preference, and click Save."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Three preferences",
+    "items": [
+     "Don't configure Purchase Approval",
+     "All the approvers can approve",
+     "Multi-level, with specific approvers",
+     "Default after enabling",
+     "All active admins can approve",
+     "Show Approvers link"
+    ]
+   },
+   "lines": [
+    "In this screen you get three preferences.",
+    "Don't configure Purchase Approval, which means no checking.",
+    "All the approvers can approve, which is the simple style.",
+    "Or configure multi-level approval with specific approvers.",
+    "After you enable it, the default is that all approvers can approve, which means every active admin.",
+    "Click Show Approvers, next to that option, to see exactly who that is."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Multi-level and the bypass"
+   },
+   "lines": [
+    "Now the part for bigger teams. Multi-level."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Multi-level setup",
+    "steps": [
+     [
+      "Pick multi-level",
+      "specific approvers"
+     ],
+     [
+      "Level 1",
+      "first approver"
+     ],
+     [
+      "+ Add New Level",
+      "up to 10"
+     ],
+     [
+      "Save",
+      "done"
+     ]
+    ],
+    "footer": "Zoho Books help: Enable transaction approval"
+   },
+   "lines": [
+    "Choose Configure multi-level approval with specific approvers.",
+    "Select the approver for level one.",
+    "Click Add New Level for each extra step. You can have up to ten approvers.",
+    "Then click Save."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Level 1: purchasing manager"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Level 2: finance head"
+     },
+     {
+      "pose": "cheer",
+      "prop": "coins",
+      "text": "Then it is approved"
+     }
+    ]
+   },
+   "lines": [
+    "Example. Level one is your purchasing manager. Level two is your finance head.",
+    "The twelve thousand dirham bill must pass the first, then the second.",
+    "Remember the rule: if the finance head rejects it, it is rejected, even though the manager approved."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "The bypass",
+    "items": [
+     {
+      "source": "Zoho Books help",
+      "date": "29 Nov 2026",
+      "text": "Final Approve: admins who are not current approvers can bypass the hierarchy",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Now the loop I promised. In multi-level, there is an option called Final Approve.",
+    "Zoho says admins who are not the current approver can use More, then Final Approve, and it bypasses the hierarchy.",
+    "So decide who your admins are. Anyone with that power can skip the chain."
+   ]
+  },
+  {
+   "id": "s11b",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Multi-level rules",
+    "items": [
+     "Up to 10 levels",
+     "Add levels with + Add New Level",
+     "Any one rejection rejects the bill",
+     "Final Approve bypasses the chain",
+     "Review who is an admin"
+    ]
+   },
+   "lines": [
+    "Let me pin down the multi-level rules in one place.",
+    "You can have up to ten levels, and you add each with the Add New Level link.",
+    "Any single rejection rejects the bill, even if earlier approvers approved it.",
+    "Final Approve bypasses the chain, and it is meant for admins.",
+    "So take two minutes to review who your admins are. A strong chain with too many admins is only as strong as the weakest one."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Submit, approve, reject"
+   },
+   "lines": [
+    "Now let us run a bill through it."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "screen": "books/bill_new",
+      "target": "Vendor Name",
+      "zoom": 1.8
+     },
+     {
+      "cue": 3,
+      "target": "Bill#",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Go to Purchases, then Bills.",
+    "Click New at the top right.",
+    "Pick the vendor.",
+    "Enter the bill number, the dates and the items, as you normally would."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_new",
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Save as Open",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "With approval on, Zoho's workflow page says that on a new transaction you use Save and Submit, or Submit for Approval on the Details page. Only a draft can be submitted. Save as Draft is the safe start.",
+    "I will not claim what Save as Open does when approval is on, because the pages do not say. Test it on your own account with a sample bill."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "A bill's life",
+    "steps": [
+     [
+      "Draft",
+      "not submitted"
+     ],
+     [
+      "Pending Approval",
+      "waiting"
+     ],
+     [
+      "Approved",
+      "moves on"
+     ],
+     [
+      "Rejected",
+      "reason entered"
+     ]
+    ],
+    "footer": "Zoho Books help: Approval workflow"
+   },
+   "lines": [
+    "A bill moves through four statuses.",
+    "Draft.",
+    "Pending Approval.",
+    "Approved.",
+    "Or Rejected."
+   ]
+  },
+  {
+   "id": "s12b",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "stand",
+      "prop": "doc",
+      "text": "Bill AED 12,000 submitted"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Level 1 approves"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Level 2 rejects: reason entered"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Fix, then Resubmit"
+     }
+    ]
+   },
+   "lines": [
+    "Let us follow our twelve thousand dirham bill.",
+    "The purchasing manager submits it, and the first level approves.",
+    "The finance head sees the wrong vendor on it, enters a reason, and rejects it. The whole bill is rejected.",
+    "The manager opens the rejected bill, fixes it, clicks Resubmit, then Yes, and it goes through the chain again."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Who does what",
+    "items": [
+     "Anyone in the org can submit",
+     "Approve on Details page or in bulk",
+     "Approve in bulk from the list",
+     "Reject: enter a reason",
+     "Send back: becomes Draft",
+     "Rejected? Resubmit > Yes"
+    ]
+   },
+   "lines": [
+    "Who does what?",
+    "Anyone in the organization can submit a bill.",
+    "Approvers need approve permission for the module. They click Approve on the Details page, or approve in bulk from the list.",
+    "To reject, enter a reason and click Reject.",
+    "Or use send back, which turns it into a draft with a reason, without rejecting it.",
+    "A rejected bill can be reopened, then click Resubmit and Yes."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "Notification Preferences"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Approvers: in-app + email"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Submitter told of the result"
+     }
+    ]
+   },
+   "lines": [
+    "One catch. Notifications only go out if you enabled them in the module's Notification Preferences.",
+    "When on, approvers get an in app message and an email, and the submitter is told when it is approved or rejected.",
+    "So switch notifications on, or your approvers may not know a bill is waiting."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Test it and tag it"
+   },
+   "lines": [
+    "Now test it, so you trust it."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Five minute test",
+    "items": [
+     "Create a sample bill: AED 100",
+     "Submit it for approval",
+     "Check the status: Pending Approval",
+     "Approve as the approver",
+     "Reject another, then Resubmit"
+    ]
+   },
+   "lines": [
+    "Here is a five minute test.",
+    "Create a sample bill for a round amount, like one hundred dirhams.",
+    "Submit it, and check the status says Pending Approval.",
+    "Approve it as the approver.",
+    "Then make a second one, reject it, and try Resubmit."
+   ]
+  },
+  {
+   "id": "s15b",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What Zoho does not say",
+    "items": [
+     {
+      "source": "Not in the help pages",
+      "date": "29 Nov 2026",
+      "text": "Whether a bill can be paid before it is approved",
+      "color": "coral"
+     },
+     {
+      "source": "Not in the help pages",
+      "date": "29 Nov 2026",
+      "text": "Self-approval, edits after approval, value limits",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Now an honest note. Zoho's pages are silent on some things I know you will ask.",
+    "They do not say whether a bill can be paid before it is approved, apart from the Simple approval line I quoted.",
+    "They also do not cover self approval, edits after approval, or value limits. So test those on your own account before you rely on them."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Settings",
+     "Module Settings",
+     "Bills",
+     "Fields"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_custom_fields",
+      "target": "Fields tab",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "New Field",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Custom Fields Usage",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Here is an idea of mine, not a Zoho feature. Open Settings, Module Settings, Purchases, Bills, Fields.",
+    "Click New Field, and add a custom field called Approver, so the bill shows who was meant to check it.",
+    "Zoho shows how many custom fields you have used, so you can see you have room."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Let us wrap it up."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Bill approval checklist",
+    "items": [
+     "Pick the type: Simple or Multi-Level",
+     "Settings > Organization > Approvals",
+     "Enable Purchase Approval, then Save",
+     "Check Show Approvers",
+     "Turn on notifications",
+     "Test with a sample bill"
+    ]
+   },
+   "lines": [
+    "Your checklist.",
+    "Pick the type. One checker, Simple. A chain, Multi-Level.",
+    "Go to Settings, Organization, Approvals, and enable Purchase Approval, then Save.",
+    "Click Show Approvers to confirm who can approve.",
+    "Turn on notifications.",
+    "And always test with a sample bill."
+   ]
+  },
+  {
+   "id": "s16b",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "compare",
+    "title": "Final verdict",
+    "left": {
+     "title": "Choose Simple",
+     "items": [
+      "One checker is enough",
+      "Any admin or approver",
+      "Quick to set up"
+     ]
+    },
+    "right": {
+     "title": "Choose Multi-Level",
+     "items": [
+      "A chain of checkers",
+      "Up to 10 levels",
+      "One rejection stops it"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "One last look at the verdict.",
+    "If one checker is enough, choose Simple. It is the quickest way to get every bill looked at.",
+    "If your process has a chain of checkers, choose Multi-Level, and remember that one rejection stops the bill.",
+    "Either way, you now have a named checker on every vendor bill."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Every bill gets checked"
+     }
+    ]
+   },
+   "lines": [
+    "That is Zoho Books bill approval, with a checker set up before the next vendor bill arrives."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Credit Notes: Refund vs Apply to Invoice",
+    "badge": "BOOKS",
+    "badge_sub": "Credit Notes",
+    "note": "Bill approval: pick Simple or Multi-Level"
+   },
+   "lines": [
+    "If this helped, comment which approval type your team needs, Simple or Multi-Level.",
+    "Next, watch my Zoho Books credit notes video, where I show when to refund and when to apply to an invoice.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}
