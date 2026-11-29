@@ -17,3 +17,4 @@ date | type | id | structure | hook_type | title
 2026-11-26 | long | zoho-books-credit-notes | mistakes-to-avoid | mistake | Zoho Books Credit Note: Refund vs Apply to Invoice (5 Mistakes)
 2026-11-26 | short | flow-20261126-books-credit-notes | comparison-verdict | story | Zoho Books Credit Note: Refund or Apply to Invoice?
 2026-11-29 | long | zoho-books-bill-approval | comparison-verdict | question | Zoho Books Bill Approval: Simple vs Multi-Level Setup
+2026-11-29 | short | flow-20261129-books-bill-approval | step-by-step-tutorial | number | Zoho Books Bill Approval: Up to 10 Levels, Set Up in 4 Steps

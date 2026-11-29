@@ -592,3 +592,8 @@ channel.yaml - NICHE SWITCH (active_niche). niches/<niche>.yaml - us niche ki sa
   `zoho-books-credit-notes` (research from Zoho help pages, structure mistakes-to-avoid, 7.1 min, validated, plan + thumbnail checked),
   longform-daily dispatched, publish 27 Nov 18:30 IST (26 Nov slot = zoho-crm-vibe). Flow spec flow-20261126-books-credit-notes + flow-queue/2026-11-26.md.
 - Next: check longform-daily result; Flow session for the credit-notes Short; news topics once 2 sources exist.
+
+## 29 Nov 2026 - daily run (brain)
+- 27 + 28 Nov runs left an empty queue (see issues 230/231). Today: no news passed the fact rules (Zoho/UAE FTA/ZATCA newest items Oct 2026; tech news undated). Made evergreen long `zoho-books-bill-approval` (script-writer, comparison-verdict, 7.8 min, plan + thumbnail checked), longform-daily dispatched (run 46223770585), publish 29 Nov 13:00Z.
+- Flow spec flow-20261129-books-bill-approval + flow-queue/2026-11-29.md (not test-built; spec has extra `pinned_comment` field, clip 5 ~18 words).
+- Backup branch backup-2026-11-29-daily-run from main.
