@@ -1,0 +1,469 @@
+{
+ "id": "20261130-1118-5",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-11-30T11:20:19",
+ "title": "Top-Rated Zoho Books Features You Need to Switch On #Shorts",
+ "description": "Discover top-rated Zoho Books features to automate invoices and streamline accounting without overpaying for enterprise software.\n\n1. Go to Zoho Books Settings and configure your automated payment reminders\n2. Set up bank rules under Banking to auto-categorize recurring income and expenses\n3. Enable client portal access for instant online invoice payments\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJMjNYdHQtdWlIelJSTW9vTGZBLWVCQzFESG8yZVI5d09HOTJ1UWpyRlEwajBkejcyWmZnTk9CNXBtV09NdzRtc0dWYl9YTkhWbWlPSGlTeGR6YnlBTnd2SjVB?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 5,
+  "pillar": "trending",
+  "region": "global",
+  "product": "Zoho Books",
+  "app": "books",
+  "problem": "Small businesses overpay for enterprise accounting software while lacking key automated financial features.",
+  "fix_type": "native",
+  "solution": "Switch to feature-packed accounting in Zoho Books and automate your invoicing workflow.",
+  "steps": [
+   "Go to Zoho Books Settings and configure your automated payment reminders",
+   "Set up bank rules under Banking to auto-categorize recurring income and expenses",
+   "Enable client portal access for instant online invoice payments"
+  ],
+  "api": null,
+  "result": "Get advanced accounting power at a fraction of traditional software costs",
+  "wow": "Rated top feature-packed accounting at a modest price - here is the setup to master it!",
+  "hook": "Top-rated Zoho Books features you need to switch on today!"
+ },
+ "story": {
+  "title": "Zoho Books Review: Feature-Packed Accounting at a Modest Price - Review 2026",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJMjNYdHQtdWlIelJSTW9vTGZBLWVCQzFESG8yZVI5d09HOTJ1UWpyRlEwajBkejcyWmZnTk9CNXBtV09NdzRtc0dWYl9YTkhWbWlPSGlTeGR6YnlBTnd2SjVB?oc=5",
+  "summary": "Zoho Books Review: Feature-Packed Accounting at a Modest Price - Review 2026 PCMag Australia",
+  "source": "PCMag Australia",
+  "ts": 1795611600,
+  "type": "news",
+  "publishers": 2,
+  "trend": 13,
+  "age_hours": 117,
+  "score": 14,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Top-Rated Zoho Books Features You Need to Switch On",
+  "hook_text": "Top Zoho Books Features",
+  "thumb_text": "Top Zoho *Books* Features",
+  "app_label": "Zoho Books",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "PCMag just named Zoho Books feature-packed accounting at a modest price.",
+    "tts": "PCMag just named Zoho Books feature-packed accounting at a modest price.",
+    "card": "Zoho Books Top Rated",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Small businesses overpay for enterprise software while missing key automation tools.",
+    "tts": "Small businesses overpay for enterprise software while missing key automation tools.",
+    "card": "Stop Overpaying",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "Switch to feature-packed accounting in Zoho Books and automate your invoicing workflow.",
+    "tts": "Switch to feature-packed accounting in Zoho Books and automate your invoicing workflow.",
+    "card": "Settings > Reminders",
+    "screen": {
+     "app": "books",
+     "view": "settings",
+     "path": [
+      "Settings",
+      "Reminders"
+     ],
+     "heading": "Reminders",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Reminder For Overdue Invoices",
+       "Enabled"
+      ]
+     ],
+     "toggles": [
+      [
+       "Payment Expected",
+       true
+      ]
+     ],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "books/payment_reminders",
+     "click": "Payment Expected toggle",
+     "tip": "Automate client follow-ups instantly"
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "Go to Zoho Books Settings and configure your automated payment reminders.",
+    "tts": "Go to Zoho Books Settings and configure your automated payment reminders.",
+    "card": "Configure Reminders",
+    "screen": {
+     "app": "books",
+     "view": "settings",
+     "path": [
+      "Settings",
+      "Setup & Configurations",
+      "Reminders"
+     ],
+     "heading": "Reminders",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Schedule",
+       "3 days after due date"
+      ]
+     ],
+     "toggles": [
+      [
+       "Reminder - 1",
+       true
+      ]
+     ],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "books/payment_reminders",
+     "click": "Reminder - 1 toggle",
+     "tip": "Save hours on manual emails"
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Set up bank rules under Banking to auto-categorize recurring income and expenses.",
+    "tts": "Set up bank rules under Banking to auto-categorize recurring income and expenses.",
+    "card": "Banking Rules",
+    "screen": {
+     "app": "books",
+     "view": "settings",
+     "path": [
+      "Settings",
+      "All Settings"
+     ],
+     "heading": "All Settings",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Rule Name",
+       "Berlin Logistics Auto-Match"
+      ]
+     ],
+     "toggles": [],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "books/settings_home",
+     "click": "Workflow Rules",
+     "tip": "Match transactions with zero manual effort"
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Enable client portal access for instant online invoice payments.",
+    "tts": "Enable client portal access for instant online invoice payments.",
+    "card": "Client Portal",
+    "screen": {
+     "app": "books",
+     "view": "settings",
+     "path": [
+      "Settings",
+      "Setup & Configurations",
+      "Portals"
+     ],
+     "heading": "Client Portal",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Portal Name",
+       "Al Noor Trading Portal"
+      ]
+     ],
+     "toggles": [
+      [
+       "Enable Portal",
+       true
+      ]
+     ],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "books/settings_home",
+     "click": "Workflow Actions",
+     "tip": "Get paid faster online"
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "Get advanced accounting power at a fraction of traditional software costs.",
+    "tts": "Get advanced accounting power at a fraction of traditional software costs.",
+    "card": "Advanced Accounting Power",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Verify Zoho Books subscription tier",
+   "Check payment gateway integration in portal settings"
+  ],
+  "description": "Discover top-rated Zoho Books features to automate invoices and streamline accounting without overpaying for enterprise software.",
+  "tags": [
+   "ZohoBooks",
+   "Accounting",
+   "Invoicing",
+   "BusinessAutomation",
+   "SmallBusiness",
+   "Zoho",
+   "Finance",
+   "PCMag",
+   "Productivity",
+   "CloudAccounting"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "PCMag just named Zoho Books feature-packed accounting at a modest price.",
+   "tts": "PCMag just named Zoho Books feature-packed accounting at a modest price.",
+   "card": "Zoho Books Top Rated",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "Small businesses overpay for enterprise software while missing key automation tools.",
+   "tts": "Small businesses overpay for enterprise software while missing key automation tools.",
+   "card": "Stop Overpaying",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "Switch to feature-packed accounting in Zoho Books and automate your invoicing workflow.",
+   "tts": "Switch to feature-packed accounting in Zoho Books and automate your invoicing workflow.",
+   "card": "Settings > Reminders",
+   "screen": {
+    "app": "books",
+    "view": "settings",
+    "path": [
+     "Settings",
+     "Reminders"
+    ],
+    "heading": "Reminders",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Reminder For Overdue Invoices",
+      "Enabled"
+     ]
+    ],
+    "toggles": [
+     [
+      "Payment Expected",
+      true
+     ]
+    ],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "books/payment_reminders",
+    "click": "Payment Expected toggle",
+    "tip": "Automate client follow-ups instantly"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "Go to Zoho Books Settings and configure your automated payment reminders.",
+   "tts": "Go to Zoho Books Settings and configure your automated payment reminders.",
+   "card": "Configure Reminders",
+   "screen": {
+    "app": "books",
+    "view": "settings",
+    "path": [
+     "Settings",
+     "Setup & Configurations",
+     "Reminders"
+    ],
+    "heading": "Reminders",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Schedule",
+      "3 days after due date"
+     ]
+    ],
+    "toggles": [
+     [
+      "Reminder - 1",
+      true
+     ]
+    ],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "books/payment_reminders",
+    "click": "Reminder - 1 toggle",
+    "tip": "Save hours on manual emails"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Set up bank rules under Banking to auto-categorize recurring income and expenses.",
+   "tts": "Set up bank rules under Banking to auto-categorize recurring income and expenses.",
+   "card": "Banking Rules",
+   "screen": {
+    "app": "books",
+    "view": "settings",
+    "path": [
+     "Settings",
+     "All Settings"
+    ],
+    "heading": "All Settings",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Rule Name",
+      "Berlin Logistics Auto-Match"
+     ]
+    ],
+    "toggles": [],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "books/settings_home",
+    "click": "Workflow Rules",
+    "tip": "Match transactions with zero manual effort"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Enable client portal access for instant online invoice payments.",
+   "tts": "Enable client portal access for instant online invoice payments.",
+   "card": "Client Portal",
+   "screen": {
+    "app": "books",
+    "view": "settings",
+    "path": [
+     "Settings",
+     "Setup & Configurations",
+     "Portals"
+    ],
+    "heading": "Client Portal",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Portal Name",
+      "Al Noor Trading Portal"
+     ]
+    ],
+    "toggles": [
+     [
+      "Enable Portal",
+      true
+     ]
+    ],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "books/settings_home",
+    "click": "Workflow Actions",
+    "tip": "Get paid faster online"
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "Get advanced accounting power at a fraction of traditional software costs.",
+   "tts": "Get advanced accounting power at a fraction of traditional software costs.",
+   "card": "Advanced Accounting Power",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "PCMag just named Zoho Books feature-packed accounting at a modest price.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he stands with relaxed shoulders, shakes his head once with a half smile and holds up one hand as if saying stop. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing black linen shirt with the top button open, in a small podcast studio with acoustic panels, a microphone arm and soft purple accent lights; in this whole video he has a sharp short boxed beard, a thick modern textured quiff, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"PCMag just named Zoho Books feature-packed accounting at a modest price.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Small businesses overpay for enterprise software while missing key automation tools.",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he shrugs with both shoulders and tilts his head, as if he has seen this problem a hundred times. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing black linen shirt with the top button open, in a small podcast studio with acoustic panels, a microphone arm and soft purple accent lights; in this whole video he has a sharp short boxed beard, a thick modern textured quiff, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Small businesses overpay for enterprise software while missing key automation tools.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Get advanced accounting power at a fraction of traditional software costs.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he gives a short confident thumbs up near his chest and smiles. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing black linen shirt with the top button open, in a small podcast studio with acoustic panels, a microphone arm and soft purple accent lights; in this whole video he has a sharp short boxed beard, a thick modern textured quiff, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Get advanced accounting power at a fraction of traditional software costs.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing black linen shirt with the top button open, in a small podcast studio with acoustic panels, a microphone arm and soft purple accent lights; in this whole video he has a sharp short boxed beard, a thick modern textured quiff, thin black rectangular glasses - exactly the same in every shot of this video",
+ "issue": 236
+}
