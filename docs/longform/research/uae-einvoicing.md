@@ -47,3 +47,13 @@ Zoho's own help page could not be fetched by the scheduled run -> **every menu l
 - How "annual revenue" for the AED 50M line is measured.
 - E-credit-note screens in Zoho Books; E-invoice report path.
 - Any "seconds / hours" real-time reporting limit.
+
+
+## Update 5 Dec 2026 (checked again)
+- No change to the dates: AED 50M+ revenue goes live 1 Jan 2027 (27 days from 5 Dec); others appoint an ASP by
+  31 Mar 2027 and go live 1 Jul 2027; government entities 1 Oct 2027.
+- Still in the news: Arabian Business "UAE e-invoicing deadline nears: Here's what you need to know" (3 Dec 2026);
+  Zawya survey "85% of surveyed UAE business leaders optimistic e-invoicing will improve efficiency" (1 Dec 2026).
+- Related deadline for the same audience: older excess VAT credits must be claimed / offset by 31 Dec 2026
+  (Khaleej Times 25 Nov 2026) -> Short d05-uae-vat-credits.
+- Short made: d05-uae-einvoicing-27days (publish 5 Dec 17:30 IST).
