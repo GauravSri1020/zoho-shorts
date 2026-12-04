@@ -60,7 +60,8 @@ jobs:
     concurrency: {group: brain, cancel-in-progress: false}
     env:
       GH_TOKEN: ${{ github.token }}
-      HAS_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      # 5 Dec 2026: Gaurav's Claude plan is free now (OAuth token fails in 0.3 s) -> API key first, token as fallback
+      HAS_TOKEN: ${{ secrets.ANTHROPIC_API_KEY != '' || secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
     steps:
       - name: Token check
         id: tok
@@ -69,8 +70,8 @@ jobs:
           if [ "$HAS_TOKEN" != "true" ]; then
             N=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "Daily brain needs the Claude token in:title" --json number -q '.[0].number')
             [ -z "$N" ] && gh issue create -R "$GITHUB_REPOSITORY" --assignee "${GITHUB_REPOSITORY_OWNER}" --title "Daily brain needs the Claude token" \
-              --body "Add the repository secret CLAUDE_CODE_OAUTH_TOKEN (run 'claude setup-token' once on your laptop, paste the token in GitHub > Settings > Secrets and variables > Actions). Until then the keeper keeps publishing from the queue."
-            echo "::warning::CLAUDE_CODE_OAUTH_TOKEN missing - brain skipped (keeper still publishes from the queue)"
+              --body "Add the repository secret ANTHROPIC_API_KEY (console.anthropic.com > API keys; pay per use) or CLAUDE_CODE_OAUTH_TOKEN (paid Claude plan, 'claude setup-token'). GitHub > Settings > Secrets and variables > Actions. Until then the keeper keeps publishing from the queue."
+            echo "::warning::ANTHROPIC_API_KEY / CLAUDE_CODE_OAUTH_TOKEN missing - brain skipped (keeper still publishes from the queue)"
           fi
       - uses: actions/checkout@v4
         if: steps.tok.outputs.ok == 'true'
@@ -93,7 +94,8 @@ jobs:
         id: brain
         if: steps.tok.outputs.ok == 'true'
         with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.ANTHROPIC_API_KEY == '' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
           github_token: ${{ github.token }}
           prompt: |
             You are the daily content robot of the YouTube channel "GSX Automation" (Zoho how-tos and Zoho / tax news for
