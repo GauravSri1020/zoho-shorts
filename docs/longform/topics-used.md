@@ -25,3 +25,8 @@
 2026-11-26 | flow-short | flow-20261126-books-credit-notes | Zoho Books Credit Note: Refund or Apply to Invoice? #Shorts | spec ready, needs Flow session (no news Short: nothing passed 2-source rule)
 2026-11-29 | long | zoho-books-bill-approval | Zoho Books Bill Approval: Simple vs Multi-Level Setup | evergreen (no news passed 2-source rule); longform-daily dispatched, publish 29 Nov 18:30 IST
 2026-11-29 | flow-short | flow-20261129-books-bill-approval | Zoho Books Bill Approval: Up to 10 Levels, Set Up in 4 Steps #Shorts | spec ready, needs Flow session (no news Short today)
+2026-12-05 | flow-short (news) | d05-nvidia-10q | Nvidia Stock Falls 7% After Jensen Huang's Senate Hearing and Filing Delay | publish 5 Dec 07:30 IST
+2026-12-05 | flow-short (news) | d05-bitcoin-ai-encryption | Bitcoin Falls Below $50,000: Why AI Encryption Fears Hit Crypto | publish 5 Dec 13:30 IST
+2026-12-05 | flow-short | d05-uae-einvoicing-27days | UAE E-Invoicing Starts 1 January 2027: Less Than 4 Weeks Left | publish 5 Dec 17:30 IST
+2026-12-05 | flow-short (news) | d05-zoho-schools | Zoho Schools Stops New Software Training: Is Coding Still Worth It? | publish 5 Dec 21:30 IST
+2026-12-05 | flow-short | d05-uae-vat-credits | UAE VAT: Claim Old VAT Credits by 31 December 2026 or Lose Them | publish 5 Dec 22:30 IST
