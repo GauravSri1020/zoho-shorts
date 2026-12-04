@@ -1,0 +1,509 @@
+{
+ "id": "20261204-0417-1",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-12-04T04:23:32",
+ "title": "Zoho CRM Vibe: Build Custom Mini Apps Without Code #Shorts",
+ "description": "Learn how Zoho CRM introduces Vibe, an AI tool that lets users build mini apps without coding.\n\n1. Navigate to Zoho CRM Setup and open the Vibe AI builder\n2. Enter a prompt describing the layout, input fields, and action buttons for your mini-app\n3. Review the AI-generated UI layout and assign it to your sales or ops team profiles\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcVdycDJkblNRRmR3QjFuSkdBU0Q1eE9GcGliSnpCRzZnOFhIUUFzbEhfLU9INVFjNnRTWFB5SndvNTJ0X0s1azAtTUZhR1BmZm1mcGxOeXRoSGgweDBsTC1SOHhGeDRtSEo3bkcyTUUyRG9QMnlTSDRNTjk4R29JUHNGQ1dHTlJNMTg2a0tOVFA2X2QyVkMyTWpraVU2S0UzSVJieENXeXEtelFzVUxzOGR3aElTc3VKMWZCWjNoLUl0U3RYQW04SkxSMldRWi1fYlh4WGkyUGthaTFQZTlRdmpTd9IB6AFBVV95cUxPWkY5aHYtXzZGSjRBUEctN0xCSlg0UTNIaGRJdnBXY2ZxREZvTEUxOXFZMVBGZWNIeWp5dm5QOGpfdEd4S0FTemVxWHNsZVppMk1NTjFiOUxMX0NnSVh4empoVWVfeE9TWW9sejN6ZktjWFp3NnpzOThLY0FSdWViamZuMXlwQ1RMQndGNW9aTzJ0SW5GWF9KWHFiMzdwVDNER1B0RHNPNDk1Ri1fR2pJczFjWnBzV3l0SU5IMlJUVjZJZG5iSm5mS0VhQVhZV0FzS3I4MlBjMjN1akxCNEFRYlpnRWdHWHA5?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 23,
+  "pillar": "trending",
+  "region": "global",
+  "product": "Zoho CRM",
+  "app": "crm",
+  "problem": "Building custom mini-apps and dedicated team views inside Zoho CRM requires hiring developers and writing complex custom widgets.",
+  "fix_type": "native",
+  "solution": "Use Zoho CRM Vibe to generate custom mini-apps directly inside your CRM using plain English prompts.",
+  "steps": [
+   "Navigate to Zoho CRM Setup and open the Vibe AI builder",
+   "Enter a prompt describing the layout, input fields, and action buttons for your mini-app",
+   "Review the AI-generated UI layout and assign it to your sales or ops team profiles"
+  ],
+  "api": null,
+  "result": "Saves thousands in developer fees and builds functional CRM mini-apps in under 5 minutes.",
+  "wow": "Generates complete interactive mini-apps inside Zoho CRM without writing a single line of code.",
+  "hook": "Zoho CRM just launched Vibe — build mini-apps without touching code."
+ },
+ "story": {
+  "title": "Zoho CRM introduces Vibe, an AI tool that lets users build mini-apps without coding",
+  "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcVdycDJkblNRRmR3QjFuSkdBU0Q1eE9GcGliSnpCRzZnOFhIUUFzbEhfLU9INVFjNnRTWFB5SndvNTJ0X0s1azAtTUZhR1BmZm1mcGxOeXRoSGgweDBsTC1SOHhGeDRtSEo3bkcyTUUyRG9QMnlTSDRNTjk4R29JUHNGQ1dHTlJNMTg2a0tOVFA2X2QyVkMyTWpraVU2S0UzSVJieENXeXEtelFzVUxzOGR3aElTc3VKMWZCWjNoLUl0U3RYQW04SkxSMldRWi1fYlh4WGkyUGthaTFQZTlRdmpTd9IB6AFBVV95cUxPWkY5aHYtXzZGSjRBUEctN0xCSlg0UTNIaGRJdnBXY2ZxREZvTEUxOXFZMVBGZWNIeWp5dm5QOGpfdEd4S0FTemVxWHNsZVppMk1NTjFiOUxMX0NnSVh4empoVWVfeE9TWW9sejN6ZktjWFp3NnpzOThLY0FSdWViamZuMXlwQ1RMQndGNW9aTzJ0SW5GWF9KWHFiMzdwVDNER1B0RHNPNDk1Ri1fR2pJczFjWnBzV3l0SU5IMlJUVjZJZG5iSm5mS0VhQVhZV0FzS3I4MlBjMjN1akxCNEFRYlpnRWdHWHA5?oc=5",
+  "summary": "Zoho CRM introduces Vibe, an AI tool that lets users build mini-apps without coding India Today",
+  "source": "India Today",
+  "ts": 1796042547,
+  "type": "news",
+  "publishers": 1,
+  "trend": 26,
+  "age_hours": 87,
+  "score": 11,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Zoho CRM Vibe: Build Custom Mini Apps Without Code",
+  "hook_text": "Zoho CRM Vibe Released",
+  "thumb_text": "Build *CRM Mini Apps* Without Code",
+  "app_label": "Zoho CRM Vibe",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.",
+    "tts": "Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.",
+    "card": "Zoho CRM Vibe Released",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.",
+    "tts": "Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.",
+    "card": "Complex Custom Tools",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "Zoho CRM Vibe solves this by bringing conversational artificial intelligence directly into your custom workspace builder.",
+    "tts": "Zoho CRM Vibe solves this by bringing conversational artificial intelligence directly into your custom workspace builder.",
+    "card": "Zoho CRM Vibe",
+    "screen": {
+     "app": "crm",
+     "view": "settings",
+     "path": [
+      "Setup",
+      "Vibe"
+     ],
+     "heading": "Vibe AI",
+     "columns": [
+      "App Name",
+      "Status",
+      "Modified By"
+     ],
+     "rows": [
+      [
+       "Sales Pipeline Tracker",
+       "Active",
+       "Admin"
+      ]
+     ],
+     "fields": [
+      [
+       "Status",
+       "Enabled"
+      ]
+     ],
+     "toggles": [
+      [
+       "AI Generation",
+       true
+      ]
+     ],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "crm/mcp_server",
+     "click": "Vibe",
+     "tip": "Open Vibe AI tool in Zoho CRM."
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "First, open the newly added Vibe feature within your Zoho CRM Setup dashboard.",
+    "tts": "First, open the newly added Vibe feature within your Zoho CRM Setup dashboard.",
+    "card": "Open Vibe Feature",
+    "screen": {
+     "app": "crm",
+     "view": "settings",
+     "path": [
+      "Setup",
+      "Vibe"
+     ],
+     "heading": "Vibe AI",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Input",
+       "Describe your mini-app"
+      ]
+     ],
+     "toggles": [],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "crm/mcp_for_ai_agents",
+     "click": "Vibe",
+     "tip": "Access Vibe feature settings."
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Next, use simple natural language prompts so the AI can generate your custom mini-app layout automatically.",
+    "tts": "Next, use simple natural language prompts so the AI can generate your custom mini-app layout automatically.",
+    "card": "Use AI Capabilities",
+    "screen": {
+     "app": "crm",
+     "view": "settings",
+     "path": [
+      "Setup",
+      "Developer Space"
+     ],
+     "heading": "Generate Mini-App",
+     "columns": [],
+     "rows": [],
+     "fields": [
+      [
+       "Prompt",
+       "Build a lead follow-up tracker"
+      ]
+     ],
+     "toggles": [],
+     "messages": [
+      [
+       "user",
+       "Build a lead follow-up tracker"
+      ]
+     ],
+     "tool": "Zoho Vibe AI",
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "crm/workflow_rules",
+     "click": "Generate",
+     "tip": "Enter your app requirements."
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Finally, review and adjust your newly generated mini app layout to perfectly match your sales team's daily workflow.",
+    "tts": "Finally, review and adjust your newly generated mini app layout to perfectly match your sales team's daily workflow.",
+    "card": "Review Generated Layout",
+    "screen": {
+     "app": "crm",
+     "view": "settings",
+     "path": [
+      "Setup",
+      "Developer Space"
+     ],
+     "heading": "Review Layout",
+     "columns": [
+      "Profile Name",
+      "Access"
+     ],
+     "rows": [
+      [
+       "Standard Sales",
+       "Full Access"
+      ],
+      [
+       "Operations",
+       "View Only"
+      ]
+     ],
+     "fields": [
+      [
+       "Layout Name",
+       "Follow-Up Tracker"
+      ]
+     ],
+     "toggles": [
+      [
+       "Enable for Mobile",
+       true
+      ]
+     ],
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": null,
+     "real": "crm/workflow_rules",
+     "click": "Save",
+     "tip": "Review your mini-app interface."
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.",
+    "tts": "Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.",
+    "card": "No-Code Apps Ready",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Check Zoho CRM administrator permissions",
+   "Verify Vibe AI tool availability in your account"
+  ],
+  "description": "Learn how Zoho CRM introduces Vibe, an AI tool that lets users build mini apps without coding.",
+  "tags": [
+   "ZohoCRM",
+   "ZohoVibe",
+   "NoCode",
+   "CRMApp",
+   "SalesAutomation",
+   "Productivity",
+   "BusinessApps",
+   "ZohoNews",
+   "TechTrends",
+   "AIBuilder"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.",
+   "tts": "Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.",
+   "card": "Zoho CRM Vibe Released",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.",
+   "tts": "Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.",
+   "card": "Complex Custom Tools",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "Zoho CRM Vibe solves this by bringing conversational artificial intelligence directly into your custom workspace builder.",
+   "tts": "Zoho CRM Vibe solves this by bringing conversational artificial intelligence directly into your custom workspace builder.",
+   "card": "Zoho CRM Vibe",
+   "screen": {
+    "app": "crm",
+    "view": "settings",
+    "path": [
+     "Setup",
+     "Vibe"
+    ],
+    "heading": "Vibe AI",
+    "columns": [
+     "App Name",
+     "Status",
+     "Modified By"
+    ],
+    "rows": [
+     [
+      "Sales Pipeline Tracker",
+      "Active",
+      "Admin"
+     ]
+    ],
+    "fields": [
+     [
+      "Status",
+      "Enabled"
+     ]
+    ],
+    "toggles": [
+     [
+      "AI Generation",
+      true
+     ]
+    ],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "crm/mcp_server",
+    "click": "Vibe",
+    "tip": "Open Vibe AI tool in Zoho CRM."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "First, open the newly added Vibe feature within your Zoho CRM Setup dashboard.",
+   "tts": "First, open the newly added Vibe feature within your Zoho CRM Setup dashboard.",
+   "card": "Open Vibe Feature",
+   "screen": {
+    "app": "crm",
+    "view": "settings",
+    "path": [
+     "Setup",
+     "Vibe"
+    ],
+    "heading": "Vibe AI",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Input",
+      "Describe your mini-app"
+     ]
+    ],
+    "toggles": [],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "crm/mcp_for_ai_agents",
+    "click": "Vibe",
+    "tip": "Access Vibe feature settings."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Next, use simple natural language prompts so the AI can generate your custom mini-app layout automatically.",
+   "tts": "Next, use simple natural language prompts so the AI can generate your custom mini-app layout automatically.",
+   "card": "Use AI Capabilities",
+   "screen": {
+    "app": "crm",
+    "view": "settings",
+    "path": [
+     "Setup",
+     "Developer Space"
+    ],
+    "heading": "Generate Mini-App",
+    "columns": [],
+    "rows": [],
+    "fields": [
+     [
+      "Prompt",
+      "Build a lead follow-up tracker"
+     ]
+    ],
+    "toggles": [],
+    "messages": [
+     [
+      "user",
+      "Build a lead follow-up tracker"
+     ]
+    ],
+    "tool": "Zoho Vibe AI",
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "crm/workflow_rules",
+    "click": "Generate",
+    "tip": "Enter your app requirements."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Finally, review and adjust your newly generated mini app layout to perfectly match your sales team's daily workflow.",
+   "tts": "Finally, review and adjust your newly generated mini app layout to perfectly match your sales team's daily workflow.",
+   "card": "Review Generated Layout",
+   "screen": {
+    "app": "crm",
+    "view": "settings",
+    "path": [
+     "Setup",
+     "Developer Space"
+    ],
+    "heading": "Review Layout",
+    "columns": [
+     "Profile Name",
+     "Access"
+    ],
+    "rows": [
+     [
+      "Standard Sales",
+      "Full Access"
+     ],
+     [
+      "Operations",
+      "View Only"
+     ]
+    ],
+    "fields": [
+     [
+      "Layout Name",
+      "Follow-Up Tracker"
+     ]
+    ],
+    "toggles": [
+     [
+      "Enable for Mobile",
+      true
+     ]
+    ],
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": null,
+    "real": "crm/workflow_rules",
+    "click": "Save",
+    "tip": "Review your mini-app interface."
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.",
+   "tts": "Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.",
+   "card": "No-Code Apps Ready",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he stands with relaxed shoulders, shakes his head once with a half smile and holds up one hand as if saying stop. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing chocolate brown blazer over a crisp white shirt with no tie, on a quiet university campus lawn with modern buildings behind him; in this whole video he has a full well-groomed beard, thick short neat side-parted dark hair, black wayfarer sunglasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Zoho CRM just introduced Vibe, an AI tool that allows sales teams to build custom mini apps without writing code.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he crosses his arms for a moment, then uncrosses them and gestures to the side in mild frustration. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing chocolate brown blazer over a crisp white shirt with no tie, on a quiet university campus lawn with modern buildings behind him; in this whole video he has a full well-groomed beard, thick short neat side-parted dark hair, black wayfarer sunglasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Creating tailored CRM layouts and custom interfaces usually requires complex developer tools, expensive coders, and weeks of development time.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he puts one hand in his pocket, smiles and gestures toward the camera with the other hand. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing chocolate brown blazer over a crisp white shirt with no tie, on a quiet university campus lawn with modern buildings behind him; in this whole video he has a full well-groomed beard, thick short neat side-parted dark hair, black wayfarer sunglasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Now you have fully functional mini-apps built in minutes, perfectly tailored to your business processes without any manual coding.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing chocolate brown blazer over a crisp white shirt with no tie, on a quiet university campus lawn with modern buildings behind him; in this whole video he has a full well-groomed beard, thick short neat side-parted dark hair, black wayfarer sunglasses - exactly the same in every shot of this video",
+ "issue": 242
+}
