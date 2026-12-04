@@ -6,6 +6,40 @@ Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kar
 
 Gaurav jab bhi kuch bhi change karne bole: SABSE PEHLE backup - `backup-YYYY-MM-DD-<kya-badal-rahe-ho>` branch main se banao (aur agar video ka kaam hai to latest Short ka artifact download karo). Tabhi code chhuo. Kuch bigde to us branch se purana code wapas lo.
 
+## 5 Dec 2026 (00:00-02:00 IST) - restart after 5 dead days: brain on API key, top-5 trending Shorts, research cut down
+
+Gaurav: "Shorts / Flow videos / long videos sab ruk gaye, check karo, restart karo, upload + public karo, research ko score
+karke top topics rakho, baaki delete". Choices (asked): brain -> API key; 2 Flow clips per Short; today's slots.
+- WHY it stopped: daily-robot brain fails every day since 30 Nov in 0.3 s ("result is_error:true", 0 turns, $0) -
+  CLAUDE_CODE_OAUTH_TOKEN belongs to Gaurav's Claude account, which is on the FREE plan now (no Claude Code). So no long
+  video, no news Short, only "Brain <date>: no new long video" issues (#227-#244). The Gemini engine on main still wrote
+  2 scripts a day but nobody made Flow clips -> jobs ended as skip_no_clips. Flow account is fine (Pro, 1,050 credits,
+  reset 2 Jan).
+- FIX (main, daily-robot.yml): brain uses secrets.ANTHROPIC_API_KEY first, OAuth token only as fallback.
+  GAURAV MUST ADD the repo secret ANTHROPIC_API_KEY (console.anthropic.com, pay per use). Until then the brain keeps failing.
+- Backups: backup-2026-12-05-before-restart (main), backup-2026-12-05-long-videos-before-restart.
+- Research scored (trend + fit + past performance + urgency): research/trending-2026-12-05.md. Top 5 -> 5 Shorts.
+- 5 Shorts, 2 Flow clips each (main account, project "Dec 05 - 00:10"), renderer longform/d05 on long-videos (= jh24 builder,
+  takes N clips; spec.json anchors scenes on spoken words - anchor words must be UNIQUE in the clip, "Is"/"The" matched
+  earlier words). Clips: flow-clips/flow/2026-12-05/. Scheduled via upload-requests (longform-upload):
+  - d05-nvidia-10q XHoAMN9LmHk "Nvidia Stock Falls 7% After Jensen Huang's Senate Hearing and Filing Delay" 07:30 IST
+  - d05-bitcoin-ai-encryption SvwX7Tl5fWw "Bitcoin Falls Below $50,000: Why AI Encryption Fears Hit Crypto" 13:30 IST
+  - d05-uae-einvoicing-27days q4PgDx_wAsI "UAE E-Invoicing Starts 1 January 2027: Less Than 4 Weeks Left" 17:30 IST
+  - d05-zoho-schools R6jW75DRXWI "Zoho Schools Stops New Software Training: Is Coding Still Worth It?" 21:30 IST
+  - d05-uae-vat-credits NY1wbKR-IZk "UAE VAT: Claim Old VAT Credits by 31 December 2026 or Lose Them" 22:30 IST
+  (video ids: docs/longform/uploaded/<id>.json on long-videos)
+- TILAK again: the Bitcoin clip 2 had a red tilak twice (+ red thread, earring) although the prompt forbids it.
+  detilak_inpaint leaves a bright crescent -> regenerated with "plain bare forehead and plain bare wrists, no jewellery".
+- Transfer route that works (no git push in this chat): Flow page -> video src blob -> IndexedDB "gsx" -> button opens the
+  GitHub upload page (window.open on a real click) -> postMessage blobs -> DataTransfer into input[type=file] -> auto-click
+  Commit. MAX 2 files per commit (9 files at once = commit hung). Sending new files while an upload runs REPLACES the queue.
+  Container -> GitHub: Claude-in-Chrome file_upload into the upload page (< 10 MB per call).
+- Deleted research (Gaurav): unmade Flow specs (Campaigns WhatsApp, Books credit notes, Books bill approval), research of
+  dropped topics (Anthropic IPO, Campaigns WhatsApp), parked Short s20261118-books-credit-notes. Research behind published
+  videos kept. Problem bank = 3 entries (UAE e-invoicing, UAE VAT credits, AI + Zoho). Engine job 20261204-0417-1 -> skip.
+- OPEN: (1) ANTHROPIC_API_KEY secret (Gaurav) -> then run daily-robot with job=brain once (long queue is empty, no long
+  video since 29 Nov). (2) Flow credits left ~1,050 - 13 clips x 20 = ~790. (3) Shorts are 15 s (2 clips) - watch retention.
+
 ## 25 Nov 2026 (19:49-22:15 IST) - long video missing + today's Shorts on Flow (Zoho CRM Vibe)
 
 Gaurav: "long videos dekh - aaj schedule nahi hui" + "aaj ke Shorts Flow pe bana ke upload karo". Choices (asked):
