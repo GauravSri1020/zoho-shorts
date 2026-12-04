@@ -1,7 +1,7 @@
 {
  "id": "20261204-0417-1",
  "niche": "zoho",
- "status": "waiting_for_clips",
+ "status": "skip",
  "upload": true,
  "created": "2026-12-04T04:23:32",
  "title": "Zoho CRM Vibe: Build Custom Mini Apps Without Code #Shorts",
@@ -505,5 +505,6 @@
   }
  ],
  "look": "wearing chocolate brown blazer over a crisp white shirt with no tie, on a quiet university campus lawn with modern buildings behind him; in this whole video he has a full well-groomed beard, thick short neat side-parted dark hair, black wayfarer sunglasses - exactly the same in every shot of this video",
- "issue": 242
+ "issue": 242,
+ "skip_reason": "5 Dec 2026 Gaurav: CRM Vibe already covered 3x on 25 Nov; research cut to top trending topics"
 }
