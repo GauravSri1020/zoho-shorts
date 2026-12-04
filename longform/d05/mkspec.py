@@ -1,0 +1,61 @@
+import json
+d = {s["id"]: s for s in json.load(open("d05.json"))}
+PIP = {"x": 540, "y": 1222, "r": 102}
+S = {
+"d05-nvidia-10q": dict(hook="<small>NVIDIA · NVDA</small>DOWN <em>~7%</em> IN A DAY", cta="FOLLOW FOR UPDATES ➜", cta_from=(1, "more"),
+  pill="NVIDIA · JENSEN HUANG", ticker="NVDA <b style=\"color:#ff5c5c\">▼ ~7%</b>", accent="#ff6b6b", accent2="#4f46e5",
+  src="Sources: Semafor via IBD/Barron's · BBC · WSJ · CNBC · not financial advice",
+  scene=dict(frm=(0, "Here"), to=(1, "more"), head="WHAT <em>HAPPENED</em>", sub="Washington, 3–4 Dec 2026",
+   q="Why did Nvidia stock fall today?", mode="steps",
+   items=[["🏛️", "Jensen Huang grilled at a Senate hearing"], ["📄", "Report: Q3 10-Q filing to be delayed"],
+          ["📉", "NVDA fell about 7% on 4 Dec"], ["🇺🇸", "Trump: 'saw nothing criminal'"]],
+   note="Reports, not proven facts · not financial advice", stickers=["🏛️", "📉", "📄", "⚠️"]),
+  hl=["nvidia's", "seven", "percent", "washington", "senate", "delayed", "filing", "hearings"]),
+"d05-uae-einvoicing-27days": dict(hook="<small>UAE E-INVOICING</small><em>27 DAYS</em> LEFT", cta="READY? COMMENT 👇", cta_from=(1, "Are"),
+  pill="UAE E-INVOICING 2027", ticker="1 JAN 2027 <b>MANDATORY</b>", accent="#4ade80", accent2="#0ea5e9",
+  src="Sources: UAE MoF guidelines · FTA · Arabian Business (3 Dec 2026)",
+  scene=dict(frm=(0, "That"), to=(1, "Are"), head="THE <em>DEADLINES</em>", sub="who goes live when",
+   q="When does UAE e-invoicing start for my business?", mode="timeline",
+   items=[["1 Jan 2027", "Revenue AED 50M+: live"], ["31 Mar 2027", "Others: appoint an ASP"],
+          ["1 Jul 2027", "Others: go live"], ["1 Oct 2027", "Government entities: live"]],
+   note="Official: UAE MoF e-invoicing guidelines", stickers=["🧾", "📅", "🇦🇪", "⏳"]),
+  hl=["mandatory", "january", "four", "weeks", "big", "march", "provider", "ready"]),
+"d05-zoho-schools": dict(hook="<small>ZOHO SCHOOLS</small>NO NEW <em>CODERS</em>", cta="WORTH IT? COMMENT 👇", cta_from=(1, "coding"),
+  pill="ZOHO · AI & JOBS", ticker="ZOHO SCHOOLS <b>2 DEC 2026</b>", accent="#facc15", accent2="#db2777",
+  src="Sources: Sridhar Vembu on X · Times of India · India Today · Inc42",
+  scene=dict(frm=(0, "Its"), to=(1, "coding"), head="WHAT <em>CHANGED</em>", sub="Zoho Schools of Learning",
+   q="Why did Zoho stop software training?", mode="steps",
+   items=[["🏫", "No new software-development admissions"], ["🗓️", "Announced 2 Dec 2026 by Sridhar Vembu"],
+          ["💬", "His reason: job prospects are poor"], ["🔧", "New focus: hardware, chips, robotics"]],
+   note="Founder's post on X, 2 Dec 2026", stickers=["🤖", "💻", "🔧", "❓"]),
+  hl=["zoho", "stopped", "software", "poor", "hardware", "chip", "robotics", "coding"]),
+"d05-uae-vat-credits": dict(hook="<small>UAE VAT</small>OLD CREDITS <em>EXPIRE</em>", cta="CHECK EMARATAX TODAY ✅", cta_from=(1, "Check"),
+  pill="UAE VAT CREDITS", ticker="DEADLINE <b>31 DEC</b>", accent="#38bdf8", accent2="#a855f7",
+  src="Sources: Khaleej Times · GKA Auditing · CLA Emirates · general info, not tax advice",
+  scene=dict(frm=(0, "act"), to=(1, "Check"), head="DON'T <em>LOSE IT</em>", sub="older excess VAT credits",
+   q="Do my old UAE VAT credits expire?", mode="steps",
+   items=[["⏳", "Since 1 Jan 2026: 5-year limit"], ["📅", "Older balances: last day 31 Dec 2026"],
+          ["💸", "Ask the FTA: refund or offset"], ["🧾", "Match EmaraTax with your books"]],
+   note="Check your exact tax periods with your adviser", stickers=["⏳", "💸", "🧾", "📅"]),
+  hl=["lose", "vat", "credits", "december", "refund", "offset", "emaratax"]),
+"d05-bitcoin-ai-encryption": dict(hook="<small>BITCOIN</small>BELOW <em>$50K</em>", cta="FOLLOW FOR UPDATES ➜", cta_from=(1, "Officials"),
+  pill="BITCOIN · AI FEARS", ticker="BTC <b style=\"color:#ff5c5c\">▼ BELOW $50K</b>", accent="#fb923c", accent2="#2563eb",
+  src="Sources: Reuters · CNBC · Bloomberg · NSA · not financial advice",
+  scene=dict(frm=(0, "reason"), to=(1, "Officials"), head="WHY IT <em>FELL</em>", sub="4 Dec 2026",
+   q="Why did Bitcoin fall below $50,000?", mode="steps",
+   items=[["📉", "First time below $50K since Aug 2024"], ["🧠", "Fear: AI + quantum could break encryption"],
+          ["🛡️", "NSA: move to post-quantum crypto"], ["✅", "No hack: network runs normally"]],
+   note="News, not financial advice", stickers=["🪙", "🧠", "🛡️", "📉"]),
+  hl=["bitcoin", "fifty", "thousand", "two", "years", "ai", "quantum", "encryption"]),
+}
+spec = {}
+for sid, s in S.items():
+    sc = s["scene"]
+    spec[sid] = {"clips": d[sid]["lines"], "title": d[sid]["title"], "hl": s["hl"], "hook": s["hook"], "cta": s["cta"],
+                 "cta_from": s["cta_from"][1], "cta_clip": s["cta_from"][0], "pill": s["pill"], "ticker": s["ticker"],
+                 "src": s["src"], "accent": s["accent"], "accent2": s["accent2"], "pip": PIP,
+                 "scenes": [{"clip": sc["frm"][0], "from": sc["frm"][1], "to": sc["to"][1], "to_clip": sc["to"][0],
+                             "kind": "mac", "head": sc["head"], "sub": sc["sub"], "q": sc["q"], "mode": sc["mode"],
+                             "items": sc["items"], "note": sc["note"], "stickers": sc["stickers"]}]}
+json.dump(spec, open("spec.json", "w"), ensure_ascii=False, indent=1)
+print(list(spec))
