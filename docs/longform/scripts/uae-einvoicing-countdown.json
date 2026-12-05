@@ -1,0 +1,951 @@
+{
+ "id": "uae-einvoicing-countdown",
+ "title": "UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books)",
+ "structure": "deadline-countdown",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/uae-einvoicing-countdown.md",
+ "intro_chapter": "27 days left",
+ "chapters": [
+  "27 days left: who is hit",
+  "Week 1: appoint your provider",
+  "Week 2: clean your data",
+  "Week 3: test and fix",
+  "Week 4: go live"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "T I N",
+   "TIN"
+  ],
+  [
+   "T R N",
+   "TRN"
+  ],
+  [
+   "U U I D",
+   "UUID"
+  ],
+  [
+   "P I N T A E",
+   "PINT AE"
+  ],
+  [
+   "Emara Tax",
+   "EmaraTax"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Twenty seven days",
+   "27 days"
+  ],
+  [
+   "fifty million dirhams",
+   "AED 50M"
+  ],
+  [
+   "twenty fifth of October",
+   "25 October"
+  ],
+  [
+   "thirtieth of October",
+   "30 October"
+  ],
+  [
+   "thirty first of March",
+   "31 March"
+  ],
+  [
+   "first of January, twenty twenty seven",
+   "1 January 2027"
+  ],
+  [
+   "first of July, twenty twenty seven",
+   "1 July 2027"
+  ],
+  [
+   "fourteen business days",
+   "14 business days"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "27 DAYS",
+  "l2": "TO GO LIVE",
+  "l3": "CHECKLIST",
+  "pill": "ZOHO BOOKS USERS",
+  "pose": "point_you",
+  "accent": "#e5484d"
+ },
+ "tags": [
+  "UAE e-invoicing",
+  "UAE e-invoicing 2027",
+  "UAE e-invoicing checklist",
+  "UAE e-invoicing deadline",
+  "Zoho Books UAE",
+  "Zoho Books e-invoicing",
+  "Peppol UAE",
+  "PINT AE",
+  "FTA e-invoicing",
+  "accredited service provider UAE",
+  "EmaraTax",
+  "1 January 2027",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "UAE Ministry of Finance: e-invoicing (updated 12 Nov 2026)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "MoF Electronic Invoicing Guidelines v2.0 (26 Oct 2026)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
+  },
+  {
+   "name": "MoF Ministerial Resolution 66 of 2026",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf"
+  },
+  {
+   "name": "MoF Ministerial Decision 197 of 2026",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No.-197-of-2026-%E2%80%93-Amending-Certain-Provisions-of-Ministerial-Decision-No.-243-of-2025-on-the-Electronic-Invoicing-System_En.pdf"
+  },
+  {
+   "name": "FTA news, 25 Oct 2026: comply with the e-invoicing deadlines",
+   "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx"
+  },
+  {
+   "name": "MoF: accredited e-invoicing service providers (updated 13 Nov 2026)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Academy: UAE e-invoicing readiness guide",
+   "url": "https://www.zoho.com/ae/books/academy/taxes-and-compliance/uae-einvoicing-readiness-implementation-guide.html"
+  },
+  {
+   "name": "SAIF Audit: Zoho Books UAE e-invoicing setup (28 Sep 2026)",
+   "url": "https://www.saifaudit.com/blog/2026/09/28/zoho-books-uae-e-invoicing-setup/"
+  }
+ ],
+ "description": "UAE e-invoicing starts on 1 January 2027 for businesses with revenue of AED 50M or more. This 4-week checklist for Zoho Books users covers who is in scope, the dates, your accredited service provider (ASP), customer and item data, a test invoice, the 14 business day rule, and why a PDF is not an e-invoice. Smaller businesses: ASP by 31 Mar 2027, go live 1 Jul 2027.\n\nChapters\n{chapters}\n\nSources (checked 5 Dec 2026)\n- UAE Ministry of Finance: e-invoicing (updated 12 Nov 2026): https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- MoF Electronic Invoicing Guidelines v2.0 (26 Oct 2026): https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf\n- MoF Ministerial Resolution 66 of 2026: https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf\n- MoF Ministerial Decision 197 of 2026: https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No.-197-of-2026-%E2%80%93-Amending-Certain-Provisions-of-Ministerial-Decision-No.-243-of-2025-on-the-Electronic-Invoicing-System_En.pdf\n- FTA news, 25 Oct 2026: comply with the e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- MoF: accredited e-invoicing service providers (updated 13 Nov 2026): https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/\n- Zoho Books UAE e-invoicing: https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Academy: UAE e-invoicing readiness guide: https://www.zoho.com/ae/books/academy/taxes-and-compliance/uae-einvoicing-readiness-implementation-guide.html\n- SAIF Audit: Zoho Books UAE e-invoicing setup (28 Sep 2026): https://www.saifaudit.com/blog/2026/09/28/zoho-books-uae-e-invoicing-setup/\n\nGeneral information, not tax or legal advice. Rules and dates can change; always check the latest notices from the Ministry of Finance and the Federal Tax Authority and ask your adviser.\nZoho menu and status names come from Zoho and adviser guides and may differ on your screen. Penalty amounts other than the FTA's AED 5,000 per month are not quoted because the official text was not verified.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation, the UAE Ministry of Finance or the Federal Tax Authority. Zoho is a trademark of Zoho Corporation.\n\n#UAEEinvoicing #ZohoBooks #Peppol #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "27",
+      "label": "days to 1 Jan 2027",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "UAE Federal Tax Authority",
+      "date": "25 Oct 2026",
+      "text": "Calls on businesses to meet e-invoicing deadlines and avoid penalties",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "clock",
+      "text": "Provider appointed?",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "UAE E-Invoicing Checklist",
+      "sub": "4 weeks, one job each",
+      "chips": [
+       "Week 1",
+       "Week 2",
+       "Week 3",
+       "Week 4"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Twenty seven days from today, UAE businesses with revenue of fifty million dirhams or more must go live with e-invoicing. The date is the first of January, twenty twenty seven.",
+    "On the twenty fifth of October, the Federal Tax Authority told businesses to meet the legal deadlines and avoid administrative penalties. This is official, not a rumour.",
+    "So here is a four week checklist for Zoho Books users, with one job per week. And week one decides whether the other three even matter.",
+    "Stay to the end, because I will also show you which kind of file does not count as an e-invoice at all. Everything here was checked on the fifth of December."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Official sources only"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 5 Dec 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Not tax or legal advice",
+      "stamp": "INFO ONLY",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact here comes from the Ministry of Finance, the Federal Tax Authority, or Zoho's own pages, checked on the fifth of December, twenty twenty six.",
+    "Where I could not verify something, I will say so, instead of guessing.",
+    "This is general information, not tax or legal advice. Ask your adviser about your own case."
+   ]
+  },
+  {
+   "id": "s02b",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "checklist",
+    "title": "What you get",
+    "items": [
+     "Are you in scope?",
+     "Week 1: your provider",
+     "Week 2: your data",
+     "Week 3: a test run",
+     "Week 4: go live"
+    ]
+   },
+   "lines": [
+    "Here is the plan. First, are you in scope, and what happens if you miss the date?",
+    "Week one, your accredited service provider.",
+    "Week two, the customer and item data every e-invoice carries.",
+    "Week three, a full test run, and the fourteen business day rule.",
+    "And week four, going live, with one last check."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "27 days left: who is hit"
+   },
+   "lines": [
+    "First, are you in scope, and what is the date?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "dates",
+    "title": "Who goes live when",
+    "items": [
+     {
+      "date": "30 Oct 2026",
+      "label": "AED 50M+: appoint provider (passed)"
+     },
+     {
+      "date": "1 Jan 2027",
+      "label": "AED 50M+: go live",
+      "big": true
+     },
+     {
+      "date": "31 Mar 2027",
+      "label": "Under AED 50M: appoint provider"
+     },
+     {
+      "date": "1 Jul 2027",
+      "label": "Under AED 50M: go live"
+     },
+     {
+      "date": "1 Oct 2027",
+      "label": "Government entities: go live"
+     }
+    ]
+   },
+   "lines": [
+    "Here are the dates, from the Ministry of Finance and the F T A.",
+    "Businesses with revenue of fifty million dirhams or more had to appoint an accredited service provider by the thirtieth of October, twenty twenty six.",
+    "They go live on the first of January, twenty twenty seven. That is the date this video is about.",
+    "Businesses under fifty million have more time. Appoint a provider by the thirty first of March, twenty twenty seven, and go live on the first of July, twenty twenty seven.",
+    "Government entities go live on the first of October, twenty twenty seven.",
+    "How annual revenue is measured for the fifty million line, I could not verify here. Check the official guidelines or ask your adviser."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Is your invoice covered?",
+    "left": {
+     "title": "In scope",
+     "items": [
+      "B2B invoices",
+      "B2G invoices",
+      "E-credit notes"
+     ]
+    },
+    "right": {
+     "title": "Out of scope",
+     "items": [
+      "B2C sales",
+      "Airline tickets",
+      "Some financial services"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Next, which invoices are covered?",
+    "The system covers business to business and business to government invoices. Credit notes go through the same system.",
+    "Sales to consumers are out. So are airline tickets and certain financial services.",
+    "The guidelines list more exclusions, including internal supplies inside a VAT group for twenty four months. Read that list before you assume you are exempt."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "What a miss can cost",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "per month",
+      "note": "no provider, no system (FTA)",
+      "color": "coral"
+     }
+    ],
+    "footer": "Source: FTA news, 25 Oct 2026"
+   },
+   "lines": [
+    "What does missing it cost? The F T A's notice names a fine of five thousand dirhams per month for having no provider or no system.",
+    "A newer Cabinet decision, number one seventy three of twenty twenty six, updated the penalties. Its other amounts come from adviser summaries that I could not check against the official text.",
+    "So I will not quote them. Read the Ministry's announcement yourself, and ask your adviser what applies to you."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "Over AED 50M, no provider yet?"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Act this week"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Note the date you act"
+     }
+    ]
+   },
+   "lines": [
+    "Now a hard question. If you are over fifty million and have not appointed a provider, your date of the thirtieth of October has passed.",
+    "I cannot tell you what the F T A will do in your case. Its message is simple: meet the deadlines and avoid penalties. So act now.",
+    "That is why week one is only about the provider. Write down the date you act, so you have your own record."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Week 1: appoint your provider"
+   },
+   "lines": [
+    "Week one. Get your accredited service provider in place."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "How an e-invoice travels",
+    "steps": [
+     [
+      "You",
+      "create the invoice"
+     ],
+     [
+      "Your provider",
+      "validates, delivers, reports"
+     ],
+     [
+      "Buyer's provider",
+      "receives it"
+     ],
+     [
+      "Your buyer",
+      "gets the e-invoice"
+     ]
+    ],
+    "footer": "The FTA is the fifth corner of the model"
+   },
+   "lines": [
+    "You do not send e-invoices straight to the tax authority. A provider sits in the middle.",
+    "You create the invoice.",
+    "Your provider checks it, delivers it, and reports it to the F T A.",
+    "Your buyer's provider receives it.",
+    "Then your buyer gets it. The F T A is the fifth corner, and the exchange runs on Peppol in the P I N T A E format, near real time."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Zoho Books and the official list",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "13 Nov 2026",
+      "text": "Zoho Software Trading LLC is on the list of accredited e-invoicing providers",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "If you use Zoho Books, Zoho Software Trading L L C is on the Ministry of Finance list of accredited providers.",
+    "Zoho's own page says Books can send and receive over Peppol, and handle e-credit notes.",
+    "It is not the only name on that list, and the choice is yours. I am an independent channel, and I am not selling you anything."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Week 1 in four steps",
+    "steps": [
+     [
+      "Check details",
+      "name, TIN, TRN, address"
+     ],
+     [
+      "EmaraTax",
+      "pick your provider"
+     ],
+     [
+      "Declaration",
+      "submit it"
+     ],
+     [
+      "Verify in Books",
+      "connection active"
+     ]
+    ],
+    "footer": "As described in Zoho and adviser setup guides"
+   },
+   "lines": [
+    "Here is the week one flow. Menu names can change, so follow the labels on your own screen.",
+    "Step one, in the Zoho Books e-invoicing settings, check your business name, T I N, T R N and address.",
+    "Step two, in Emara Tax, open the e-invoicing service and select Zoho Software Trading L L C.",
+    "Step three, submit the declaration.",
+    "Step four, back in Zoho Books, complete the setup and confirm the connection is active."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "stand",
+      "prop": "doc",
+      "text": "TRN: 15 digits"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "TIN: first 10 digits of TRN"
+     },
+     {
+      "pose": "present",
+      "prop": "lock",
+      "text": "Peppol ID: 0235 + TIN"
+     }
+    ]
+   },
+   "lines": [
+    "One detail trips people up: your numbers. Your T R N has fifteen digits.",
+    "Your T I N is the first ten digits of that T R N.",
+    "And your Peppol I D is the code zero two three five, followed by that ten digit T I N. Have all three ready for week two."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Week 1 is done when",
+    "items": [
+     "Provider chosen",
+     "Declaration submitted",
+     "Books connection active",
+     "TRN, TIN, Peppol ID noted"
+    ]
+   },
+   "lines": [
+    "Your provider is chosen.",
+    "Your Emara Tax declaration is submitted.",
+    "Your Zoho Books connection shows as active.",
+    "And your T R N, T I N and Peppol I D are written down in one place."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Week 2: clean your data"
+   },
+   "lines": [
+    "Week two. Clean the data that every e-invoice carries."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "PDF invoice by email",
+      "stamp": "NOT AN E-INVOICE",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "einvoice",
+      "text": "Structured data over Peppol"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Not e-invoices: Word, images, scans, emails"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part that surprises people. A PDF invoice is not an e-invoice.",
+    "The Ministry of Finance says it plainly: PDFs, Word documents, images, scans and emails are not e-invoices.",
+    "An e-invoice is structured data, sent through Peppol by your provider. So emailing a neat PDF is not enough once you are covered."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "What each customer needs",
+    "items": [
+     "Buyer TIN",
+     "Buyer ID",
+     "Legal name",
+     "Electronic address",
+     "Peppol status"
+    ]
+   },
+   "lines": [
+    "Customers first. Zoho's setup guidance lists a T I N for each buyer.",
+    "A buyer I D.",
+    "The buyer's legal name, as registered.",
+    "An electronic address, which is where the e-invoice is delivered.",
+    "And a Peppol status field on the customer record."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "type",
+      "prop": "stack",
+      "text": "Items: goods or service"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Unit and unit code"
+     },
+     {
+      "pose": "present",
+      "prop": "office",
+      "text": "Biggest customers first"
+     }
+    ]
+   },
+   "lines": [
+    "Next, your items. Each one needs to be marked as goods or service, with a unit and a unit code.",
+    "Do your busiest items first, because those appear on the most invoices.",
+    "Then go through customers, biggest first. Ask each one for their T I N and Peppol details now, while nobody is in a hurry."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "If you are under AED 50M",
+    "items": [
+     {
+      "source": "MoF Guidelines v2.0",
+      "date": "26 Oct 2026",
+      "text": "Pilot and voluntary adoption open since 1 Jul 2026; no penalties before your mandatory date",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "A note for businesses under fifty million dirhams.",
+    "A pilot has been open since the first of July, twenty twenty six. Voluntary adoption is allowed, with no penalties before your own mandatory date.",
+    "You have until the thirty first of March to appoint a provider. Doing weeks one and two now means you will not be rushed."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Week 3: test and fix"
+   },
+   "lines": [
+    "Week three. Test an invoice from start to finish."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Test invoice journey",
+    "steps": [
+     [
+      "Create",
+      "new sales invoice"
+     ],
+     [
+      "Yet To Be Pushed",
+      "waiting"
+     ],
+     [
+      "Push Initiated",
+      "on its way"
+     ],
+     [
+      "Pushed",
+      "UUID shown"
+     ]
+    ],
+    "footer": "Status names as described in the setup guide"
+   },
+   "lines": [
+    "Now test. Create a sales invoice for a test customer, and send it.",
+    "Zoho Books pushes it over Peppol. First the status reads Yet To Be Pushed.",
+    "Then Push Initiated.",
+    "When it is delivered, it reads Pushed, with a U U I D.",
+    "If it shows Failed, read the reason and fix the data. Better a failed test in December than a failed real invoice in January."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "The clock in your process",
+    "stats": [
+     {
+      "value": "14",
+      "label": "business days",
+      "note": "to issue and send",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Ministerial Decision 197/2026, in force 1 Oct 2026"
+   },
+   "lines": [
+    "Next, the clock inside your process.",
+    "An e-invoice or e-credit note must be issued and transmitted within fourteen business days. That rule has applied since the first of October, twenty twenty six.",
+    "I did not verify which date starts that clock, so ask your adviser. Then check who on your team invoices late, and move that job earlier."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "stand",
+      "prop": "doc",
+      "text": "Credit note = e-credit note"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Screens not verified here"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Test one this week"
+     }
+    ]
+   },
+   "lines": [
+    "Corrections matter too. E-credit notes go through the same system as e-invoices.",
+    "Zoho lists e-credit notes as a Books feature, but I did not verify the exact screens, so I will not show them.",
+    "Test one in week three. My credit notes video, linked at the end, covers refund versus apply to invoice."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "Receiving over Peppol"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Supplier e-invoices arrive as drafts"
+     },
+     {
+      "pose": "cheer",
+      "prop": "stack",
+      "text": "Name a checker"
+     }
+    ]
+   },
+   "lines": [
+    "Receiving matters as much as sending.",
+    "Zoho says Books can receive over Peppol. In the setup guide, supplier e-invoices arrive under Purchases, Bills, as drafts.",
+    "Decide who in finance checks those drafts, and by when."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Week 3 is done when",
+    "items": [
+     "Test invoice shows Pushed",
+     "Any failure fixed",
+     "E-credit note tested",
+     "Team knows the 14 day rule"
+    ]
+   },
+   "lines": [
+    "A test invoice shows Pushed.",
+    "Any failed test is fixed.",
+    "An e-credit note is tested.",
+    "And your team knows the fourteen business day rule."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Week 4: go live"
+   },
+   "lines": [
+    "Week four. Go live, and keep your evidence."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "clock",
+      "text": "Week 4: the last mile"
+     },
+     {
+      "pose": "point",
+      "prop": "gov",
+      "text": "Check MoF and FTA again"
+     },
+     {
+      "pose": "cheer",
+      "prop": "laptop",
+      "text": "Same process as your test"
+     }
+    ]
+   },
+   "lines": [
+    "Week four is about the first of January itself. First, check the official notices once more.",
+    "The date for large businesses to appoint a provider moved from the thirty first of July to the thirtieth of October. Rules can change.",
+    "Then run your normal invoicing the way you tested it. Keep your test results and the date you appointed your provider."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "1 JAN 2027",
+    "big": "LIVE",
+    "sub": "AED 50M+"
+   },
+   "lines": [
+    "On the first of January, a covered invoice should go out as an e-invoice, through your provider.",
+    "If you are under fifty million, your day is the first of July, twenty twenty seven. Use these four weeks as your template."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your 4-week checklist",
+    "items": [
+     "Wk 1: provider appointed, connected",
+     "Wk 2: customer and item data done",
+     "Wk 3: test invoice Pushed",
+     "Wk 3: 14 business day rule set",
+     "Wk 4: official notices re-checked",
+     "No PDFs sent as e-invoices"
+    ]
+   },
+   "lines": [
+    "Week one. Your provider is appointed and your connection is active.",
+    "Week two. Customer and item data are complete.",
+    "Week three. A test invoice shows Pushed, and an e-credit note is tested.",
+    "Also week three. The fourteen business day rule is part of your process.",
+    "Week four. You re-checked the official notices.",
+    "And never send a PDF and call it an e-invoice."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Credit Notes: Refund vs Apply to Invoice",
+    "badge": "BOOKS",
+    "badge_sub": "E-credit notes",
+    "note": "27 days: start with week 1"
+   },
+   "lines": [
+    "If this checklist helped, subscribe to G S X Automation, so you get the next UAE update when a date changes.",
+    "Next, watch my Zoho Books credit notes video, because every correction you make becomes an e-credit note.",
+    "Rules can still change, so check the latest notices from the Ministry of Finance and the F T A. This is general information, not tax or legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

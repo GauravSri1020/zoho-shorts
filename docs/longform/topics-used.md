@@ -30,3 +30,4 @@
 2026-12-05 | flow-short | d05-uae-einvoicing-27days | UAE E-Invoicing Starts 1 January 2027: Less Than 4 Weeks Left | publish 5 Dec 17:30 IST
 2026-12-05 | flow-short (news) | d05-zoho-schools | Zoho Schools Stops New Software Training: Is Coding Still Worth It? | publish 5 Dec 21:30 IST
 2026-12-05 | flow-short | d05-uae-vat-credits | UAE VAT: Claim Old VAT Credits by 31 December 2026 or Lose Them | publish 5 Dec 22:30 IST
+2026-12-05 | long | uae-einvoicing-countdown | UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books) | news/deadline, longform-daily dispatched, publish 5 Dec 18:30 IST
