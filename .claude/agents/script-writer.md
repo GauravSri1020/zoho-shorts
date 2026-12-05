@@ -49,6 +49,17 @@ Flow avatar Short (spec for `python -m longform.news_short`, see `docs/longform/
 - Every clip line gets its Flow prompt (same look in all clips of one Short, gestures vary per clip, no tilak /
   mala / religious marks, 9:16, "He says ... His lips match every word").
 
+## Step 3b - 5 Dec 2026 playbook (Gaurav: "act like a human video editor")
+- The video answers real questions from docs/longform/doubts_bank.yaml: name them in the research file and answer each
+  one clearly on screen. The title is the question or the phrase people search.
+- First 15 s = the answer / the finished result. A mid-video hook ("next I show you ..."). End: a comment question +
+  the next video to watch.
+- Visuals: never the same look twice in a row. No visual kind on more than 25% of the scenes, 6+ different kinds,
+  pick the kind that fits each beat (compare for X vs Y, timeline / dates for deadlines, flow2 for a process, formula
+  for a calculation, record / stat for numbers, checklist only once or twice). Books / CRM / Desk how-to: 3+ PODCAST
+  scenes on real screens. Long videos 10-15 min.
+- Shorts: 30-45 s (4 Flow clips, or 2 clips + real-screen steps), one doubt, and "Full video: <long title>".
+
 ## Step 4 - self-review (do it, then fix)
 - Every number / date / name in the lines is in the fact table? If not -> remove.
 - Would a 30-second viewer know what they get? Would a 3-minute viewer feel a new reason to stay?
