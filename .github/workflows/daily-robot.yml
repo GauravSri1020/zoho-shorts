@@ -104,9 +104,14 @@ jobs:
             today's run exactly as DAILY.md says: research (tight, verified), the Shorts + long video scripts,
             local checks (validate, test render, look at the frames), push to long-videos, start the maker
             workflows with gh, keep the queue full, write the Flow scripts, and finish with the "Daily report" issue.
-            Follow the "20 Nov 2026 changes" at the top of DAILY.md first: Shorts only as Flow avatar specs
-            (1 trending news Short every day), and every script is written by the script-writer subagent
-            (Task tool, .claude/agents/script-writer.md) with a different structure each time.
+            Follow the "5 DEC 2026 PLAYBOOK" at the top of DAILY.md first (it overrides the older sections): niche =
+            Zoho apps explained + Gulf compliance, every video answers real questions from docs/longform/doubts_bank.yaml
+            (add 3-5 new real questions each run), long-form is the main product (10-15 min), Shorts 30-45 s as the
+            funnel to a long video, trending news only as a short burst for a huge story, no two long videos look the
+            same (structure AND visual kinds - the validator checks it). Then do the CALENDAR STEP
+            (docs/longform/calendar/README.md) as a separate lane: calendar long videos due in the next 4 days and Flow
+            specs for calendar Shorts due in the next 10 days; never move or rewrite calendar items. Every script is
+            written by the script-writer subagent (Task tool, .claude/agents/script-writer.md).
             Today is the date the shell prints with `date -u`. Work autonomously; nobody will answer questions.
             HARD RULES (Gaurav 25 Nov 2026 - on 25 Nov the run ended after 29 turns with NOTHING made and no report):
             1. GitHub Actions is free and unlimited now (the repo is public) - do the full run, do not stop early to
@@ -116,7 +121,9 @@ jobs:
                evergreen Zoho how-to long video into docs/longform/queue/long/ (real screens exist for Zoho Books,
                CRM and Desk in assets/screens/index.yaml - official Zoho help pages are enough as sources for
                evergreen how-tos). "Not enough facts for 7-10 min" means: pick the next topic, not: make nothing.
-            3. Always end with the "Daily report <date>" issue - also when something failed (say what and why).
+            3. Always end with the "Daily report <date>" issue - also when something failed (say what and why). The
+               report has a "Calendar lane" part (what was scheduled / spec-ready / blocked) and lists the Zoho menus
+               or facts that could not be confirmed on an official page.
           claude_args: |
             --max-turns 400
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,TodoWrite,Task"
