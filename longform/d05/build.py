@@ -39,7 +39,7 @@ def speech(p, total):
 def face_crops(base, scenes):
     """square crop (x, y, side) around the presenter's face for every card scene (median of 5 frames)"""
     import cv2, statistics
-    casc = cv2.CascadeClassifier("/tmp/claude-0/s/837624290713/scratchpad/cvx/haarcascade_frontalface_default.xml")
+    casc = cv2.CascadeClassifier(__import__("glob").glob("/tmp/cvx/**/haarcascade_frontalface_default.xml", recursive=True)[0])
     cap = cv2.VideoCapture(str(base)); out = []
     for sc in scenes:
         cs = []
@@ -190,6 +190,9 @@ def main():
     final = HERE / f"{sid}.mp4"
     sh(["ffmpeg", "-y", "-v", "error", "-i", str(work / "video.mp4"), "-i", str(work / "audio.wav"), "-c:v", "copy",
         "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(final)])
+    sys.path.insert(0, str(HERE.parent.parent))
+    from longform.cover import add_cover   # 5 Dec 2026: first frames = thumbnail, + <id>-thumb.jpg for the upload
+    add_cover(final)
     print("done", final, round(total, 2))
 
 
