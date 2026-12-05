@@ -1,0 +1,90 @@
+# =====================================================================================
+#  DOUBTS BANK - real questions people ask about Zoho apps (Gaurav 5 Dec 2026:
+#  "bandा channel pe aaye to uske doubts clear hone chahiye"). Every video answers real doubts from here.
+#  Source of each question: Google "People also ask" (PAA), Zoho Community, forums, our own YouTube comments.
+#  status: open = no video yet | short = answered in a Short | long = answered in a long video (put the id).
+#  The daily brain ADDS 3-5 new real questions here every day (with where it found them) and picks topics from
+#  the open ones that cluster (3+ questions on one app = one long video, rapid-faq or step-by-step).
+#  Answers only from Zoho help pages / official pages, checked on the date of the video. Never invent menus.
+# =====================================================================================
+seeded: 2026-12-05
+apps:
+  zoho_crm_vibe:
+    found_in: [Google PAA + top results 5 Dec 2026, zoho.com/blog "Introducing Vibe", zoho.com/crm/customization/vibe]
+    questions:
+      - {q: "How does Zoho CRM Vibe work - what is 'vibe coding' in CRM?", status: long, video: zoho-crm-vibe}
+      - {q: "What can I build with Vibe (dashboards, trackers, leaderboards, custom tabs)?", status: open}
+      - {q: "Is my CRM data safe when Vibe builds an app?", status: open}
+      - {q: "When should I NOT use Vibe (accuracy, critical reports)?", status: open}
+      - {q: "Vibe in Zoho CRM vs vibe coding in Zoho Creator - which one do I need?", status: open}
+  zoho_salesiq:
+    found_in: [help.zoho.com WhatsApp channel integration, zoho.com/salesiq/messaging-channels, Zoho Community]
+    questions:
+      - {q: "How do I connect WhatsApp to Zoho SalesIQ? (Settings > Messaging Channels > WhatsApp > Add)", status: open}
+      - {q: "How do I message a customer on WhatsApp after the 24-hour window? (templates)", status: open}
+      - {q: "Can I build a WhatsApp chatbot (Zobot) in SalesIQ without code?", status: open}
+      - {q: "How do I start a WhatsApp chat from SalesIQ with a visitor's number?", status: open}
+      - {q: "What is SalesIQ and how is it different from Zoho Desk?", status: open}
+  zoho_crm_whatsapp:
+    found_in: [Google AI overview + help.zoho.com business-messaging, OHO Solutions blog 19 Oct 2026, Zoho Marketplace]
+    questions:
+      - {q: "Is WhatsApp integration with Zoho CRM free? (Zoho part yes, Meta charges per template message)", status: open}
+      - {q: "What do I need first: Facebook Business Manager, WhatsApp Business account, approved templates?", status: open}
+      - {q: "Native CRM WhatsApp channel vs SalesIQ vs Marketplace extensions - which one?", status: open}
+      - {q: "How do I send an automatic WhatsApp message from a CRM workflow?", status: open}
+  zoho_analytics:
+    found_in: [Google PAA 5 Dec 2026]
+    questions:
+      - {q: "Is Zoho Analytics like Tableau / Power BI?", status: open}
+      - {q: "Is Zoho Analytics included in Zoho CRM?", status: open}
+      - {q: "Is Zoho Analytics free?", status: open}
+      - {q: "How can I learn Zoho Analytics from zero?", status: open}
+      - {q: "How do I combine Zoho CRM + Zoho Books data in one dashboard?", status: open}
+      - {q: "How do I ask questions in plain English (Ask Zia) or from Claude?", status: long, video: zoho-analytics-claude}
+  zoho_workdrive:
+    found_in: [Google PAA 5 Dec 2026]
+    questions:
+      - {q: "Is Zoho WorkDrive like Google Drive?", status: open}
+      - {q: "How is Zoho CRM integrated with WorkDrive?", status: open}
+      - {q: "Is Zoho WorkDrive free for personal use?", status: open}
+      - {q: "Is Zoho WorkDrive part of Zoho One?", status: open}
+  zoho_sign:
+    found_in: [Google PAA 5 Dec 2026]
+    questions:
+      - {q: "Is Zoho Sign like DocuSign?", status: open}
+      - {q: "Is Zoho Sign legally binding (India / UAE / KSA)?", status: open}
+      - {q: "Is Zoho Sign free to use?", status: open}
+      - {q: "Is Zoho Sign trustworthy / secure?", status: open}
+  zoho_voice:
+    found_in: [Google PAA 5 Dec 2026]
+    questions:
+      - {q: "What is Zoho Voice and what are its features?", status: open}
+      - {q: "What is Zoho Voice's pricing in India?", status: open}
+      - {q: "How does Zoho Voice integrate with Zoho CRM (click-to-call, call logs)?", status: open}
+  zoho_books:
+    found_in: [Google PAA 5 Dec 2026, Money Crashers review Dec 2026]
+    questions:
+      - {q: "Zoho Books tutorial for beginners - where do I start?", status: open}
+      - {q: "Is Zoho Books easy to learn?", status: open}
+      - {q: "What are the disadvantages of Zoho Books?", status: open}
+      - {q: "Is Zoho Books free (revenue limit) and do bank feeds cost extra?", status: open}
+      - {q: "How do I automate invoices, reminders and approvals?", status: long, video: zoho-books-automation}
+  zoho_marketing_automation_and_campaigns:
+    found_in: [to research - no PAA box on 5 Dec; check Zoho Community + help pages first]
+    questions:
+      - {q: "Zoho Marketing Automation vs Zoho Campaigns - what is the difference?", status: open}
+      - {q: "How do I send WhatsApp campaigns from Zoho Campaigns?", status: open}
+      - {q: "How do I build a lead-nurture journey (email + WhatsApp) step by step?", status: open}
+  zoho_notebook:
+    found_in: [to research]
+    questions:
+      - {q: "Zoho Notebook vs Evernote / Notion - is Notebook free?", status: open}
+  zoho_flow:
+    found_in: [to research]
+    questions:
+      - {q: "Zoho Flow vs Zapier - which one for Zoho users?", status: open}
+      - {q: "How do I connect two Zoho apps (or Zoho + another tool) without code?", status: open}
+  zoho_one:
+    found_in: [to research]
+    questions:
+      - {q: "What apps are in Zoho One and is it worth it for a small business?", status: open}

@@ -1,5 +1,49 @@
 # DAILY ROBOT - what the daily Claude "brain" does (Gaurav's order, 15 Nov 2026; UPDATED 20 Nov 2026)
 
+
+## 5 DEC 2026 PLAYBOOK - READ FIRST (Gaurav + channel review 5 Dec). It OVERRIDES older lines below where they clash.
+Goal: a viewer who lands on GSX Automation leaves with his doubt CLEARED. Monetization (1,000 subs + 4,000 watch
+hours) comes from long-form search traffic, so long-form is the main product; Shorts are the funnel to it.
+Review numbers (28 days): 18 subs, 3 qualified watch hours, 82% of long-form views from YouTube SEARCH, top videos =
+UAE e-invoicing (153) and ZATCA (70), Nvidia news Shorts = views but 0 returning viewers. Details: CHANNEL_INSIGHTS.md.
+
+1. NICHE (locked): the Zoho ecosystem explained so people understand and use it - Zoho Books, CRM (+ Vibe), Analytics,
+   WorkDrive, Sign, Notebook, Voice, SalesIQ, WhatsApp (CRM / SalesIQ / Campaigns), Marketing Automation, Campaigns,
+   Flow, Zoho One, integrations between them, AI with Zoho (Claude / MCP / Zia) - plus Gulf compliance (UAE / KSA
+   e-invoicing, VAT) where Zoho users must act. General tech / market news is OFF by default.
+2. DOUBTS FIRST: every video answers REAL questions from docs/longform/doubts_bank.yaml (Google "People also ask",
+   Zoho Community, forums, our own YouTube comments). Each run: add 3-5 new real questions there (with where you found
+   them), mark answered ones (status short/long + video id). Pick topics where 3+ open questions cluster on one app.
+   Titles are the question or the search phrase people type ("What is Zoho WorkDrive? ...", "Zoho Books ... setup 2026").
+3. LONG-FORM = MAIN: the daily lane keeps its 1 long video a day (unchanged); length now 10-15 min (validator allows
+   6.6-18 min spoken). Long-form beats Shorts for watch hours, so when only one thing fits a run, make the long video.
+   First 15 s = the result or the answer, no intro. Chapters. A mid-video hook ("next I show you X"). End with a
+   question for comments + the next video to watch.
+4. NO TWO LONG VIDEOS LOOK THE SAME (Gaurav: "act like a human video editor"). Rotate the structure (STRUCTURES.md,
+   already), AND the visuals: no single visual kind on more than 25% of scenes (we overused "story" + CARTOON/BOARD),
+   use the kinds that fit the content (compare, timeline, flow2, formula, dates, penalty, record, stat, checklist ...),
+   and for a Zoho Books / CRM / Desk how-to at least 3 PODCAST scenes on REAL screens (assets/screens/index.yaml).
+   The validator now refuses scripts that break these.
+5. SHORTS = FUNNEL, 30-45 s (never 15 s again): every Short answers ONE doubt and points to the long video that goes
+   deeper (put "Full video: <title>" in the description; Gaurav sets the Related video). Flow Shorts made in a chat
+   use 4 clips (~32 s) or the main engine (2 Flow clips + real screens + TTS = 30-45 s). 3-4 niche Shorts a week.
+6. THUMBNAIL / COVER ON EVERY SHORT: the cover is the first ~0.15 s (a few frames) of the Short, not 1-10 s, and the same
+   image is uploaded as <id>-thumb.jpg. Long videos keep their custom thumbnail.
+7. TREND EXCEPTION: when a story is HUGE (Nvidia-size, 3+ big outlets, people searching it), a 2-4 day burst of
+   Shorts is allowed for reach, then back to the niche. Best when it can be tied to the audience (business, AI, Zoho).
+8. TWO LANES, KEEP THEM APART:
+   - DAILY LANE (this robot + the engine on main): daily research -> Shorts + long videos. Runs by itself. Unchanged.
+   - CALENDAR LANE: docs/longform/calendar/ (plan made with Gaurav; the Sheet "GSX 30-Day Content Calendar"). Its videos
+     are made on a "Flow day" when Gaurav sits with Claude: all clips for the batch in one go, then scheduled on their
+     calendar dates. The brain NEVER writes, moves or deletes calendar items, and never schedules a daily video on a
+     calendar slot (calendar slots: long 18:30 IST, Short 17:30 IST on the dates in calendar.json).
+     BUT each run, after the daily lane, do the CALENDAR STEP in docs/longform/calendar/README.md: write + dispatch the
+     calendar long videos due in the next 4 days (so the calendar never stops) and the Flow specs of calendar Shorts
+     due in the next 10 days (clips are made on Gaurav's Flow day). On a date with a calendar long video, the daily
+     long video goes to queue/long instead of 18:30 that day.
+9. ENGAGEMENT: every description ends with a question; pinned comment = chapters + playlist + related Short.
+   Playlists: Zoho Books, Zoho CRM, UAE / KSA E-Invoicing, AI Automation (add each new video to one).
+
 ## 22 Nov 2026 - Gaurav (this file is back to the 20 Nov MORNING version; the 20 Nov night "engine only" lines are gone)
 - ZOHO SHORTS (2 per day) come from the engine on `main` (autopilot/): research (trending Zoho news, Middle East
   first: UAE / Saudi / Gulf) -> script -> Flow clip HOOK + PROBLEM -> real recorded Zoho screens / screenshots that

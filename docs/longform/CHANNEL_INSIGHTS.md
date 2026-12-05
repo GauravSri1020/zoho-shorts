@@ -1,3 +1,15 @@
+# Channel insights - UPDATE 5 Dec 2026 (YouTube Studio review: analytics, Earn page, long-form vs Shorts)
+
+Last 28 days: 18 subscribers (+6), qualified watch hours (12 months) 3 of 4,000, qualified Shorts views (90 days) ~2K
+of 10M, long-form views 319, Shorts views 4.7K. 92 Shorts vs 9 long videos (long-form started 14 Nov).
+- 98.7% of viewers are new, 0% returning; subscribers bring 0.3% of watch time -> news Shorts (Nvidia) bring views
+  but nobody stays: the audience is split between tech-news viewers and Zoho / e-invoicing viewers.
+- Long-form: 82% of views from YouTube SEARCH (tutorials match search intent - the best signal for an evergreen
+  channel). Top: UAE e-invoicing 153 views, ZATCA 70. CTR 5.2%. Avg view duration 2:21 on ~7 min (~33%) = weak.
+- Likes 23, comments 4 in 28 days.
+- At this pace YPP takes years; with the 5 Dec playbook (DAILY.md top) the estimate is 10-15 months (500 subs in 5-8).
+- Real value of a B2B channel = leads / clients: keep a consultation / service line in every description.
+
 # Channel insights (YouTube Studio, read 20 Nov 2026 00:15 IST) - update after every analysis
 
 Lifetime (channel started posting Oct 2026): 3,048 views, 7.2 watch hours, 13 subscribers, avg view 0:23, CTR 2.1 %.
