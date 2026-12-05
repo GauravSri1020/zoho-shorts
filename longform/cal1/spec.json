@@ -1,0 +1,577 @@
+{
+ "cal-1207-peppol-id": {
+  "clips": [
+   "Your UAE e-invoicing Peppol ID is not your TRN, and a lot of businesses are getting this wrong.",
+   "Your Peppol ID starts with zero two three five, and then ten more digits follow it.",
+   "Those ten digits are your TIN, which is simply the first ten digits of your fifteen digit TRN.",
+   "Check it in your customer and vendor records before January first. The full setup guide is on our channel."
+  ],
+  "title": "UAE E-Invoicing: Your Peppol ID Is Not Your TRN #Shorts",
+  "hl": [
+   "peppol",
+   "trn",
+   "tin",
+   "wrong",
+   "zero",
+   "two",
+   "three",
+   "five",
+   "ten",
+   "fifteen",
+   "january"
+  ],
+  "hook": "<small>UAE E-INVOICING</small>PEPPOL ID IS <em>NOT</em> YOUR TRN",
+  "cta": "FULL SETUP GUIDE ➜ CHANNEL",
+  "cta_from": "full",
+  "cta_clip": 3,
+  "pill": "UAE E-INVOICING",
+  "ticker": "PEPPOL ID = <b>0235 + TIN</b>",
+  "src": "Sources: UAE MoF e-invoicing guidelines · Zoho Books Academy (UAE e-invoicing guide)",
+  "accent": "#4ade80",
+  "accent2": "#0ea5e9",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "starts",
+    "to": "Check",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "THE <em>FORMAT</em>",
+    "sub": "your UAE Peppol participant ID",
+    "q": "What is my UAE Peppol ID?",
+    "mode": "steps",
+    "items": [
+     [
+      "🔢",
+      "It starts with 0235"
+     ],
+     [
+      "➕",
+      "Then your 10-digit TIN"
+     ],
+     [
+      "🧾",
+      "TIN = first 10 digits of your 15-digit TRN"
+     ],
+     [
+      "✅",
+      "Check customer & vendor records"
+     ]
+    ],
+    "note": "Official: UAE MoF e-invoicing guidelines",
+    "stickers": [
+     "🧾",
+     "🔢",
+     "🇦🇪",
+     "✅"
+    ]
+   }
+  ]
+ },
+ "cal-1208-books-setting": {
+  "clips": [
+   "Looking for the e-invoicing setting in Zoho Books for the UAE? It takes about ten seconds to find.",
+   "First, open Settings, which you will find in the top right corner of Zoho Books.",
+   "Under Taxes and Compliance, choose E-Invoicing, then enter your business name, TIN, TRN and address.",
+   "Enabling it connects your organisation to Zoho's accredited service provider. The full walkthrough is on our channel."
+  ],
+  "title": "Zoho Books UAE: Where the E-Invoicing Setting Is (30 Seconds) #Shorts",
+  "hl": [
+   "e-invoicing",
+   "settings",
+   "taxes",
+   "compliance",
+   "tin",
+   "trn",
+   "ten",
+   "seconds",
+   "accredited"
+  ],
+  "hook": "<small>ZOHO BOOKS · UAE</small>E-INVOICING <em>SETTING</em>",
+  "cta": "FULL WALKTHROUGH ➜ CHANNEL",
+  "cta_from": "walkthrough",
+  "cta_clip": 3,
+  "pill": "ZOHO BOOKS UAE",
+  "ticker": "SETTINGS ▸ <b>TAXES &amp; COMPLIANCE</b>",
+  "src": "Source: Zoho Books help - E-Invoicing in UAE (zoho.com/ae/books/help/e-invoicing)",
+  "accent": "#38bdf8",
+  "accent2": "#a855f7",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "First",
+    "to": "Enabling",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "WHERE <em>IT IS</em>",
+    "sub": "Zoho Books, UAE edition",
+    "q": "Where is e-invoicing in Zoho Books?",
+    "mode": "steps",
+    "items": [
+     [
+      "⚙️",
+      "Settings (top right)"
+     ],
+     [
+      "📂",
+      "Taxes & Compliance ▸ E-Invoicing"
+     ],
+     [
+      "🏢",
+      "Business name, TIN, TRN, address"
+     ],
+     [
+      "🔗",
+      "Setup connects Zoho's accredited provider"
+     ]
+    ],
+    "note": "Menu names from Zoho Books help (UAE)",
+    "stickers": [
+     "⚙️",
+     "📂",
+     "🏢",
+     "🔗"
+    ]
+   }
+  ]
+ },
+ "cal-1210-crm-whatsapp-free": {
+  "clips": [
+   "Is WhatsApp integration in Zoho CRM free? The honest answer is yes and no. Here is who charges what.",
+   "Zoho's built-in WhatsApp channel works in the free trial, and in every paid edition of Zoho CRM.",
+   "But Meta charges for template messages, and the price depends on the message category and the country.",
+   "You also need a WhatsApp Business account and approved templates. The full guide is on our channel."
+  ],
+  "title": "Is Zoho CRM WhatsApp Integration Free? #Shorts",
+  "hl": [
+   "whatsapp",
+   "free",
+   "yes",
+   "no",
+   "meta",
+   "charges",
+   "template",
+   "country",
+   "trial",
+   "paid"
+  ],
+  "hook": "<small>ZOHO CRM · WHATSAPP</small>IS IT <em>FREE?</em>",
+  "cta": "FULL GUIDE ➜ CHANNEL",
+  "cta_from": "guide",
+  "cta_clip": 3,
+  "pill": "ZOHO CRM",
+  "ticker": "WHATSAPP <b>YES &amp; NO</b>",
+  "src": "Sources: Zoho CRM help - WhatsApp Business integration · Meta WhatsApp Business pricing",
+  "accent": "#25d366",
+  "accent2": "#0ea5e9",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "built-in",
+    "to": "You",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "WHO <em>CHARGES</em>",
+    "sub": "Zoho CRM + WhatsApp",
+    "q": "Is WhatsApp in Zoho CRM free?",
+    "mode": "steps",
+    "items": [
+     [
+      "✅",
+      "Built-in WhatsApp channel in Zoho CRM"
+     ],
+     [
+      "🧪",
+      "Free trial + all paid editions"
+     ],
+     [
+      "💬",
+      "Meta charges per template message"
+     ],
+     [
+      "🌍",
+      "Price depends on category and country"
+     ]
+    ],
+    "note": "Check Meta's current rate card for your country",
+    "stickers": [
+     "💬",
+     "✅",
+     "🌍",
+     "💸"
+    ]
+   }
+  ]
+ },
+ "cal-1212-pdf-invoice": {
+  "clips": [
+   "From January first, a PDF invoice will not count as an e-invoice for big businesses in the UAE.",
+   "If your revenue is fifty million dirhams or more, your business and government invoices must be e-invoices.",
+   "That means structured data sent through an accredited service provider over the Peppol network, not a PDF email.",
+   "Smaller businesses follow from July twenty twenty seven. The full explanation is on our channel."
+  ],
+  "title": "A PDF Invoice Won't Count in the UAE From 1 January #Shorts",
+  "hl": [
+   "pdf",
+   "e-invoice",
+   "fifty",
+   "million",
+   "peppol",
+   "structured",
+   "accredited",
+   "july",
+   "january"
+  ],
+  "hook": "<small>UAE E-INVOICING</small>A PDF IS <em>NOT</em> AN E-INVOICE",
+  "cta": "FULL EXPLAINER ➜ CHANNEL",
+  "cta_from": "full",
+  "cta_clip": 3,
+  "pill": "UAE E-INVOICING",
+  "ticker": "FROM <b>1 JAN 2027</b>",
+  "src": "Sources: UAE MoF e-invoicing guidelines v2.0 · FTA (25 Oct 2026)",
+  "accent": "#f59e0b",
+  "accent2": "#2563eb",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "If",
+    "to": "Smaller",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "WHAT <em>COUNTS</em>",
+    "sub": "UAE e-invoice from 1 Jan 2027",
+    "q": "Does a PDF invoice count in the UAE?",
+    "mode": "steps",
+    "items": [
+     [
+      "🏢",
+      "Revenue AED 50M+: live 1 Jan 2027"
+     ],
+     [
+      "🧾",
+      "B2B and B2G invoices"
+     ],
+     [
+      "🔗",
+      "Structured data via an accredited provider"
+     ],
+     [
+      "📮",
+      "Sent over Peppol, not a PDF email"
+     ]
+    ],
+    "note": "Official: UAE MoF e-invoicing guidelines",
+    "stickers": [
+     "🧾",
+     "📄",
+     "🔗",
+     "🇦🇪"
+    ]
+   }
+  ]
+ },
+ "cal-1214-asp-fine": {
+  "clips": [
+   "No e-invoicing provider in the UAE yet? That mistake can cost you five thousand dirhams every single month.",
+   "The tax authority set this fine for businesses that do not appoint an accredited service provider.",
+   "Large businesses had to appoint one by October thirtieth. Smaller ones have until March thirty first next year.",
+   "Check your status before the fines start. The full penalties guide is on our channel."
+  ],
+  "title": "UAE E-Invoicing Fine: AED 5,000 a Month Without an ASP #Shorts",
+  "hl": [
+   "five",
+   "thousand",
+   "dirhams",
+   "month",
+   "fine",
+   "accredited",
+   "october",
+   "march"
+  ],
+  "hook": "<small>UAE E-INVOICING</small>AED 5,000 <em>A MONTH</em>",
+  "cta": "PENALTIES GUIDE ➜ CHANNEL",
+  "cta_from": "full",
+  "cta_clip": 3,
+  "pill": "UAE E-INVOICING",
+  "ticker": "NO ASP = <b>AED 5,000 / MONTH</b>",
+  "src": "Sources: FTA news (25 Oct 2026) · MoF Ministerial Decision 66/2026",
+  "accent": "#ef4444",
+  "accent2": "#7c3aed",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "tax",
+    "to": "Check",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "THE <em>FINE</em>",
+    "sub": "no accredited service provider",
+    "q": "What is the UAE fine for not appointing an ASP?",
+    "mode": "timeline",
+    "items": [
+     [
+      "Fine",
+      "AED 5,000 per month (FTA)"
+     ],
+     [
+      "30 Oct 2026",
+      "Revenue AED 50M+: ASP deadline"
+     ],
+     [
+      "31 Mar 2027",
+      "Others: appoint an ASP"
+     ],
+     [
+      "1 Jul 2027",
+      "Others: go live"
+     ]
+    ],
+    "note": "Official: Federal Tax Authority, 25 Oct 2026",
+    "stickers": [
+     "⚠️",
+     "📅",
+     "💸",
+     "🇦🇪"
+    ]
+   }
+  ]
+ },
+ "cal-1215-17-days": {
+  "clips": [
+   "Seventeen days until UAE e-invoicing goes live. Here are three things you should check today.",
+   "One. Is your accredited service provider appointed, and is it connected to your accounting system?",
+   "Two. Do your customers have their TINs on file? Three. Have you sent a test e-invoice yet?",
+   "Which one are you still missing? Tell me in the comments, and watch the full FAQ on our channel."
+  ],
+  "title": "UAE E-Invoicing: 17 Days Left. Are You Ready? #Shorts",
+  "hl": [
+   "seventeen",
+   "days",
+   "three",
+   "accredited",
+   "tins",
+   "test",
+   "missing"
+  ],
+  "hook": "<small>UAE E-INVOICING</small><em>17 DAYS</em> LEFT",
+  "cta": "READY? COMMENT 👇",
+  "cta_from": "Which",
+  "cta_clip": 3,
+  "pill": "UAE E-INVOICING",
+  "ticker": "LIVE <b>1 JAN 2027</b>",
+  "src": "Sources: UAE MoF e-invoicing guidelines v2.0 · FTA (25 Oct 2026)",
+  "accent": "#4ade80",
+  "accent2": "#0ea5e9",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "One.",
+    "to": "Which",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "3 <em>CHECKS</em>",
+    "sub": "before 1 January 2027",
+    "q": "Am I ready for UAE e-invoicing?",
+    "mode": "steps",
+    "items": [
+     [
+      "🔗",
+      "ASP appointed and connected"
+     ],
+     [
+      "🪪",
+      "Customer TINs on file"
+     ],
+     [
+      "🧪",
+      "A test e-invoice sent"
+     ],
+     [
+      "📅",
+      "Go-live: 1 Jan 2027 (AED 50M+)"
+     ]
+    ],
+    "note": "Official: UAE MoF e-invoicing guidelines",
+    "stickers": [
+     "✅",
+     "🪪",
+     "🧪",
+     "📅"
+    ]
+   }
+  ]
+ },
+ "cal-1217-vat-14-days": {
+  "clips": [
+   "Fourteen days left to claim your old VAT credits in the UAE, before they lapse for good.",
+   "Since twenty twenty six, excess VAT credits generally expire five years after the end of the tax period.",
+   "Older balances get one last chance. Apply for a refund or an offset by December thirty first.",
+   "Check the age of your EmaraTax balance today. This is general information, not tax advice."
+  ],
+  "title": "UAE VAT: 14 Days Left to Claim Old VAT Credits #Shorts",
+  "hl": [
+   "fourteen",
+   "days",
+   "vat",
+   "credits",
+   "five",
+   "years",
+   "refund",
+   "offset",
+   "december",
+   "emaratax"
+  ],
+  "hook": "<small>UAE VAT</small><em>14 DAYS</em> TO CLAIM",
+  "cta": "CHECK EMARATAX TODAY ✅",
+  "cta_from": "Check",
+  "cta_clip": 3,
+  "pill": "UAE VAT",
+  "ticker": "DEADLINE <b>31 DEC 2026</b>",
+  "src": "Sources: Khaleej Times (25 Nov 2026) · GKA Auditing · CLA Emirates · general info, not tax advice",
+  "accent": "#38bdf8",
+  "accent2": "#a855f7",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "Since",
+    "to": "Check",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "DON'T <em>LOSE IT</em>",
+    "sub": "older excess VAT credits",
+    "q": "Do my old UAE VAT credits expire?",
+    "mode": "steps",
+    "items": [
+     [
+      "⏳",
+      "Since 2026: 5-year limit"
+     ],
+     [
+      "📅",
+      "Older balances: last day 31 Dec 2026"
+     ],
+     [
+      "💸",
+      "Ask the FTA: refund or offset"
+     ],
+     [
+      "🧾",
+      "Match EmaraTax with your books"
+     ]
+    ],
+    "note": "Check your exact tax periods with your adviser",
+    "stickers": [
+     "⏳",
+     "💸",
+     "🧾",
+     "📅"
+    ]
+   }
+  ]
+ },
+ "cal-1219-small-business": {
+  "clips": [
+   "Is your business revenue under fifty million dirhams a year? Then January first is not your e-invoicing date.",
+   "You must appoint an accredited service provider by March thirty first, twenty twenty seven, at the latest.",
+   "Then e-invoicing becomes mandatory for your business from July first, twenty twenty seven. Start planning now.",
+   "Government entities follow from October first. The full plan for small businesses is on our channel."
+  ],
+  "title": "Under AED 50M Revenue? Your UAE E-Invoicing Deadline Is 1 July 2027 #Shorts",
+  "hl": [
+   "fifty",
+   "million",
+   "march",
+   "july",
+   "october",
+   "accredited",
+   "mandatory"
+  ],
+  "hook": "<small>UAE E-INVOICING</small>UNDER <em>AED 50M?</em>",
+  "cta": "SMALL BUSINESS PLAN ➜ CHANNEL",
+  "cta_from": "full",
+  "cta_clip": 3,
+  "pill": "UAE E-INVOICING",
+  "ticker": "SMEs LIVE <b>1 JUL 2027</b>",
+  "src": "Sources: FTA news (25 Oct 2026) · UAE MoF e-invoicing guidelines v2.0",
+  "accent": "#facc15",
+  "accent2": "#0ea5e9",
+  "pip": {
+   "x": 540,
+   "y": 1222,
+   "r": 102
+  },
+  "scenes": [
+   {
+    "clip": 1,
+    "from": "You",
+    "to": "Government",
+    "to_clip": 3,
+    "kind": "mac",
+    "head": "YOUR <em>DATES</em>",
+    "sub": "revenue under AED 50 million",
+    "q": "When does UAE e-invoicing start for small businesses?",
+    "mode": "timeline",
+    "items": [
+     [
+      "1 Jan 2027",
+      "Not your date (AED 50M+ only)"
+     ],
+     [
+      "31 Mar 2027",
+      "Appoint an ASP"
+     ],
+     [
+      "1 Jul 2027",
+      "E-invoicing mandatory"
+     ],
+     [
+      "1 Oct 2027",
+      "Government entities"
+     ]
+    ],
+    "note": "Official: FTA, 25 Oct 2026",
+    "stickers": [
+     "📅",
+     "🏪",
+     "🔗",
+     "🇦🇪"
+    ]
+   }
+  ]
+ }
+}
