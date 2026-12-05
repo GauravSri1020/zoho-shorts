@@ -1,0 +1,78 @@
+# Calendar-lane Flow Shorts (5 Dec 2026): clips on branch flow-clips (flow/calendar/<id>_0..3.mp4) -> render with
+# longform/cal1/build.py (cards, captions, face PIP, cover, 30 s+) -> YouTube scheduled (publish_at) -> result in
+# docs/longform/uploaded/<id>.json. Trigger: add docs/longform/cal-requests/<id>.json {"id","publish_at"} on long-videos.
+# Made because uploading rendered previews through the GitHub web page kept failing (slow home upload).
+name: cal-shorts
+on:
+  push:
+    branches: [long-videos]
+    paths: ["docs/longform/cal-requests/*.json"]
+  workflow_dispatch:
+    inputs:
+      id: {description: "Short id, e.g. cal-1212-pdf-invoice", default: ""}
+      publish_at: {description: "UTC ISO, e.g. 2026-12-12T12:00:00Z", default: ""}
+permissions:
+  contents: write
+concurrency:
+  group: cal-shorts
+  cancel-in-progress: false
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Which Shorts
+        id: in
+        run: |
+          if [ -n "${{ inputs.id }}" ]; then echo "${{ inputs.id }} ${{ inputs.publish_at }}" > todo.txt
+          else
+            for F in $(git diff --name-only HEAD~1 HEAD -- docs/longform/cal-requests/); do
+              python3 -c "import json;r=json.load(open('$F'));print(r['id'], r['publish_at'])" >> todo.txt
+            done
+          fi
+          cat todo.txt
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Install
+        run: |
+          sudo apt-get update || true
+          sudo apt-get install -y ffmpeg fonts-noto-color-emoji || true
+          sudo mkdir -p /usr/share/fonts/truetype/google-fonts/ofl/anton /usr/share/fonts/truetype/google-fonts/ofl/montserrat /usr/share/fonts/truetype/noto
+          sudo curl -sSL -o /usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
+          sudo curl -sSL -o "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
+          ls /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf || sudo find / -name NotoColorEmoji.ttf -exec cp {} /usr/share/fonts/truetype/noto/ \; -quit
+          pip install playwright opencv-python-headless numpy google-api-python-client google-auth pyyaml
+          python -m playwright install --with-deps chromium
+      - name: Render + upload
+        run: |
+          git fetch --depth=1 origin flow-clips
+          mkdir -p longform/cal1/clips out
+          while read ID PUB; do
+            [ -z "$ID" ] && continue
+            if [ -f "docs/longform/uploaded/$ID.json" ]; then echo "$ID already uploaded"; continue; fi
+            C=""
+            for i in 0 1 2 3; do
+              f="$ID"_$i.mp4; [ "$ID" = "cal-1208-books-setting" ] && [ $i = 2 ] && f="$ID"_2b.mp4
+              git show "FETCH_HEAD:flow/calendar/$f" > "longform/cal1/clips/$f"; C="$C longform/cal1/clips/$f"
+            done
+            (cd longform/cal1 && python3 build.py "$ID" $(for x in $C; do echo "../../$x"; done))
+            python -m longform.upload --video "longform/cal1/$ID.mp4" --meta "longform/cal1/meta/$ID.meta.json" \
+              --thumb "longform/cal1/$ID-thumb.jpg" --publish "$PUB"
+            mkdir -p docs/longform/uploaded; cp out/uploaded.json "docs/longform/uploaded/$ID.json"
+            git config user.name longform-bot; git config user.email longform-bot@users.noreply.github.com
+            git add "docs/longform/uploaded/$ID.json" && git commit -qm "uploaded: $ID" && git pull -q --rebase origin long-videos && git push -q origin HEAD:long-videos
+          done < todo.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cal-shorts
+          path: |
+            longform/cal1/*.mp4
+            longform/cal1/*-thumb.jpg
+          retention-days: 14
