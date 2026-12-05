@@ -6,6 +6,29 @@ Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kar
 
 Gaurav jab bhi kuch bhi change karne bole: SABSE PEHLE backup - `backup-YYYY-MM-DD-<kya-badal-rahe-ho>` branch main se banao (aur agar video ka kaam hai to latest Short ka artifact download karo). Tabhi code chhuo. Kuch bigde to us branch se purana code wapas lo.
 
+## 5 Dec 2026 (09:30-11:30 IST) - robot back on the Teams token + channel playbook (review -> modifications)
+
+- Brain runs again: Gaurav put a token from the Teams account in CLAUDE_CODE_OAUTH_TOKEN (no API key). Test run #79
+  = success in 13 min: long video uae-einvoicing-countdown (publish 5 Dec 18:30 IST), Daily report #246. The
+  "Brain 2026-12-05: no new long video / queue empty" issue = only the empty buffer queue (false alarm).
+- Channel review (Studio): 18 subs, 3 watch hours, 82% long-form views from search, news Shorts bring no returning
+  viewers. Gaurav: keep everything running, add the review's suggestions as modifications. Done (backups
+  backup-2026-12-05-before-playbook + backup-2026-12-05-long-videos-before-playbook):
+  - long-videos DAILY.md "5 DEC 2026 PLAYBOOK" (top): niche = Zoho apps explained + Gulf compliance, DOUBTS FIRST
+    (docs/longform/doubts_bank.yaml, 43 real questions on 12 apps, brain adds 3-5 a day), long-form main (10-15 min),
+    Shorts 30-45 s as funnel, cover frames on every Short, trend burst 2-4 days only for huge stories, two lanes.
+  - Validator (long): 6.6-18 min spoken, no visual kind > 25%, 6+ kinds, Books/CRM/Desk how-to needs 3+ PODCAST
+    real-screen scenes (the last 10 long videos all overused "story"). QA allows 7-20 min.
+  - Shorts cover: engine INTRO 1.0 s -> 0.15 s (hard cut); longform/cover.py adds 4 cover frames + <id>-thumb.jpg to
+    Flow Shorts (news_short.py, d05/build.py).
+  - CALENDAR LANE: docs/longform/calendar/ (calendar.json from the Sheet "GSX 30-Day Content Calendar"): brain makes the
+    calendar long videos 4 days ahead automatically, writes Flow specs for calendar Shorts; Gaurav's Flow day makes the
+    clips. Daily lane unchanged, never takes calendar slots (long 18:30, Short 17:30).
+  - Calendar now mixes product explainers (CRM WhatsApp free?, WorkDrive, CRM Vibe mini-apps) into the e-invoicing series.
+  - ROADMAP.md: blog site from the long-video research (Jan), Instagram Reels from the Shorts (needs Meta token).
+- OPEN: Gaurav by hand in Studio: Related video on Shorts, pinned comments, 4 playlists. Today's 18:30 long video:
+  brain says some Zoho menu names / penalty amounts are not confirmed on official pages - check before 18:30.
+
 ## 5 Dec 2026 (00:00-02:00 IST) - restart after 5 dead days: brain on API key, top-5 trending Shorts, research cut down
 
 Gaurav: "Shorts / Flow videos / long videos sab ruk gaye, check karo, restart karo, upload + public karo, research ko score
