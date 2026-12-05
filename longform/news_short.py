@@ -116,6 +116,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(music), "-filter_complex", fc,
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac",
                     "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
+    from longform.cover import add_cover   # 5 Dec 2026: first frames = thumbnail, + <name>-thumb.jpg for the upload
+    add_cover(out)
     print(f"[news_short] {out} {total:.1f}s")
     return total
 

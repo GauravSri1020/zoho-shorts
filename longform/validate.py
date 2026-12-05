@@ -138,8 +138,25 @@ def check(path):
     if short:
         if not 25 <= mins * 60 <= 52:
             bad.append(f"spoken length ~{mins * 60:.0f} s (a Short wants 25-52 s)")
-    elif not 6.6 <= mins <= 11.0:
-        bad.append(f"spoken length ~{mins:.1f} min (want 6.6-11 so the video is 7-12 min, QA rule)")
+    elif not 6.6 <= mins <= 18.0:
+        bad.append(f"spoken length ~{mins:.1f} min (want 6.6-18 so the video is 7-20 min; aim 10-15, playbook 5 Dec)")
+    if not short:
+        # 5 Dec 2026 (Gaurav: "no two long videos look the same"): visual variety + real screens for Zoho how-tos
+        import collections
+        scs = sc.get("scenes", [])
+        vk = collections.Counter((s.get("visual") or {}).get("kind") for s in scs if (s.get("visual") or {}).get("kind"))
+        tot = sum(vk.values())
+        if tot:
+            k, n = vk.most_common(1)[0]
+            if n / tot > 0.25:
+                bad.append(f"visual kind '{k}' on {n} of {tot} visual scenes (max 25%) - vary the visuals (compare, "
+                           f"timeline, flow2, formula, dates, stat, record, checklist ...)")
+            if len(vk) < 6:
+                bad.append(f"only {len(vk)} different visual kinds (want 6+)")
+        title = sc.get("title", "")
+        pods = sum(1 for s in scs if s.get("type") == "PODCAST")
+        if re.search(r"Zoho (Books|CRM|Desk)", title) and pods < 3:
+            bad.append(f"Zoho Books/CRM/Desk video with {pods} PODCAST scenes on real screens (want 3+)")
     return bad, mins
 
 

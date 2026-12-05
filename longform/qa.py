@@ -2,7 +2,7 @@
 
   python -m longform.qa out/uae/uae-einvoicing.mp4 --voice out/uae/voice.wav
 
-Checks: duration 7-12 min, 16:9, no black frames (blackdetect), no dead air (> 1.2 s without voice inside the video,
+Checks: duration 7-20 min, 16:9, no black frames (blackdetect), no dead air (> 1.2 s without voice inside the video,
 measured on the voice-only track), loudness around -14 LUFS, audio + video same length.
 """
 import argparse
@@ -35,8 +35,8 @@ def main():
         if abs(v["width"] / v["height"] - 9 / 16) > 0.01:
             probs.append("not 9:16")
     else:
-        if not 420 <= dur <= 720:
-            probs.append(f"duration {dur:.0f}s not 7-12 min")
+        if not 420 <= dur <= 1200:
+            probs.append(f"duration {dur:.0f}s not 7-20 min")
         if abs(v["width"] / v["height"] - 16 / 9) > 0.01:
             probs.append("not 16:9")
     if not au:
