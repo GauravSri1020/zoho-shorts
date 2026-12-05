@@ -665,8 +665,8 @@ def render(sc, lines, words, avatar_mp4, voice_wav, workdir: Path, out_path: Pat
         from .thumbnail import INTRO
         n = int(INTRO * FPS)
         cin = ["-loop", "1", "-framerate", str(FPS), "-t", f"{INTRO:.2f}", "-i", str(cover)]
-        cfc = (f"[3:v]scale={W * 2}:{H * 2},zoompan=z='1+0.045*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:"
-               f"s={W}x{H}:fps={FPS},format=yuva420p,fade=t=out:st={INTRO - 0.2:.2f}:d=0.2:alpha=1[cv];"
+        # 5 Dec 2026: INTRO is a few frames now -> a plain still (no push-in), a hard cut into the Short
+        cfc = (f"[3:v]scale={W}:{H},fps={FPS},format=yuva420p,trim=end_frame={max(n, 3)}[cv];"
                f"[vc][cv]overlay=0:0:eof_action=pass[v];")
     fc = (f"[0:v]ass='{ass_arg}'[{'vc' if cover else 'v'}];{cfc}"
           f"[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={MUSIC_VOL:.2f}[m];"

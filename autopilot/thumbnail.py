@@ -30,7 +30,8 @@ ROOT = Path(__file__).resolve().parent.parent
 POSE_DIR = ROOT / "assets" / "presenter"
 FONT = ROOT / "assets" / "fonts" / "Poppins-Bold.ttf"
 W, H = 1080, 1920
-INTRO = 1.0  # seconds the cover stays on screen at the start of the Short (the hook voice already plays under it)
+INTRO = 0.15  # 5 Dec 2026 (Gaurav): cover only a few frames at the very start (was 1.0 s) - the Shorts feed / grid
+#              still picks it up as the first frame, viewers do not wait for it; the hook voice plays under it
 
 _MONEY = re.compile(r"\$\s?\d[\d,.]*\s?[kK]?(?:\s?(?:/|a|per)\s?(?:mo(?:nth)?|client|week|wk|hour|hr|project)\b)?",
                     re.I)
