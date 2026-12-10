@@ -14,6 +14,7 @@ on:
         required: true
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: longform-daily
   cancel-in-progress: false
@@ -109,3 +110,24 @@ jobs:
             out/*.jpg
             out/video/plan.json
           retention-days: 14
+      - name: Start the next waiting long video (chain - 10 Dec 2026)
+        # Only one longform-daily runs at a time and GitHub keeps just ONE pending run per concurrency group, so
+        # several requests pushed together would cancel each other. Each run therefore starts the next request in
+        # docs/longform/daily/ that has no uploaded / failed / tested record and a publish_at >= 3 h ahead.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$GITHUB_WORKSPACE"; git pull -q --rebase origin long-videos || true
+          NOW=$(date -u +%s)
+          for F in $(ls docs/longform/daily/*.json 2>/dev/null | sort); do
+            if python3 - "$F" "$NOW" <<'PY'
+          import datetime as dt, json, os, sys
+          r = json.load(open(sys.argv[1])); i = r.get("id", "")
+          if r.get("upload") is False or not r.get("publish_at"): sys.exit(1)
+          if any(os.path.exists(f"docs/longform/{d}/{i}.json") for d in ("uploaded", "failed", "tested")): sys.exit(1)
+          t = dt.datetime.fromisoformat(r["publish_at"].replace("Z", "+00:00")).timestamp()
+          sys.exit(0 if t >= int(sys.argv[2]) + 3 * 3600 else 1)
+          PY
+            then echo "next: $F"; gh workflow run longform-daily.yml --ref long-videos -f request="$F"; break; fi
+          done
