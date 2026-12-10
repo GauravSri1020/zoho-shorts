@@ -47,7 +47,7 @@ jobs:
           sudo curl -sSL -o /usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf
           sudo curl -sSL -o "/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/montserrat/Montserrat%5Bwght%5D.ttf"
           ls /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf || sudo find / -name NotoColorEmoji.ttf -exec cp {} /usr/share/fonts/truetype/noto/ \; -quit
-          pip install playwright opencv-python-headless numpy google-api-python-client google-auth pyyaml
+          pip install playwright "opencv-python-headless<5" numpy google-api-python-client google-auth pyyaml  # 10 Dec 2026: opencv 5 dropped cv2.CascadeClassifier (build.py face_crops)
           python -m playwright install --with-deps chromium
       - name: Render + upload
         run: |
