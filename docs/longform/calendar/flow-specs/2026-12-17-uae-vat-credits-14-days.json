@@ -1,0 +1,52 @@
+{
+ "id": "flow-20261217-uae-vat-credits-14-days",
+ "priority": "news",
+ "structure": "timeline-update",
+ "hook_type": "news",
+ "title": "UAE VAT: 14 Days Left to Claim Old VAT Credits #Shorts",
+ "description": "14 days left: Khaleej Times (25 Nov 2026) reports that since 1 January 2026, excess recoverable VAT in the UAE can generally be carried forward for five years from the end of the tax period, with a one-off transitional deadline of 31 December 2026 for older balances. Claims go to the FTA as a refund or an offset against tax or penalties, through EmaraTax. Which tax periods are covered differs between advisers, so check your own returns. No official FTA page confirming this was found on 10 Dec 2026.\n\nFull video: UAE VAT Credits Deadline 31 Dec 2026: How to Check and Claim in EmaraTax\n\nSources (checked 10 Dec 2026):\n- Khaleej Times, The December 31 deadline for older UAE VAT credits (25 Nov 2026): https://www.khaleejtimes.com/business/finance/the-december-31-deadline-for-older-uae-vat-credits\n- Official FTA page (not confirmed): https://tax.gov.ae/en/taxes/Vat/refund.aspx\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\n#UAEVAT #VAT #FTA #EmaraTax #UAE #Shorts",
+ "tags": [
+  "uae vat credit deadline",
+  "uae vat refund",
+  "vat 31 december 2026",
+  "emaratax vat refund",
+  "uae vat five year rule",
+  "excess recoverable vat",
+  "fta vat refund",
+  "uae vat credits expire"
+ ],
+ "banner": "UAE VAT · 14 DAYS LEFT",
+ "source": "Sources: Khaleej Times (25 Nov 2026), checked 10 Dec 2026; FTA page not confirmed",
+ "look": "He wears a plain dark green henley shirt, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall behind him",
+ "clips": [
+  {
+   "file": "uae_1.mp4",
+   "say": "Fourteen days left. Old VAT credits in the UAE may expire on the thirty first of December.",
+   "text": "14 days left. Old VAT credits in the UAE may expire on 31 December.",
+   "lower": null,
+   "gesture": "He holds up ten fingers, then four more, and looks worried"
+  },
+  {
+   "file": "uae_2.mp4",
+   "say": "Khaleej Times reports a five year limit on excess VAT credits, with a one-off deadline for older balances.",
+   "text": "Khaleej Times reports a 5-year limit on excess VAT credits, with a one-off deadline for older balances.",
+   "lower": null,
+   "gesture": "He holds up one open hand, then points at an imaginary calendar"
+  },
+  {
+   "file": "uae_3.mp4",
+   "say": "You can claim a refund from the FTA, or offset the credit against tax or penalties, through EmaraTax.",
+   "text": "Claim a refund from the FTA, or offset against tax or penalties, through EmaraTax.",
+   "lower": null,
+   "gesture": "He mimes clicking a laptop, then makes a balancing motion with both hands"
+  },
+  {
+   "file": "uae_4.mp4",
+   "say": "Which years are covered depends on your returns, so check your balance today. This is not tax advice.",
+   "text": "Which years are covered depends on your returns. Check your balance today. Not tax advice.",
+   "lower": null,
+   "gesture": "He points to the viewer and nods, then opens both hands"
+  }
+ ],
+ "blocked": "Official FTA/MoF confirmation not found on 10 Dec 2026: tax.gov.ae refund page does not state the 5-year limit or the 31 Dec 2026 transitional deadline; mof.gov.ae VAT page 404. Only Khaleej Times (opened) + adviser blogs, which conflict on covered periods (2018-2020 vs 2018-2021 vs 2020-2021). Needs a human to open FTA Decision / VAT law text (Federal Decree-Law 16/2025, Art 74(3) per blogs) before upload."
+}

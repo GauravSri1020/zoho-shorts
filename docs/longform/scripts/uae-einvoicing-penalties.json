@@ -1,0 +1,1155 @@
+{
+ "id": "uae-einvoicing-penalties",
+ "title": "UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)",
+ "structure": "teardown-explained",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/uae-einvoicing-penalties.md",
+ "intro_chapter": "The fine table",
+ "chapters": [
+  "Fine 1: no provider, AED 5,000 a month",
+  "Fines 2 and 3: per invoice, per credit note",
+  "Fine 4: stale registered data",
+  "One bad month in dirhams",
+  "Quick answers to common questions",
+  "Avoid the fines in Zoho Books"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "T I N",
+   "TIN"
+  ],
+  [
+   "T R N",
+   "TRN"
+  ],
+  [
+   "Emara Tax",
+   "EmaraTax"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "P D F",
+   "PDF"
+  ],
+  [
+   "P D Fs",
+   "PDFs"
+  ],
+  [
+   "L L C",
+   "LLC"
+  ],
+  [
+   "Q and A",
+   "Q&A"
+  ],
+  [
+   "fifty million dirhams",
+   "AED 50 million"
+  ],
+  [
+   "five thousand dirhams",
+   "AED 5,000"
+  ],
+  [
+   "one hundred dirhams",
+   "AED 100"
+  ],
+  [
+   "hundred dirhams",
+   "AED 100"
+  ],
+  [
+   "two hundred fifty dirhams",
+   "AED 250"
+  ],
+  [
+   "fifty thousand",
+   "50,000"
+  ],
+  [
+   "thirtieth of October, twenty twenty six",
+   "30 October 2026"
+  ],
+  [
+   "first of January, twenty twenty seven",
+   "1 January 2027"
+  ],
+  [
+   "first of July, twenty twenty seven",
+   "1 July 2027"
+  ],
+  [
+   "first of October, twenty twenty seven",
+   "1 October 2027"
+  ],
+  [
+   "one seventy three",
+   "173"
+  ],
+  [
+   "one oh six",
+   "106"
+  ],
+  [
+   "two forty four",
+   "244"
+  ],
+  [
+   "two forty three",
+   "243"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "EVERY",
+  "l2": "FINE",
+  "l3": "EXPLAINED",
+  "pill": "CABINET DECISION 173",
+  "pose": "arms_crossed",
+  "accent": "#e5484d"
+ },
+ "tags": [
+  "UAE e-invoicing penalties",
+  "UAE e-invoicing fines",
+  "Cabinet Decision 173 of 2026",
+  "UAE e-invoicing 2027",
+  "e-invoicing penalty AED 5,000",
+  "accredited service provider UAE",
+  "FTA e-invoicing",
+  "Zoho Books UAE",
+  "Zoho Books e-invoicing",
+  "EmaraTax",
+  "e-credit note penalty",
+  "UAE e-invoicing penalty cap",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "MoF: Cabinet Decision No. 173 of 2026 on violations and administrative penalties (English PDF)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf"
+  },
+  {
+   "name": "MoF announcement, 30 Oct 2026: updated administrative penalties, UAE e-invoicing",
+   "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/"
+  },
+  {
+   "name": "RSM UAE: new e-invoicing penalties under Cabinet Decision 173",
+   "url": "https://www.rsm.global/uae/node/272"
+  },
+  {
+   "name": "Sovos: UAE issues new e-invoicing penalties under Cabinet Decision No. 173 of 2026",
+   "url": "https://sovos.com/regulatory-updates/global-vat/uae-issues-new-e-invoicing-penalties-under-cabinet-decision-no-173-of-2026/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing help",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  }
+ ],
+ "description": "UAE e-invoicing penalties explained: the full fine table from Cabinet Decision 173 of 2026. AED 5,000 plus AED 5,000 a month (max AED 50,000 in 12 months) for no provider, AED 100 per e-invoice or e-credit note (max AED 5,000 a month), and AED 250 a day for unreported data changes (max AED 5,000 a month). Each fine, one example in dirhams, quick answers, and the Zoho Books steps to appoint your provider.\n\nChapters\n{chapters}\n\nSources (checked 10 Dec 2026)\n- MoF: Cabinet Decision No. 173 of 2026 on violations and administrative penalties (English PDF): https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf\n- MoF announcement, 30 Oct 2026: updated administrative penalties, UAE e-invoicing: https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/\n- RSM UAE: new e-invoicing penalties under Cabinet Decision 173: https://www.rsm.global/uae/node/272\n- Sovos: UAE issues new e-invoicing penalties under Cabinet Decision No. 173 of 2026: https://sovos.com/regulatory-updates/global-vat/uae-issues-new-e-invoicing-penalties-under-cabinet-decision-no-173-of-2026/\n- Zoho Books UAE e-invoicing help: https://www.zoho.com/ae/books/help/e-invoicing/\n- Zoho Books UAE e-invoicing: https://www.zoho.com/ae/books/e-invoicing/\n\nGeneral information, not tax or legal advice. Rules and dates can change; always check the latest notices from the Ministry of Finance and the Federal Tax Authority.\nThis video was made with AI-generated voice and visuals; facts were checked against the sources above.\nNot affiliated with or endorsed by Zoho Corporation or the UAE government.\nNeed help with Zoho Books or UAE e-invoicing setup? Contact GSX Automation.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "AED 5,000",
+      "label": "first fine, then +5,000 a month",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "Cabinet Decision 173 of 2026: violations and penalties, e-invoicing system",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "warning",
+      "text": "4 fines, 4 caps",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "UAE E-Invoicing Fines",
+      "sub": "The table first, then each case",
+      "chips": [
+       "No provider",
+       "Per invoice",
+       "Credit notes",
+       "Data changes"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Here is the fine table first. Cabinet Decision one seventy three of twenty twenty six sets four fines for UAE e-invoicing, and every one of them has a cap.",
+    "The Ministry of Finance announced it on the thirtieth of October, twenty twenty six. It replaces the older decision, so any old figure you read is out of date.",
+    "Four fines, four caps. The fourth is the one most businesses never plan for, and I will show you exactly why.",
+    "Then we go through each fine, case by case, with one example in dirhams, and the Zoho Books steps that keep you away from them."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where every number comes from",
+    "items": [
+     {
+      "source": "MoF, official English text",
+      "date": "2026",
+      "text": "Cabinet Decision No. 173 of 2026, read in full: articles and the penalty table",
+      "color": "teal"
+     },
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "Announcement of the updated e-invoicing administrative penalties",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Before the numbers, my sources. I read the official English text of the decision, published as a P D F on the Ministry of Finance website, including its penalty table.",
+    "I also checked the Ministry's own announcement. Where I could not confirm something from those, I left it out.",
+    "This is general information, not tax or legal advice. Ask your adviser about your own business."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "stat",
+    "title": "The fine table: Decision 173",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "no provider, no system",
+      "note": "+5,000 per month; max 50,000 in 12 months",
+      "color": "coral"
+     },
+     {
+      "value": "AED 100",
+      "label": "per e-invoice or e-credit note",
+      "note": "max AED 5,000 per calendar month",
+      "color": "amber"
+     },
+     {
+      "value": "AED 250",
+      "label": "per day: data change not notified",
+      "note": "max AED 5,000 per calendar month",
+      "color": "teal"
+     }
+    ],
+    "footer": "Source: MoF, Cabinet Decision 173 of 2026, annex"
+   },
+   "lines": [
+    "Here is the table. Fine one: failing to implement e-invoicing, which includes not appointing a provider. Five thousand dirhams, then five thousand for each month or part of a month. Capped at fifty thousand in any twelve consecutive months.",
+    "Fines two and three: failing to issue and send an e-invoice, or an e-credit note, through the system. One hundred dirhams each, capped at five thousand dirhams per calendar month.",
+    "Fine four: not telling your provider about a change to the data registered with the authority. Two hundred fifty dirhams for each day of delay, capped at five thousand per calendar month."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "compare",
+    "title": "Who can be fined?",
+    "left": {
+     "title": "Issuer",
+     "items": [
+      "Issues and sends e-invoices",
+      "Fine 1: no provider",
+      "Fines 2, 3 and 4"
+     ]
+    },
+    "right": {
+     "title": "Recipient",
+     "items": [
+      "Receives e-invoices",
+      "Fine 1: not compliant",
+      "Fine 4 only"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Who can be fined? Both sides of an invoice.",
+    "The Issuer is the business that must issue and send e-invoices and credit notes. The Recipient is the business that must receive them.",
+    "Both can be fined under fine one, for failing to implement the system or to appoint a provider.",
+    "The per invoice and per credit note fines sit on the Issuer. Fine four, the data change fine, applies to both."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Voluntary users are excepted"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "One violation, one penalty"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Old decision replaced",
+      "stamp": "106 OF 2025: OUT",
+      "stamp_color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "Three rules apply across the table. First, if you issue or receive e-invoices on a voluntary basis, you are excepted from this penalty regime.",
+    "Second, if the same person is both issuer and recipient for the same violation, they receive only one penalty for that violation.",
+    "Third, Decision one seventy three replaces Cabinet Decision one oh six of twenty twenty five. So the older amounts, including the uncapped provider fine, no longer apply."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Fine 1: no provider, AED 5,000 a month"
+   },
+   "lines": [
+    "Fine one. The running meter."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "dates",
+    "title": "Fine 1 adds up month by month",
+    "items": [
+     {
+      "date": "Month 1",
+      "label": "AED 5,000 total (first instance)"
+     },
+     {
+      "date": "Month 2",
+      "label": "AED 10,000 total"
+     },
+     {
+      "date": "Month 3",
+      "label": "AED 15,000 total"
+     },
+     {
+      "date": "Month 6",
+      "label": "AED 30,000 total"
+     },
+     {
+      "date": "Month 10",
+      "label": "AED 50,000: the cap",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Fine one is not a single charge. It is a meter that keeps running.",
+    "The first instance costs five thousand dirhams. Every month, or part of a month, that the failure continues, adds another five thousand.",
+    "So after three months the total is fifteen thousand dirhams. After six months, thirty thousand.",
+    "At month ten you reach fifty thousand dirhams, which is the cap for any twelve consecutive months. That is the arithmetic of the rule, not a quote from the table."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "server",
+      "text": "Not implementing e-invoicing"
+     },
+     {
+      "pose": "point",
+      "prop": "gov",
+      "text": "Includes: no provider appointed"
+     },
+     {
+      "pose": "present",
+      "prop": "envelope",
+      "text": "Receivers too"
+     }
+    ]
+   },
+   "lines": [
+    "What triggers fine one? Failing to implement e-invoicing under Ministerial Decision two forty four of twenty twenty five.",
+    "That includes failing to appoint an accredited service provider. This applies to an Issuer or a Recipient.",
+    "And a Recipient can also be fined for failing to stay compliant under Ministerial Decision two forty three of twenty twenty five. So a business that only receives e-invoices still needs its provider in place."
+   ]
+  },
+  {
+   "id": "s07b",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "The cap on fine 1",
+    "stats": [
+     {
+      "value": "AED 50,000",
+      "label": "cap in any 12 consecutive months",
+      "note": "total of all fine 1 charges",
+      "color": "coral"
+     },
+     {
+      "value": "10",
+      "label": "monthly fines to reach it",
+      "note": "1 first instance + 9 more months",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Decision 173 annex; the count of 10 is arithmetic"
+   },
+   "lines": [
+    "Now the cap on fine one. Fifty thousand dirhams is the most that fine one can total in any twelve consecutive months.",
+    "You reach it with ten fines: the first instance, plus nine more months. After that, that fine stops growing inside the twelve month window.",
+    "Fifty thousand dirhams sounds like a ceiling you could live with. But remember, it sits next to fines two, three and four, which have their own caps."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Same mistake, different speed (example)",
+    "left": {
+     "title": "Fixed in month 1",
+     "items": [
+      "One fine",
+      "AED 5,000"
+     ]
+    },
+    "right": {
+     "title": "Fixed in month 4",
+     "items": [
+      "Four fines",
+      "AED 20,000"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is a simple example, using the rule as written.",
+    "Say you fix the problem inside the first month. One fine of five thousand dirhams.",
+    "Fix it during the fourth month, and each month or part of a month counts. That is four fines, twenty thousand dirhams.",
+    "Same business, same mistake. The only difference is how fast you moved."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Fines 2 and 3: per invoice, per credit note"
+   },
+   "lines": [
+    "Fines two and three. Now the fines that count documents."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "How fines 2 and 3 work",
+    "steps": [
+     [
+      "Document created",
+      "invoice or credit note"
+     ],
+     [
+      "Not issued and sent",
+      "through the system"
+     ],
+     [
+      "AED 100 each",
+      "per e-invoice or e-credit note"
+     ],
+     [
+      "Monthly cap",
+      "AED 5,000 per fine"
+     ]
+    ],
+    "footer": "Issuer only; each row has its own cap"
+   },
+   "lines": [
+    "These two fines count documents. Your invoice has to be issued, and transmitted to the buyer, through the e-invoicing system.",
+    "If it is not, the fine is one hundred dirhams for each e-invoice.",
+    "The same applies to a credit note. Fail to issue and send an e-credit note through the system, and it is one hundred dirhams each.",
+    "Each of these two rows has its own cap in the table: five thousand dirhams per calendar month."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "When the cap bites",
+    "stats": [
+     {
+      "value": "50",
+      "label": "missed invoices",
+      "note": "50 x AED 100 = AED 5,000: cap reached",
+      "color": "amber"
+     },
+     {
+      "value": "1,000",
+      "label": "missed invoices in a month",
+      "note": "AED 100,000 on paper, held at AED 5,000",
+      "color": "coral"
+     }
+    ],
+    "footer": "Arithmetic from the official rule"
+   },
+   "lines": [
+    "Do the maths. Fifty missed invoices at a hundred dirhams each is exactly five thousand dirhams. So the cap is reached at fifty.",
+    "Now say a thousand invoices go out the wrong way in one month. On paper that is a hundred thousand dirhams. The cap holds this fine at five thousand.",
+    "So the cap protects you from a runaway bill in that month, for that fine. It does not make the problem go away."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "PDF invoice by email",
+      "stamp": "NOT AN E-INVOICE",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "einvoice",
+      "text": "Issued and sent through the system"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Credit notes too"
+     }
+    ]
+   },
+   "lines": [
+    "A question I see everywhere: is a P D F invoice enough? No. P D Fs, images and emails are not e-invoices.",
+    "The fine is for not issuing and sending the e-invoice through the system. A P D F sitting in a customer's inbox is outside that system.",
+    "And corrections are no escape. A credit note has to go through the system as an e-credit note, or fine three applies."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "A fine that no longer exists",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "Fine for not notifying the authority of a system failure (AED 1,000 a day under the old decision) is removed",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "One more thing before fine four. You may have read about a thousand dirhams a day for failing to notify the authority of a system failure.",
+    "That fine belonged to the older decision. Decision one seventy three removes it.",
+    "If an article or a video still quotes that number, it is out of date."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Fine 4: stale registered data"
+   },
+   "lines": [
+    "Fine four. The quiet one."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "office",
+      "text": "Business details change"
+     },
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "AED 250 for each day of delay"
+     },
+     {
+      "pose": "point",
+      "prop": "gov",
+      "text": "Issuer or Recipient"
+     }
+    ]
+   },
+   "lines": [
+    "Fine four is the one nobody plans for. Your business has data registered with the F T A. When that data changes, you must notify your accredited service provider.",
+    "If you do not, the fine is two hundred fifty dirhams for each day of delay, or part of a day.",
+    "Notice it is per day, not per month. And it applies to both Issuers and Recipients."
+   ]
+  },
+  {
+   "id": "s13b",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "How fine 4 runs",
+    "steps": [
+     [
+      "Registered data changes",
+      "you or your business"
+     ],
+     [
+      "Notify your provider",
+      "no delay"
+     ],
+     [
+      "Late: AED 250 a day",
+      "each day or part of a day"
+     ],
+     [
+      "Cap",
+      "AED 5,000 per calendar month"
+     ]
+    ],
+    "footer": "Issuer or Recipient"
+   },
+   "lines": [
+    "Here is how fine four runs, step by step.",
+    "First, something changes in the data registered with the authority.",
+    "Second, you notify your accredited service provider of that change. If you do it straight away, there is no fine.",
+    "If you are late, the meter runs at two hundred fifty dirhams for each day or part of a day, until it reaches five thousand dirhams for that calendar month."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Fine 4 reaches its cap fast",
+    "stats": [
+     {
+      "value": "20 days",
+      "label": "of delay in one month",
+      "note": "20 x AED 250 = AED 5,000: cap reached",
+      "color": "teal"
+     }
+    ],
+    "footer": "Official cap: AED 5,000 per calendar month"
+   },
+   "lines": [
+    "Twenty days of delay at two hundred fifty dirhams is exactly five thousand. So the monthly cap arrives on day twenty.",
+    "Some websites say this fine has no cap. The official table says it does: five thousand dirhams per calendar month.",
+    "Still, a delay of a few days costs real money every day, so this is the cheapest fine to avoid."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "What each fine counts",
+    "left": {
+     "title": "Counts documents",
+     "items": [
+      "Fine 2: per e-invoice",
+      "Fine 3: per e-credit note"
+     ]
+    },
+    "right": {
+     "title": "Counts time",
+     "items": [
+      "Fine 1: per month",
+      "Fine 4: per day"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is a simple way to remember all four.",
+    "Fines two and three count documents: one hundred dirhams each.",
+    "Fines one and four count time: five thousand dirhams a month for the first, two hundred fifty dirhams a day for the other.",
+    "So volume drives two fines, and delay drives the other two."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Keeping registered data current",
+    "items": [
+     "Name one owner for changes",
+     "Tell your provider the same day",
+     "Write down the date you told them",
+     "Check after any business change"
+    ]
+   },
+   "lines": [
+    "This part is my advice, not a line from the decision. First, name one person who owns changes to your registered business data.",
+    "Second, tell your provider the same day a change is made.",
+    "Third, write down the date you told them, so you have your own record.",
+    "And fourth, check again after any change to your business."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "One bad month in dirhams"
+   },
+   "lines": [
+    "Now put the fines together in one example."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "One bad month, three fines (example)",
+    "stats": [
+     {
+      "value": "AED 3,000",
+      "label": "30 invoices not sent",
+      "note": "30 x AED 100",
+      "color": "amber"
+     },
+     {
+      "value": "AED 800",
+      "label": "8 credit notes not sent",
+      "note": "8 x AED 100",
+      "color": "coral"
+     },
+     {
+      "value": "AED 1,500",
+      "label": "data change 6 days late",
+      "note": "6 x AED 250",
+      "color": "teal"
+     }
+    ],
+    "footer": "Example business, arithmetic from the official rates"
+   },
+   "lines": [
+    "Let me build one month for an example business that has a provider, but is sloppy.",
+    "Thirty invoices not sent through the system: thirty times a hundred, three thousand dirhams.",
+    "Eight credit notes not sent: eight hundred dirhams.",
+    "And a data change reported six days late: six times two hundred fifty, fifteen hundred dirhams."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "ONE BAD MONTH",
+    "big": "AED 5,300",
+    "sub": "3,000 + 800 + 1,500"
+   },
+   "lines": [
+    "Add them up and the month costs five thousand three hundred dirhams. Each fine is well under its own cap.",
+    "Adding fines together is my own arithmetic. The decision lists each fine separately. So ask your adviser how they combine for you.",
+    "And remember fine one, if you have no provider, runs on top of this as its own meter."
+   ]
+  },
+  {
+   "id": "s18b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Which costs more? (example)",
+    "left": {
+     "title": "No provider for 3 months",
+     "items": [
+      "Fine 1 three times",
+      "AED 15,000"
+     ]
+    },
+    "right": {
+     "title": "Provider, one sloppy month",
+     "items": [
+      "Fines 2, 3 and 4",
+      "AED 5,300"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "L1",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Now compare two situations, using the same rates.",
+    "A business with no provider for three months pays fine one three times: fifteen thousand dirhams.",
+    "A business with a provider, but one sloppy month, pays five thousand three hundred in my example.",
+    "So after three months, the missing provider already costs almost three times as much. The provider is the first thing to fix."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Quick answers to common questions"
+   },
+   "lines": [
+    "Quick answers. The questions people actually type."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Five quick answers",
+    "items": [
+     "Only receive? Fines 1 and 4 can apply",
+     "Small business? Yes, from your date",
+     "Issuer and recipient? One penalty",
+     "Is a PDF enough? No",
+     "Voluntary user? Excepted"
+    ]
+   },
+   "lines": [
+    "Do I get fined if I only receive invoices? A recipient can be fined under fine one and fine four. The per invoice fine is on issuers.",
+    "Do small businesses have to comply? Yes, but on their own later date, which I show on the next card.",
+    "What if I am both issuer and recipient? One penalty for the same violation.",
+    "Is a P D F invoice enough? No. P D Fs, images and emails are not e-invoices.",
+    "And if I use e-invoicing voluntarily? Voluntary users are excepted from this penalty regime."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "dates",
+    "title": "Your mandatory go-live date",
+    "items": [
+     {
+      "date": "1 Jan 2027",
+      "label": "Revenue AED 50M or more",
+      "big": true
+     },
+     {
+      "date": "1 Jul 2027",
+      "label": "Other businesses"
+     },
+     {
+      "date": "1 Oct 2027",
+      "label": "Government entities"
+     }
+    ]
+   },
+   "lines": [
+    "The fines belong to businesses that must use the system. Advisers summarising the Ministry's guidelines say fines start from your own mandatory date.",
+    "That is the first of January, twenty twenty seven, for businesses with revenue of fifty million dirhams or more.",
+    "The first of July, twenty twenty seven, for other businesses. And the first of October, twenty twenty seven, for government entities."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Avoid the fines in Zoho Books"
+   },
+   "lines": [
+    "Last part. How to stay clear of these fines in Zoho Books."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Zoho Software Trading LLC = provider"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Taxes enabled, TRN entered"
+     },
+     {
+      "pose": "shrug",
+      "prop": "lock",
+      "text": "EmaraTax login ready"
+     }
+    ]
+   },
+   "lines": [
+    "Now the Zoho Books side, taken from Zoho's own help pages. Zoho Books for the UAE connects through Zoho Software Trading L L C as the accredited provider. You do not open a separate provider account.",
+    "Before you start, you need three things. Taxes enabled. Your T R N entered in Zoho Books. And your Emara Tax login, with the registered email or mobile number.",
+    "Menu names can change, so follow the labels on your own screen."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "Appoint your provider (answers fine 1)",
+    "steps": [
+     [
+      "Settings",
+      "E-Invoicing, under Taxes & Compliance"
+     ],
+     [
+      "Setup Now",
+      "Verify Your Details"
+     ],
+     [
+      "Go to EmaraTax",
+      "E-Invoicing in the sidebar"
+     ],
+     [
+      "Select provider",
+      "Zoho Software Trading LLC"
+     ],
+     [
+      "Verify & Complete Setup",
+      "back in Zoho Books"
+     ]
+    ],
+    "footer": "As described on Zoho's help pages"
+   },
+   "lines": [
+    "Step one. In Zoho Books, open Settings, then E-Invoicing under Taxes and Compliance, and click Setup Now.",
+    "Step two. Verify your details: business name, T I N, T R N, address and F T A email. Then Save and Continue.",
+    "Step three. Click Go to Emara Tax, and open E-Invoicing in the left sidebar.",
+    "Step four. Select Zoho Software Trading L L C as your provider, and confirm on the provider page.",
+    "Step five. Back in Zoho Books, click Verify and Complete Setup. This is the step that answers fine one."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "einvoice",
+      "text": "e-Invoice Status: Failed"
+     },
+     {
+      "pose": "type",
+      "prop": "laptop",
+      "text": "Fix the reason, then Send Invoice again"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Both TRNs must be present"
+     }
+    ]
+   },
+   "lines": [
+    "Fines two and three come down to one thing: do your documents actually go out. If a send fails, the e-Invoice Status in Zoho Books shows Failed, with the reason.",
+    "Zoho says both your T R N and your customer's T R N must be present. Fix the data, then click Send Invoice again.",
+    "Look at failed invoices every week. One bad customer record should never turn into fifty missed invoices."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your anti-fine checklist",
+    "items": [
+     "Provider appointed and verified (fine 1)",
+     "Failed sends fixed weekly (fines 2, 3)",
+     "E-credit notes sent through the system",
+     "Data changes told to provider same day",
+     "One owner for each of the four fines",
+     "Official notices re-checked"
+    ]
+   },
+   "lines": [
+    "Provider appointed, and your Zoho Books connection verified. That answers fine one.",
+    "Failed sends fixed every week. That protects you from fines two and three.",
+    "Credit notes also go through the system as e-credit notes.",
+    "Changes to your registered data are told to your provider the same day, which answers fine four.",
+    "Give each of the four fines one owner on your team.",
+    "And re-check the official notices from time to time, because rules can change."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Read the decision yourself",
+    "items": [
+     {
+      "source": "MoF",
+      "date": "2026",
+      "text": "Cabinet Decision No. 173 of 2026: full English PDF, link in the description",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not take my word for it. The decision is short, and the link is in the description.",
+    "If this table saved you a mistake, subscribe to G S X Automation, so you get the next UAE update when a rule changes."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027",
+    "badge": "FAQ",
+    "badge_sub": "15 questions",
+    "note": "Which fine worries you most? Comment below"
+   },
+   "lines": [
+    "Next, watch my UAE e-invoicing F A Q, with fifteen questions answered before the first of January, twenty twenty seven.",
+    "Tell me in the comments which of the four fines worries you most.",
+    "Rules can still change, so check the latest notices from the Ministry of Finance and the F T A. This is general information, not tax or legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

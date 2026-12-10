@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261210-zoho-crm-whatsapp-free",
+ "priority": "evergreen",
+ "structure": "myth-vs-fact",
+ "hook_type": "contrarian",
+ "title": "Is Zoho CRM WhatsApp Integration Free? #Shorts",
+ "description": "Is the Zoho CRM WhatsApp integration free? Zoho's help page says it is supported in the trial and all paid CRM editions, but you still pay for messages: Zoho charges for messages your company sends (credits), and Meta charges per message. Only an admin can set it up, and you need a verified business and an unused phone number. Exact rates are not listed on Zoho's help page, so none are quoted here.\n\nFull video: Zoho CRM WhatsApp Integration: Is It Free? Setup, Costs and Templates (2026)\n\nSources (checked 10 Dec 2026):\n- Zoho help, WhatsApp integration: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration\n- Meta, WhatsApp Business pricing: https://developers.facebook.com/docs/whatsapp/pricing\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\n#ZohoCRM #WhatsApp #WhatsAppBusiness #Zoho #CRM #Shorts",
+ "tags": [
+  "zoho crm whatsapp free",
+  "zoho crm whatsapp integration",
+  "zoho whatsapp cost",
+  "zoho crm whatsapp pricing",
+  "whatsapp business api zoho",
+  "zoho crm whatsapp templates",
+  "zoho crm business messaging",
+  "meta whatsapp per message pricing"
+ ],
+ "banner": "ZOHO CRM WHATSAPP · FREE?",
+ "source": "Sources: Zoho help (WhatsApp integration), Meta WhatsApp pricing (checked 10 Dec 2026)",
+ "look": "He wears a plain navy-blue polo shirt, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "zoh_1.mp4",
+   "say": "Is the Zoho CRM WhatsApp integration free? The honest answer is yes and no.",
+   "text": "Is the Zoho CRM WhatsApp integration free? The honest answer: yes and no.",
+   "lower": null,
+   "gesture": "He tilts his head, holds up one finger, then waggles his open hand to say so-so"
+  },
+  {
+   "file": "zoh_2.mp4",
+   "say": "The yes part: Zoho says it is supported in the trial and in all paid CRM editions. Only an admin can set it up.",
+   "text": "The yes: supported in the trial and all paid CRM editions. Only an admin can set it up.",
+   "lower": null,
+   "gesture": "He nods and counts on one finger, then points to himself like an admin"
+  },
+  {
+   "file": "zoh_3.mp4",
+   "say": "The no part: Zoho charges for messages your company sends, with credits, and Meta charges per message too.",
+   "text": "The no: Zoho charges credits for messages you send, and Meta charges per message too.",
+   "lower": null,
+   "gesture": "He rubs his thumb and fingers together, then holds up two fingers"
+  },
+  {
+   "file": "zoh_4.mp4",
+   "say": "You also need a verified business and a number not used on WhatsApp. Check your costs before you switch it on.",
+   "text": "You also need a verified business and an unused number. Check costs before you switch it on.",
+   "lower": null,
+   "gesture": "He taps his wrist like checking a watch, then gives a thumbs up"
+  }
+ ]
+}

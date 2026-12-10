@@ -64,10 +64,10 @@ apps:
   zoho_books:
     found_in: [Google PAA 5 Dec 2026, Money Crashers review Dec 2026]
     questions:
-      - {q: "Zoho Books tutorial for beginners - where do I start?", status: open}
-      - {q: "Is Zoho Books easy to learn?", status: open}
-      - {q: "What are the disadvantages of Zoho Books?", status: open}
-      - {q: "Is Zoho Books free (revenue limit) and do bank feeds cost extra?", status: open}
+      - {q: "Zoho Books tutorial for beginners - where do I start?", status: long, video: zoho-books-beginners-faq}
+      - {q: "Is Zoho Books easy to learn?", status: long, video: zoho-books-beginners-faq}
+      - {q: "What are the disadvantages of Zoho Books?", status: long, video: zoho-books-beginners-faq}
+      - {q: "Is Zoho Books free (revenue limit) and do bank feeds cost extra?", status: long, video: zoho-books-beginners-faq}
       - {q: "How do I automate invoices, reminders and approvals?", status: long, video: zoho-books-automation}
   zoho_marketing_automation_and_campaigns:
     found_in: [to research - no PAA box on 5 Dec; check Zoho Community + help pages first]
@@ -88,3 +88,19 @@ apps:
     found_in: [to research]
     questions:
       - {q: "What apps are in Zoho One and is it worth it for a small business?", status: open}
+  uae_einvoicing:
+    found_in: [search-result titles + FAQ pages 10 Dec 2026 (ClearTax, Vertex, Zoho FAQ, RSM, Khaleej Times) - search tool has no live PAA; confirm in Google PAA]
+    questions:
+      - {q: "Is a PDF invoice valid as an e-invoice in the UAE?", status: long, video: uae-pdf-not-einvoice}
+      - {q: "What is PINT AE?", status: long, video: uae-pdf-not-einvoice}
+      - {q: "Is Zoho Books an accredited ASP for UAE e-invoicing / do I need a separate Peppol provider?", status: long, video: uae-pdf-not-einvoice}
+      - {q: "Does UAE e-invoicing apply to B2C?", status: open}
+      - {q: "What is the penalty for not appointing an ASP? Is there a per-invoice fine? Is there a grace period?", status: long, video: uae-einvoicing-penalties}
+      - {q: "Do I get fined if I only receive invoices?", status: long, video: uae-einvoicing-penalties}
+      - {q: "What happens if I send a wrong e-invoice (pushed documents are locked) - credit note?", status: open}
+  zoho_crm_whatsapp_new:
+    found_in: [help.zoho.com WhatsApp in Zoho CRM + Meta pricing docs 10 Dec 2026; not confirmed PAA]
+    questions:
+      - {q: "Which Zoho CRM edition do I need for WhatsApp?", status: open}
+      - {q: "Do I need Meta Business verification for Zoho CRM WhatsApp?", status: open}
+      - {q: "How do WhatsApp template messages get approved?", status: open}

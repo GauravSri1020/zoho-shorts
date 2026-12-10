@@ -90,8 +90,9 @@
    "length": "30-40 s",
    "links_to": "Long 9 Dec (CRM WhatsApp)",
    "hook": "Yes and no: who charges what",
-   "status": "Idea",
-   "facts_to_check": "Same as 9 Dec long"
+   "status": "Spec ready",
+   "facts_to_check": "Same as 9 Dec long",
+   "spec": "docs/longform/calendar/flow-specs/2026-12-10-zoho-crm-whatsapp-free.json"
   },
   {
    "date": "2026-12-11",
@@ -103,8 +104,9 @@
    "length": "12-15 min",
    "links_to": "Long 13 Dec (penalties)",
    "hook": "PDF vs XML side by side",
-   "status": "Idea",
-   "facts_to_check": "PINT AE / UBL 2.1, near real-time exchange, 14 business days rule (MD 197/2026)"
+   "status": "Scheduled",
+   "facts_to_check": "PINT AE / UBL 2.1, near real-time exchange, 14 business days rule (MD 197/2026)",
+   "id": "uae-pdf-not-einvoice"
   },
   {
    "date": "2026-12-12",
@@ -116,8 +118,9 @@
    "length": "30-40 s",
    "links_to": "Long 11 Dec (PDF is not an e-invoice)",
    "hook": "Your PDF invoice stops counting on 1 Jan",
-   "status": "Idea",
-   "facts_to_check": "Applies to AED 50M+ group from 1 Jan 2027"
+   "status": "Spec ready",
+   "facts_to_check": "Applies to AED 50M+ group from 1 Jan 2027",
+   "spec": "docs/longform/calendar/flow-specs/2026-12-12-pdf-invoice-uae.json"
   },
   {
    "date": "2026-12-13",
@@ -129,8 +132,9 @@
    "length": "10-12 min",
    "links_to": "Long 16 Dec (FAQ)",
    "hook": "The fine table first, then each case",
-   "status": "Idea",
-   "facts_to_check": "RE-CHECK official CD 173/2026 PDF (only secondary sources so far)"
+   "status": "Scheduled",
+   "facts_to_check": "RE-CHECK official CD 173/2026 PDF (only secondary sources so far)",
+   "id": "uae-einvoicing-penalties"
   },
   {
    "date": "2026-12-14",
@@ -142,8 +146,9 @@
    "length": "30-40 s",
    "links_to": "Long 13 Dec (penalties)",
    "hook": "AED 5,000 a month, capped at 50,000",
-   "status": "Idea",
-   "facts_to_check": "FTA news 25 Oct 2026 + CD 173/2026 cap"
+   "status": "Spec ready",
+   "facts_to_check": "FTA news 25 Oct 2026 + CD 173/2026 cap",
+   "spec": "docs/longform/calendar/flow-specs/2026-12-14-einvoicing-fine-asp.json"
   },
   {
    "date": "2026-12-15",
@@ -155,8 +160,9 @@
    "length": "30-40 s",
    "links_to": "Long 16 Dec (FAQ)",
    "hook": "Countdown + 3 checks",
-   "status": "Idea",
-   "facts_to_check": null
+   "status": "Spec ready",
+   "facts_to_check": null,
+   "spec": "docs/longform/calendar/flow-specs/2026-12-15-einvoicing-17-days.json"
   },
   {
    "date": "2026-12-16",
@@ -181,8 +187,9 @@
    "length": "30-40 s",
    "links_to": "Long 18 Dec (VAT credits)",
    "hook": "14 days, then the credit lapses",
-   "status": "Idea",
-   "facts_to_check": "Khaleej Times 25 Nov 2026, GKA, CLA Emirates"
+   "status": "blocked: VAT-credit facts not on official page (see spec)",
+   "facts_to_check": "Khaleej Times 25 Nov 2026, GKA, CLA Emirates",
+   "spec": "docs/longform/calendar/flow-specs/2026-12-17-uae-vat-credits-14-days.json"
   },
   {
    "date": "2026-12-18",
@@ -207,8 +214,9 @@
    "length": "30-40 s",
    "links_to": "Long 20 Dec (small business plan)",
    "hook": "Not 1 Jan for you: 31 Mar + 1 Jul",
-   "status": "Idea",
-   "facts_to_check": "MoF / FTA timeline"
+   "status": "Spec ready",
+   "facts_to_check": "MoF / FTA timeline",
+   "spec": "docs/longform/calendar/flow-specs/2026-12-19-einvoicing-under-50m-july-2027.json"
   },
   {
    "date": "2026-12-20",

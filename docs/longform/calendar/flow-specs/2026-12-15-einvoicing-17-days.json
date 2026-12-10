@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261215-einvoicing-17-days",
+ "priority": "news",
+ "structure": "deadline-countdown",
+ "hook_type": "question",
+ "title": "UAE E-Invoicing: 17 Days Left. Are You Ready? #Shorts",
+ "description": "17 days left until 1 January 2027, when UAE e-invoicing becomes mandatory for businesses with AED 50 million or more in revenue (ASP appointment was due by 30 October 2026). Three quick checks: 1) Have you appointed an Accredited Service Provider? 2) Do you still send PDF invoices? The Ministry of Finance says pdf, word, images, scans and emails are not e-invoices. 3) Does your accounting software send structured invoice data? Zoho Software Trading LLC appears on the Ministry of Finance list of accredited providers.\n\nFull video: UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027\n\nSources (checked 10 Dec 2026):\n- UAE Ministry of Finance, e-Invoicing and ASP list: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- Federal Tax Authority news on e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\n#UAE #EInvoicing #ZohoBooks #FTA #Deadline #Shorts",
+ "tags": [
+  "uae e-invoicing deadline",
+  "uae e-invoicing 17 days",
+  "uae e-invoicing 1 january 2027",
+  "uae e-invoicing checklist",
+  "uae e-invoicing ready",
+  "asp appointment uae",
+  "uae e-invoicing zoho books",
+  "uae e-invoicing countdown"
+ ],
+ "banner": "UAE E-INVOICING · 17 DAYS",
+ "source": "Sources: UAE MoF e-invoicing page + ASP list, FTA news (checked 10 Dec 2026)",
+ "look": "He wears a plain navy-blue polo shirt, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "ein_1.mp4",
+   "say": "Seventeen days left. Are you ready for UAE e-invoicing on the first of January?",
+   "text": "17 days left. Are you ready for UAE e-invoicing on 1 January?",
+   "lower": null,
+   "gesture": "He taps an imaginary calendar in the air and raises both eyebrows"
+  },
+  {
+   "file": "ein_2.mp4",
+   "say": "Check one. Have you appointed an accredited service provider? For revenue of fifty million dirhams or more, that was due by thirtieth October.",
+   "text": "Check 1: Have you appointed an ASP? For AED 50M+ revenue, it was due by 30 October.",
+   "lower": null,
+   "gesture": "He holds up one finger and points to his wrist like a watch"
+  },
+  {
+   "file": "ein_3.mp4",
+   "say": "Check two. Do you still send PDF invoices? The Ministry of Finance says a PDF is not an e-invoice.",
+   "text": "Check 2: Still sending PDF invoices? The Ministry of Finance says a PDF is not an e-invoice.",
+   "lower": null,
+   "gesture": "He holds up two fingers and shakes his head at an imaginary paper"
+  },
+  {
+   "file": "ein_4.mp4",
+   "say": "Check three. Does your software send structured data? Zoho is on the accredited list. Under fifty million? Your date is July.",
+   "text": "Check 3: Does your software send structured data? Zoho is on the accredited list. Under AED 50M? July.",
+   "lower": null,
+   "gesture": "He holds up three fingers, then gives a thumbs up"
+  }
+ ]
+}

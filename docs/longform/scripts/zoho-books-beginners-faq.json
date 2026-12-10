@@ -1,0 +1,1213 @@
+{
+ "id": "zoho-books-beginners-faq",
+ "title": "Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "question",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-beginners-faq.md",
+ "intro_chapter": "Is Zoho Books free?",
+ "chapters": [
+  "Is it really free?",
+  "Free plan limits",
+  "Where to start",
+  "Your first invoice",
+  "Is it easy? Honest limits",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty five lakh",
+   "25 lakh"
+  ],
+  [
+   "fifty thousand dollars",
+   "$50K"
+  ],
+  [
+   "one thousand",
+   "1,000"
+  ],
+  [
+   "Fifty receipt",
+   "50 receipt"
+  ],
+  [
+   "fifty scans",
+   "50 scans"
+  ],
+  [
+   "fifty plus",
+   "50+"
+  ],
+  [
+   "eight hundred ninety nine rupees",
+   "INR 899"
+  ],
+  [
+   "seven hundred forty nine",
+   "INR 749"
+  ],
+  [
+   "twenty dollars",
+   "$20"
+  ],
+  [
+   "fifteen dollars",
+   "$15"
+  ],
+  [
+   "fourteen day",
+   "14-day"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "tenth of December",
+   "10 December"
+  ],
+  [
+   "G S T I N",
+   "GSTIN"
+  ],
+  [
+   "G S T",
+   "GST"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "IS IT",
+  "l2": "FREE?",
+  "l3": "BEGINNERS",
+  "pill": "2026 LIMITS",
+  "pose": "open_hands",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books for beginners",
+  "Zoho Books tutorial",
+  "is Zoho Books free",
+  "Zoho Books free plan",
+  "Zoho Books free plan limits",
+  "Zoho Books bank feeds",
+  "Zoho Books getting started",
+  "Zoho Books 2026",
+  "Zoho Books pricing",
+  "Zoho Books disadvantages",
+  "Zoho Books setup",
+  "Zoho accounting software",
+  "Zoho Books small business"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books pricing (India)",
+   "url": "https://www.zoho.com/in/books/pricing/"
+  },
+  {
+   "name": "Zoho Books pricing (US)",
+   "url": "https://www.zoho.com/books/pricing/"
+  },
+  {
+   "name": "Zoho Books help: Organization Profile",
+   "url": "https://www.zoho.com/books/help/settings/organization-profile.html"
+  },
+  {
+   "name": "Zoho Books help: Bank feeds",
+   "url": "https://www.zoho.com/books/help/banking/feeds.html"
+  }
+ ],
+ "description": "Zoho Books for beginners 2026: is it free, where do you start, and what are the limits? This video covers the Free plan (revenue limit by region, invoice and user caps), whether bank feeds cost extra, and a first-day setup order on real Zoho Books screens: location, taxes, customer, item and first invoice. Prices and limits are shown with region and the date checked (10 Dec 2026) and can change.\n\nChapters\n{chapters}\n\nSources (checked 10 Dec 2026)\n- Zoho Books pricing, India: https://www.zoho.com/in/books/pricing/\n- Zoho Books pricing, US: https://www.zoho.com/books/pricing/\n- Help, Organization Profile: https://www.zoho.com/books/help/settings/organization-profile.html\n- Help, Bank feeds: https://www.zoho.com/books/help/banking/feeds.html\n\nThe setup order is a suggestion, not an official Zoho order. Plans and limits differ by region: check your own pricing page. Tax treatment: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#ZohoBooks #ZohoBooksForBeginners #Accounting #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Is Zoho Books free?",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "Yes",
+      "label": "a Free plan, no time limit",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "2 limits",
+      "label": "revenue by region + usage caps",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books for Beginners",
+      "sub": "Free plan, where to start, honest limits",
+      "chips": [
+       "Free?",
+       "Start",
+       "Limits",
+       "2026"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho Books free? Yes. Zoho has a Free plan, and its India pricing page says it is available indefinitely, as long as your revenue stays under the limit.",
+    "But that limit depends on your region. The India page says twenty five lakh rupees a year. The US page says fifty thousand dollars.",
+    "In this video I show you the real Free plan caps, whether bank feeds cost extra, and the exact order I would set up your first account.",
+    "And there is one setting in Zoho Books that is locked after setup, so I will show you that first, before you click anything else."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own pricing + help pages"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 10 Dec 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "No review-site opinions",
+      "stamp": "FACTS ONLY",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything in this video comes from Zoho's own pricing and help pages, which I checked on the tenth of December, twenty twenty six.",
+    "Prices and limits change, and they differ by region, so every time I show one, I will put the region and the date on the screen. If you are watching this later, the page may have changed, so treat my numbers as a snapshot and open the live page.",
+    "I am not going to repeat opinions from review sites that I could not open and check. You get documented facts, and a simple test to judge the rest yourself."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Is it really free?"
+   },
+   "lines": [
+    "Chapter 1. Is it really free?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "Free plan revenue limit, per financial year",
+    "stats": [
+     {
+      "value": "25 lakh",
+      "label": "India page (INR)",
+      "note": "Checked 10 Dec 2026",
+      "color": "teal"
+     },
+     {
+      "value": "$50K",
+      "label": "US page (USD)",
+      "note": "Checked 10 Dec 2026",
+      "color": "amber"
+     }
+    ],
+    "footer": "Limit depends on your region. Check your own pricing page."
+   },
+   "lines": [
+    "On the India pricing page, the Free plan is available indefinitely while your revenue for the financial year stays under twenty five lakh rupees.",
+    "On the US pricing page, the Free plan is for businesses under fifty thousand dollars of revenue per financial year. Same plan name, different limit."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "calendar",
+      "text": "No time limit on Free"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Paid plans: 14-day trial"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Past the limit? Not stated",
+      "stamp": "ASK ZOHO",
+      "stamp_color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "So the Free plan has no time limit. That is different from a trial. The paid plans do have a fourteen day free trial, with no long term commitment.",
+    "Now the honest gap. What happens when your revenue passes the limit? Neither pricing page says, so I will not guess.",
+    "If you are getting close, ask Zoho support before the financial year ends, and do not rely on a video, including this one."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Free plan limits"
+   },
+   "lines": [
+    "Chapter 2. What the Free plan limits."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Free plan caps (pricing pages, 10 Dec 2026)",
+    "items": [
+     "1 user + 1 accountant",
+     "1,000 invoices per year",
+     "1,000 bills / expenses per year (India page)",
+     "50 receipt autoscans per month",
+     "5 scheduled reports",
+     "Email support, add-ons not supported"
+    ]
+   },
+   "lines": [
+    "Before any setup, here are the caps, from the Zoho pricing pages, because they decide whether Free fits you. One user, plus one accountant.",
+    "One thousand invoices a year.",
+    "One thousand bills or expenses a year. The US page words this as one thousand expenses.",
+    "Fifty receipt autoscans a month.",
+    "Five scheduled reports.",
+    "And email support only, with add-ons not supported, except document autoscans."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Free plan on the India page",
+    "left": {
+     "title": "Included",
+     "items": [
+      "Invoices, quotes, bills",
+      "Expenses, journals",
+      "Bank reconciliation, GST filing"
+     ]
+    },
+    "right": {
+     "title": "Capped",
+     "items": [
+      "1 user + 1 accountant",
+      "1,000 invoices a year",
+      "5 scheduled reports"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Do not read those caps as a weak plan. It would be easy to think Free is a demo, and the India page does not describe it that way. The India page says Free includes invoices, quotes, bills, expenses and journals.",
+    "It also includes sales and purchase orders, inventory tracking, and fifty plus reports.",
+    "And bank reconciliation, plus GST reports and filing, on the India page. The caps are about volume and seats, not missing basics."
+   ]
+  },
+  {
+   "id": "s06b",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "What the caps mean in real life",
+    "stats": [
+     {
+      "value": "~83",
+      "label": "invoices a month fit under 1,000 a year",
+      "note": "1,000 / 12, my arithmetic",
+      "color": "teal"
+     },
+     {
+      "value": "50",
+      "label": "receipt autoscans every month",
+      "note": "Free plan, checked 10 Dec 2026",
+      "color": "amber"
+     }
+    ],
+    "footer": "Count your own monthly invoices before you rely on Free."
+   },
+   "lines": [
+    "Let us turn those caps into real life. One thousand invoices a year is about eighty three a month, that is my own arithmetic, one thousand divided by twelve.",
+    "So a freelancer sending a handful of invoices a month is far below it. A shop issuing a hundred invoices a month is not. Count your own month before you rely on Free."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Documents",
+     "Inboxes",
+     "Files"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/documents_inbox",
+      "target": "Enable Autoscan",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Files inbox",
+      "zoom": 1.6,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "This is the Documents inbox, where Autoscan lives. You turn it on here, and Zoho reads your receipts into transactions.",
+    "On Free, that is fifty scans a month. So scan your biggest bills first, not every taxi receipt."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Standard plan per month, per organization (checked 10 Dec 2026)",
+    "left": {
+     "title": "India (INR, excl. tax)",
+     "items": [
+      "Monthly billing: INR 899",
+      "Annual billing: INR 749",
+      "3 users"
+     ]
+    },
+    "right": {
+     "title": "US (USD)",
+     "items": [
+      "Monthly billing: $20",
+      "Annual billing: $15",
+      "3 users"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "If you outgrow Free, here is the first paid step. This is Standard, per organization per month, on the day I checked.",
+    "India: eight hundred ninety nine rupees on monthly billing, or seven hundred forty nine on annual billing, excluding tax. US: twenty dollars monthly, or fifteen dollars on annual billing.",
+    "Both include three users. Other regions have their own prices, which I did not check, so open your own pricing page."
+   ]
+  },
+  {
+   "id": "s07b",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "India paid plans, INR per month, annual billing (checked 10 Dec 2026)",
+    "stats": [
+     {
+      "value": "1,499",
+      "label": "Professional, 5 users",
+      "note": "India, excl. tax",
+      "color": "teal"
+     },
+     {
+      "value": "2,999",
+      "label": "Premium, 10 users",
+      "note": "India, excl. tax",
+      "color": "amber"
+     },
+     {
+      "value": "4,999",
+      "label": "Elite, 15 users",
+      "note": "India, excl. tax",
+      "color": "coral"
+     }
+    ],
+    "footer": "Ultimate: 25 users, INR 7,999. Other regions differ."
+   },
+   "lines": [
+    "The India ladder goes up with the number of users. Professional is one thousand four hundred ninety nine rupees a month on annual billing, for five users.",
+    "Premium is two thousand nine hundred ninety nine, for ten users. Elite is four thousand nine hundred ninety nine, for fifteen users.",
+    "Ultimate adds up to twenty five users. All prices are per organization, excluding tax, and only for India on the day I checked."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Do bank feeds cost extra?",
+    "items": [
+     {
+      "source": "Zoho pricing, US",
+      "date": "10 Dec 2026",
+      "text": "Connecting bank feeds: Standard and above",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho pricing, US",
+      "date": "10 Dec 2026",
+      "text": "Free lists bank reconciliation, feeds not stated",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho pricing, India",
+      "date": "10 Dec 2026",
+      "text": "Bank feeds not described on the page",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Next, the question I get a lot. Do bank feeds cost extra? On the US pricing page, connecting bank feeds is listed under Standard and above. So it is a plan tier, not a separate add-on price.",
+    "The Free column on that page lists bank reconciliation, and does not say live bank feeds are included.",
+    "The India page does not describe bank feeds at all. Zoho's help page says feeds come through Yodlee, and through Plaid for the US and Canada editions. Check your region before you plan around it."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Where to start"
+   },
+   "lines": [
+    "Chapter 3. Where to start."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Have ready before you sign up",
+    "items": [
+     "Your country (location is locked)",
+     "Business name and address",
+     "Contact details",
+     "Regional settings: currency, time zone",
+     "Tax registration number, if you have one"
+    ]
+   },
+   "lines": [
+    "Before you sign up, have five things ready. The first matters most.",
+    "Your country, because the organization location is locked after setup.",
+    "Your business name and address, and your contact details, because the profile asks for both.",
+    "Your regional settings, such as currency and time zone.",
+    "And your tax registration number, if you have one. You enter it later under Tax Settings."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "A sensible first-day order",
+    "steps": [
+     [
+      "1. Check location",
+      "Profile first"
+     ],
+     [
+      "2. Set taxes",
+      "Tax settings"
+     ],
+     [
+      "3. Add a customer",
+      "Sales"
+     ],
+     [
+      "4. Add an item",
+      "Product or service"
+     ],
+     [
+      "5. First invoice",
+      "Save as Draft"
+     ]
+    ],
+    "footer": "Order is a suggestion, not Zoho's official order."
+   },
+   "lines": [
+    "That covers the money question. Now the part you came for. Where do you start? This order is my suggestion, not an official Zoho order.",
+    "One, check your organization location. Two, set up taxes.",
+    "Three, add a customer. Four, add an item. Five, create your first invoice.",
+    "Let us start with one, because it is the one you cannot undo.",
+    "I will show each step on a real Zoho Books screen, with sample data only."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Settings",
+     "All Settings"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/settings_home",
+      "target": "Search settings",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "General",
+      "zoom": 1.7,
+      "at": 0.5
+     },
+     {
+      "cue": 2,
+      "target": "Users",
+      "zoom": 1.8
+     },
+     {
+      "cue": 3,
+      "target": "Taxes",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Everything starts at the gear icon, top right, then All Settings.",
+    "Under Setup and Configurations, you find General, the place for company-wide options.",
+    "Users and Roles is where you add people. On Free, remember, that is one user plus one accountant, so do not plan to invite your whole team on day one.",
+    "And Taxes and Compliance is where tax setup lives. First, though, the Organization tile at the top, and its Profile page."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Organization Profile (locked: location)",
+    "steps": [
+     [
+      "Settings",
+      "Gear icon, top right"
+     ],
+     [
+      "Organization > Profile",
+      "5 sections"
+     ],
+     [
+      "Fill fields marked *",
+      "Mandatory"
+     ],
+     [
+      "Check location",
+      "Cannot change later"
+     ],
+     [
+      "Save",
+      "Base currency follows"
+     ]
+    ],
+    "footer": "Wrong country? Create a new organization."
+   },
+   "lines": [
+    "Here is the locked setting. Under Settings, Organization, Profile, you set your organization location.",
+    "The profile has five sections, from Basic Details to Additional Settings.",
+    "Fields marked with a star are mandatory.",
+    "Zoho's help page says the location cannot be changed after setup, and your base currency is tied to it.",
+    "If you picked the wrong country, you cannot fix it. For another country, you create a new organization."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Settings",
+     "Taxes & Compliance",
+     "Taxes",
+     "GST Settings"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/taxes_compliance",
+      "target": "Tax Rates",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "GST registered toggle",
+      "zoom": 2.0,
+      "at": 0.4
+     },
+     {
+      "cue": 2,
+      "target": "GST Settings",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Step two, taxes. In Settings, open Taxes and Compliance, then Taxes. This is an India organization, so you see Tax Rates and GST Settings.",
+    "The toggle asks, is your business registered for GST? Here it is set to No, so GSTIN and e-invoicing options stay hidden until you turn it on.",
+    "Other countries have their own tax screens, and in general you enter your tax registration number under Tax Settings. Ask your accountant which tax fits you."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Your first invoice"
+   },
+   "lines": [
+    "Chapter 4. Your first customer, item and invoice."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Customers"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/customers_list",
+      "target": "New",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Import File",
+      "zoom": 1.8,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Step three, your first customer. Zoho's empty screen says it well: every sale starts with a customer. Click New.",
+    "If your customers already live in a spreadsheet, use Import File instead, and skip the typing. Either way, start with just one customer for now. You can add the rest later, once you trust the flow."
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Items",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/item_new",
+      "target": "Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Goods",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Selling Price",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Save",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Step four, an item. Give it a name.",
+    "Choose goods or service. Consultants, pick service.",
+    "Then enter the selling price. Use a round sample price while you practise, so the totals are easy to check by eye.",
+    "And save. That is your first item. Everything you sell can be saved this way, and then picked from a list inside every invoice."
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Invoice Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Due Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Save as Draft",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Step five, the first invoice. Pick the customer you just created.",
+    "Check the invoice date.",
+    "And the due date, which comes from the payment terms.",
+    "Then Save as Draft. For your first practice invoice, draft is the calm choice, because nothing is emailed by accident. Save and Send is right next to it."
+   ]
+  },
+  {
+   "id": "p6b",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "All Invoices view",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "New Invoice",
+      "zoom": 1.8,
+      "at": 0.5
+     },
+     {
+      "cue": 2,
+      "target": "Import Invoices",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Now test it. Go to Sales, then Invoices. This is the All Invoices view, where every invoice you make will be listed.",
+    "From here you can click New Invoice any time you need another one.",
+    "And if you already have invoices in an old system or a spreadsheet, there is an Import Invoices link on this same screen."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "One thousand invoices a year on Free"
+     },
+     {
+      "pose": "point",
+      "prop": "clock",
+      "text": "Repeating invoices? Automate later"
+     }
+    ]
+   },
+   "lines": [
+    "Remember, on Free you have one thousand invoices a year, so practise with a few, not hundreds.",
+    "If you send the same invoice every month, Zoho Books has recurring invoices and automated payment reminders. I covered both in my automation video, linked at the end."
+   ]
+  },
+  {
+   "id": "p7",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Recurring Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/recurring_invoices",
+      "target": "Create New Recurring Invoice",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "screen": "books/payment_reminders",
+      "target": "Payment Expected",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Here is the recurring invoices screen, with the line Create. Set. Repeat.",
+    "And payment reminders live in Settings, under Reminders, with automated reminders you switch on."
+   ]
+  },
+  {
+   "id": "s12b",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Error 1: wrong country at setup",
+      "stamp": "NEW ORG",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "warning",
+      "text": "Error 2: ignoring the Free caps"
+     },
+     {
+      "pose": "present",
+      "prop": "magnifier",
+      "text": "Error 3: reading the wrong region's page"
+     }
+    ]
+   },
+   "lines": [
+    "Three common errors for beginners, and the fix for each. One, choosing the wrong country at setup. The fix is a new organization, so check before you save.",
+    "Two, ignoring the Free caps until you hit one. The fix is to write down your invoice and user numbers on day one.",
+    "Three, reading another region's pricing page. India and the US show different limits, so open the page for your own region."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Is it easy? Honest limits"
+   },
+   "lines": [
+    "Chapter 5. Is it easy, and the honest limits."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Easy to learn? No official proof"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Your test: the 5 steps"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Done in a sitting? You have your answer"
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho Books easy to learn? I cannot prove that from official sources, so I will not tell you it is.",
+    "Here is a fair test instead. Do the five steps in this video, with sample data.",
+    "If you got through them without getting stuck, you have your answer. If you got stuck, comment where, and I will make that part the next video. That is more honest than a promise from me."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Documented limits (Zoho pages, 10 Dec 2026)",
+    "items": [
+     {
+      "source": "Zoho pricing pages",
+      "date": "10 Dec 2026",
+      "text": "Free is capped: 1 user + 1 accountant, 1,000 invoices, 5 scheduled reports",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho pricing pages",
+      "date": "10 Dec 2026",
+      "text": "Free has a revenue ceiling: 25 lakh INR (India), $50K (US)",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho help: Organization Profile",
+      "date": "10 Dec 2026",
+      "text": "Organization location and base currency cannot be changed",
+      "color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "What are the disadvantages of Zoho Books? Here are the ones I can document. First, Free is capped on users, invoices and scheduled reports.",
+    "Second, Free has a revenue ceiling, and Zoho does not state what happens after it.",
+    "Third, the organization location and base currency are locked after setup."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "One more, and what I left out",
+    "stats": [
+     {
+      "value": "Std+",
+      "label": "Bank feeds on the US page",
+      "note": "Checked 10 Dec 2026",
+      "color": "teal"
+     },
+     {
+      "value": "0",
+      "label": "Unverified complaints used",
+      "note": "Review sites not opened",
+      "color": "mute"
+     }
+    ],
+    "footer": "Tell me your real limit in the comments."
+   },
+   "lines": [
+    "A fourth one, on the US pricing page: bank feeds are listed from Standard upward.",
+    "What I left out on purpose are complaints I could not open and confirm myself. If you have used Zoho Books, tell me your real limit in the comments, and I will check it before I mention it."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Who should do what",
+    "left": {
+     "title": "Free can fit",
+     "items": [
+      "One user + one accountant",
+      "Under your region's revenue limit",
+      "Within 1,000 invoices a year"
+     ]
+    },
+    "right": {
+     "title": "Look at paid plans",
+     "items": [
+      "More than one user",
+      "Need bank feeds (US: Standard+)",
+      "Need more than 5 scheduled reports"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "So who is Free for? A small business with one user and an accountant, under your region's revenue limit, and under one thousand invoices a year.",
+    "Look at a paid plan if you need more people, bank feeds on the US page, or more than five scheduled reports.",
+    "A paid plan costs more, but a hard cap in the middle of a busy month can cost you more. Decide on a quiet day, not on the last day of the financial year."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Chapter 6. Your checklist."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho Books day one",
+    "items": [
+     "Open your region's pricing page",
+     "Check location before you save",
+     "Set up taxes",
+     "Add 1 customer + 1 item",
+     "Save 1 sample invoice as draft",
+     "Note your caps and limit"
+    ]
+   },
+   "lines": [
+    "One, open your own region's pricing page and read the Free plan limits for your country.",
+    "Two, check your organization location before you save, because it is locked.",
+    "Three, set up taxes.",
+    "Four, add one customer and one item.",
+    "Five, save one sample invoice as a draft.",
+    "Six, write down your revenue limit and your invoice cap, so you never get surprised. Save this checklist, and tick it off with your own sample data."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Free plan",
+    "big": "Start free",
+    "sub": "Check your region's limits"
+   },
+   "lines": [
+    "That is Zoho Books for beginners. The Free plan is real, the limits are documented, and the order is simple.",
+    "If this helped, subscribe, and comment which step you got stuck on. I read the comments and the most common one becomes a video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Automation: Recurring Invoices, Payment Reminders & Workflow Rules (2026)",
+    "badge": "BOOKS",
+    "badge_sub": "Automation",
+    "note": "Check your region's limits before you rely on Free"
+   },
+   "lines": [
+    "Which Free plan limit would hit you first, users, invoices or revenue? Tell me in the comments.",
+    "Next, watch my Zoho Books automation video, where I set up recurring invoices and payment reminders.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

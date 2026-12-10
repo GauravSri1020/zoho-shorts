@@ -31,3 +31,7 @@
 2026-12-05 | flow-short (news) | d05-zoho-schools | Zoho Schools Stops New Software Training: Is Coding Still Worth It? | publish 5 Dec 21:30 IST
 2026-12-05 | flow-short | d05-uae-vat-credits | UAE VAT: Claim Old VAT Credits by 31 December 2026 or Lose Them | publish 5 Dec 22:30 IST
 2026-12-05 | long | uae-einvoicing-countdown | UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books) | news/deadline, longform-daily dispatched, publish 5 Dec 18:30 IST
+2026-12-10 | long (calendar) | uae-pdf-not-einvoice | A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE) | longform-daily dispatched, publish 11 Dec 18:30 IST
+2026-12-10 | long (calendar) | uae-einvoicing-penalties | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173) | publish 13 Dec 18:30 IST
+2026-12-10 | long | zoho-books-beginners-faq | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits | evergreen, queue/long (no news passed 2-source rule)
+2026-12-10 | flow-spec x6 (calendar) | 10/12/14/15/17/19 Dec | spec ready (17 Dec blocked: VAT credit facts)

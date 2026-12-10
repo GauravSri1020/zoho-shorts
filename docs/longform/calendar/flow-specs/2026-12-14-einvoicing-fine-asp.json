@@ -1,0 +1,52 @@
+{
+ "id": "flow-20261214-einvoicing-fine-asp",
+ "priority": "news",
+ "structure": "teardown-explained",
+ "hook_type": "number",
+ "title": "UAE E-Invoicing Fine: AED 5,000 a Month Without an ASP #Shorts",
+ "description": "Cabinet Decision 173 of 2026 sets the fine for failing to implement UAE e-invoicing, including failing to appoint an Accredited Service Provider: AED 5,000 for the first instance plus AED 5,000 for each month or part of a month the non-compliance continues. Total fines are capped at AED 50,000 in any 12 consecutive months. Voluntary users are excluded. The decision also lists per-invoice fines of AED 100, capped at AED 5,000 a month.\n\nFull video: UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)\n\nSources (checked 10 Dec 2026):\n- Cabinet Decision No. 173 of 2026 (MoF PDF): https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf\n- Federal Tax Authority news on e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\n#UAE #EInvoicing #FTA #Penalties #UAETax #Shorts",
+ "tags": [
+  "uae e-invoicing fine",
+  "uae e-invoicing penalty",
+  "aed 5000 e-invoicing",
+  "cabinet decision 173 2026",
+  "asp penalty uae",
+  "uae e-invoicing penalties 2027",
+  "accredited service provider uae",
+  "fta e-invoicing penalty cap"
+ ],
+ "banner": "UAE E-INVOICING · FINE",
+ "source": "Sources: Cabinet Decision 173/2026 (MoF), FTA news (checked 10 Dec 2026)",
+ "look": "He wears a plain white shirt with the top button open, short neat hair, trimmed light stubble, standing in a bright modern office near a large window",
+ "clips": [
+  {
+   "file": "ein_1.mp4",
+   "say": "Five thousand dirhams. That is the first fine in the UAE if you do not appoint an accredited service provider.",
+   "text": "AED 5,000. That is the first UAE e-invoicing fine if you do not appoint an ASP.",
+   "lower": null,
+   "gesture": "He holds up an open hand, five fingers spread"
+  },
+  {
+   "file": "ein_2.mp4",
+   "say": "Then another five thousand for every further month, or part of a month, that the problem continues.",
+   "text": "Then another AED 5,000 for every further month, or part of a month.",
+   "lower": null,
+   "gesture": "He taps the air once per month with one finger, counting"
+  },
+  {
+   "file": "ein_3.mp4",
+   "say": "There is a cap. Under Cabinet Decision one seven three, total fines stop at fifty thousand in any twelve months.",
+   "text": "There is a cap. Under Cabinet Decision 173, total fines max out at AED 50,000 in any 12 months.",
+   "lower": null,
+   "gesture": "He draws a flat line in the air with his hand like a ceiling"
+  },
+  {
+   "file": "ein_4.mp4",
+   "say": "Fines come from your mandatory date, not before. Voluntary users are excluded. Appoint your provider early.",
+   "text": "Voluntary users are excluded. Appoint your provider early and avoid the first fine.",
+   "lower": null,
+   "gesture": "He shakes his head slowly, then points to the viewer with a calm smile"
+  }
+ ],
+ "note": "Do not say 'fines start 1 Jan'; trigger date of the ASP fine is not spelled out in CD 173. Clip 4 says only 'from your mandatory date' (RSM summary, secondary) - re-word if reviewer objects."
+}

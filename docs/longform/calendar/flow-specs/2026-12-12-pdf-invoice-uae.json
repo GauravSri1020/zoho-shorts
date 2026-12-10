@@ -1,0 +1,52 @@
+{
+ "id": "flow-20261212-pdf-invoice-uae",
+ "priority": "news",
+ "structure": "news-impact-action",
+ "hook_type": "result-first",
+ "title": "A PDF Invoice Won't Count in the UAE From 1 January #Shorts",
+ "description": "From 1 January 2027, UAE businesses with AED 50 million or more in revenue must issue e-invoices. The Ministry of Finance says unstructured formats such as pdf, word documents, images, scanned copies and emails are not e-invoices. An e-invoice is structured invoice data exchanged electronically through an Accredited Service Provider. Businesses below AED 50 million have until 1 July 2027.\n\nFull video: A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)\n\nSources (checked 10 Dec 2026):\n- UAE Ministry of Finance, e-Invoicing: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- Federal Tax Authority news on e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\n#UAE #EInvoicing #UAEEInvoicing #FTA #Invoice #Shorts",
+ "tags": [
+  "uae pdf invoice",
+  "pdf invoice uae e-invoicing",
+  "is pdf an e-invoice",
+  "uae e-invoicing 1 january 2027",
+  "uae e-invoicing deadline",
+  "pint ae",
+  "accredited service provider uae",
+  "uae e-invoice structured data",
+  "uae e-invoicing news"
+ ],
+ "banner": "PDF INVOICE · UAE 2027",
+ "source": "Sources: UAE MoF e-invoicing page, FTA news (checked 10 Dec 2026)",
+ "look": "He wears a plain charcoal-grey crew-neck t-shirt, short neat hair, trimmed light stubble, sitting at a tidy desk in a bright modern office with a white wall behind him",
+ "clips": [
+  {
+   "file": "pdf_1.mp4",
+   "say": "Your PDF invoice stops counting as an e-invoice in the UAE from the first of January twenty twenty seven.",
+   "text": "Your PDF invoice stops counting as an e-invoice in the UAE from 1 January 2027.",
+   "lower": null,
+   "gesture": "He holds a sheet of paper up, then lets it drop out of frame"
+  },
+  {
+   "file": "pdf_2.mp4",
+   "say": "This applies to businesses with revenue of fifty million dirhams or more. Smaller businesses start on the first of July.",
+   "text": "This applies to businesses with revenue of AED 50M or more. Smaller ones start 1 July.",
+   "lower": null,
+   "gesture": "He holds up one finger for January, then a second for July"
+  },
+  {
+   "file": "pdf_3.mp4",
+   "say": "The Ministry of Finance says pdf, word files, images, scans and emails are not e-invoices.",
+   "text": "The Ministry of Finance: pdf, word, images, scans and emails are not e-invoices.",
+   "lower": null,
+   "gesture": "He counts the formats on his fingers, shaking his head"
+  },
+  {
+   "file": "pdf_4.mp4",
+   "say": "An e-invoice is structured data, sent through an accredited service provider. Ask yours if it is ready.",
+   "text": "An e-invoice is structured data sent through an accredited service provider. Ask yours.",
+   "lower": null,
+   "gesture": "He draws a box in the air, then points at the viewer"
+  }
+ ]
+}

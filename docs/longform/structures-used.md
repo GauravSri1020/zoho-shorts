@@ -19,3 +19,12 @@ date | type | id | structure | hook_type | title
 2026-11-29 | long | zoho-books-bill-approval | comparison-verdict | question | Zoho Books Bill Approval: Simple vs Multi-Level Setup
 2026-11-29 | short | flow-20261129-books-bill-approval | step-by-step-tutorial | number | Zoho Books Bill Approval: Up to 10 Levels, Set Up in 4 Steps
 2026-12-05 | long | uae-einvoicing-countdown | deadline-countdown | number | UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books)
+2026-12-10 | short | flow-20261210-zoho-crm-whatsapp-free | myth-vs-fact | contrarian | Is Zoho CRM WhatsApp Integration Free?
+2026-12-12 | short | flow-20261212-pdf-invoice-uae | news-impact-action | result-first | A PDF Invoice Won't Count in the UAE From 1 January
+2026-12-14 | short | flow-20261214-einvoicing-fine-asp | teardown-explained | number | UAE E-Invoicing Fine: AED 5,000 a Month Without an ASP
+2026-12-15 | short | flow-20261215-einvoicing-17-days | deadline-countdown | question | UAE E-Invoicing: 17 Days Left. Are You Ready?
+2026-12-17 | short | flow-20261217-uae-vat-credits-14-days | timeline-update | news | UAE VAT: 14 Days Left to Claim Old VAT Credits (BLOCKED, no official source)
+2026-12-19 | short | flow-20261219-einvoicing-under-50m-july-2027 | comparison-verdict | mistake | Under AED 50M Revenue? Your UAE E-Invoicing Deadline Is 1 July 2027
+2026-12-10 | long | zoho-books-beginners-faq | step-by-step-tutorial | question | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits
+2026-12-10 | long | uae-einvoicing-penalties | teardown-explained | result-first | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)
+2026-12-10 | long | uae-pdf-not-einvoice | myth-vs-fact | contrarian | A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)

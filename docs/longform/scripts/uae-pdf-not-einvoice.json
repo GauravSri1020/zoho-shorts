@@ -1,0 +1,1296 @@
+{
+ "id": "uae-pdf-not-einvoice",
+ "title": "A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)",
+ "structure": "myth-vs-fact",
+ "hook_type": "contrarian",
+ "links_to": "UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/uae-pdf-not-einvoice.md",
+ "intro_chapter": "PDF vs e-invoice",
+ "chapters": [
+  "Myth 1: a PDF counts",
+  "Myth 2: a nicer PDF",
+  "Myth 3: send it yourself",
+  "Myth 4: same date for all",
+  "Myth 5: waiting is free",
+  "Doing it in Zoho Books"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "T I N",
+   "TIN"
+  ],
+  [
+   "T R N",
+   "TRN"
+  ],
+  [
+   "U U I D",
+   "UUID"
+  ],
+  [
+   "P I N T A E",
+   "PINT AE"
+  ],
+  [
+   "PINT A E",
+   "PINT-AE"
+  ],
+  [
+   "X M L",
+   "XML"
+  ],
+  [
+   "A S P",
+   "ASP"
+  ],
+  [
+   "Emara Tax",
+   "EmaraTax"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "B to B",
+   "B2B"
+  ],
+  [
+   "B to G",
+   "B2G"
+  ],
+  [
+   "B to C",
+   "B2C"
+  ],
+  [
+   "fifty million dirhams",
+   "AED 50M"
+  ],
+  [
+   "five thousand dirhams",
+   "AED 5,000"
+  ],
+  [
+   "forty one dirhams",
+   "AED 41"
+  ],
+  [
+   "thirtieth of October",
+   "30 October"
+  ],
+  [
+   "thirty first of March",
+   "31 March"
+  ],
+  [
+   "twenty fifth of October",
+   "25 October"
+  ],
+  [
+   "first of January, twenty twenty seven",
+   "1 January 2027"
+  ],
+  [
+   "first of July, twenty twenty seven",
+   "1 July 2027"
+  ],
+  [
+   "first of October, twenty twenty seven",
+   "1 October 2027"
+  ],
+  [
+   "one seventy three",
+   "173"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "PDF",
+  "l2": "NOT VALID",
+  "l3": "5 MYTHS",
+  "pill": "OFFICIAL SOURCES",
+  "pose": "arms_crossed",
+  "accent": "#e5484d"
+ },
+ "tags": [
+  "what is e-invoice UAE",
+  "UAE e-invoicing",
+  "is PDF an e-invoice",
+  "PINT AE",
+  "Peppol UAE",
+  "UAE e-invoicing rules",
+  "UAE e-invoicing 2027",
+  "accredited service provider UAE",
+  "UAE e-invoicing PDF",
+  "Zoho Books UAE e-invoicing",
+  "FTA e-invoicing",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "UAE Ministry of Finance: e-invoicing",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "FTA news, 25 Oct 2026: comply with the e-invoicing deadlines",
+   "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx"
+  },
+  {
+   "name": "MoF news: targeted amendments to e-invoicing system decisions (10 May 2026)",
+   "url": "https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/"
+  },
+  {
+   "name": "MoF: accredited e-invoicing service providers",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/"
+  },
+  {
+   "name": "Deloitte Middle East: MoF publishes PINT AE specifications",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/mof-publishes-pint-ae-specifications-for-e-invoicing.html"
+  },
+  {
+   "name": "Vertex: UAE e-invoicing",
+   "url": "https://www.vertexinc.com/index.php/en-gb/node/8087"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing (pricing checked 10 Dec 2026)",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books help: e-invoicing setup",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  },
+  {
+   "name": "Zoho Academy: UAE e-invoicing readiness guide (Peppol ID, pilot)",
+   "url": "https://www.zoho.com/ae/books/academy/taxes-and-compliance/uae-einvoicing-readiness-implementation-guide.html"
+  },
+  {
+   "name": "Zoho Academy: e-invoicing in the UAE (5-corner model)",
+   "url": "https://www.zoho.com/ae/books/academy/taxes-and-compliance/einvoicing-uae.html"
+  }
+ ],
+ "description": "A PDF is not an e-invoice in the UAE. The Ministry of Finance says PDF, Word documents, images, scanned copies and emails are not e-invoices. This video busts five myths with the official source for each: what an e-invoice is (structured data, PINT AE), how it travels through accredited service providers (the Peppol five corner model), who goes live on 1 January 2027 and 1 July 2027, what delay costs (AED 5,000 per month, FTA), and how setup looks in Zoho Books.\n\nChapters\n{chapters}\n\nSources (checked 10 Dec 2026)\n- UAE Ministry of Finance: e-invoicing: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- FTA news, 25 Oct 2026: comply with the e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- MoF news: targeted amendments to e-invoicing system decisions (10 May 2026): https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/\n- MoF: accredited e-invoicing service providers: https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/\n- Deloitte Middle East: MoF publishes PINT AE specifications: https://www.deloitte.com/middle-east/en/services/tax/perspectives/mof-publishes-pint-ae-specifications-for-e-invoicing.html\n- Vertex: UAE e-invoicing: https://www.vertexinc.com/index.php/en-gb/node/8087\n- Zoho Books UAE e-invoicing (pricing checked 10 Dec 2026): https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Books help: e-invoicing setup: https://www.zoho.com/ae/books/help/e-invoicing/\n- Zoho Academy: UAE e-invoicing readiness guide (Peppol ID, pilot): https://www.zoho.com/ae/books/academy/taxes-and-compliance/uae-einvoicing-readiness-implementation-guide.html\n- Zoho Academy: e-invoicing in the UAE (5-corner model): https://www.zoho.com/ae/books/academy/taxes-and-compliance/einvoicing-uae.html\n\nWhich of the five myths did you believe? Tell me in the comments. Next: UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173).\n\nGeneral information, not tax or legal advice. Rules and dates can change; always check the latest notices from the Ministry of Finance and the Federal Tax Authority and ask your adviser.\nZoho menu and status names come from Zoho's help page and may differ on your screen. Zoho pricing was read on Zoho's UAE page on 10 Dec 2026 and can change. Penalty amounts other than the FTA's AED 5,000 per month are not quoted here.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation, the UAE Ministry of Finance or the Federal Tax Authority. Zoho is a trademark of Zoho Corporation.\n\n#UAEEinvoicing #Peppol #PINTAE #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "compare",
+    "title": "PDF vs e-invoice",
+    "left": {
+     "title": "E-invoice (XML)",
+     "items": [
+      "Structured data",
+      "PINT AE format",
+      "Sent via an ASP"
+     ]
+    },
+    "right": {
+     "title": "PDF invoice",
+     "items": [
+      "Made for human eyes",
+      "Unstructured file",
+      "NOT an e-invoice"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "R1"
+     ],
+     [
+      2,
+      "L1",
+      "L2"
+     ],
+     [
+      3,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "A PDF is not an e-invoice in the UAE. Here they are side by side: on the left, structured XML data. On the right, a PDF.",
+    "The Ministry of Finance says it in plain words. PDF, Word documents, images, scanned copies and emails are not e-invoices.",
+    "That matters now, because businesses with annual revenue of fifty million dirhams or more go live on the first of January, twenty twenty seven.",
+    "So in this video I bust five myths about UAE e-invoicing, each with its official source. And one of them ends with a fine of five thousand dirhams a month."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Official sources only"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 10 Dec 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Not tax or legal advice",
+      "stamp": "INFO ONLY",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact here comes from the Ministry of Finance, the Federal Tax Authority, or Zoho's own pages. I checked them on the tenth of December, twenty twenty six.",
+    "Where I could not verify something, I will say so, instead of guessing.",
+    "This is general information, not tax or legal advice. Ask your adviser about your own case."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "checklist",
+    "title": "The 5 myths",
+    "items": [
+     "Myth 1: a PDF counts",
+     "Myth 2: a nicer PDF",
+     "Myth 3: send it yourself",
+     "Myth 4: same date for all",
+     "Myth 5: waiting is free"
+    ]
+   },
+   "lines": [
+    "Here are the five myths. Myth one: my PDF invoice is an e-invoice.",
+    "Myth two: an e-invoice is just a nicer PDF.",
+    "Myth three: I will send it to my customer myself.",
+    "Myth four: every business goes live on the same day.",
+    "And myth five: if I wait, nothing happens."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Myth 1: a PDF counts"
+   },
+   "lines": [
+    "Myth one. I email a PDF, so I have sent an e-invoice."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "PDF by email",
+      "stamp": "NOT AN E-INVOICE",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "Word, images, scans, emails"
+     },
+     {
+      "pose": "present",
+      "prop": "gov",
+      "text": "Source: UAE Ministry of Finance"
+     }
+    ]
+   },
+   "lines": [
+    "This is the most common mistake, and it comes from habit. For years, a PDF sent by email was simply the invoice.",
+    "The Ministry of Finance page on e-invoicing says that unstructured invoice formats, such as PDF, Word documents, images, scanned copies and emails, are not e-invoices.",
+    "It does not say you may never create or email a PDF copy. What it does say is clear: the PDF is not the e-invoice."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "What the Ministry says",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "checked 10 Dec 2026",
+      "text": "Unstructured formats such as pdf, word document, images, scanned copies and emails are not eInvoices",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the line from the Ministry's e-invoicing page.",
+    "Look at what is on that list: PDF, Word documents, images, scanned copies and emails. Five formats that most businesses use every single day.",
+    "What about Excel or paper? The Ministry's line does not name them, so I will not claim it does. Adviser websites say paper and PDF do not qualify, but that is their wording, not the Ministry's."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "A scanned copy?",
+      "stamp": "NO",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "A PDF in an email?",
+      "stamp": "NO",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "cheer",
+      "prop": "einvoice",
+      "text": "Structured data via an ASP?",
+      "stamp": "YES",
+      "stamp_color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "Quick test. A scanned copy of your paper invoice. Is it an e-invoice? No. Scanned copies are on the Ministry's list.",
+    "A PDF attached to an email. No. Both the PDF and the email are on the list.",
+    "Structured invoice data, sent through an accredited service provider. Yes. That is what the system is built for."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Myth 2: a nicer PDF"
+   },
+   "lines": [
+    "Myth two. An e-invoice is just a PDF with a smarter layout."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "The official definition",
+    "stats": [
+     {
+      "value": "Structured",
+      "label": "invoice data, issued and exchanged electronically",
+      "note": "between a supplier and a buyer",
+      "color": "teal",
+      "count": false
+     }
+    ],
+    "footer": "Source: UAE Ministry of Finance"
+   },
+   "lines": [
+    "The Ministry defines an e-invoice as a structured form of invoice data, issued and exchanged electronically between a supplier and a buyer.",
+    "The key word is structured. Each piece of information sits in its own labelled field: the seller, the buyer, the date, the lines, the tax.",
+    "A computer can read every field without guessing. A PDF is made for human eyes."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Peppol, PINT AE and XML",
+    "steps": [
+     [
+      "Peppol",
+      "the network invoices travel on"
+     ],
+     [
+      "PINT AE",
+      "the UAE data specification"
+     ],
+     [
+      "XML",
+      "the file format of the samples"
+     ]
+    ],
+    "footer": "Ministry of Finance page + Deloitte summary"
+   },
+   "lines": [
+    "So what is the structure? In the UAE it has a name: P I N T A E.",
+    "Peppol is the network the invoices travel on.",
+    "P I N T A E is the UAE's version of the Peppol invoice specification. The Ministry published it with guidance on the structure of e-invoices and credit notes.",
+    "And the published samples are X M L files. That is the XML on the left side of my first screen."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "One more format rule",
+    "stats": [
+     {
+      "value": "PINT AE",
+      "label": "you send your e-invoice data in this format",
+      "note": "to your provider (MoF page)",
+      "color": "sky",
+      "count": false
+     },
+     {
+      "value": "UAE XML",
+      "label": "the standard e-invoice format",
+      "note": "the buyer's provider converts if needed",
+      "color": "lav",
+      "count": false
+     }
+    ]
+   },
+   "lines": [
+    "The Ministry's page describes it like this.",
+    "The supplier sends e-invoice data in P I N T A E to its provider.",
+    "And the buyer's provider converts it, if needed, to the UAE standard e-invoice X M L format."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "stand",
+      "prop": "doc",
+      "text": "TRN: 15 digits"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "TIN: first 10 digits of the TRN"
+     },
+     {
+      "pose": "present",
+      "prop": "lock",
+      "text": "Peppol ID: 0235 + TIN"
+     }
+    ]
+   },
+   "lines": [
+    "Here is a small taste of that structure: your business identity. Zoho's readiness guide explains the numbers.",
+    "Your T R N has fifteen digits. Your T I N is the first ten digits of it.",
+    "And your Peppol I D is the scheme code zero two three five, followed by that ten digit T I N."
+   ]
+  },
+  {
+   "id": "s10b",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "PDF or e-invoice?",
+    "left": {
+     "title": "E-invoice",
+     "items": [
+      "Structured data",
+      "Fields a system reads",
+      "Delivered by a provider"
+     ]
+    },
+    "right": {
+     "title": "Not an e-invoice",
+     "items": [
+      "PDF",
+      "Word document",
+      "Image, scan, email"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Myth two, busted. Left, what counts: structured data.",
+    "Fields a system reads, not a page a person reads.",
+    "Delivered by a provider. And on the right, the formats that do not count."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Myth 3: send it yourself"
+   },
+   "lines": [
+    "Myth three. I will send the file to my customer myself."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "How it really works",
+    "left": {
+     "title": "Through your ASP",
+     "items": [
+      "Provider delivers it",
+      "Provider reports tax data"
+     ]
+    },
+    "right": {
+     "title": "Not how it works",
+     "items": [
+      "Emailing the XML yourself",
+      "Uploading to the FTA yourself"
+     ]
+    },
+    "cues": [
+     [
+      0
+     ],
+     [
+      1,
+      "R0",
+      "R1"
+     ],
+     [
+      2,
+      "L0",
+      "L1"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the part nobody tells you. It is why e-invoicing is more than a file format.",
+    "You do not email the XML to your customer. And you do not upload it to the tax authority yourself.",
+    "The Ministry's page says e-invoicing mandates the reporting of invoice tax data to the F T A through U A E Accredited Service Providers."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "five_corner"
+   },
+   "lines": [
+    "The Ministry describes a model with five corners, and Zoho says it adopts Peppol's five corner model.",
+    "Corner one is you, the supplier. You send your e-invoice data to corner two, your accredited service provider, or A S P.",
+    "Your A S P delivers it to corner three, your buyer's A S P, which hands it to corner four, the buyer.",
+    "Corner five is the tax authority. It receives the invoice tax data through the providers.",
+    "And the Ministry says providers deliver invoices to buyers in near real time."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "What is an ASP?",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "checked 10 Dec 2026",
+      "text": "ASP = UAE Accredited Service Provider. Invoice tax data reaches the FTA through it",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "What is an A S P? An accredited service provider, a company the Ministry has accredited to exchange e-invoices for you.",
+    "The F T A tells businesses that are in scope to appoint one. It is your job to choose and appoint it.",
+    "The Ministry publishes the list of accredited providers, so you can see who is approved."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "BOTH WAYS",
+    "big": "SEND + RECEIVE",
+    "sub": "through your provider"
+   },
+   "lines": [
+    "The same road works in both directions. You send e-invoices through your provider, and suppliers send theirs to you.",
+    "Credit notes go through the same system, as e-credit notes.",
+    "That is myth three busted. Nobody emails a file around. The invoice travels from provider to provider, and the F T A is the fifth corner."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Myth 4: same date for all"
+   },
+   "lines": [
+    "Myth four. Every business goes live on the same day."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "calendar",
+      "text": "One date for everyone?",
+      "stamp": "MYTH",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "coins",
+      "text": "It depends on your revenue"
+     },
+     {
+      "pose": "present",
+      "prop": "clock",
+      "text": "Find your date first"
+     }
+    ]
+   },
+   "lines": [
+    "Some people think everyone goes live on the first of January. Others think this does not touch them at all.",
+    "Both are wrong. The date depends on your annual revenue, and on what type of entity you are.",
+    "Find your own date first. Everything else follows from it."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "timeline",
+    "title": "UAE e-invoicing timeline",
+    "rows": [
+     {
+      "who": "Pilot + voluntary",
+      "steps": [
+       [
+        "1 Jul 2026",
+        "System opens"
+       ]
+      ],
+      "color": "sky"
+     },
+     {
+      "who": "Revenue AED 50M+",
+      "steps": [
+       [
+        "30 Oct 2026",
+        "Appoint ASP"
+       ],
+       [
+        "1 Jan 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "coral"
+     },
+     {
+      "who": "Revenue under AED 50M",
+      "steps": [
+       [
+        "31 Mar 2027",
+        "Appoint ASP"
+       ],
+       [
+        "1 Jul 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "teal"
+     },
+     {
+      "who": "Government entities",
+      "steps": [
+       [
+        "31 Mar 2027",
+        "Appoint ASP"
+       ],
+       [
+        "1 Oct 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "The system has been open for pilot and voluntary use since the first of July, twenty twenty six, says Zoho's guide.",
+    "Annual revenue of fifty million dirhams or more: appoint your provider by the thirtieth of October, twenty twenty six, and go live on the first of January, twenty twenty seven. That is the Federal Tax Authority's notice.",
+    "Under fifty million dirhams: appoint by the thirty first of March, twenty twenty seven, and go live on the first of July, twenty twenty seven.",
+    "Government entities: appoint by the thirty first of March, go live on the first of October, twenty twenty seven. That date comes from Zoho's pages."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Dates can move",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "news of 10 May 2026",
+      "text": "Provider deadline for AED 50M+ moved from 31 Jul to 30 Oct 2026; go-live date unchanged",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "And dates can move. In May, the Ministry moved the provider deadline for large businesses from the thirty first of July to the thirtieth of October, twenty twenty six.",
+    "The go live date did not change. It stayed on the first of January, twenty twenty seven."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Which sales are covered?",
+    "left": {
+     "title": "Mandatory scope",
+     "items": [
+      "B2B invoices",
+      "B2G invoices"
+     ]
+    },
+    "right": {
+     "title": "Left out for now",
+     "items": [
+      "B2C sales"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Which sales are covered? Business to business, and business to government. Adviser Vertex calls these the mandatory scope, and Zoho says its coverage is primarily those two.",
+    "Sales to consumers, B to C, are currently excluded until a later phase, according to Vertex.",
+    "Zoho adds that some transaction types may be excluded. So check the Ministry's guidance for your own case."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "AED 50M line: check how it is measured"
+     },
+     {
+      "pose": "worried",
+      "prop": "office",
+      "text": "Tax group? Each member uses its own TIN"
+     },
+     {
+      "pose": "present",
+      "prop": "calendar",
+      "text": "Write your date down"
+     }
+    ]
+   },
+   "lines": [
+    "How is the fifty million dirham revenue measured? I could not verify that, so check the official guidelines or ask your adviser.",
+    "If you are in a tax group, the F T A says each member uses its own T I N. The tax group's T I N cannot be used.",
+    "Write down your date today, then work backwards from it."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Myth 5: waiting is free"
+   },
+   "lines": [
+    "Myth five. If I wait, nothing happens."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "What waiting can cost",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "for each month or part of a month of delay",
+      "note": "incl. not appointing a provider",
+      "color": "coral"
+     }
+    ],
+    "footer": "Source: FTA news, 25 Oct 2026"
+   },
+   "lines": [
+    "The Federal Tax Authority's notice of the twenty fifth of October says otherwise.",
+    "It names an administrative penalty of five thousand dirhams for each month, or part of a month, of delay in implementing the system.",
+    "That includes failing to appoint an accredited service provider.",
+    "Part of a month counts as a month. That is the FTA's wording."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "The legal text",
+    "items": [
+     {
+      "source": "UAE Cabinet Decision 173 of 2026",
+      "date": "in force",
+      "text": "On the violations and administrative penalties resulting from violation of the legislation regulating the electronic invoicing system",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "That is one penalty. Cabinet Decision one seventy three of twenty twenty six sets out the penalties for e-invoicing violations.",
+    "I did not want to guess at the other amounts here, so I cover them properly in my next video.",
+    "For now, the point is simple. Waiting is not free, and the first step is your provider."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "What to do first",
+    "steps": [
+     [
+      "Find your date",
+      "revenue + entity type"
+     ],
+     [
+      "Pick an ASP",
+      "from the MoF list"
+     ],
+     [
+      "Set up",
+      "in your software"
+     ],
+     [
+      "Send a test",
+      "before the real date"
+     ]
+    ],
+    "footer": "Provider first: it decides the rest"
+   },
+   "lines": [
+    "So what do you do? Four steps.",
+    "One, find your date.",
+    "Two, pick an accredited provider from the Ministry's list.",
+    "Three, set up your accounting software to work with it.",
+    "Four, send a test invoice before the real date."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Doing it in Zoho Books"
+   },
+   "lines": [
+    "Now, how this looks in Zoho Books."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Is Zoho Books an accredited provider?",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance list",
+      "date": "checked 10 Dec 2026",
+      "text": "Zoho Software Trading LLC: entry number 91 on the list of accredited e-invoicing providers",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho an accredited provider? Zoho's own page says Zoho is a Ministry of Finance accredited e-invoicing service provider.",
+    "And the Ministry's list shows the entry Zoho Software Trading L L C, number ninety one.",
+    "It is not the only name on that list, and the choice is yours. I am an independent channel, and I am not selling you anything."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "What Zoho Books says it does",
+    "steps": [
+     [
+      "Create",
+      "PINT-AE XML e-invoices"
+     ],
+     [
+      "Send",
+      "over Peppol, UUID made"
+     ],
+     [
+      "Receive",
+      "vendor e-invoices as bills"
+     ],
+     [
+      "Correct",
+      "with e-credit notes"
+     ]
+    ],
+    "footer": "From Zoho's UAE e-invoicing page"
+   },
+   "lines": [
+    "Here is what Zoho's page says Zoho Books does.",
+    "It creates PINT A E X M L e-invoices.",
+    "It sends them over Peppol, and a U U I D is generated for each one.",
+    "It fetches e-invoices from your vendors and turns them into bills.",
+    "And it handles e-credit notes."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "A separate Peppol provider?",
+    "items": [
+     {
+      "source": "Zoho Books UAE page",
+      "date": "checked 10 Dec 2026",
+      "text": "Zoho Books connects you to the network; in EmaraTax you select Zoho Software Trading LLC",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "A common question: do I need a separate Peppol provider with Zoho Books?",
+    "Zoho says Zoho Books can connect you to the network without one. In EmaraTax, you select Zoho Software Trading L L C as your provider.",
+    "If you prefer another provider from the Ministry's list, that is your right. Check how it connects to your software first."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "stat",
+    "title": "What it costs, from Zoho's page",
+    "stats": [
+     {
+      "value": "100",
+      "label": "transactions free each year",
+      "note": "Professional plan and higher",
+      "color": "green"
+     },
+     {
+      "value": "AED 41",
+      "label": "per pack of 100 more",
+      "note": "transaction packs",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho UAE page, checked 10 Dec 2026"
+   },
+   "lines": [
+    "What does it cost? I opened Zoho's UAE e-invoicing page on the tenth of December.",
+    "The first hundred e-invoicing transactions each year are free on Professional and higher plans.",
+    "After that, transaction packs start at forty one dirhams for one hundred transactions.",
+    "Each invoice or credit note you send, and each vendor bill you fetch, counts as one transaction. Prices can change, so check the page before you buy."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Settings",
+     "Taxes & Compliance"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/settings_home",
+      "zoom": 1.0
+     },
+     {
+      "cue": 1,
+      "target": "Taxes",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Now the setup. The prerequisite on Zoho's help page: taxes are enabled in your organisation, and your T R N is entered.",
+    "Then open Settings, the gear icon. In Zoho's help, E-Invoicing sits under Taxes and Compliance.",
+    "My sample organisation is not set up for the UAE, so I cannot show that page. Open it on your own screen and click Setup Now."
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "Setup in four steps",
+    "steps": [
+     [
+      "Settings",
+      "E-Invoicing, Setup Now"
+     ],
+     [
+      "Your details",
+      "name, TIN, TRN, address, email"
+     ],
+     [
+      "EmaraTax",
+      "select Zoho Software Trading LLC"
+     ],
+     [
+      "Zoho Books",
+      "Verify & Complete Setup"
+     ]
+    ],
+    "footer": "From Zoho's help page, checked 10 Dec 2026"
+   },
+   "lines": [
+    "Here is the full flow from Zoho's help page. Menu names can change, so follow the labels on your own screen.",
+    "Step one. In Zoho Books, go to Settings, then E-Invoicing, then Setup Now.",
+    "Step two. Enter your registered business name, T I N, T R N, organisation address and the email registered with the F T A. Accept the terms and save.",
+    "Step three. Go to Emara Tax, choose the taxable person, and open E-Invoicing in the sidebar. From the list of providers for onboarding, select Zoho Software Trading L L C, fill in the applicant details and submit.",
+    "Step four. Back in Zoho Books, click Verify and Complete Setup."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.5
+     },
+     {
+      "cue": 1,
+      "target": "Save as Draft",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "Save and Send",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Now a test. In Sales, Invoices, click New and create an invoice for a test customer.",
+    "Zoho's help describes three statuses. Yet To Be Pushed means the invoice is a draft that has not gone out over Peppol.",
+    "Pushed means it was sent, and a U U I D was generated. Failed means you fix the reason, and try again."
+   ]
+  },
+  {
+   "id": "s28",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Pushed = no edit, no delete"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Fix it with a credit note"
+     },
+     {
+      "pose": "present",
+      "prop": "magnifier",
+      "text": "Check before you push"
+     }
+    ]
+   },
+   "lines": [
+    "One rule to remember. Zoho's help says a pushed transaction cannot be edited or deleted.",
+    "To correct it, you create a credit note against the invoice, and it goes through the same send and validate flow.",
+    "So check an invoice before you push it, not after."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "zoom": 1.0
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 1.4,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "Receiving works too. Zoho says it fetches e-invoices from your vendors over the Peppol network.",
+    "They arrive as bills with Draft status. Review them under Purchases, Bills, and vendor credit notes under Vendor Credits.",
+    "Decide now who in your team checks those drafts."
+   ]
+  },
+  {
+   "id": "s29",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Five myths, five facts",
+    "items": [
+     "1: PDF, Word, images, scans, emails are not e-invoices",
+     "2: An e-invoice is structured data, PINT AE",
+     "3: It travels through providers: five corners",
+     "4: Your date depends on revenue and entity",
+     "5: AED 5,000 per month of delay (FTA)",
+     "Act: provider first"
+    ]
+   },
+   "lines": [
+    "Here is the scoreboard. One. PDF, Word, images, scans and emails are not e-invoices.",
+    "Two. An e-invoice is structured data in the P I N T A E format.",
+    "Three. It travels through accredited providers, in five corners.",
+    "Four. Your date depends on your revenue and your entity type.",
+    "Five. Delay costs five thousand dirhams for each month or part of a month, says the F T A.",
+    "And what to do about it: choose your provider first, then set up and test."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)",
+    "badge": "UAE",
+    "badge_sub": "Every fine explained",
+    "note": "Pick your provider first"
+   },
+   "lines": [
+    "If this cleared up what an e-invoice really is, subscribe to G S X Automation, so you see the next UAE update when a date changes.",
+    "Tell me in the comments: which of the five myths did you believe? Or which format do your customers still ask for?",
+    "Next, watch my video on every e-invoicing penalty in the UAE, with Cabinet Decision one seventy three explained.",
+    "Rules can still change, so check the latest notices from the Ministry of Finance and the F T A. This is general information, not tax or legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

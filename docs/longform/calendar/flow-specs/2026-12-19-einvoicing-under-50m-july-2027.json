@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261219-einvoicing-under-50m-july-2027",
+ "priority": "evergreen",
+ "structure": "comparison-verdict",
+ "hook_type": "mistake",
+ "title": "Under AED 50M Revenue? Your UAE E-Invoicing Deadline Is 1 July 2027 #Shorts",
+ "description": "Below AED 50 million in annual revenue? The UAE e-invoicing date for you is not 1 January. The Federal Tax Authority says: appoint an Accredited Service Provider by 31 March 2027 and implement by 1 July 2027. Businesses with AED 50 million or more: ASP by 30 October 2026 and implement by 1 January 2027. Check how your revenue is counted with your adviser.\n\nFull video: UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)\n\nSources (checked 10 Dec 2026):\n- Federal Tax Authority news on e-invoicing deadlines: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- UAE Ministry of Finance, e-Invoicing: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\n#UAE #EInvoicing #SmallBusiness #FTA #UAETax #Shorts",
+ "tags": [
+  "uae e-invoicing small business",
+  "uae e-invoicing 1 july 2027",
+  "uae e-invoicing under 50 million",
+  "asp by 31 march 2027",
+  "uae e-invoicing deadline",
+  "uae e-invoicing sme",
+  "fta e-invoicing timeline",
+  "uae e-invoicing small business plan"
+ ],
+ "banner": "UNDER AED 50M · 1 JULY",
+ "source": "Sources: FTA news on e-invoicing deadlines, MoF e-invoicing page (checked 10 Dec 2026)",
+ "look": "He wears a plain light-blue shirt with sleeves rolled up, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "ein_1.mp4",
+   "say": "Mistake number one: thinking the first of January applies to you. If your revenue is under fifty million dirhams, it does not.",
+   "text": "Mistake 1: thinking 1 January applies to you. If your revenue is under AED 50M, it does not.",
+   "lower": null,
+   "gesture": "He shakes his head and crosses his arms in an X"
+  },
+  {
+   "file": "ein_2.mp4",
+   "say": "The big businesses, fifty million and above, appoint a provider by thirtieth October and go live on first January.",
+   "text": "AED 50M and above: appoint a provider by 30 October, go live 1 January.",
+   "lower": null,
+   "gesture": "He holds one hand high for the big group"
+  },
+  {
+   "file": "ein_3.mp4",
+   "say": "For you, the Federal Tax Authority says appoint a provider by thirty first March, and implement by first July twenty twenty seven.",
+   "text": "For you, the FTA says: appoint a provider by 31 March, implement by 1 July 2027.",
+   "lower": null,
+   "gesture": "He lowers his hand and holds up two fingers, then one finger"
+  },
+  {
+   "file": "ein_4.mp4",
+   "say": "That is your window. Pick your provider early, and check with your adviser how your revenue is counted.",
+   "text": "That is your window. Pick your provider early and check how your revenue is counted.",
+   "lower": null,
+   "gesture": "He nods, smiling, and points to the viewer"
+  }
+ ]
+}
