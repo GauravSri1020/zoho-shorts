@@ -15,6 +15,9 @@ on:
       job:
         description: "brain or keeper"
         default: "keeper"
+      extra:
+        description: "brain only: extra instructions for this run (optional)"
+        default: ""
 permissions:
   contents: write
   actions: write
@@ -124,6 +127,7 @@ jobs:
             3. Always end with the "Daily report <date>" issue - also when something failed (say what and why). The
                report has a "Calendar lane" part (what was scheduled / spec-ready / blocked) and lists the Zoho menus
                or facts that could not be confirmed on an official page.
+            EXTRA FOR THIS RUN (Gaurav, manual run; empty on scheduled runs): ${{ inputs.extra }}
           claude_args: |
             --max-turns 400
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,TodoWrite,Task"
