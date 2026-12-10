@@ -597,3 +597,6 @@ channel.yaml - NICHE SWITCH (active_niche). niches/<niche>.yaml - us niche ki sa
 - 27 + 28 Nov runs left an empty queue (see issues 230/231). Today: no news passed the fact rules (Zoho/UAE FTA/ZATCA newest items Oct 2026; tech news undated). Made evergreen long `zoho-books-bill-approval` (script-writer, comparison-verdict, 7.8 min, plan + thumbnail checked), longform-daily dispatched (run 46223770585), publish 29 Nov 13:00Z.
 - Flow spec flow-20261129-books-bill-approval + flow-queue/2026-11-29.md (not test-built; spec has extra `pinned_comment` field, clip 5 ~18 words).
 - Backup branch backup-2026-11-29-daily-run from main.
+
+## 2026-12-10 daily run (brain)
+Made: calendar longs uae-pdf-not-einvoice (11 Dec) + uae-einvoicing-penalties (13 Dec), evergreen zoho-books-beginners-faq (queue/long), 6 calendar Flow specs (17 Dec blocked), doubts bank +10. Local plan-only renders hung >30 min (3 in parallel) - killed; only validator run. First dispatch raced a rejected push -> failed; pull --rebase before dispatching. Report: issue #255.
