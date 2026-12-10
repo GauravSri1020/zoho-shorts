@@ -129,15 +129,25 @@ jobs:
             --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,TodoWrite,Task"
       - name: Brain made nothing? -> issue
         if: always() && steps.tok.outputs.ok == 'true'
+        env:
+          EXEC: ${{ steps.brain.outputs.execution_file }}
         run: |
           git fetch -q origin long-videos
           N=$(git rev-list --count "$START_SHA"..origin/long-videos -- docs/longform/scripts docs/longform/queue docs/longform/daily docs/longform/flow-specs 2>/dev/null || echo 0)
           L=$(git ls-tree --name-only origin/long-videos docs/longform/queue/long/ | grep -c '\.json$' || true)
           echo "new script commits: $N, long queue: $L"
+          # 10 Dec 2026: the brain stopped early 6-10 Dec without a report and the log hides its output -> put its
+          # last words + final result into the issue, so the reason is visible without downloading brain-log.
+          LAST="(no transcript)"
+          if [ -n "$EXEC" ] && [ -f "$EXEC" ]; then
+            LAST=$(jq -r '([.[] | select(.type=="assistant") | .message.content[]? | select(.type=="text") | .text] | .[-3:] | join("\n---\n")) + "\n\nRESULT: " + (([.[] | select(.type=="result")] | last | .result) // "-" | tostring)' "$EXEC" 2>/dev/null | tail -c 3500)
+          fi
+          echo "---- brain last words ----"; echo "$LAST"
           if [ "$N" = "0" ] || [ "$L" = "0" ]; then
+            { echo "The daily brain run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID} finished with $N new script commits and $L long videos in the queue. Its transcript is the run artifact brain-log. Next Claude chat: read it and make the long video by hand."
+              echo; echo "Last words of the brain:"; echo '```'; echo "$LAST"; echo '```'; } > issue.md
             gh issue create -R "$GITHUB_REPOSITORY" --assignee "${GITHUB_REPOSITORY_OWNER}" \
-              --title "Brain $(date -u +%F): no new long video / queue empty" \
-              --body "The daily brain run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID} finished with $N new script commits and $L long videos in the queue. Its transcript is the run artifact brain-log. Next Claude chat: read it and make the long video by hand." || true
+              --title "Brain $(date -u +%F): no new long video / queue empty" --body-file issue.md || true
           fi
       - name: Save the brain transcript
         if: always() && steps.tok.outputs.ok == 'true' && steps.brain.outputs.execution_file != ''
