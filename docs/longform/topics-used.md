@@ -35,3 +35,6 @@
 2026-12-10 | long (calendar) | uae-einvoicing-penalties | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173) | publish 13 Dec 18:30 IST
 2026-12-10 | long | zoho-books-beginners-faq | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits | evergreen, queue/long (no news passed 2-source rule)
 2026-12-10 | flow-spec x6 (calendar) | 10/12/14/15/17/19 Dec | spec ready (17 Dec blocked: VAT credit facts)
+2026-12-12 | long (calendar) | uae-einvoicing-faq | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027 | longform-daily dispatched, publish 16 Dec 18:30 IST
+2026-12-12 | long | zoho-crm-whatsapp-setup | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026) | evergreen, queue/long (no news passed fact rules)
+2026-12-12 | flow-spec (calendar) | flow-20261221-zatca-wave25 | Saudi ZATCA Wave 25: Does SAR 187,500 Include You? | spec ready (21 Dec)

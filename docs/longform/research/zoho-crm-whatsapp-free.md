@@ -40,3 +40,10 @@ The integration itself is included in the trial and all paid CRM editions, but i
 5. How do template messages get approved? - Zoho help article
 6. Can I send WhatsApp automatically from a workflow? - Zoho help article (Workflow Rules/Blueprint/Journey Builder)
 Note: items 2-6 are questions the sources answer, not confirmed Google PAA/forum entries; check doubts_bank.yaml before labelling them "real".
+
+## Script plan (12 Dec 2026, long video `zoho-crm-whatsapp-setup`)
+- Structure: `before-after-demo` (the "before" = can't message customers first / manual chasing, the "after" = automatic WhatsApp from a workflow, built step by step). Chosen because rapid-faq/step-by-step/teardown/myth-vs-fact were the last 4 long videos. Hook type: result-first (answer in the first 15 s).
+- Doubts answered (doubts_bank zoho_crm_whatsapp): (1) is it free - ch1; (2) what first (BM / verified business / WABA / unused number / templates) - ch2-4; (3) native vs SalesIQ vs Marketplace - ch5, only documented facts, no invented differences; (4) automatic from a CRM workflow - ch6. Also covers zoho_crm_whatsapp_new (edition, verification, template approval).
+- Title: "Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)" (keyword in first 40 chars). Thumb: WHATSAPP / SETUP / NOT FREE.
+- Extra facts opened 12 Dec 2026 from help.zoho.com: only admin initiates; number unused, no migration; Integrate screen choices (number, nickname, Leads/Contacts, assign users/groups/roles); Terms + Commerce Policy review; trial + all paid editions. SalesIQ path (Settings > Messaging Channels > WhatsApp > Add) and Go4WhatsUp by Inwizards come from doubts_bank found_in notes only.
+- Real screens: crm/webforms (Channels area), crm/leads_list x2, crm/workflow_rules (Workflow Rules, Create Rule, Execute On, Actions, Status). No Business Messaging screen exists, shown as flow2/checklist.

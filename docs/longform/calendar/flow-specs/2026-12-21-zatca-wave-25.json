@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261221-zatca-wave25",
+ "priority": "calendar",
+ "structure": "rapid-faq",
+ "hook_type": "number",
+ "title": "Saudi ZATCA Wave 25: Does SAR 187,500 Include You? #Shorts",
+ "description": "One number decides it: SAR 187,500. ZATCA announced Wave 25 of Phase 2 e-invoicing on 24 July 2026. If your VAT-subject revenue was above SAR 187,500 in any one of the years 2022, 2023, 2024 or 2025, you may be targeted. Targeted taxpayers must integrate with the Fatoora platform by 1 February 2027. ZATCA notifies each taxpayer directly, so check your notice. The previous wave, Wave 24, used SAR 375,000, so the threshold was halved.\n\nFull video: ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027\n\nSources (checked 12 Dec 2026):\n- EY Tax Alert, Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration: https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration\n- KPMG TaxNewsFlash, Saudi Arabia e-invoicing mandatory for taxpayers with revenue above SAR 187,500: https://kpmg.com/us/en/taxnewsflash/news/2026/07/saudi-arabia-e-invoicing-mandatory-for-taxpayers-with-revenue-above-sar-187500.html\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\nDo you already have your ZATCA notice? Tell us in the comments.\n\n#Saudi #ZATCA #EInvoicing #Fatoora #KSA #Shorts",
+ "tags": [
+  "zatca wave 25",
+  "zatca wave 25 sar 187500",
+  "saudi e-invoicing phase 2",
+  "fatoora integration 1 february 2027",
+  "zatca phase 2 threshold",
+  "saudi e-invoicing wave 25 who is included",
+  "zatca e-invoicing 2027",
+  "zatca wave 24 vs wave 25"
+ ],
+ "banner": "WAVE 25 · SAR 187,500",
+ "source": "Sources: EY Tax Alert, KPMG TaxNewsFlash (checked 12 Dec 2026)",
+ "look": "He wears a plain light-blue shirt with sleeves rolled up, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "zw25_1.mp4",
+   "say": "One number decides it: one eighty seven thousand five hundred riyals. Does it include you?",
+   "text": "One number decides it: SAR 187,500. Does it include you?",
+   "lower": null,
+   "gesture": "He raises one finger, then points to the viewer with a questioning look"
+  },
+  {
+   "file": "zw25_2.mp4",
+   "say": "Above it in any year from twenty twenty two to twenty twenty five? You may be in Wave twenty five.",
+   "text": "VAT revenue above SAR 187,500 in any one year, 2022 to 2025? You may be in Wave 25.",
+   "lower": null,
+   "gesture": "He counts years on his fingers, one hand moving left to right"
+  },
+  {
+   "file": "zw25_3.mp4",
+   "say": "ZATCA notifies you directly. Integrate with Fatoora by first February twenty twenty seven.",
+   "text": "ZATCA notifies you directly. Integrate with Fatoora by 1 February 2027.",
+   "lower": "Source: EY, KPMG (checked 12 Dec 2026)",
+   "gesture": "He taps an imaginary calendar in the air and nods firmly"
+  },
+  {
+   "file": "zw25_4.mp4",
+   "say": "Wave twenty four was three seventy five thousand. Did you get a notice? Tell me below.",
+   "text": "Wave 24 was SAR 375,000. Did you get a ZATCA notice? Tell me below.",
+   "lower": null,
+   "gesture": "He spreads his hands to show the line was cut in half, then smiles and points down"
+  }
+ ]
+}

@@ -1,0 +1,1136 @@
+{
+ "id": "zoho-crm-whatsapp-setup",
+ "title": "Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)",
+ "structure": "before-after-demo",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-crm-whatsapp-free.md",
+ "intro_chapter": "Is Zoho CRM WhatsApp free?",
+ "chapters": [
+  "Question 1: Is it free?",
+  "Question 2: What do you need first?",
+  "Connect your number",
+  "The 24-hour rule and templates",
+  "Question 3: Native vs SalesIQ vs Marketplace",
+  "Question 4: Automatic WhatsApp from a workflow",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "twenty twenty five",
+   "2025"
+  ],
+  [
+   "tenth of December",
+   "10 December"
+  ],
+  [
+   "twelfth of December",
+   "12 December"
+  ],
+  [
+   "first of July",
+   "1 July"
+  ],
+  [
+   "first of October",
+   "1 October"
+  ],
+  [
+   "first of January",
+   "1 January"
+  ],
+  [
+   "one thousand",
+   "1,000"
+  ],
+  [
+   "twenty four hours",
+   "24 hours"
+  ],
+  [
+   "twenty four hour",
+   "24-hour"
+  ],
+  [
+   "up to seven days",
+   "up to 7 days"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Chapter seven",
+   "Chapter 7"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO CRM",
+  "l1": "WHATSAPP",
+  "l2": "SETUP",
+  "l3": "NOT FREE",
+  "pill": "2026 STEPS",
+  "pose": "open_hands",
+  "accent": "#25d366"
+ },
+ "tags": [
+  "Zoho CRM WhatsApp integration",
+  "Zoho CRM WhatsApp",
+  "Zoho CRM WhatsApp setup",
+  "is Zoho CRM WhatsApp free",
+  "Zoho CRM WhatsApp templates",
+  "Zoho CRM WhatsApp automation",
+  "WhatsApp workflow Zoho CRM",
+  "Zoho CRM business messaging",
+  "Zoho SalesIQ WhatsApp",
+  "WhatsApp Business API Zoho",
+  "Zoho CRM tutorial 2026",
+  "Zoho CRM WhatsApp template approval"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Help: WhatsApp integration in Zoho CRM",
+   "url": "https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration"
+  },
+  {
+   "name": "Meta: WhatsApp Business Platform pricing",
+   "url": "https://developers.facebook.com/docs/whatsapp/pricing"
+  }
+ ],
+ "description": "Zoho CRM WhatsApp integration step by step (2026): is it free, what you need first, how to connect your number, how to create and get a template approved, which option to choose (native CRM channel, Zoho SalesIQ or a Marketplace extension), and how to send an automatic WhatsApp message from a workflow rule. Real Zoho CRM screens are used for the Channels area, the Leads list and Workflow Rules. No message prices are quoted: Meta prices per delivered message by category and country.\n\nChapters\n{chapters}\n\nSources (checked 12 Dec 2026)\n- Zoho Help, WhatsApp integration in Zoho CRM: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration\n- Meta, WhatsApp Business Platform pricing: https://developers.facebook.com/docs/whatsapp/pricing\n\nMenus can differ by CRM version, so confirm each path on your own account. The SalesIQ and Marketplace options are not compared because I could not verify their details. Ask your own admin or partner before you change production settings.\nNeed help setting up Zoho CRM automation? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich step is blocking your WhatsApp setup: the number, the verification or the template? Tell me in the comments.\n\n#ZohoCRM #WhatsApp #ZohoWhatsApp #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "shrug",
+      "prop": "phone",
+      "text": "Is Zoho CRM WhatsApp free?",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "Included",
+      "label": "trial + all paid editions",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "Not free",
+      "label": "Zoho credits + Meta per-message fees",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho CRM WhatsApp Integration",
+      "sub": "Setup, templates, automation",
+      "chips": [
+       "Free?",
+       "Setup",
+       "Templates",
+       "Workflow"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Is the Zoho CRM WhatsApp integration free? The integration is included in the trial and in every paid edition, but sending messages is not free.",
+    "Zoho charges credits for the messages your company sends, and Meta charges per delivered message, so you need to budget for both.",
+    "In this video I answer the four questions everyone asks: what it costs, what you need first, which WhatsApp option to pick, and how to send a message automatically from a workflow.",
+    "And one rule from Meta decides whether any of it works. It is called the twenty four hour window, and I will show it to you in the middle of the video."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where these facts come from",
+    "items": [
+     {
+      "source": "Zoho help: WhatsApp integration",
+      "date": "10 and 12 Dec 2026",
+      "text": "Setup path, prerequisites, templates, automation",
+      "color": "teal"
+     },
+     {
+      "source": "Meta WhatsApp pricing docs",
+      "date": "10 Dec 2026",
+      "text": "Per-message pricing, windows, 2026 changes",
+      "color": "amber"
+     },
+     {
+      "source": "No rates quoted",
+      "date": "12 Dec 2026",
+      "text": "Prices depend on category and country",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from two places: Zoho's own help article on the WhatsApp integration, and Meta's WhatsApp pricing page. I checked them on the tenth of December, and reopened the Zoho help on the twelfth of December, twenty twenty six.",
+    "I will not quote a single message price, because Meta prices depend on the message category and the country, and the Zoho page lists no rates.",
+    "Newer versions of Zoho CRM can word a menu differently, so treat my paths as a map and confirm each one on your own account."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Question 1: Is it free?"
+   },
+   "lines": [
+    "Chapter 1. Is it free?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "What the WhatsApp integration costs",
+    "stats": [
+     {
+      "value": "Included",
+      "label": "trial + all paid editions",
+      "note": "Zoho help, 10 Dec 2026",
+      "color": "teal"
+     },
+     {
+      "value": "Credits",
+      "label": "Zoho charges messages you send",
+      "note": "Bought in Business Messaging",
+      "color": "amber"
+     },
+     {
+      "value": "Per message",
+      "label": "Meta, by category + country",
+      "note": "Meta docs, 10 Dec 2026",
+      "color": "coral"
+     }
+    ],
+    "footer": "No rates quoted. Check your own country."
+   },
+   "lines": [
+    "First, the edition. Zoho says the WhatsApp integration is supported in the trial and in all paid editions of Zoho CRM. The help page does not mention the Free edition, so I will not claim you get it there.",
+    "Second, Zoho's side of the cost. Messages your company sends are charged, using credits that you buy under Setup, Channels, Business Messaging. Auto recharge is available, so you are not cut off mid campaign.",
+    "Third, Meta's side. Meta charges per delivered message, and the price depends on the message category and on the country code of the person you message."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Meta pricing: what changed",
+    "items": [
+     {
+      "source": "Meta pricing docs",
+      "date": "10 Dec 2026",
+      "text": "Per-message pricing replaced per-conversation pricing on 1 Jul 2025",
+      "color": "teal"
+     },
+     {
+      "source": "Meta pricing docs",
+      "date": "10 Dec 2026",
+      "text": "From 1 Oct 2026: 1,000 free service messages a month per business phone number",
+      "color": "green"
+     },
+     {
+      "source": "Meta pricing docs",
+      "date": "10 Dec 2026",
+      "text": "Rate-card update on 1 Jan 2027",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Here is a trap. Zoho's help page still says Meta charges per conversation. Meta's own page says conversation based pricing was replaced on the first of July, twenty twenty five, by per message pricing. When two pages disagree, trust Meta for Meta's charges.",
+    "From the first of October, twenty twenty six, Meta lists one thousand free service messages a month for each business phone number. And utility messages sent inside an open service window are charged again.",
+    "Meta also lists a rate card update on the first of January, twenty twenty seven. Rates move, so open Meta's page for your country before you promise a budget to your boss."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Who pays what",
+    "left": {
+     "title": "Zoho side",
+     "items": [
+      "Integration: trial + paid editions",
+      "Messages you send: credits",
+      "Credits bought in Business Messaging"
+     ]
+    },
+    "right": {
+     "title": "Meta side",
+     "items": [
+      "Charged per delivered message",
+      "Depends on category + country",
+      "Customer to business messages: free"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "So who pays what? Zoho gives you the integration, and charges credits for the messages you send.",
+    "Meta charges per delivered message, and the price depends on the category and the country.",
+    "And when a customer messages you first, that incoming message is free. The bill comes when you send."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "Is Zoho CRM WhatsApp free?",
+    "stats": [
+     {
+      "value": "Yes",
+      "label": "integration included",
+      "note": "Trial + all paid editions",
+      "color": "green"
+     },
+     {
+      "value": "No",
+      "label": "messages are not free",
+      "note": "Zoho credits + Meta fees",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "One more free thing from Meta's page. If a customer comes from a Click to WhatsApp ad and you reply within the twenty four hour window, you get a free window of up to seven days.",
+    "So the honest answer is this. The integration is included, but using it is not free. Budget for Zoho credits and Meta's per message charges, and check both pages for your country."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Question 2: What do you need first?"
+   },
+   "lines": [
+    "Chapter 2. What you need first."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Before you click Integrate",
+    "items": [
+     "You are a CRM administrator",
+     "Facebook Business Manager account",
+     "A verified business",
+     "A WhatsApp Business account",
+     "A registered, unused phone number"
+    ]
+   },
+   "lines": [
+    "Question two. What do you need first? Five things, and the first one is about you. Only an administrator can start the integration, so if you are not an admin, send your admin this video now.",
+    "Second, a Facebook Business Manager account.",
+    "Third, a verified business. Verification is a Meta step, so start it early.",
+    "Fourth, a WhatsApp Business account.",
+    "And fifth, a registered phone number for the WhatsApp Business API, and that number must be unused."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "phone",
+      "text": "Number already on WhatsApp? Can't use it",
+      "stamp": "NO MIGRATION",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Only an admin can start"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Reviewed against WhatsApp Terms + Commerce Policy"
+     }
+    ]
+   },
+   "lines": [
+    "Here is where people get stuck. The number must be unused. A number that is already on another WhatsApp product cannot be used, and migrating existing numbers is not supported.",
+    "So do not plan to move your shop's current WhatsApp number into CRM. Get a fresh number for the integration, and keep your old one as it is.",
+    "Also know that Meta reviews your business against the WhatsApp Terms and the Commerce Policy. Make sure your business follows both before you connect."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Connect your number"
+   },
+   "lines": [
+    "Chapter 3. Connect your number."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Setup",
+     "Channels"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/webforms",
+      "target": "Webforms",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Webforms",
+      "zoom": 1.9,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Everything starts in Zoho CRM under Setup, then Channels. This screen shows the Channels area with Webforms open, and Business Messaging is the entry you use for WhatsApp.",
+    "I am not logging into a live WhatsApp account on screen. The steps that follow come from Zoho's help article, and you should confirm each click on your own account."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Connect WhatsApp (admin only)",
+    "steps": [
+     [
+      "Setup > Channels",
+      "Admin"
+     ],
+     [
+      "Business Messaging > WhatsApp",
+      "Open it"
+     ],
+     [
+      "Details > Integrate",
+      "Start"
+     ],
+     [
+      "Log in with Business Manager",
+      "Facebook login"
+     ],
+     [
+      "Pick, verify, save",
+      "Business, account, profile, number"
+     ]
+    ],
+    "footer": "Path from Zoho help, checked 10 and 12 Dec 2026"
+   },
+   "lines": [
+    "Here are the steps. One, open Setup, then Channels.",
+    "Two, go to Business Messaging, then WhatsApp.",
+    "Three, click Details, then Integrate.",
+    "Four, log in with your Business Manager account.",
+    "Five, pick your business, your WhatsApp Business account and your profile, verify the number, and save."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Choices on the Integrate screen",
+    "items": [
+     "Select the number",
+     "Give the profile a nickname",
+     "Incoming contacts: Leads or Contacts",
+     "Assign users, groups or roles"
+    ]
+   },
+   "lines": [
+    "On the integrate screen you make a few choices. First, select the phone number you verified.",
+    "Give the profile a nickname, so your team knows which number they are looking at.",
+    "Decide whether people who message you become Leads or Contacts.",
+    "And assign the users, groups or roles who will handle those chats."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Phone",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Contacts",
+      "zoom": 1.7,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Here is why the Leads or Contacts choice matters. This is the Leads list. If you choose Leads, a person who messages your number becomes a lead in a list like this, and the Phone column is how you recognise them.",
+    "If your sales team lives in Contacts instead, choose Contacts. Pick the one that matches how your team already works, because changing habits later is harder than changing a setting."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "phone",
+      "text": "Connected, but can't message first",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "24 h",
+      "label": "reply window after a customer message",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "The rule nobody explains",
+      "sub": "24-hour window, templates, workflow",
+      "chips": [
+       "Window",
+       "Templates",
+       "Automation"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Your number is connected. But there is something you still cannot do. You cannot message a customer first.",
+    "That is the part nobody tells you, and it decides whether your automation ever sends anything.",
+    "Next I show you the twenty four hour rule, then how to build a template, and after that the workflow that sends it by itself."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "The 24-hour rule and templates"
+   },
+   "lines": [
+    "Chapter 4. The twenty four hour rule and templates."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Inside vs outside the window",
+    "left": {
+     "title": "Customer wrote in the last 24 h",
+     "items": [
+      "Window is open",
+      "CRM users can reply",
+      "Non-template messages allowed"
+     ]
+    },
+    "right": {
+     "title": "Window closed or none",
+     "items": [
+      "You want to write first",
+      "No one-to-one chat",
+      "Approved template needed"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is the rule. When a customer messages you, a twenty four hour window opens, and your CRM users can reply to them during it.",
+    "Outside that window, you cannot start a one to one chat in free text.",
+    "The only way to open a conversation yourself is with an approved template message. That one sentence is why templates exist."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Create a template",
+    "steps": [
+     [
+      "Setup > Automation > Actions",
+      "Start"
+     ],
+     [
+      "WhatsApp Notification tab",
+      "Open it"
+     ],
+     [
+      "WhatsApp Templates",
+      "Open it"
+     ],
+     [
+      "+ New WhatsApp Template",
+      "Create"
+     ],
+     [
+      "Save",
+      "Goes to Meta"
+     ]
+    ],
+    "footer": "Path from Zoho help, checked 10 Dec 2026"
+   },
+   "lines": [
+    "Now templates. Go to Setup, then Automation, then Actions.",
+    "Open the WhatsApp Notification tab.",
+    "Then WhatsApp Templates.",
+    "Click New WhatsApp Template, and fill it in.",
+    "When you save it, the template goes to Meta for review."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Template categories",
+    "stats": [
+     {
+      "value": "Utility",
+      "label": "transaction-related",
+      "note": "Zoho help",
+      "color": "teal"
+     },
+     {
+      "value": "Marketing",
+      "label": "promotional",
+      "note": "Zoho help",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Templates come in two categories. Utility is for transaction related messages.",
+    "Marketing is for promotional messages.",
+    "Meta prices messages by category, so the category you choose affects your bill, not only your approval."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Only Meta-approved templates can be sent"
+     },
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "Approval time varies",
+      "stamp": "PLAN AHEAD",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "No edits in review or after approval",
+      "stamp": "LOCKED",
+      "stamp_color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "Only Meta approved templates can be sent. If a template is still in review, your workflow has nothing it is allowed to send.",
+    "How long approval takes varies, so do not write a template an hour before a campaign.",
+    "And while a template is in review, you cannot edit it. After approval, you cannot edit it either. So get the wording right before you save."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Question 3: Native vs SalesIQ vs Marketplace"
+   },
+   "lines": [
+    "Chapter 5. Which WhatsApp option should you pick?"
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Native channel vs Marketplace extension",
+    "left": {
+     "title": "Native CRM channel",
+     "items": [
+      "Zoho's own",
+      "Setup > Channels > Business Messaging",
+      "Trial + all paid editions"
+     ]
+    },
+    "right": {
+     "title": "Marketplace extension",
+     "items": [
+      "Built by third parties",
+      "Example: Go4WhatsUp by Inwizards",
+      "Article gives no price or steps"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Question three. Which one should you use? I will say only what I can document, and nothing more.",
+    "The native CRM channel is Zoho's own. It lives in CRM under Setup, Channels, Business Messaging, and it is what we are setting up in this video.",
+    "Marketplace extensions are built by third parties. One example listed on Zoho Marketplace is Go4WhatsUp by Inwizards. The article I read gives no price and no steps, so I cannot compare it."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "SalesIQ: its own WhatsApp channel article"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Settings > Messaging Channels > WhatsApp > Add"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "No feature comparison: not verified",
+      "stamp": "NOT VERIFIED",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Zoho SalesIQ has its own help article, called WhatsApp channel integration for SalesIQ. Its path is Settings, Messaging Channels, WhatsApp, Add.",
+    "That is a different menu from CRM's Setup, so check which Zoho product your team actually lives in.",
+    "I have not verified a feature, limit or price comparison between the three, and I will not invent one. The native channel works in the CRM trial, so test there first."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "How to choose, from what is documented",
+    "items": [
+     "Team lives in CRM: start with the native channel",
+     "Team lives in SalesIQ: read its own WhatsApp article",
+     "Extension? Ask the vendor for price and steps",
+     "Test in the CRM trial before you pay"
+    ]
+   },
+   "lines": [
+    "So here is a practical way to choose. If your team lives in CRM, start with the native channel.",
+    "If your team works mostly in SalesIQ, read SalesIQ's own WhatsApp article first.",
+    "If you are looking at a Marketplace extension, ask the vendor for the price and the steps, because the article does not give them.",
+    "And whichever you pick, test in the trial before you pay."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Question 4: Automatic WhatsApp from a workflow"
+   },
+   "lines": [
+    "Chapter 6. Automatic WhatsApp from a workflow."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Setup",
+     "Automation",
+     "Workflow Rules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/workflow_rules",
+      "target": "Workflow Rules",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Create Rule",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "Execute On",
+      "zoom": 1.8
+     },
+     {
+      "cue": 3,
+      "target": "Actions",
+      "zoom": 1.8
+     },
+     {
+      "cue": 4,
+      "target": "Status",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Question four, the one you came for. Open Setup, then Automation, then Workflow Rules.",
+    "Click Create Rule to start a new rule.",
+    "A rule belongs to a module, and the Execute On column shows when it runs.",
+    "The Actions column is where the WhatsApp template goes. Zoho says approved templates can be added as actions in Workflow Rules.",
+    "And the Status toggle switches the rule on. Keep it off until your template is approved and you are ready to test."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "Automatic WhatsApp, in order",
+    "steps": [
+     [
+      "1. Template approved",
+      "By Meta"
+     ],
+     [
+      "2. Create Rule",
+      "Pick the module"
+     ],
+     [
+      "3. Choose when it runs",
+      "Execute On"
+     ],
+     [
+      "4. Add the template",
+      "As an action"
+     ],
+     [
+      "5. Switch on and test",
+      "Sample record"
+     ]
+    ],
+    "footer": "Test with sample data and your own number"
+   },
+   "lines": [
+    "Here is the order, so you do not skip a step. One, get the template approved by Meta.",
+    "Two, create the rule on the module you need.",
+    "Three, choose when it runs.",
+    "Four, add the approved WhatsApp template as an action.",
+    "Five, switch it on and test with a sample record."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Workflow Rules, Blueprint, Journey Builder"
+     },
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "By hand: dropdown next to Send Email"
+     },
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "No customer message in 24 h? Template only",
+      "stamp": "TEMPLATE ONLY",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Workflow Rules are not the only place. Approved templates can also be added as actions in Blueprint and in Journey Builder.",
+    "And for a one off message, open a record, use the dropdown next to Send Email, and choose Send WhatsApp Template.",
+    "Remember the rule from earlier. If the customer has not written to you in the last twenty four hours, an approved template is the only kind of message that can start the chat."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Create Lead",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Phone",
+      "zoom": 1.8,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "To test, create a sample lead with a phone number you own, using Create Lead. Never test on real customers.",
+    "Then trigger your rule and check that the message arrives on your phone. If nothing arrives, check the template first, because only approved templates can be sent."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "phone",
+      "text": "Error 1: number already on WhatsApp",
+      "stamp": "UNUSED ONLY",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "clock",
+      "text": "Error 2: template still in review"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Error 3: messaging first without a template"
+     }
+    ]
+   },
+   "lines": [
+    "Three errors that stop almost every first attempt. One, using a number that is already on another WhatsApp product. The fix is a fresh, unused number.",
+    "Two, a template that is still in review. The fix is to wait for approval, and plan your launch date after it.",
+    "Three, trying to message a customer first without a template. The fix is to use an approved template, or wait for them to write to you."
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "CHAPTER",
+   "chapter": 7,
+   "visual": {
+    "num": 7,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Chapter 7. Your checklist."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho CRM WhatsApp checklist",
+    "items": [
+     "Confirm you are a CRM admin",
+     "Business Manager + verified business + WhatsApp Business account",
+     "Get a fresh, unused number",
+     "Integrate in Setup > Channels > Business Messaging",
+     "Get your template approved by Meta",
+     "Rule on, test with your own number"
+    ]
+   },
+   "lines": [
+    "Here is your checklist. One, confirm that you are a CRM admin.",
+    "Two, have your Business Manager account, a verified business and a WhatsApp Business account.",
+    "Three, get a fresh, unused phone number.",
+    "Four, integrate it under Setup, Channels, Business Messaging.",
+    "Five, create your template and get it approved by Meta.",
+    "Six, switch your workflow rule on and test it with your own number. Save this checklist, and budget for Zoho credits and Meta's per message charges."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 7,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "WhatsApp in Zoho CRM",
+    "big": "Set it up",
+    "sub": "Template first, workflow second"
+   },
+   "lines": [
+    "That is the Zoho CRM WhatsApp integration: included, not free, and set up in a clear order.",
+    "If this saved you time, subscribe. And tell me in the comments which step is blocking you, the number, the verification or the template, because the most common one becomes my next video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM Vibe Explained: Build Apps by Typing (7 Questions)",
+    "badge": "CRM",
+    "badge_sub": "Vibe",
+    "note": "Check Zoho and Meta pages for your country"
+   },
+   "lines": [
+    "Here is my question for you. Are you setting up WhatsApp for sales follow ups, or for payment and order updates? Tell me in the comments.",
+    "Next, watch my Zoho CRM Vibe video, where I build an app in CRM by typing.",
+    "Subscribe for more Zoho how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

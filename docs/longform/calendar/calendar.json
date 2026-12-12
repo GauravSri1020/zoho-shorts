@@ -174,8 +174,9 @@
    "length": "15-20 min",
    "links_to": "Long 30 Dec (go-live checklist)",
    "hook": "Answer the top question in the first 10 s",
-   "status": "Idea",
-   "facts_to_check": "Pull real questions from comments, r/UAE, Zoho Community"
+   "status": "Scheduled",
+   "facts_to_check": "Pull real questions from comments, r/UAE, Zoho Community",
+   "id": "uae-einvoicing-faq"
   },
   {
    "date": "2026-12-17",
@@ -241,7 +242,7 @@
    "length": "30-40 s",
    "links_to": "Long 23 Dec (Wave 25)",
    "hook": "One number decides it: SAR 187,500",
-   "status": "Idea",
+   "status": "Spec ready",
    "facts_to_check": "ZATCA news: revenue over SAR 187,500 in 2022-2025, integrate by 1 Feb 2027"
   },
   {

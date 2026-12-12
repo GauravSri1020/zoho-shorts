@@ -1,0 +1,1214 @@
+{
+ "id": "uae-einvoicing-faq",
+ "title": "UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027",
+ "structure": "rapid-faq",
+ "hook_type": "question",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/uae-einvoicing-faq.md",
+ "intro_chapter": "Question 1: the start date",
+ "chapters": [
+  "Questions 2 to 4: PDFs and providers",
+  "Questions 5 to 6, 12 and 13: formats and scope",
+  "Questions 7 to 11: the fines",
+  "Questions 14 and 15: Zoho Books cost and setup",
+  "Your action list"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "T I N",
+   "TIN"
+  ],
+  [
+   "T R N",
+   "TRN"
+  ],
+  [
+   "A S P",
+   "ASP"
+  ],
+  [
+   "A S Ps",
+   "ASPs"
+  ],
+  [
+   "Emara Tax",
+   "EmaraTax"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "P D F",
+   "PDF"
+  ],
+  [
+   "P D Fs",
+   "PDFs"
+  ],
+  [
+   "L L C",
+   "LLC"
+  ],
+  [
+   "X M L",
+   "XML"
+  ],
+  [
+   "E Y",
+   "EY"
+  ],
+  [
+   "B to B",
+   "B2B"
+  ],
+  [
+   "B to C",
+   "B2C"
+  ],
+  [
+   "B to G",
+   "B2G"
+  ],
+  [
+   "P I N T A E",
+   "PINT AE"
+  ],
+  [
+   "fifty million dirhams",
+   "AED 50 million"
+  ],
+  [
+   "five thousand dirhams",
+   "AED 5,000"
+  ],
+  [
+   "one hundred dirhams",
+   "AED 100"
+  ],
+  [
+   "two hundred fifty dirhams",
+   "AED 250"
+  ],
+  [
+   "fifty thousand dirhams",
+   "AED 50,000"
+  ],
+  [
+   "forty one dirhams",
+   "AED 41"
+  ],
+  [
+   "first of January, twenty twenty seven",
+   "1 January 2027"
+  ],
+  [
+   "first of July, twenty twenty seven",
+   "1 July 2027"
+  ],
+  [
+   "first of October, twenty twenty seven",
+   "1 October 2027"
+  ],
+  [
+   "thirtieth of October, twenty twenty six",
+   "30 October 2026"
+  ],
+  [
+   "thirty first of March, twenty twenty seven",
+   "31 March 2027"
+  ],
+  [
+   "thirty first of December, twenty twenty eight",
+   "31 December 2028"
+  ],
+  [
+   "one seventy three",
+   "173"
+  ],
+  [
+   "one oh six",
+   "106"
+  ],
+  [
+   "one twenty one nine eight eight",
+   "121988"
+  ],
+  [
+   "zero two three five",
+   "0235"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "15",
+  "l2": "QUESTIONS",
+  "l3": "ANSWERED",
+  "pill": "START DATE 1 JAN 2027",
+  "pose": "point",
+  "accent": "#f5a524"
+ },
+ "tags": [
+  "UAE e-invoicing FAQ",
+  "UAE e-invoicing 2027",
+  "when does UAE e-invoicing start",
+  "is a PDF an e-invoice UAE",
+  "accredited service provider UAE",
+  "UAE e-invoicing penalties",
+  "PINT AE Peppol",
+  "UAE e-invoicing B2C",
+  "Zoho Books UAE e-invoicing",
+  "Zoho Books e-invoicing cost",
+  "is Zoho an accredited service provider",
+  "FTA e-invoicing",
+  "EmaraTax e-invoicing",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "FTA: persons subject to e-invoicing must comply with the legal deadlines and avoid administrative penalties",
+   "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx"
+  },
+  {
+   "name": "UAE Ministry of Finance: e-invoicing initiative (what is and is not an e-invoice, PINT AE)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "UAE Ministry of Finance: pre-approved e-invoicing service providers (list of ASPs)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/"
+  },
+  {
+   "name": "MoF: Cabinet Decision No. 173 of 2026 on violations and administrative penalties (English PDF)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf"
+  },
+  {
+   "name": "MoF announcement, 30 Oct 2026: updated administrative penalties, UAE e-invoicing",
+   "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/"
+  },
+  {
+   "name": "RSM UAE: new e-invoicing penalties under Cabinet Decision 173",
+   "url": "https://www.rsm.global/uae/node/272"
+  },
+  {
+   "name": "EY Tax News: UAE Ministry of Finance releases e-invoicing guidelines",
+   "url": "https://taxnews.ey.com/news/2026-0512-uae-ministry-of-finance-releases-e-invoicing-guidelines"
+  },
+  {
+   "name": "Deloitte Middle East: MoF publishes PINT AE specifications",
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/mof-publishes-pint-ae-specifications-for-e-invoicing.html"
+  },
+  {
+   "name": "Vertex: UAE e-invoicing scope",
+   "url": "https://www.vertexinc.com/index.php/en-gb/node/8087"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing (plans, price, government date)",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing help (setup steps)",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  }
+ ],
+ "description": "UAE e-invoicing FAQ: 15 questions answered before the 1 January 2027 start. When it starts (1 Jan 2027 for revenue of AED 50 million or more, 1 Jul 2027 for others, 1 Oct 2027 for government), why a PDF is not an e-invoice, what an accredited service provider is, whether Zoho is one, PINT AE and Peppol, B2C, the fines (AED 5,000 plus AED 5,000 a month, AED 100 per e-invoice, AED 250 a day), the removed system-failure fine, the VAT group grace period reported by EY, TINs for Tax Groups, what it costs in Zoho Books and how to set it up.\n\nChapters\n{chapters}\n\nSources (checked 12 Dec 2026)\n- FTA: persons subject to e-invoicing must comply with the legal deadlines and avoid administrative penalties: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- UAE Ministry of Finance: e-invoicing initiative: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- UAE Ministry of Finance: pre-approved e-invoicing service providers: https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/\n- MoF: Cabinet Decision No. 173 of 2026 (English PDF): https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf\n- MoF announcement, 30 Oct 2026: updated administrative penalties: https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/\n- RSM UAE: new e-invoicing penalties under Cabinet Decision 173: https://www.rsm.global/uae/node/272\n- EY Tax News: UAE Ministry of Finance releases e-invoicing guidelines: https://taxnews.ey.com/news/2026-0512-uae-ministry-of-finance-releases-e-invoicing-guidelines\n- Deloitte Middle East: MoF publishes PINT AE specifications: https://www.deloitte.com/middle-east/en/services/tax/perspectives/mof-publishes-pint-ae-specifications-for-e-invoicing.html\n- Vertex: UAE e-invoicing scope: https://www.vertexinc.com/index.php/en-gb/node/8087\n- Zoho Books UAE e-invoicing: https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Books UAE e-invoicing help: https://www.zoho.com/ae/books/help/e-invoicing/\n\nGeneral information, not tax or legal advice. Rules and dates can change; always check the latest notices from the Ministry of Finance and the Federal Tax Authority.\nThis video was made with AI-generated voice and visuals; facts were checked against the sources above (checked 12 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or the UAE government.\nNeed help with Zoho Books or UAE e-invoicing setup? Contact GSX Automation.\n\nWhich of the 15 questions was your biggest doubt? Tell us in the comments and we will answer it.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "1 JAN 2027",
+      "label": "go-live: revenue AED 50M or more",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "Federal Tax Authority",
+      "date": "25 Oct 2026",
+      "text": "Persons subject to e-invoicing must meet the legal deadlines",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "calendar",
+      "text": "15 questions, 15 answers",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "UAE E-Invoicing FAQ",
+      "sub": "Every question, answered on screen",
+      "chips": [
+       "Dates",
+       "PDF",
+       "ASP",
+       "Fines",
+       "Zoho Books"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "The top question first: when does UAE e-invoicing start? On the first of January, twenty twenty seven, for businesses with revenue of fifty million dirhams or more.",
+    "Everyone else starts on the first of July, twenty twenty seven. The Federal Tax Authority published both dates on the twenty fifth of October, twenty twenty six.",
+    "That was question one of fifteen. I answer all fifteen here, with the fines, the Zoho Books price and the setup steps.",
+    "Stay for question seven. It is the one that costs five thousand dirhams a month, and it is the one to understand before January."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "dates",
+    "title": "Q1: When does it start?",
+    "items": [
+     {
+      "date": "30 Oct 2026",
+      "label": "Provider deadline: revenue AED 50M or more"
+     },
+     {
+      "date": "1 Jan 2027",
+      "label": "Go-live: revenue AED 50M or more",
+      "big": true
+     },
+     {
+      "date": "31 Mar 2027",
+      "label": "Provider deadline: below AED 50M"
+     },
+     {
+      "date": "1 Jul 2027",
+      "label": "Go-live: below AED 50M"
+     },
+     {
+      "date": "1 Oct 2027",
+      "label": "Go-live: government entities"
+     }
+    ]
+   },
+   "lines": [
+    "Question one in full. Businesses with revenue of fifty million dirhams or more go live on the first of January, twenty twenty seven. They had to appoint a provider by the thirtieth of October, twenty twenty six.",
+    "Businesses below fifty million go live on the first of July, twenty twenty seven. Their provider deadline is the thirty first of March, twenty twenty seven.",
+    "Government entities go live on the first of October, twenty twenty seven. That date comes from Zoho's e-invoicing page, not the F T A notice.",
+    "One honest limit. I could not confirm what happens if you missed the thirtieth of October deadline, or how your revenue is measured. Ask your adviser.",
+    "Why does the split matter? Because your revenue decides your date, your provider deadline and the day fines can start for you.",
+    "If you are close to the line, do not guess. Check your revenue and your own deadline with your accountant this week."
+   ]
+  },
+  {
+   "id": "s02b",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "compare",
+    "title": "Q1: Which side of AED 50M are you?",
+    "left": {
+     "title": "AED 50M or more",
+     "items": [
+      "ASP by 30 Oct 2026",
+      "Go-live 1 Jan 2027"
+     ]
+    },
+    "right": {
+     "title": "Below AED 50M",
+     "items": [
+      "ASP by 31 Mar 2027",
+      "Go-live 1 Jul 2027"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Quick way to place yourself. Two columns, two dates.",
+    "Left: revenue of fifty million dirhams or more. Provider by the thirtieth of October, twenty twenty six. Go live on the first of January, twenty twenty seven.",
+    "Right: below fifty million. Provider by the thirty first of March, twenty twenty seven. Go live on the first of July, twenty twenty seven."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Questions 2 to 4: PDFs and providers"
+   },
+   "lines": [
+    "Questions two to four. PDFs and providers."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Q2: Is a PDF an e-invoice?",
+      "stamp": "NO",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "einvoice",
+      "text": "Structured data, not a picture"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Emailing it changes nothing"
+     }
+    ]
+   },
+   "lines": [
+    "Question two. Is a P D F invoice an e-invoice? No. The Ministry of Finance says P D F, Word, images, scanned copies and emails are not e-invoices.",
+    "An e-invoice is structured data. A P D F is just a picture of an invoice, so a computer cannot read the numbers out of it.",
+    "So if your process is create a P D F and email it, that process has to change before your date."
+   ]
+  },
+  {
+   "id": "s03b",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Q2: Not e-invoices, per the MoF",
+    "items": [
+     "P D F files",
+     "Word documents",
+     "Images",
+     "Scanned copies",
+     "Emails"
+    ]
+   },
+   "lines": [
+    "Here is the Ministry of Finance list in full. P D F files.",
+    "Word documents.",
+    "Images.",
+    "Scanned copies.",
+    "And emails. None of these counts as an e-invoice on its own."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Q3: What is an ASP?",
+    "steps": [
+     [
+      "Your invoice data",
+      "created in your software"
+     ],
+     [
+      "Your A S P",
+      "Accredited Service Provider"
+     ],
+     [
+      "The FTA",
+      "receives the invoice data"
+     ]
+    ],
+    "footer": "The FTA tells in-scope businesses to appoint an ASP"
+   },
+   "lines": [
+    "Question three. What is an A S P, and do I need one? A S P means Accredited Service Provider.",
+    "Your invoice data does not go to the tax authority directly. It travels through an accredited provider, and the F T A tells businesses in scope to appoint one.",
+    "So yes, you need one. The next question is the one every Zoho user asks.",
+    "Think of the provider as the delivery company for your invoice data. You create the invoice, the provider delivers it in the right format.",
+    "The F T A says in scope businesses must appoint one. You do not choose to skip this step."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Q4: Is Zoho an accredited ASP?",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "list updated 9 Dec 2026",
+      "text": "Zoho Software Trading LLC is on the accredited list: number 91, accreditation 121988",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books UAE page",
+      "date": "checked 12 Dec 2026",
+      "text": "Zoho Books connects to the UAE system through this provider",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Question four. Is Zoho an accredited provider? Yes. Zoho Software Trading L L C is on the Ministry of Finance list, number ninety one, accreditation one twenty one nine eight eight.",
+    "The list I checked was updated on the ninth of December, twenty twenty six. Lists change, so check it again before you rely on it.",
+    "Zoho's own page says Zoho Books connects to the UAE system through that provider.",
+    "Why this matters: appointing the provider is the step the biggest fine is built on. We come to that fine in question seven.",
+    "If you use another system, check that its provider is on the same Ministry of Finance list."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Questions 5 to 6, 12 and 13: formats and scope"
+   },
+   "lines": [
+    "Questions five, six, twelve and thirteen. Formats and scope."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Q5: PINT AE, what is it?",
+    "left": {
+     "title": "Old way",
+     "items": [
+      "P D F by email",
+      "A human reads it",
+      "Not an e-invoice"
+     ]
+    },
+    "right": {
+     "title": "PINT AE",
+     "items": [
+      "XML file",
+      "A computer reads it",
+      "Invoices and credit notes"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Question five. What is P I N T A E, and what is Peppol? P I N T A E is the UAE version of the international Peppol specification.",
+    "It defines the X M L format for e-invoices and for credit notes. Not a picture, a file with fixed fields.",
+    "The format covers both invoices and credit notes, so your corrections must go through it too.",
+    "Why should an owner care about a file format? Because your software must produce it. You do not type X M L by hand. Your accounting system creates it for you."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Q5 continued: the five corner model",
+    "stats": [
+     {
+      "value": "5",
+      "label": "corners in the model",
+      "note": "the UAE DCTCE model",
+      "color": "teal"
+     },
+     {
+      "value": "2",
+      "label": "corners are providers",
+      "note": "corners 2 and 3 are ASPs",
+      "color": "amber"
+     },
+     {
+      "value": "1",
+      "label": "corner is the tax authority",
+      "note": "corner 5",
+      "color": "coral"
+     }
+    ],
+    "footer": "Source: MoF; Deloitte"
+   },
+   "lines": [
+    "The UAE uses a five corner model, called D C T C E.",
+    "Corners two and three are the accredited providers. They carry the invoice between the two businesses.",
+    "Corner five is the tax authority. So it sees the invoice data through the providers, never by email.",
+    "That is all you need to know about the model. Your job is simple: create the invoice data correctly and send it through your provider."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Q6: Does it apply to B2C?",
+    "left": {
+     "title": "In scope now",
+     "items": [
+      "B to B: business to business",
+      "B to G: business to government"
+     ]
+    },
+    "right": {
+     "title": "Not now",
+     "items": [
+      "B to C: sales to consumers",
+      "Excluded until a later phase"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      2,
+      "L0",
+      "R0"
+     ]
+    ]
+   },
+   "lines": [
+    "Question six. Does it apply to B to C? The mandatory scope is B to B and B to G.",
+    "Sales to consumers are currently excluded, until a later phase, according to Vertex. Zoho says it is primarily B to B and B to G, and some document types may be excluded.",
+    "So a shop selling only to walk in customers is not hit first. But a business selling to other businesses is."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Q12: VAT groups and e-invoices",
+    "items": [
+     {
+      "source": "EY Tax News",
+      "date": "25 Feb 2026",
+      "text": "Temporary 24 month grace: 1 Jan 2027 to 31 Dec 2028, VAT group members need not issue e-invoices to one another",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Question twelve. Do invoices between VAT group members count? E Y reports a temporary twenty four month grace period.",
+    "From the first of January, twenty twenty seven to the thirty first of December, twenty twenty eight, group members need not issue e-invoices to one another.",
+    "That is timing only. They are still in scope. And this comes from one adviser report, so confirm it with your own adviser before you plan around it.",
+    "A simple example. Two companies in the same VAT group invoice each other. Under this reported grace period, that internal invoice does not need to be an e-invoice yet.",
+    "But an invoice to a customer outside the group is a different case. Do not stretch the grace period beyond what E Y wrote."
+   ]
+  },
+  {
+   "id": "s09b",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Q12: EY REPORTS",
+    "big": "24 MONTHS",
+    "sub": "timing only, still in scope"
+   },
+   "lines": [
+    "Remember the number: twenty four months, and it is a timing relief only.",
+    "I would not promise it to anyone. One source, so verify it."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "office",
+      "text": "Q13: Tax Group, one TIN?"
+     },
+     {
+      "pose": "shrug",
+      "prop": "doc",
+      "text": "Group TIN cannot be used",
+      "stamp": "NO",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "gov",
+      "text": "Each member: its own TIN"
+     }
+    ]
+   },
+   "lines": [
+    "Question thirteen. Does a Tax Group use one T I N? No.",
+    "The F T A says the group T I N cannot be used. Each Tax Group member uses its own T I N.",
+    "So if you run several companies in one group, collect every member's T I N before you set up."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Questions 7 to 11: the fines"
+   },
+   "lines": [
+    "Questions seven to eleven. The fines. This is the part that costs money."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Now the questions that cost money"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Source: Cabinet Decision 173 of 2026"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "4 fines. 4 answers."
+     }
+    ]
+   },
+   "lines": [
+    "Now the part nobody wants to hear. Five questions about fines, and one of them has a quiet surprise at the end.",
+    "Every amount comes from the penalty table of Cabinet Decision one seventy three of twenty twenty six, which I read in the official English P D F.",
+    "Let us start with the big one."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Q7: Fine for no ASP",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "first instance",
+      "note": "+ AED 5,000 each further month or part month",
+      "color": "coral"
+     },
+     {
+      "value": "AED 50,000",
+      "label": "maximum",
+      "note": "in 12 consecutive months",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Cabinet Decision 173 of 2026, annex row 1"
+   },
+   "lines": [
+    "Question seven. What is the fine for not appointing a provider? Five thousand dirhams for the first instance.",
+    "Then another five thousand dirhams for each further month, or part of a month. The most it can reach is fifty thousand dirhams in twelve consecutive months.",
+    "I could not confirm how the official text counts a first instance, so do not plan around a loophole. Appoint the provider.",
+    "A tip from my side. Put the provider deadline in your calendar today, and tell the person who owns your invoicing."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Q8: PER E-INVOICE",
+    "big": "AED 100",
+    "sub": "cap AED 5,000 per calendar month"
+   },
+   "lines": [
+    "Question eight. Is there a fine per invoice? Yes. One hundred dirhams for each e-invoice not issued and transmitted, and the same for each e-credit note.",
+    "Each of those two fines is capped at five thousand dirhams per calendar month. Fifty missed invoices reach the cap.",
+    "Do the maths with me. Fifty invoices times one hundred dirhams is five thousand. That is the monthly cap for that fine.",
+    "A thousand missed invoices would be one hundred thousand on paper, but the cap holds it at five thousand. The cap is not a reason to relax. It is just the ceiling."
+   ]
+  },
+  {
+   "id": "s13b",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Where the caps bite (arithmetic)",
+    "stats": [
+     {
+      "value": "50",
+      "label": "missed invoices",
+      "note": "50 x AED 100 = AED 5,000",
+      "color": "amber"
+     },
+     {
+      "value": "20",
+      "label": "days of delay",
+      "note": "20 x AED 250 = AED 5,000",
+      "color": "coral"
+     }
+    ],
+    "footer": "Arithmetic from Cabinet Decision 173 rates"
+   },
+   "lines": [
+    "Two quick sums, my own arithmetic from the official rates.",
+    "Fifty missed invoices at one hundred dirhams reach the monthly cap of five thousand.",
+    "Twenty days of data delay at two hundred fifty dirhams reach the same five thousand.",
+    "Both can happen in a single messy month, so do not wait for a problem to start fixing it."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "office",
+      "text": "Q9: Business details change"
+     },
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "AED 250 per day of delay"
+     },
+     {
+      "pose": "point",
+      "prop": "server",
+      "text": "Tell your ASP. Cap: AED 5,000 a month"
+     }
+    ]
+   },
+   "lines": [
+    "Question nine. Is there a fine for not updating registered data? Yes. Your details registered with the authority can change.",
+    "If you are late telling your provider, it is two hundred fifty dirhams for each day of delay.",
+    "That fine is capped at five thousand dirhams per calendar month. Twenty days of delay reach it, so tell your provider the same day."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Q10: The system-failure fine",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "The AED 1,000 a day fine for system failure under Cabinet Decision 106 of 2025 is removed. Decision 173 replaces it.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Question ten. What happened to the system failure fine? It is gone.",
+    "The old decision, one oh six of twenty twenty five, had a fine of one thousand dirhams a day. The Ministry of Finance announced on the thirtieth of October that the new decision removes it.",
+    "If a website still quotes that fine, the page is out of date.",
+    "Why does this matter? Old articles are still on the first page of search results. Check the date of anything you read about fines."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Q11: Fined before my date?",
+    "left": {
+     "title": "Joined voluntarily",
+     "items": [
+      "Excepted from the fines",
+      "Cabinet Decision 173, Art. 2.2",
+      "Voluntary use open since 1 Jul 2026"
+     ]
+    },
+    "right": {
+     "title": "Mandatory date passed",
+     "items": [
+      "Fines can apply",
+      "From your own date",
+      "Per RSM summary"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Question eleven. Can I be fined before my mandatory date, or if I joined voluntarily? Voluntary users are excepted from this penalty regime, under Article two point two.",
+    "And RSM's summary says fines apply only after your own mandatory date. So a business that starts in July is not fined in January.",
+    "Voluntary use has been open since the first of July, twenty twenty six, so you can practise early without that risk."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "All fines on one card",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "no ASP: per month",
+      "note": "max AED 50,000 in 12 months",
+      "color": "coral"
+     },
+     {
+      "value": "AED 100",
+      "label": "per e-invoice / credit note",
+      "note": "max AED 5,000 a month",
+      "color": "amber"
+     },
+     {
+      "value": "AED 250",
+      "label": "per day: data not updated",
+      "note": "max AED 5,000 a month",
+      "color": "teal"
+     }
+    ],
+    "footer": "Source: Cabinet Decision 173 of 2026"
+   },
+   "lines": [
+    "Here are all the fines on one card, so you can pause and screenshot it.",
+    "The first fine is five thousand dirhams a month with no provider. Then one hundred dirhams per document, and two hundred fifty dirhams per day for stale data.",
+    "Fixing the provider first kills the biggest meter.",
+    "Notice the pattern: one fine counts months, one counts documents, one counts days. Different meters, different caps."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Questions 14 and 15: Zoho Books cost and setup"
+   },
+   "lines": [
+    "Questions fourteen and fifteen. Zoho Books, cost and setup."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Q14: What does it cost in Zoho Books?",
+    "stats": [
+     {
+      "value": "100",
+      "label": "free transactions",
+      "note": "Professional plan and higher",
+      "color": "teal"
+     },
+     {
+      "value": "AED 41",
+      "label": "per 100 more",
+      "note": "packs do not expire",
+      "color": "amber"
+     },
+     {
+      "value": "1",
+      "label": "transaction per document",
+      "note": "each e-invoice, credit note or fetched bill",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho Books UAE page, price checked 12 Dec 2026"
+   },
+   "lines": [
+    "Question fourteen. What does e-invoicing cost in Zoho Books? The first one hundred e-invoicing transactions are free on the Professional plan and higher.",
+    "After that, packs start from forty one dirhams per hundred, and the packs do not expire.",
+    "Each e-invoice or credit note you push counts as one transaction. So does each vendor bill you fetch.",
+    "A quick example. Say you send one hundred invoices and ten credit notes a month. That is one hundred ten transactions, so you would use the free hundred and then buy a pack.",
+    "I am not quoting a total, because your own volume decides it. Count your documents first, then compare to the free hundred."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Q14: Which plan?",
+    "left": {
+     "title": "Professional and higher",
+     "items": [
+      "E-invoicing available",
+      "First 100 transactions free"
+     ]
+    },
+    "right": {
+     "title": "Plans below Professional",
+     "items": [
+      "No e-invoicing",
+      "Upgrade first"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "The plan matters. On Professional and higher, e-invoicing is available with the free hundred.",
+    "Plans below Professional have no e-invoicing, so upgrade first. Prices change, so check the Zoho page on the day you buy."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Q15: Set it up in Zoho Books",
+    "steps": [
+     [
+      "Settings",
+      "E-Invoicing, under Taxes & Compliance"
+     ],
+     [
+      "Setup Now",
+      "Business name, TIN, TRN, address, FTA email"
+     ],
+     [
+      "EmaraTax",
+      "E-Invoicing, list of ASPs"
+     ],
+     [
+      "Select provider",
+      "Zoho Software Trading LLC"
+     ],
+     [
+      "Verify & Complete Setup",
+      "back in Zoho Books"
+     ]
+    ],
+    "footer": "As described on Zoho's help page"
+   },
+   "lines": [
+    "Question fifteen. How do I set it up? Step one: in Zoho Books open Settings, then E-Invoicing under Taxes and Compliance, and click Setup Now.",
+    "Step two: check your business name, T I N, T R N, address and F T A email.",
+    "Step three: go to Emara Tax, open E-Invoicing, and look at the list of providers.",
+    "Step four: select Zoho Software Trading L L C.",
+    "Step five: back in Zoho Books, click Verify and Complete Setup.",
+    "That is the whole path. It looks short, but the EmaraTax step needs your login, so do not leave it for the last day.",
+    "Menu names can change, so follow the labels on your own screen."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Peppol ID: 0235 + 10-digit TIN"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "TIN = first 10 digits of the 15-digit TRN"
+     },
+     {
+      "pose": "worried",
+      "prop": "einvoice",
+      "text": "Pushed documents can't be edited"
+     }
+    ]
+   },
+   "lines": [
+    "Three details from Zoho's help page. Your Peppol I D is zero two three five followed by your ten digit T I N.",
+    "And your T I N is the first ten digits of your fifteen digit T R N, so you do not need to hunt for it.",
+    "Documents show Yet To Be Pushed, Pushed or Failed. A pushed document cannot be edited. You fix it with a credit note."
+   ]
+  },
+  {
+   "id": "s21b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Recap: questions 1 to 6",
+    "items": [
+     "Q1: 1 Jan 2027 or 1 Jul 2027",
+     "Q2: a P D F is not an e-invoice",
+     "Q3: you need an A S P",
+     "Q4: Zoho is on the list",
+     "Q5: PINT AE, X M L",
+     "Q6: B to B and B to G first"
+    ]
+   },
+   "lines": [
+    "Quick recap. Question one: first of January or first of July, twenty twenty seven.",
+    "Question two: a P D F is not an e-invoice.",
+    "Question three: you need an accredited provider.",
+    "Question four: Zoho is on the Ministry list.",
+    "Question five: P I N T A E is the X M L format.",
+    "Question six: B to B and B to G come first."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your action list"
+   },
+   "lines": [
+    "Last part. Your action list."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Before 1 January: 5 actions",
+    "items": [
+     "Find your go-live date (Q1)",
+     "Stop relying on PDFs (Q2)",
+     "Appoint your ASP (Q3, Q4, Q7)",
+     "Check your plan and credits (Q14)",
+     "Finish setup, send a test (Q15)"
+    ]
+   },
+   "lines": [
+    "First, find your own go-live date from question one. Revenue decides it.",
+    "Second, stop treating a P D F as an invoice. Question two.",
+    "Third, appoint your provider. That kills the biggest fine.",
+    "Fourth, check your Zoho Books plan and your e-invoicing credits.",
+    "Fifth, finish setup in Zoho Books and watch the status of your first documents."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Check it yourself",
+    "items": [
+     {
+      "source": "FTA and MoF",
+      "date": "checked 12 Dec 2026",
+      "text": "All sources are linked in the description. Rules can still change.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not trust me, trust the sources. Every link is in the description, and I checked them on the twelfth of December, twenty twenty six.",
+    "If this FAQ saved you a mistake, subscribe to G S X Automation. I update this topic whenever a rule changes.",
+    "And if you are an accountant or a Zoho partner, share this with your clients. A clear answer to these questions saves you a lot of calls."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "UAE E-Invoicing Go-Live Checklist (30 Dec)",
+    "badge": "CHECKLIST",
+    "badge_sub": "go-live 30 Dec",
+    "note": "Which of the 15 questions was your biggest doubt? Comment below"
+   },
+   "lines": [
+    "Now tell me in the comments: which of the fifteen questions was your biggest doubt? I read every one.",
+    "Next: the go-live checklist, coming on the thirtieth of December.",
+    "Rules can still change, so check the latest notices from the Ministry of Finance and the F T A. This is general information, not tax or legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

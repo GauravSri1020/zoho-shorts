@@ -104,3 +104,11 @@ apps:
       - {q: "Which Zoho CRM edition do I need for WhatsApp?", status: open}
       - {q: "Do I need Meta Business verification for Zoho CRM WhatsApp?", status: open}
       - {q: "How do WhatsApp template messages get approved?", status: open}
+  added_2026_12_12:
+    found_in: [search results + official/Big-4 pages opened 12 Dec 2026 (EY, KPMG, Zoho e-invoicing page, Zoho blog 11 Dec); not confirmed PAA]
+    questions:
+      - {q: "Does Saudi ZATCA Wave 25 (SAR 187,500) include my business? Which years of revenue count?", status: short, video: flow-20261221-zatca-wave25}
+      - {q: "Who must integrate with Fatoora by 1 February 2027 and how will I be notified?", status: open}
+      - {q: "Do invoices between VAT-group members need e-invoices in the UAE? (EY: 24-month grace 2027-2028)", status: long, video: uae-einvoicing-faq}
+      - {q: "How much does UAE e-invoicing cost in Zoho Books (first 100 free, then AED 41 per 100)?", status: long, video: uae-einvoicing-faq}
+      - {q: "Can I use a Zoho Marketplace WhatsApp extension instead of the native CRM channel?", status: long, video: zoho-crm-whatsapp-setup}

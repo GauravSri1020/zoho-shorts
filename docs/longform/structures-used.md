@@ -28,3 +28,6 @@ date | type | id | structure | hook_type | title
 2026-12-10 | long | zoho-books-beginners-faq | step-by-step-tutorial | question | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits
 2026-12-10 | long | uae-einvoicing-penalties | teardown-explained | result-first | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)
 2026-12-10 | long | uae-pdf-not-einvoice | myth-vs-fact | contrarian | A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)
+2026-12-12 | long | zoho-crm-whatsapp-setup | before-after-demo | result-first | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)
+2026-12-21 | short | flow-20261221-zatca-wave25 | rapid-faq | number | Saudi ZATCA Wave 25: Does SAR 187,500 Include You?
+2026-12-12 | long | uae-einvoicing-faq | rapid-faq | question | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027

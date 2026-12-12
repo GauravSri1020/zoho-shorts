@@ -600,3 +600,6 @@ channel.yaml - NICHE SWITCH (active_niche). niches/<niche>.yaml - us niche ki sa
 
 ## 2026-12-10 daily run (brain)
 Made: calendar longs uae-pdf-not-einvoice (11 Dec) + uae-einvoicing-penalties (13 Dec), evergreen zoho-books-beginners-faq (queue/long), 6 calendar Flow specs (17 Dec blocked), doubts bank +10. Local plan-only renders hung >30 min (3 in parallel) - killed; only validator run. First dispatch raced a rejected push -> failed; pull --rebase before dispatching. Report: issue #255.
+
+## 2026-12-12 daily run (brain)
+Backup: backup-2026-12-12-daily-run. No fresh news passed the fact rules. Made: calendar long uae-einvoicing-faq (16 Dec, rapid-faq, 11.9 min, research/uae-einvoicing-faq.md), evergreen zoho-crm-whatsapp-setup (queue/long, before-after-demo, 4 PODCAST on real CRM screens; Business Messaging has no screenshot -> said so on screen), Flow spec flow-20261221-zatca-wave25 (EY + KPMG; zatca.gov.sa timed out). Doubts bank +5. No local renders (hung last time); validator only. Fixed an unbacked "most owners get it wrong" line. Open: EY VAT-group grace is single-source; 14-business-day rule still unverified.
