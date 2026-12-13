@@ -2117,3 +2117,34 @@ screens:
       - 259
       - 100
       - 34
+  flow/create_flow:
+    file: flow/create_flow.jpg
+    size: [1150, 631]
+    about: "Zoho Flow > Create flow form: Zia 'Turn your ideas into flows' (Try It Now - Zia builds the flow from a description), Flow Name, Choose Folder, New folder, Description, Tags, Explore Gallery of pre-built flows"
+    targets:
+      "Try It Now": [911, 110, 120, 33]
+      "Flow Name": [528, 226, 524, 36]
+      "New folder": [956, 313, 96, 34]
+      "Description": [528, 399, 524, 70]
+      "Explore Gallery": [795, 576, 122, 35]
+  flow/choose_trigger:
+    file: flow/choose_trigger.jpg
+    size: [1150, 631]
+    about: "Zoho Flow builder > Choose the event that triggers your flow: App (event in an app, e.g. new lead in Zoho CRM), Schedule (one-time or recurring), Webhook (data from an app or code via a unique URL), URL polling, Email, RSS/Atom Feed; Summary / Builder / History tabs, flow ON/OFF switch"
+    targets:
+      "App": [137, 337, 120, 35]
+      "Schedule": [482, 337, 120, 35]
+      "Webhook": [828, 337, 120, 35]
+      "Configure": [828, 337, 120, 35]
+      "Builder": [400, 0, 86, 46]
+      "YOUR FLOW IS OFF": [939, 8, 150, 32]
+  flow/webhook_trigger:
+    file: flow/webhook_trigger.jpg
+    size: [1150, 631]
+    about: "Zoho Flow > Webhook Trigger > Configure: choose payload format (JSON, FORM DATA, PLAIN TEXT) and copy the webhook URL to paste in your app or code (e.g. Shopify abandoned-cart webhook), then Next"
+    targets:
+      "JSON": [563, 138, 540, 78]
+      "FORM DATA": [563, 232, 540, 95]
+      "Copy": [983, 506, 120, 36]
+      "webhook URL": [563, 506, 410, 36]
+      "Next": [998, 579, 120, 36]
