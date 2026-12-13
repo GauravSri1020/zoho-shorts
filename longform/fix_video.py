@@ -48,6 +48,17 @@ def main(req_path):
             print(f"[fix] {vid}: now public at {r['publish_at']}")
         if not (r.get("title") or r.get("tags") or r.get("description_prepend") or r.get("thumb")):
             return
+    if r.get("thumb_script"):
+        # 13 Dec 2026: re-render the thumbnail from a script's "thumb" block on the runner (thumb.py falls back to a
+        # real presenter pose and refuses a thumbnail without the face) and set it - no file upload needed.
+        from longform.thumb import build
+        out = Path("thumb.jpg")
+        build(r["thumb_script"], str(out))
+        from googleapiclient.http import MediaFileUpload
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(out), mimetype="image/jpeg")).execute()
+        print(f"[fix] {vid}: thumbnail re-rendered from {r['thumb_script']} and set")
+        if not (r.get("title") or r.get("tags") or r.get("description_prepend") or r.get("thumb")):
+            return
     yt.videos().update(part="snippet", body={"id": vid, "snippet": sn}).execute()
     print(f"[fix] {vid}: title / description / {len(sn['tags'])} tags updated")
     if r.get("thumb"):
