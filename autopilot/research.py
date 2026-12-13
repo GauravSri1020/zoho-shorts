@@ -26,6 +26,12 @@ as how what why when who new now your you our we they their about into over afte
 will has have had do does did vs via using use how-to get gets make makes 2025 2026 2027""".split())
 
 
+OFF_TOPIC = re.compile(
+    r"live score|lineups?|\bh2h\b|head to head|football|soccer|cricket|\bfc\b|\bmatch(es)?\b|league|"
+    r"sridhar vembu|vembu|co-?founder|milk|farm|village|arattai|ulaa|sim binding|messaging app|"
+    r"stock price|share price|ipo\b|horoscope|movie|film|celebrity", re.I)
+
+
 def _clean(html):
     text = re.sub(r"<[^>]+>", " ", html or "")
     return re.sub(r"\s+", " ", unescape(text)).strip()
@@ -181,6 +187,12 @@ def fetch(already_covered, lookback_days=LOOKBACK_DAYS, covered_titles=None):
         news = _read(FEEDS, time.time() - NEWS_MAX_AGE_HOURS * 3600, covered, seen_titles, "news")
         community = _read(COMMUNITY_FEEDS, time.time() - lookback_days * 86400, covered, seen_titles, "question")
         news = _cluster(news)
+        # 13 Dec 2026 (run #408 picked "Falabella vs Zoho live score" and "Sridhar Vembu: AI and fresh milk"):
+        # only business news a Zoho user can ACT on - no sport, no founder opinion pieces, no consumer apps.
+        _off = [it for it in news if OFF_TOPIC.search(it.get("title", ""))]
+        news = [it for it in news if it not in _off]
+        for it in _off[:10]:
+            print(f"[research] off-topic, skipped: {it.get('title', '')[:90]}")
         before = len(news)  # 10 Nov 2026: a story that already became a Short never comes back (other link / publisher)
         news = [it for it in news if not any(_same_story(_story_terms(it["title"]), d) for d in done)]
         if before != len(news):
