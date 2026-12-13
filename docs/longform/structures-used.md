@@ -31,3 +31,5 @@ date | type | id | structure | hook_type | title
 2026-12-12 | long | zoho-crm-whatsapp-setup | before-after-demo | result-first | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)
 2026-12-21 | short | flow-20261221-zatca-wave25 | rapid-faq | number | Saudi ZATCA Wave 25: Does SAR 187,500 Include You?
 2026-12-12 | long | uae-einvoicing-faq | rapid-faq | question | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027
+2026-12-13 | long | zoho-sign-legal-secure | news-impact-action | news | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset
+2026-12-13 | short | flow-20261213-zoho-sign-links | step-by-step-tutorial | question | Zoho Sign Link Says Expired? Why and What to Do

@@ -603,3 +603,6 @@ Made: calendar longs uae-pdf-not-einvoice (11 Dec) + uae-einvoicing-penalties (1
 
 ## 2026-12-12 daily run (brain)
 Backup: backup-2026-12-12-daily-run. No fresh news passed the fact rules. Made: calendar long uae-einvoicing-faq (16 Dec, rapid-faq, 11.9 min, research/uae-einvoicing-faq.md), evergreen zoho-crm-whatsapp-setup (queue/long, before-after-demo, 4 PODCAST on real CRM screens; Business Messaging has no screenshot -> said so on screen), Flow spec flow-20261221-zatca-wave25 (EY + KPMG; zatca.gov.sa timed out). Doubts bank +5. No local renders (hung last time); validator only. Fixed an unbacked "most owners get it wrong" line. Open: EY VAT-group grace is single-source; 14-business-day rule still unverified.
+
+## 2026-12-13 daily run (brain)
+Backup: backup-2026-12-13-daily-run (from origin/main; no local main in the runner). No calendar long due (next: 18 Dec VAT credits, picked up 14 Dec run). Made: long zoho-sign-legal-secure (news-impact-action, 11.1 min, boards only, no Sign screens; research from Zoho Sign help/legality/security/pricing pages; KSA law not verified -> said "check separately") in queue/long; Flow spec flow-20261213-zoho-sign-links; doubts bank +5. 17 Dec VAT-credits Short still blocked (no official FTA page, advisers disagree on periods 2018-2020/2021). No local renders (hung before). Queue/long now 3.

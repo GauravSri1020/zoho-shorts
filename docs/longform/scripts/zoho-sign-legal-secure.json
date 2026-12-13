@@ -1,0 +1,1181 @@
+{
+ "id": "zoho-sign-legal-secure",
+ "title": "Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset",
+ "structure": "news-impact-action",
+ "hook_type": "news",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-sign-legal-secure.md",
+ "intro_chapter": "The link reset, in 30 seconds",
+ "chapters": [
+  "What Zoho changed",
+  "Is Zoho Sign secure?",
+  "Who must act now",
+  "Is Zoho Sign legally binding?",
+  "Is Zoho Sign free?",
+  "Your action plan"
+ ],
+ "caption_fix": [
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "O T P",
+   "OTP"
+  ],
+  [
+   "S M S",
+   "SMS"
+  ],
+  [
+   "A P I",
+   "API"
+  ],
+  [
+   "S D K",
+   "SDK"
+  ],
+  [
+   "U R L",
+   "URL"
+  ],
+  [
+   "U A E",
+   "UAE"
+  ],
+  [
+   "P D F",
+   "PDF"
+  ],
+  [
+   "D S C",
+   "DSC"
+  ],
+  [
+   "H S M",
+   "HSM"
+  ],
+  [
+   "F I P S",
+   "FIPS"
+  ],
+  [
+   "S S L",
+   "SSL"
+  ],
+  [
+   "T L S",
+   "TLS"
+  ],
+  [
+   "S O C",
+   "SOC"
+  ],
+  [
+   "I S O",
+   "ISO"
+  ],
+  [
+   "e K Y C",
+   "eKYC"
+  ],
+  [
+   "E U",
+   "EU"
+  ],
+  [
+   "K B A",
+   "KBA"
+  ],
+  [
+   "U S B",
+   "USB"
+  ],
+  [
+   "U T C",
+   "UTC"
+  ],
+  [
+   "I T Act",
+   "IT Act"
+  ],
+  [
+   "A E S",
+   "AES"
+  ],
+  [
+   "seven point one point two",
+   "7.1.2"
+  ],
+  [
+   "four point ten point two",
+   "4.10.2"
+  ],
+  [
+   "seventh of December, twenty twenty six",
+   "7 December 2026"
+  ],
+  [
+   "thirteenth of December, twenty twenty six",
+   "13 December 2026"
+  ],
+  [
+   "eleven fifty nine P M",
+   "23:59"
+  ],
+  [
+   "forty six of twenty twenty one",
+   "46 of 2021"
+  ],
+  [
+   "two fifty six",
+   "256"
+  ],
+  [
+   "fourteen day",
+   "14-day"
+  ],
+  [
+   "support at zohosign dot com",
+   "support@zohosign.com"
+  ],
+  [
+   "support at e u dot zohosign dot com",
+   "support@eu.zohosign.com"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO SIGN",
+  "l1": "LEGAL?",
+  "l2": "SECURE?",
+  "l3": "LINKS RESET",
+  "pill": "DEC 2026",
+  "pose": "worried",
+  "accent": "#f5a524"
+ },
+ "tags": [
+  "Zoho Sign",
+  "is Zoho Sign legally binding",
+  "is Zoho Sign secure",
+  "is Zoho Sign free",
+  "Zoho Sign UAE",
+  "Zoho Sign India",
+  "Zoho Sign signing link",
+  "Zoho Sign recipient authentication",
+  "e-signature UAE",
+  "e-signature India",
+  "Zoho Sign vs DocuSign",
+  "Zoho Sign free plan limits",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "Zoho: invalidation and regeneration of all signing and document links in Zoho Sign",
+   "url": "https://help.zoho.com/portal/en/community/topic/important-invalidation-and-regeneration-of-all-signing-and-document-links-in-zoho-sign"
+  },
+  {
+   "name": "Zoho: signing link expiration in Zoho Sign (announcement)",
+   "url": "https://help.zoho.com/portal/en/community/topic/signing-link-expiration-in-zoho-sign"
+  },
+  {
+   "name": "Zoho Sign help: recipient authentication",
+   "url": "https://help.zoho.com/portal/en/kb/zoho-sign/admin-guide/account-settings/sending-options/articles/recipient-authentication"
+  },
+  {
+   "name": "Zoho Sign: security",
+   "url": "https://www.zoho.com/sign/security.html"
+  },
+  {
+   "name": "Zoho Sign: pricing",
+   "url": "https://www.zoho.com/sign/pricing/"
+  },
+  {
+   "name": "Zoho Sign: e-signature legality in the UAE (Zoho's own reading)",
+   "url": "https://www.zoho.com/sign/electronic-signatures/legality/united-arab-emirates.html"
+  },
+  {
+   "name": "Zoho Sign: e-signature legality in India (Zoho's own reading)",
+   "url": "https://www.zoho.com/sign/electronic-signatures/legality/india.html"
+  }
+ ],
+ "description": "Is Zoho Sign legally binding and secure? Zoho replaced all existing signing links after a researcher reported a link flaw. What changed, who must act (senders and SignForm owners), the recipient authentication setting Zoho recommends, what Zoho's pages say about UAE and Indian law, the India exceptions, why Saudi Arabia must be checked separately, and what the free plan gives you (1 user, 5 envelopes a month) plus where credits are needed.\n\nChapters\n{chapters}\n\nSources (checked 13 Dec 2026)\n- Zoho: invalidation and regeneration of all signing and document links in Zoho Sign: https://help.zoho.com/portal/en/community/topic/important-invalidation-and-regeneration-of-all-signing-and-document-links-in-zoho-sign\n- Zoho: signing link expiration in Zoho Sign (announcement): https://help.zoho.com/portal/en/community/topic/signing-link-expiration-in-zoho-sign\n- Zoho Sign help: recipient authentication: https://help.zoho.com/portal/en/kb/zoho-sign/admin-guide/account-settings/sending-options/articles/recipient-authentication\n- Zoho Sign: security: https://www.zoho.com/sign/security.html\n- Zoho Sign: pricing: https://www.zoho.com/sign/pricing/\n- Zoho Sign: e-signature legality in the UAE (Zoho's own reading): https://www.zoho.com/sign/electronic-signatures/legality/united-arab-emirates.html\n- Zoho Sign: e-signature legality in India (Zoho's own reading): https://www.zoho.com/sign/electronic-signatures/legality/india.html\n\nGeneral information, not legal advice. Legal points come from Zoho's own pages, which are the vendor's reading of the law. Saudi Arabia was not verified: check it separately. Pages and rules can change.\nThis video was made with AI-generated voice and visuals; facts were checked against the sources above (checked 13 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or any government.\nNeed help with Zoho setup or automation? Contact GSX Automation.\n\nDid your Zoho Sign links break, and which question worried you most: legal, security or the free plan? Tell us in the comments.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "ALL LINKS",
+      "label": "existing signing links replaced",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "Zoho Sign notice",
+      "date": "checked 13 Dec 2026",
+      "text": "Old signing and document links invalidated and regenerated",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "lock",
+      "text": "Legal? Secure? Free?",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Is Zoho Sign Safe?",
+      "sub": "Law, security, free plan, link reset",
+      "chips": [
+       "UAE",
+       "India",
+       "Free plan",
+       "Security"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Zoho just cancelled every existing Zoho Sign signing link, on every envelope, in every status. If you sent a contract by email, S M S or WhatsApp, the old link no longer works.",
+    "Zoho says an independent researcher reported a link security flaw through its bug bounty, and that it has seen no impact on customer data so far. The public form deadline already passed on the seventh of December.",
+    "So is Zoho Sign secure? Is it legally binding in the U A E and India? And is the free plan really free? I answer all three, with official sources, checked on the thirteenth of December, twenty twenty six.",
+    "Stay to the end. There is one setting, a few clicks long, that Zoho itself recommends, and most senders never switch it on."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "What Zoho changed"
+   },
+   "lines": [
+    "First, what exactly happened to the links."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "The reset in three steps",
+    "steps": [
+     [
+      "A researcher reports a flaw",
+      "U R L security vulnerability, via the bug bounty"
+     ],
+     [
+      "Zoho replaces old links",
+      "envelopes and SignForm public links"
+     ],
+     [
+      "Old link shows expired",
+      "recipient can request a new one"
+     ]
+    ],
+    "footer": "Source: Zoho Sign community notice"
+   },
+   "lines": [
+    "Here is the sequence. An independent researcher reported a U R L security vulnerability to Zoho through its bug bounty program.",
+    "Zoho then invalidated and regenerated the signing and document links for all existing envelopes, and the public links of all existing SignForms. The notice says this was effective immediately.",
+    "If a recipient opens an old link, they see an expired message with a button to generate a new link. That new link goes only to them, by the delivery method the sender chose, like email or S M S."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "What broke, what did not",
+    "left": {
+     "title": "Replaced",
+     "items": [
+      "Email, S M S, WhatsApp links",
+      "Envelopes in any status",
+      "Public SignForm links"
+     ]
+    },
+    "right": {
+     "title": "Not affected",
+     "items": [
+      "Links inside the Zoho app",
+      "A P I and S D K embeds",
+      "Items created after the update"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the practical question. What exactly was affected?",
+    "Replaced: the links sent by email, S M S and WhatsApp, for envelopes in any status, plus every existing SignForm public link.",
+    "Not affected, according to Zoho: links used inside the Zoho Sign app, embedded integrations through the A P I or S D K, and envelopes or SignForms created after the update."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "envelope",
+      "text": "Client clicks an old link",
+      "stamp": "EXPIRED",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "phone",
+      "text": "Client taps for a new link",
+      "color": "teal"
+     },
+     {
+      "pose": "shrug",
+      "prop": "clock",
+      "text": "Contract waits. Deal slows.",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Picture a real case. You sent a contract last week. Your client opens the email today and sees an expired message instead of the document.",
+    "The client can ask for a new link, and it comes only to them. So nothing is lost, and the request itself is not deleted.",
+    "But if the client does not understand the message, the deal slows down. So the smart move is to tell your pending signers before they get confused."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "dates",
+    "title": "Timeline of the reset",
+    "items": [
+     {
+      "date": "Reset",
+      "label": "old links replaced, effective immediately",
+      "color": "coral"
+     },
+     {
+      "date": "23:59 UTC, 7 Dec",
+      "label": "outdated SignForm URLs auto-invalidated",
+      "color": "amber",
+      "big": true
+     },
+     {
+      "date": "13 Dec",
+      "label": "deadline passed, we checked the notice",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the timeline. First, the reset itself, which Zoho says was effective immediately.",
+    "Then the SignForm deadline. Outdated public form links were automatically invalidated at eleven fifty nine P M U T C on the seventh of December, twenty twenty six, whether or not the owner had made a new one.",
+    "Today is the thirteenth, so that deadline is already behind us. If you own a SignForm, check it now."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Is Zoho Sign secure?"
+   },
+   "lines": [
+    "Chapter two. After a link flaw, is Zoho Sign secure?"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "What Zoho itself says",
+    "items": [
+     {
+      "source": "Zoho Sign community notice",
+      "date": "checked 13 Dec 2026",
+      "text": "Flaw found by an independent researcher. No security impact on customer data observed so far.",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho Sign security page",
+      "date": "checked 13 Dec 2026",
+      "text": "Open bug bounty program, so outside researchers are invited to report problems.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "I will be fair here. A flaw was found, and that is a reason to pay attention.",
+    "Zoho says it saw no impact on customer data so far. That is the vendor talking, so treat it as a claim, not a proof.",
+    "What I can say is that Zoho runs an open bug bounty, and this fix came from that process. Researchers reported it, and Zoho published a notice about it."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "The security basics on Zoho's page",
+    "stats": [
+     {
+      "value": "AES-256",
+      "label": "encryption of stored documents",
+      "note": "at rest",
+      "color": "teal"
+     },
+     {
+      "value": "SSL / TLS",
+      "label": "encryption while documents travel",
+      "note": "in transit",
+      "color": "sky"
+     },
+     {
+      "value": "SOC 2",
+      "label": "Type II audit listed",
+      "note": "plus I S O 27001",
+      "color": "amber",
+      "count": false
+     }
+    ],
+    "footer": "Source: zoho.com/sign/security"
+   },
+   "lines": [
+    "Now the baseline. Zoho's security page lists these controls.",
+    "Documents are encrypted with A E S two fifty six when stored, and with S S L or T L S while they travel.",
+    "Zoho also lists a S O C two Type Two report and I S O twenty seven thousand and one, among other certifications. Again, these are Zoho's own statements, so ask for the reports if your compliance team needs proof."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "How a signature is protected",
+    "steps": [
+     [
+      "Document hash",
+      "a fingerprint of your file"
+     ],
+     [
+      "Encrypted with a private key",
+      "held in a FIPS compliant H S M"
+     ],
+     [
+      "Zoho-issued certificate",
+      "on the free plan too"
+     ],
+     [
+      "Audit trail",
+      "who signed, when"
+     ]
+    ]
+   },
+   "lines": [
+    "How is the signature itself protected? Zoho says it creates a hash of the document, which is like a fingerprint of the file.",
+    "That hash is encrypted with a private key stored in a hardware security module that is F I P S compliant.",
+    "On the free plan you still get Zoho-issued digital signature certificates, so the document carries a certificate, not just a drawn squiggle.",
+    "And every envelope has an audit trail, the record of who signed and when. Remember that one, because it comes back in the checklist."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "MORE FREE CHECKS",
+    "big": "ONE SETTING",
+    "sub": "enforce recipient authentication"
+   },
+   "lines": [
+    "Now the setting I promised. Zoho recommends recipient authentication, a one time code sent to the signer before they can open the document.",
+    "It is the answer to the exact risk in this story, a link that falls into the wrong hands. A link alone is no longer enough."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Turn on recipient authentication",
+    "steps": [
+     [
+      "Settings",
+      "Account settings"
+     ],
+     [
+      "Sending options",
+      "Recipient authentication"
+     ],
+     [
+      "Tick Enforce Authentication",
+      "tick the box"
+     ],
+     [
+      "Choose how the code is sent",
+      "S M S, via third party providers"
+     ]
+    ],
+    "footer": "Other options: EU eID (EU), Dynamic KBA (US)"
+   },
+   "lines": [
+    "Here is the path in Zoho Sign. Open Settings, then Account settings.",
+    "Go to Sending options, then Recipient authentication.",
+    "Tick Enforce Authentication.",
+    "Then choose how the code is delivered. The official guide lists S M S, sent through third party providers. There are also E U e I D for Europe and Dynamic K B A for the United States, which do not matter for most of our viewers.",
+    "One honest note: per the pricing page, S M S needs credits, so check that before you enforce it for every signer."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Who must act now"
+   },
+   "lines": [
+    "Chapter three. Who has to do something this week?"
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Sender or SignForm owner?",
+    "left": {
+     "title": "Sender of envelopes",
+     "items": [
+      "Tell pending signers",
+      "Old link shows expired",
+      "Signer gets a new link"
+     ]
+    },
+    "right": {
+     "title": "SignForm owner",
+     "items": [
+      "Look for Outdated label",
+      "Generate a new public URL",
+      "Replace it everywhere"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "There are two kinds of readers here, so I split the action list.",
+    "If you send envelopes: you do not have to resend everything. Old links show an expired message, and the signer can request a new one. Just warn people who have a pending document.",
+    "If you own SignForms, the public links you shared are the problem. Old URLs show an Outdated label on the SignForms page, with a button to generate a new public URL.",
+    "Then replace the old URL everywhere you shared or embedded it, like your website or your email footer."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Do this today",
+    "items": [
+     "Update the Zoho Sign mobile app",
+     "Check SignForms for Outdated",
+     "Replace old URLs on your site",
+     "Warn pending signers",
+     "Switch on Enforce Authentication"
+    ]
+   },
+   "lines": [
+    "Here is the short list, five things. One: update the mobile app. The fixed versions are seven point one point two on iPhone, iPad and Mac, and four point ten point two on Android.",
+    "Two: open the SignForms page and look for the Outdated label.",
+    "Three: replace the old public U R L wherever you put it. Your website, your emails, your P D F forms.",
+    "Four: tell pending signers that an expired message is expected.",
+    "And five, the setting from before: switch on recipient authentication."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "If something looks wrong",
+    "items": [
+     {
+      "source": "Zoho Sign notice",
+      "date": "checked 13 Dec 2026",
+      "text": "Check the audit trail of the envelope for unexpected activity.",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho Sign support",
+      "date": "checked 13 Dec 2026",
+      "text": "Write to support@zohosign.com, or support@eu.zohosign.com if your account is in the E U.",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "What if you see activity you do not recognise on an envelope?",
+    "Zoho's advice is simple. Open the audit trail of that envelope, and read who opened it and when.",
+    "If it looks wrong, write to support at zohosign dot com. If your account is on the European data center, use support at e u dot zohosign dot com."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "lock",
+      "text": "Part one done: links and security",
+      "color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Next: is a signed PDF legal?",
+      "color": "coral"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "And then: what does free really give?",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "That is the news part. Now the part nobody tells you, and the one that decides whether your contract holds up.",
+    "Because a safe link means nothing if the signature is not accepted where you do business.",
+    "So next the law, in the U A E and India. After that, exactly what the free plan gives you, and where it stops."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Is Zoho Sign legally binding?"
+   },
+   "lines": [
+    "Chapter four. Is a Zoho Sign signature legally binding?"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "First, a warning",
+    "items": [
+     {
+      "source": "Zoho legality pages",
+      "date": "checked 13 Dec 2026",
+      "text": "General information, not legal advice. These are Zoho's own readings of the law.",
+      "color": "coral"
+     },
+     {
+      "source": "This video",
+      "date": "13 Dec 2026",
+      "text": "Not legal advice. Ask a lawyer about your own contract.",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Before the law, one important warning. Everything in this chapter comes from Zoho's own legality pages, so it is the vendor's reading, and Zoho itself says its page is general information, not legal advice.",
+    "I am not a lawyer either, so for any important contract, ask yours. Now let us see what the pages say."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "UAE: three types of e-signature",
+    "steps": [
+     [
+      "Electronic",
+      "the basic type"
+     ],
+     [
+      "Advanced",
+      "stronger link to the signer"
+     ],
+     [
+      "Qualified",
+      "same authenticity as handwritten"
+     ]
+    ],
+    "footer": "Zoho cites Federal Decree-Law No. 46 of 2021"
+   },
+   "lines": [
+    "Start with the U A E. Zoho cites Federal Decree-Law number forty six of twenty twenty one, on Electronic Transactions and Trust Services.",
+    "The law recognises three types of electronic signature: electronic, advanced and qualified.",
+    "A qualified signature has the same authenticity as a handwritten one, according to Zoho's page.",
+    "And the page says the law permits an electronic form unless another law specifies otherwise. That last phrase matters. It means you must check whether your document type has its own rule."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "UAE: what Zoho adds on its page",
+    "stats": [
+     {
+      "value": "3",
+      "label": "signature types in the law",
+      "note": "electronic, advanced, qualified",
+      "color": "teal"
+     },
+     {
+      "value": "2",
+      "label": "timestamp partners named",
+      "note": "GlobalSign and Seiko",
+      "color": "sky"
+     }
+    ],
+    "footer": "Qualified signatures and timestamping can need credits"
+   },
+   "lines": [
+    "Zoho also names two partners for trusted timestamps in the U A E: GlobalSign and Seiko. Its page calls them timestamping authorities.",
+    "On pricing, remember the pricing page says that timestamping and qualified signatures need credits. So the strongest signature type is not part of the basic free plan."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "India: what the IT Act allows",
+    "left": {
+     "title": "Zoho says OK",
+     "items": [
+      "Section 3A, IT Act 2000",
+      "Aadhaar eSign by e K Y C",
+      "Digital signature token"
+     ]
+    },
+    "right": {
+     "title": "Not by e-signature",
+     "items": [
+      "Negotiable instruments",
+      "Powers of attorney",
+      "Trusts and wills"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "L2"
+     ],
+     [
+      3,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now India. Zoho cites Section three A of the Information Technology Act, twenty zero zero.",
+    "It says a signature can qualify when it is reliable and uses an authentication method from the second schedule, like Aadhaar eSign or e K Y C.",
+    "Zoho Sign integrates Aadhaar eSign and eMudhra e K Y C, and supports a D S C on a U S B token from recognised certifying authorities.",
+    "But the same page lists documents where an e-signature is not allowed: negotiable instruments like cheques, powers of attorney, trusts and wills. For those, you still need ink."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "INDIA EXCEPTIONS",
+    "big": "4 TYPES",
+    "sub": "cheques, PoA, trusts, wills"
+   },
+   "lines": [
+    "Remember that number. Four document types in India are outside e-signature, per Zoho's page. If your contract is one of them, Zoho Sign is the wrong tool, however secure the link is."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Saudi Arabia: check separately",
+    "items": [
+     {
+      "source": "This video",
+      "date": "13 Dec 2026",
+      "text": "I did not verify Saudi e-signature law, so I make no claim about it.",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "What about Saudi Arabia? I have not verified Saudi e-signature rules for this video, so I will not guess.",
+    "If you sign contracts in the Kingdom, check the Saudi rules separately, with a local lawyer, before you rely on Zoho Sign there.",
+    "And do not skip that. The same answer in the U A E or India does not carry over to another country."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Is my document safe to e-sign?",
+    "items": [
+     "Is it on the exception list?",
+     "Which signature type does it need?",
+     "Is a sensitive contract using a stronger type?",
+     "Did a lawyer check the country?"
+    ]
+   },
+   "lines": [
+    "Here is a simple test before you send anything. One: is your document on an exception list, like the Indian ones?",
+    "Two: which signature type does your country or your counterparty require?",
+    "Three: for a big or sensitive contract, can you use a stronger type, like Aadhaar eSign in India?",
+    "Four: has a lawyer confirmed the rule for your country? If you can answer all four, you are in a good position."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Is Zoho Sign free?"
+   },
+   "lines": [
+    "Chapter five. Is Zoho Sign free?"
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "The free plan, per Zoho's pricing page",
+    "stats": [
+     {
+      "value": "1",
+      "label": "user only",
+      "note": "Free plan",
+      "color": "coral"
+     },
+     {
+      "value": "5",
+      "label": "envelopes per user per month",
+      "note": "Free plan",
+      "color": "amber"
+     },
+     {
+      "value": "25",
+      "label": "envelopes per user per month",
+      "note": "Standard plan",
+      "color": "teal"
+     }
+    ],
+    "footer": "Checked 13 Dec 2026. The page showed no price amounts."
+   },
+   "lines": [
+    "The answer is yes, with limits. The Free plan is for one user, and five envelopes per user per month.",
+    "An envelope is one document or set of documents you send out for signing. So five sends a month, then you wait or upgrade.",
+    "The Standard plan raises that to twenty five envelopes per user per month. I will not quote a price, because the pricing page did not show amounts when I checked, so look at your own country page."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Free plan vs Professional",
+    "left": {
+     "title": "Free",
+     "items": [
+      "1 user",
+      "5 envelopes a month",
+      "Audit trail"
+     ]
+    },
+    "right": {
+     "title": "Professional",
+     "items": [
+      "Unlimited envelopes",
+      "Unlimited templates",
+      "Credits for extras"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Where does the free plan stop, and what does the next level add?",
+    "Free: one user, five envelopes a month, and you do get the audit trail and Zoho-issued digital signature certificates.",
+    "Professional: unlimited envelopes and templates. And Enterprise adds bulk send, SignForms, in-person signing and A P I access."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Watch the credits",
+    "items": [
+     {
+      "source": "Zoho Sign pricing page",
+      "date": "checked 13 Dec 2026",
+      "text": "Credits are needed for S M S, WhatsApp, timestamping, stamp duty and qualified signatures.",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho Sign pricing page",
+      "date": "checked 13 Dec 2026",
+      "text": "14-day trial, no card needed. Trial limits: 10 users and 50 envelopes.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the catch most people miss. Some features are not covered by the plan alone. Zoho says you need credits for S M S, WhatsApp, timestamping, stamp duty and qualified signatures.",
+    "So if you want S M S codes for recipient authentication, think about credits, not only the plan.",
+    "And if you are unsure, there is a fourteen day trial with no card, limited to ten users and fifty envelopes."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Which plan fits you?",
+    "steps": [
+     [
+      "Occasional signer",
+      "Free: 5 sends a month"
+     ],
+     [
+      "Small team, steady flow",
+      "Standard: 25 per user"
+     ],
+     [
+      "Volume and templates",
+      "Professional: unlimited"
+     ],
+     [
+      "Forms, bulk, A P I",
+      "Enterprise"
+     ]
+    ]
+   },
+   "lines": [
+    "Putting it together. If you sign a few contracts a month on your own, Free can be enough.",
+    "A small team with a steady flow fits Standard, at twenty five per user.",
+    "If you send a lot or use templates, Professional removes the envelope limit.",
+    "And if you need SignForms, bulk send or the A P I, that is Enterprise. Match the plan to your document count, not to the logo."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your action plan"
+   },
+   "lines": [
+    "Last chapter. What to do, and what to watch."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "dates",
+    "title": "What to watch next",
+    "items": [
+     {
+      "date": "Soon",
+      "label": "admin-controlled signing link expiration",
+      "color": "sky",
+      "big": true
+     },
+     {
+      "date": "Not announced",
+      "label": "date, default and plan are unknown",
+      "color": "amber"
+     },
+     {
+      "date": "Always",
+      "label": "check your country's rule",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "One more thing to watch. Zoho announced admin controlled signing link expiration, coming soon, but gave no date, no default value and no plan.",
+    "When a link expires, the request stays active, so the signer can still get a new link.",
+    "I will not guess the details. When Zoho publishes them, I will cover them."
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "The honest verdict",
+    "items": [
+     {
+      "source": "Security",
+      "date": "13 Dec 2026",
+      "text": "Standard controls listed, flaw fixed, but a flaw happened. Enable recipient authentication.",
+      "color": "teal"
+     },
+     {
+      "source": "Law",
+      "date": "13 Dec 2026",
+      "text": "Accepted in the U A E and India for many documents, per Zoho. Exceptions exist. Check Saudi Arabia.",
+      "color": "amber"
+     },
+     {
+      "source": "Free plan",
+      "date": "13 Dec 2026",
+      "text": "Real, but 1 user and 5 envelopes a month.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "So here is my verdict on the three questions. Secure? The listed controls are standard and the flaw was fixed, but it did happen. So turn on recipient authentication.",
+    "Legally binding? According to Zoho's own pages, e-signatures have a legal basis in the U A E and India for many documents, with named exceptions. Check Saudi Arabia, and ask a lawyer for important contracts.",
+    "Free? Yes, one user and five envelopes a month, with credits for some extras."
+   ]
+  },
+  {
+   "id": "s28",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Check the sources yourself",
+    "items": [
+     {
+      "source": "Zoho Sign",
+      "date": "checked 13 Dec 2026",
+      "text": "Every link is in the description: the notice, the security page, the legality pages and pricing.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not trust me, check the sources. Every link is in the description, and I checked them on the thirteenth of December, twenty twenty six. Rules and pages can change.",
+    "If this saved you from an expired link surprise, subscribe to G S X Automation. And if you are an accountant or a Zoho partner, share it with your clients, because they will ask you these exact questions."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained",
+    "badge": "UAE RULES",
+    "badge_sub": "PDF vs e-invoice",
+    "note": "Did your signing links break? Comment below"
+   },
+   "lines": [
+    "Now tell me in the comments: did your Zoho Sign links break, and which of the three questions worried you most? I read every comment.",
+    "Next, watch the video on why a P D F is not an e-invoice in the U A E, it pairs well with this one.",
+    "This is general information, not legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

@@ -52,9 +52,9 @@ apps:
     found_in: [Google PAA 5 Dec 2026]
     questions:
       - {q: "Is Zoho Sign like DocuSign?", status: open}
-      - {q: "Is Zoho Sign legally binding (India / UAE / KSA)?", status: open}
-      - {q: "Is Zoho Sign free to use?", status: open}
-      - {q: "Is Zoho Sign trustworthy / secure?", status: open}
+      - {q: "Is Zoho Sign legally binding (India / UAE / KSA)?", status: long, video: zoho-sign-legal-secure}
+      - {q: "Is Zoho Sign free to use?", status: long, video: zoho-sign-legal-secure}
+      - {q: "Is Zoho Sign trustworthy / secure?", status: long, video: zoho-sign-legal-secure}
   zoho_voice:
     found_in: [Google PAA 5 Dec 2026]
     questions:
@@ -112,3 +112,11 @@ apps:
       - {q: "Do invoices between VAT-group members need e-invoices in the UAE? (EY: 24-month grace 2027-2028)", status: long, video: uae-einvoicing-faq}
       - {q: "How much does UAE e-invoicing cost in Zoho Books (first 100 free, then AED 41 per 100)?", status: long, video: uae-einvoicing-faq}
       - {q: "Can I use a Zoho Marketplace WhatsApp extension instead of the native CRM channel?", status: long, video: zoho-crm-whatsapp-setup}
+  added_2026_12_13:
+    found_in: [Zoho Community announcements + CRM Zen Show ep. 435 (6 Dec 2026), help.zoho.com pages opened 13 Dec 2026; not confirmed PAA]
+    questions:
+      - {q: "My Zoho Sign link says expired / outdated - what do I do? Do I need to resend the document?", status: long, video: zoho-sign-legal-secure}
+      - {q: "How do I regenerate a SignForm public URL in Zoho Sign?", status: long, video: zoho-sign-legal-secure}
+      - {q: "How do I stop AI from seeing customer PII in Zoho Desk tickets?", status: open}
+      - {q: "What is the Zia ready-to-use field prediction in Zoho Desk and do I need training data?", status: open}
+      - {q: "How do I set up workflow rules for Issues in Zoho Projects?", status: open}

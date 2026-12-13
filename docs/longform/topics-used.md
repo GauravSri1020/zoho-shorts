@@ -38,3 +38,5 @@
 2026-12-12 | long (calendar) | uae-einvoicing-faq | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027 | longform-daily dispatched, publish 16 Dec 18:30 IST
 2026-12-12 | long | zoho-crm-whatsapp-setup | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026) | evergreen, queue/long (no news passed fact rules)
 2026-12-12 | flow-spec (calendar) | flow-20261221-zatca-wave25 | Saudi ZATCA Wave 25: Does SAR 187,500 Include You? | spec ready (21 Dec)
+2026-12-13 | long | zoho-sign-legal-secure | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset | evergreen/semi-news, queue/long (13 Dec slot = calendar penalties video)
+2026-12-13 | flow-short | flow-20261213-zoho-sign-links | Zoho Sign Link Says Expired? Why and What to Do #Shorts | spec ready, needs Flow session

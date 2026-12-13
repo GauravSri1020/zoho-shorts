@@ -1,0 +1,52 @@
+{
+ "id": "flow-20261213-zoho-sign-links",
+ "priority": "news",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "question",
+ "title": "Zoho Sign Link Says Expired? Why and What to Do #Shorts",
+ "description": "Zoho replaced all existing Zoho Sign signing and document links (email, SMS, WhatsApp) for every existing envelope, and all existing SignForm public URLs, after an independent researcher reported a URL-security vulnerability through Zoho's bug bounty. Zoho says it has observed no security impact on customer data so far. If you open an old link you see an expired message and a button: tap it and a new link is sent only to you, by the delivery method the sender chose. SignForm owners must generate a new public URL and replace the old one everywhere it was shared or embedded. Old SignForm URLs were auto-invalidated at 23:59 UTC on 7 December 2026. Zoho also recommends recipient authentication (OTP). Links inside the Zoho Sign app, embedded API/SDK integrations and envelopes created after the update are not affected.\n\nFull video: Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset\n\nSources (checked 13 Dec 2026):\n- Zoho Community, invalidation and regeneration of all signing and document links: https://help.zoho.com/portal/en/community/topic/important-invalidation-and-regeneration-of-all-signing-and-document-links-in-zoho-sign\n- Zoho Help, Recipient authentication: https://help.zoho.com/portal/en/kb/zoho-sign/admin-guide/account-settings/sending-options/articles/recipient-authentication\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above. General information, not legal advice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHave you seen the expired message on a Zoho Sign link? Tell us in the comments.\n\n#ZohoSign #ESignature #Zoho #ZohoNews #Shorts",
+ "tags": [
+  "zoho sign link expired",
+  "zoho sign expired link",
+  "zoho sign new link",
+  "zoho sign signform public url",
+  "zoho sign recipient authentication",
+  "zoho sign security",
+  "zoho sign bug bounty",
+  "zoho sign links reset",
+  "zoho sign december 2026"
+ ],
+ "banner": "ZOHO SIGN · LINK EXPIRED?",
+ "source": "Sources: Zoho Community (Zoho Sign link invalidation) and Zoho Help (recipient authentication), checked 13 Dec 2026",
+ "look": "He wears a plain charcoal-grey polo shirt, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "sign1.mp4",
+   "say": "Zoho Sign link says expired? Zoho replaced all existing signing links after a researcher's bug bounty report.",
+   "text": "Zoho Sign link says expired? Zoho replaced all existing signing links after a researcher's bug bounty report.",
+   "lower": null,
+   "gesture": "He frowns, holds up a phone-sized gap between his hands and shakes his head slightly"
+  },
+  {
+   "file": "sign2.mp4",
+   "say": "Step one: recipients open the old link and tap the button to get a new one.",
+   "text": "Step 1: recipients open the old link and tap the button to get a new one.",
+   "lower": null,
+   "gesture": "He raises one finger, then taps the air with his thumb"
+  },
+  {
+   "file": "sign3.mp4",
+   "say": "Step two: SignForm owners must generate a new public URL and replace the old one everywhere.",
+   "text": "Step 2: SignForm owners must generate a new public URL and replace the old one everywhere.",
+   "lower": null,
+   "gesture": "He raises two fingers, then makes a swapping motion with both hands"
+  },
+  {
+   "file": "sign4.mp4",
+   "say": "Step three: turn on recipient authentication, as Zoho recommends. Have you seen this expired message?",
+   "text": "Step 3: turn on recipient authentication, as Zoho recommends. Have you seen this expired message?",
+   "lower": null,
+   "gesture": "He raises three fingers, nods, then points at the viewer with a questioning look"
+  }
+ ]
+}
