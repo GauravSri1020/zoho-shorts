@@ -21,7 +21,7 @@ jobs:
         with: {fetch-depth: 2}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install google-api-python-client google-auth pyyaml
+      - run: pip install google-api-python-client google-auth pyyaml playwright && python -m playwright install --with-deps chromium
       - name: Apply the changed fix request(s)
         run: |
           for F in $(git diff --name-only HEAD~1 HEAD -- docs/longform/fix-requests/); do
