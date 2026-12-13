@@ -2188,3 +2188,41 @@ screens:
       "Field Update": [230, 413, 94, 100]
       "Form Submission": [126, 524, 94, 107]
       "Launch": [941, 6, 80, 36]
+  salesiq/chat_widget:
+    file: salesiq/chat_widget.jpg
+    size: [1150, 631]
+    about: "Zoho SalesIQ first setup > Customize chat widget: launcher color (Solid / Gradient), Color, Launcher message title and text, live preview of the chat widget / chat window; left menu Live view, Chats, Visitors, Outbound, Calls, Reports, Canned replies"
+    targets:
+      "Color": [274, 377, 151, 36]
+      "Launcher message title": [274, 472, 330, 33]
+      "Chat widget": [698, 230, 98, 32]
+      "Chat window": [806, 230, 84, 32]
+      "chat button": [847, 473, 55, 56]
+      "Visitors": [0, 178, 63, 50]
+      "Live view": [0, 58, 63, 42]
+      "Settings": [919, 10, 26, 28]
+  salesiq/settings:
+    file: salesiq/settings.jpg
+    size: [1150, 631]
+    about: "Zoho SalesIQ Settings overview: General, Personalize (Brands, Email Templates), Messaging Channels (WhatsApp, Instagram, Facebook Messenger, Telegram, Arattai), Automate (Triggers, Visitor Routing, Chat Routing, Lead Scoring), Bot (Zobot, Answer Bot), Developers (Integrations, Workflows, Widgets, Plugs)"
+    targets:
+      "Zobot": [878, 345, 40, 22]
+      "Answer Bot": [878, 382, 70, 22]
+      "Integrations": [994, 345, 74, 22]
+      "Workflows": [994, 382, 65, 22]
+      "WhatsApp": [353, 492, 64, 22]
+      "Triggers": [548, 345, 51, 22]
+      "Lead Scoring": [548, 492, 79, 22]
+      "Visitor Routing": [548, 382, 90, 22]
+      "Search": [354, 99, 407, 52]
+  salesiq/zobot_new:
+    file: salesiq/zobot_new.jpg
+    size: [1150, 631]
+    about: "Zoho SalesIQ > Settings > Zobot > Add: step 1 Bot builder - Name your bot, choose a platform: SalesIQ platforms (Codeless bot builder - drag and drop, no code; SalesIQ Scripts - Deluge for developers; Zia Skills), Third-party platforms, Vendor platforms; next steps Bot Profile, Configurations, Codeless bot builder"
+    targets:
+      "Name your bot": [70, 150, 309, 42]
+      "SalesIQ platforms": [75, 274, 163, 34]
+      "Third-party platforms": [250, 274, 158, 34]
+      "Codeless bot builder": [80, 389, 231, 212]
+      "SalesIQ Scripts": [330, 389, 230, 212]
+      "Zia Skills": [580, 389, 230, 212]
