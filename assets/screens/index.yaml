@@ -2148,3 +2148,43 @@ screens:
       "Copy": [983, 506, 120, 36]
       "webhook URL": [563, 506, 410, 36]
       "Next": [998, 579, 120, 36]
+  campaigns/getting_started:
+    file: campaigns/getting_started.jpg
+    size: [1150, 631]
+    about: "Zoho Campaigns home (Getting Started): Send Campaign in Minutes - Create Email Campaign, Setup WhatsApp, Setup SMS; Bring Your Contacts - sync from Zoho CRM, Bigin, Commerce, Books, Recruit, Backstage, Shopify, WooCommerce; Import Contacts (CSV/XLSX); Forms; left menu Home, Analytics, Campaigns, Audience, Automation, Library"
+    targets:
+      "Create Email Campaign": [112, 224, 206, 36]
+      "Setup WhatsApp": [357, 229, 134, 26]
+      "Setup SMS": [537, 229, 96, 26]
+      "Zoho CRM": [112, 427, 100, 99]
+      "Zoho Books": [460, 427, 100, 99]
+      "Shopify": [344, 543, 100, 88]
+      "WooCommerce": [460, 543, 100, 88]
+      "Import Contacts": [767, 430, 106, 22]
+      "Create Form": [767, 600, 78, 22]
+      "Automation": [0, 440, 78, 55]
+      "Audience": [0, 366, 78, 50]
+  campaigns/create_workflow:
+    file: campaigns/create_workflow.jpg
+    size: [1150, 631]
+    about: "Zoho Campaigns > Automation > Create a workflow: Workflow Name (e.g. Abandoned cart reminder), start from template (Simple followup workflow, Basic welcome workflow) or Build your own, then Create Workflow"
+    targets:
+      "Workflow Name": [99, 190, 619, 36]
+      "Simple followup workflow": [99, 268, 310, 177]
+      "Basic welcome workflow": [424, 268, 310, 177]
+      "Build your own": [804, 268, 310, 177]
+      "Create Workflow": [99, 474, 137, 36]
+      "Automation": [0, 430, 78, 65]
+  campaigns/workflow_builder:
+    file: campaigns/workflow_builder.jpg
+    size: [1150, 631]
+    about: "Zoho Campaigns workflow builder (Abandoned cart reminder): Trigger components - Email Action, WhatsApp Action, Added To List, Removed From List, Added To Segment, Exited Segment, Tag Assigned, Tag Removed, Field Update, Date Field, Form Submission, Cyclic; empty canvas; Launch button"
+    targets:
+      "Search components": [21, 69, 319, 36]
+      "Email Action": [21, 169, 94, 112]
+      "WhatsApp Action": [126, 169, 94, 112]
+      "Added To List": [230, 169, 94, 112]
+      "Tag Assigned": [21, 413, 94, 100]
+      "Field Update": [230, 413, 94, 100]
+      "Form Submission": [126, 524, 94, 107]
+      "Launch": [941, 6, 80, 36]
