@@ -10,7 +10,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-FRAMES = 4
+FRAMES = 15  # 13 Dec 2026 (Gaurav: "Short kholo to thumbnail dikhta hi nahi"): 4 frames (0.13 s) was too short to see -> 0.5 s, tested: no black frames
 
 
 def add_cover(mp4, at=0.6, thumb=None):
