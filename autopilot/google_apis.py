@@ -169,6 +169,7 @@ def my_uploads(yt, pages=4, fresh=False):
         token = r.get("nextPageToken")
         if not token:
             break
+    ids = list(dict.fromkeys(ids))  # the uploads playlist can list one video twice
     out = []
     for k in range(0, len(ids), 50):
         r = yt.videos().list(part="status,snippet", id=",".join(ids[k:k + 50])).execute()
