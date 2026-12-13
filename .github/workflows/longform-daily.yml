@@ -90,17 +90,29 @@ jobs:
           git config user.name longform-bot; git config user.email longform-bot@users.noreply.github.com
           git add previews && git commit -qm "daily long video: $ID" && git push -q origin HEAD:longform-previews || echo "preview push failed"
       - name: Record the result on long-videos
+        # 13 Dec 2026: the old "git pull --rebase ... || true" on the shallow checkout failed SILENTLY, no record
+        # reached long-videos, so the chain below started the SAME request again and again -> the same long video
+        # was uploaded / scheduled 5-6 times. Now: record in a temp dir, push onto a fresh copy, 5 tries, and FAIL
+        # the step loudly if it still cannot be saved.
         if: always()
         run: |
-          ID="${{ steps.in.outputs.id }}"; cd "$GITHUB_WORKSPACE"
+          ID="${{ steps.in.outputs.id }}"; cd "$GITHUB_WORKSPACE"; [ -n "$ID" ] || exit 0
+          rec=$(mktemp -d); RUN="https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          if [ "${{ steps.in.outputs.upload }}" = "no" ] && [ -f "out/$ID-thumb.jpg" ] && [ -f out/final4k.mp4 ]; then
+            mkdir -p "$rec/tested"; echo "{\"id\": \"$ID\", \"test\": \"passed (no upload)\", \"run\": \"$RUN\"}" > "$rec/tested/$ID.json"
+          elif [ -f out/uploaded.json ]; then mkdir -p "$rec/uploaded"; cp out/uploaded.json "$rec/uploaded/$ID.json"
+          else mkdir -p "$rec/failed"; echo "{\"id\": \"$ID\", \"run\": \"$RUN\", \"when\": \"$(date -u +%FT%TZ)\"}" > "$rec/failed/$ID.json"; fi
           git config user.name longform-bot; git config user.email longform-bot@users.noreply.github.com
-          if [ "${{ steps.in.outputs.upload }}" = "no" ] && [ -f "out/$ID-thumb.jpg" ] && [ -f out/final4k.mp4 ]; then mkdir -p docs/longform/tested
-            echo "{\"id\": \"$ID\", \"test\": \"passed (no upload)\", \"run\": \"https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}\"}" > "docs/longform/tested/$ID.json"
-          elif [ -f out/uploaded.json ]; then mkdir -p docs/longform/uploaded; cp out/uploaded.json "docs/longform/uploaded/$ID.json"
-          else mkdir -p docs/longform/failed
-            echo "{\"id\": \"$ID\", \"run\": \"https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}\", \"when\": \"$(date -u +%FT%TZ)\"}" > "docs/longform/failed/$ID.json"; fi
-          git add docs/longform/uploaded docs/longform/failed docs/longform/tested 2>/dev/null || true
-          git commit -qm "longform-daily result: $ID" && (git pull -q --rebase origin long-videos; git push -q origin HEAD:long-videos) || true
+          ok=no
+          for i in 1 2 3 4 5; do
+            git fetch -q --depth=1 origin long-videos && git checkout -q -f -B record FETCH_HEAD || { sleep 10; continue; }
+            mkdir -p docs/longform && cp -r "$rec"/. docs/longform/
+            git add docs/longform/uploaded docs/longform/failed docs/longform/tested 2>/dev/null || true
+            git diff --cached --quiet && { ok=yes; break; }
+            git commit -qm "longform-daily result: $ID" && git push -q origin HEAD:long-videos && { ok=yes; break; }
+            sleep $((i * 10))
+          done
+          echo "record saved: $ok"; [ "$ok" = yes ] || { echo "::error::result record for $ID NOT saved - the chain stops so nothing is uploaded twice"; echo "STOP_CHAIN=1" >> $GITHUB_ENV; touch /tmp/stop_chain; exit 1; }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -117,13 +129,16 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          CUR: ${{ steps.in.outputs.id }}
         run: |
-          cd "$GITHUB_WORKSPACE"; git pull -q --rebase origin long-videos || true
+          { [ "$STOP_CHAIN" = "1" ] || [ -f /tmp/stop_chain ]; } && { echo "record not saved -> chain stopped (no double upload)"; exit 0; }
+          cd "$GITHUB_WORKSPACE"; git fetch -q --depth=1 origin long-videos && git checkout -q -f -B chain FETCH_HEAD
           NOW=$(date -u +%s)
           for F in $(ls docs/longform/daily/*.json 2>/dev/null | sort); do
             if python3 - "$F" "$NOW" <<'PY'
           import datetime as dt, json, os, sys
           r = json.load(open(sys.argv[1])); i = r.get("id", "")
+          if i == os.environ.get("CUR"): sys.exit(1)  # never restart the request this run just handled
           if r.get("upload") is False or not r.get("publish_at"): sys.exit(1)
           if any(os.path.exists(f"docs/longform/{d}/{i}.json") for d in ("uploaded", "failed", "tested")): sys.exit(1)
           t = dt.datetime.fromisoformat(r["publish_at"].replace("Z", "+00:00")).timestamp()
