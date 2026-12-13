@@ -55,8 +55,21 @@ def _gemini():
     return _client
 
 
+class QuotaExhausted(RuntimeError):
+    """13 Dec 2026: every Gemini model answered 429 RESOURCE_EXHAUSTED (daily free quota used up). Run #408 kept
+    retrying for 45 minutes and made nothing - now the run stops at once and says so."""
+
+
+_SEARCH_QUOTA_OUT = False
+
+
+def _is_quota(e):
+    t = str(e)
+    return "429" in t and ("RESOURCE_EXHAUSTED" in t or "quota" in t.lower())
+
+
 def ask_json(prompt, temperature=0.7, retries=8):
-    last = None
+    last, quota_in_a_row = None, 0
     for i in range(retries):
         model = _MODELS[i % len(_MODELS)]
         try:
@@ -70,6 +83,9 @@ def ask_json(prompt, temperature=0.7, retries=8):
             return out
         except Exception as e:  # 503 overload / 429 rate limit / 404 unknown model -> next model
             last = e
+            quota_in_a_row = quota_in_a_row + 1 if _is_quota(e) else 0
+            if quota_in_a_row >= len(_MODELS):
+                raise QuotaExhausted(f"Gemini quota used up on all {len(_MODELS)} models: {str(e)[:160]}")
             wait = 0 if "404" in str(e) else min(8 * (i + 1), 40)
             print(f"[gemini] {model} attempt {i + 1} failed: {str(e)[:160]}; retry in {wait}s")
             time.sleep(wait)
@@ -101,6 +117,10 @@ def news_facts(story):
               "it (exact menu path); otherwise write 'menu path: not published'. 4. Plans / pricing / availability / "
               "regions / preview status. 5. Anything a business can do with it today. "
               "Max 15 short bullet lines. No guesses, no marketing words.")
+    global _SEARCH_QUOTA_OUT
+    if _SEARCH_QUOTA_OUT:
+        return ""
+    quota = 0
     for model in _MODELS:
         try:
             r = _gemini().models.generate_content(
@@ -112,6 +132,10 @@ def news_facts(story):
                 return text[:2500]
         except Exception as e:
             print(f"[facts] {model} failed: {str(e)[:140]}")
+            quota += _is_quota(e)
+    if quota == len(_MODELS):  # Google Search quota is gone for today -> do not ask again in this run
+        _SEARCH_QUOTA_OUT = True
+        print("[facts] Google Search quota used up for today - no more fact searches in this run")
     return ""
 
 
@@ -204,7 +228,7 @@ Do not repeat these recent problems:
 
 Never invent Zoho features, menu names, API endpoints, prices or limits. If unsure about an exact menu path,
 describe it generally ("in Setup, under Automation").
-
+{_screen_apps_rule()}
 Return JSON:
 {{"angles": [{{
   "story_index": 0,
@@ -248,6 +272,24 @@ ITEMS (news, questions, problem bank):
 
 
 # ---------------------------------------------------------------- 2. Scriptwriter
+def screen_apps():
+    """Apps we have REAL screenshots for (assets/screens keys look like 'books/...', 'crm/...', 'desk/...')."""
+    try:
+        from .screens import library
+        return sorted({k.split("/")[0] for k in library()})
+    except Exception:
+        return []
+
+
+def _screen_apps_rule():
+    apps = screen_apps()
+    if not apps:
+        return ""
+    return (f"HARD RULE (13 Dec 2026): every step of the fix is shown on a REAL screenshot, and we only have them for "
+            f"{', '.join(apps)}. Pick ONLY angles whose fix happens inside {' / '.join(apps)} (\"app\" must be one of "
+            f"them). A news story about another app or no app at all (founder quotes, company news) is skipped.\n")
+
+
 def _real_screens_hint():
     """Real Zoho screenshots available in assets/screens (captured from the creator's own Zoho account)."""
     try:
@@ -377,6 +419,8 @@ def review_script(script, angle):
     if not IS_ZOHO:  # niche switch
         try:
             fixed = ask_json(_niche().review_prompt(script, angle, wc), temperature=0.2)
+        except QuotaExhausted:
+            raise
         except Exception as e:
             print(f"[review] skipped: {e}")
             return script
@@ -399,6 +443,8 @@ SCRIPT:
 {json.dumps(script, ensure_ascii=False)}"""
     try:
         fixed = ask_json(prompt, temperature=0.2)
+    except QuotaExhausted:
+        raise
     except Exception as e:
         print(f"[review] skipped: {e}")
         return script
