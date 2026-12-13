@@ -1,0 +1,41 @@
+# DUPLICATE CLEANER (13 Dec 2026). Same title uploaded more than once -> keep one, set the rest private.
+# Runs every day after the keeper and by hand (Actions -> dedupe -> Run workflow; dry=yes only reports).
+name: dedupe
+on:
+  schedule:
+    - cron: "15 1 * * *"    # 06:45 IST
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "yes = only report, no = set the extra copies private"
+        default: "no"
+permissions:
+  contents: read
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q google-api-python-client google-auth pyyaml
+      - name: Clean duplicates
+        run: python -m autopilot.dedupe $([ "${{ inputs.dry }}" = "yes" ] && echo --dry)
+      - name: Report
+        if: always()
+        run: |
+          [ -f out/dedupe.json ] || exit 0
+          python3 - >> $GITHUB_STEP_SUMMARY <<'PY'
+          import json
+          d = json.load(open("out/dedupe.json"))
+          print(f"## Duplicates {'(dry run)' if d['dry'] else ''}\n")
+          if not d["groups"]:
+              print("No duplicate titles.")
+          for g in d["groups"]:
+              print(f"- **{g['title']}** kept `{g['kept']}`, hidden: " + ", ".join(f"`{h['id']}` ({h['was']})" for h in g["hidden"]))
+          PY
