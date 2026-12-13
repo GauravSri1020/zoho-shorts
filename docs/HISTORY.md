@@ -6,6 +6,53 @@ Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kar
 
 Gaurav jab bhi kuch bhi change karne bole: SABSE PEHLE backup - `backup-YYYY-MM-DD-<kya-badal-rahe-ho>` branch main se banao (aur agar video ka kaam hai to latest Short ka artifact download karo). Tabhi code chhuo. Kuch bigde to us branch se purana code wapas lo.
 
+## 13 Dec 2026 (22:05-23:45 IST) - duplicates (5-6x), no face on thumbnail, run #408 made nothing + Gaurav's full wishlist
+
+Gaurav: "videos 5-6 baar schedule ho rahi hain, aaj thumbnail mein meri photo nahi thi, checker tight karo, Flow
+tokens waste ho rahe hain, Shorts ka thumbnail dikhta nahi". GitHub connector could not be linked from claude.ai
+(Settings page is off-limits to Claude) -> all fixes were committed through the GitHub web editor in Chrome.
+Backups: backup-2026-12-13-before-dedupe-quota-fix (main), backup-2026-12-13-long-videos-before-dedupe-thumb-fix.
+
+ROOT CAUSES found + fixed:
+- 5-6x scheduling (long-videos, longform-daily.yml): the "Record the result" step did `git pull --rebase ... || true`
+  on a shallow checkout -> failed SILENTLY since the 10 Dec chain was added (no "longform-daily result" commit since),
+  so the chain restarted the SAME request again and again (runs #30-#46). Fix: record pushed onto a fresh copy with
+  5 tries, step FAILS loudly + chain stops if it cannot be saved, chain never restarts the request it just handled.
+- Second guard, both branches: google_apis.upload() checks the channel (my_uploads / find_same_title) and does NOT
+  upload a title that is already public / unlisted / scheduled - returns the existing id.
+- Cleaner (main): autopilot/dedupe.py + workflow "dedupe" (daily 06:45 IST + Run workflow, dry=yes only reports):
+  keeps one copy per title (most views / earliest schedule), sets the rest PRIVATE (reversible, nothing deleted).
+- No face on today's thumbnail: zoho-sign-legal-secure asked for pose "worried" - not in assets/presenter. thumb.py
+  now falls back to a real pose and FAILS if the presenter photo did not load.
+- Run #408 (GSX Automation Shorts, 46 min, 0 Shorts): Gemini 429 quota on every model + Google Search grounding,
+  news picked "Falabella vs Zoho live score" / "Vembu milk", 4 of 6 angles were for apps with no real screenshots.
+  Fixes (main): writer.QuotaExhausted stops the run at once (no 45-min loop), facts search stops after the first
+  all-429 round, research.OFF_TOPIC drops sport / founder-opinion / consumer-app news, scout + flow only keep
+  angles for apps with real screens (books, crm, desk). The checker itself was right to block them.
+
+OPEN (Gaurav):
+1. Gemini quota (free tier resets at midnight Pacific = ~13:30 IST): either enable billing on the SAME key at
+   aistudio.google.com or accept fewer Shorts. Gaurav: do NOT open new Google accounts.
+2. GitHub connector for Claude: GitHub side OK (Claude app permissions accepted 13 Dec), claude.ai Settings ->
+   Connectors -> GitHub -> Connect still to do by Gaurav.
+3. Screenshot sessions for more apps (Gaurav opens with sample data, Claude captures): SalesIQ, Campaigns, Flow,
+   Zoho One admin / licensing, Catalyst, PageSense, RouteIQ, Commerce/Shopify integration.
+
+WISHLIST (Gaurav, 13 Dec - work through these, do not wait to be asked):
+- Channel purpose = MONETISATION + LEADS. Comments asking for a Zoho partner / expert / help -> reply with
+  Gaurav's standard reply (copy his own reply under ConnieGraceSanchez's comment on the UAE e-invoicing video:
+  WhatsApp / email + "dedicated team of Zoho technical experts"; contact details kept out of this public repo). Other comments: helpful answer from the video's content. (13 Dec: only 2 threads, both already answered.)
+- Flow credits must not be wasted: use BOTH Flow accounts daily (main + Golu Sri), 2 Flow Shorts a day.
+- Shorts cover: the Short must OPEN on the thumbnail screen and not go blank when held longer (check cover.py).
+- Analytics review of the channel + first long video (who watches, from where) -> adjust the plan.
+- Long videos longer (towards ~20 min where the topic carries it) for watch hours.
+- Content beyond news / Books: Zoho Flow, SalesIQ, RouteIQ, Catalyst, PageSense, Campaigns (+ Shopify abandoned
+  cart -> order status -> campaigns), Zoho One vs CRM licensing by company size (100 / 200 people), how / where to
+  contact Zoho support, e-invoicing / UAE / ZATCA stays the current priority. Tutorials + Shorts as a funnel.
+- Use the Zoho MCP connection (Zoho CRM tools exist on Gaurav's computer bridge) for real demos.
+- LATER (only when Gaurav says): replace the AI avatar with Gaurav's own recorded face/voice for 1-2 script parts,
+  Claude does dress-up / background / editing; or find a third-party avatar tool.
+
 ## 5 Dec 2026 (09:30-11:30 IST) - robot back on the Teams token + channel playbook (review -> modifications)
 
 - Brain runs again: Gaurav put a token from the Teams account in CLAUDE_CODE_OAUTH_TOKEN (no API key). Test run #79
