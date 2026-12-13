@@ -371,6 +371,17 @@ def prepare(count, do_upload):
         angles = writer.scout(research.fetch(st["covered_links"]), count + 2, st["problems"], kinds,
                               industries=inds, topic=topic, segments=segs)
     print(f"[flow] scout found {len(angles)} angles")
+    if IS_ZOHO and NEVER_FACELESS:
+        # 13 Dec 2026 (run #408): 4 of 6 angles were for apps without real screenshots -> each burned 3 Gemini QA
+        # rounds and was then rejected. Drop them BEFORE any script is written.
+        _apps = set(writer.screen_apps())
+        if _apps:
+            keep = [a for a in angles if str(a.get("app", "")).lower().split()[0:1] and
+                    str(a.get("app", "")).lower().split()[0] in _apps]
+            for a in angles:
+                if a not in keep:
+                    print(f"[flow] skip (no real screens for app '{a.get('app')}'): {str(a.get('problem'))[:80]}")
+            angles = keep
     made, errors = 0, []
     for k, angle in enumerate(angles):
         if made >= count:
@@ -441,6 +452,10 @@ def prepare(count, do_upload):
             if clips: notify.send(f"🎬 {CHANNEL_NAME}: a new Short needs {len(clips)} Flow clips.\n"
                         f"Prompts: {where}\nUpload: {upload_link(job_id)}")
             print(f"[flow] job {job_id}: {len(clips)} clips -> {where}")
+        except writer.QuotaExhausted as e:
+            errors.append(f"QUOTA: {e}")
+            print(f"[flow] STOP - {e}. Nothing more can be written today; the next run tries again.")
+            break
         except Exception as e:
             traceback.print_exc()
             errors.append(f"{angle.get('problem', '')[:60]}: {type(e).__name__}: {str(e)[:200]}")
