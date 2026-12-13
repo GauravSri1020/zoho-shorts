@@ -6,6 +6,32 @@ Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kar
 
 Gaurav jab bhi kuch bhi change karne bole: SABSE PEHLE backup - `backup-YYYY-MM-DD-<kya-badal-rahe-ho>` branch main se banao (aur agar video ka kaam hai to latest Short ka artifact download karo). Tabhi code chhuo. Kuch bigde to us branch se purana code wapas lo.
 
+## 13 Dec 2026 (23:05-00:30 IST) - real screens for Flow / Campaigns / SalesIQ, Flow day (Golu Sri), cover 0.5 s, FAQ thumbnail
+
+- Zoho: logged in with Google (gauravsri069), orgs named GSX Automation: Flow org (flow.zoho.in, org 60100538533 - a deletion
+  request appeared right after creation, re-activated), Campaigns org (Gaurav did phone/terms), SalesIQ portal
+  salesiq.zoho.in/gsxautomation (Gaurav did phone + OTP). Sample data only.
+- 9 real screens (1150x631 jpg, targets in index.yaml): flow/create_flow, flow/choose_trigger, flow/webhook_trigger,
+  campaigns/getting_started, campaigns/create_workflow, campaigns/workflow_builder, salesiq/chat_widget,
+  salesiq/settings, salesiq/zobot_new. Library now: books, crm, desk, flow, campaigns, salesiq. (Claude's yellow
+  extension icon is in the top-right corner - crop next time.) Screens go to GitHub via screenshot -> upload_image.
+- FLOW DAY on Golu Sri (1,050 credits, reset 13 Dec 23:01; main account has 60): new Flow UI = project grid, + -> Avatars
+  -> Me -> Add to prompt, Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s / x1 = 24 credits. Some lines are
+  refused as policy risk ("claim your old VAT credits" twice) -> reword + update longform/cal1/spec.json.
+  Clips -> GitHub: fetch(video.currentSrc) -> blob in the Flow tab, a real click on an injected button opens the
+  GitHub upload page (window.open), postMessage the blobs, DataTransfer into input[type=file], commit (2 per commit).
+- cal-1214-asp-fine: clip _1 was MISSING (render failed) -> made, rendered, uploaded OJ9Oa2YuMLA (14 Dec 17:30 IST).
+- cal-1217-vat-14-days: old _0 had a misspelled burned-in caption -> 4 new clips, clip 0 line reworded, uploaded (17 Dec).
+- cal-1219-small-business: 4 new clips (one remade: t-shirt instead of shirt), cal-request pushed (19 Dec).
+- Still open: cal-1212-pdf-invoice (date passed, clip _3 missing) and 1221 ZATCA wave 25 (no clips yet).
+- Shorts cover (longform/cover.py): 4 frames (0.13 s) -> 15 frames (0.5 s), tested no black. Custom thumbnail of a Short
+  = frame at 0.6 s (often the laptop card) - TODO: a designed Shorts cover with the face + hook text.
+- Long thumbnail: uae-einvoicing-faq (cuUjildaC6s) had no face (pose 'point'). longform-fix now accepts
+  {"video_id", "thumb_script"} and re-renders on the runner (playwright) -> set, face back.
+- Test run #410 (daily, no upload): off-topic filter skipped 5 junk items, search-quota stop worked, QA rejected the
+  weak script (score 4) -> nothing bad published. Run ends 'no Short prepared' (11 min) until Gemini quota/billing.
+- Comments: autopilot task 'comments' (every 3 h) already replies; TODO: partner/expert requests -> Gaurav's contact reply.
+
 ## 13 Dec 2026 (22:05-23:45 IST) - duplicates (5-6x), no face on thumbnail, run #408 made nothing + Gaurav's full wishlist
 
 Gaurav: "videos 5-6 baar schedule ho rahi hain, aaj thumbnail mein meri photo nahi thi, checker tight karo, Flow
