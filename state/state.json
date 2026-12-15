@@ -1,5 +1,5 @@
 {
- "next_id": 79,
+ "next_id": 80,
  "covered_links": [
   "https://www.reddit.com/r/Zoho/comments/1wzd94y/sales_order_or_invoice/",
   "https://www.reddit.com/r/Zoho/comments/1wwjbbr/accounting_of_travel_agent/",
@@ -69,7 +69,8 @@
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GdnJzaDh4dUxXVm40QklGRTM4a2JqNndfeXRUMS1XRlBKZkw3M0x3UDFUZGw1Mzh6ekFDTGxPVC1sMWJXQ3FWaWtxTUJBX3JTTF9BLWRPZGlBN3hYbGh1LVpsbGZzUjR1ZENPZ3VBWTBGRjBiVF9VaWE3aU15UQ?oc=5",
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJMjNYdHQtdWlIelJSTW9vTGZBLWVCQzFESG8yZVI5d09HOTJ1UWpyRlEwajBkejcyWmZnTk9CNXBtV09NdzRtc0dWYl9YTkhWbWlPSGlTeGR6YnlBTnd2SjVB?oc=5",
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcVdycDJkblNRRmR3QjFuSkdBU0Q1eE9GcGliSnpCRzZnOFhIUUFzbEhfLU9INVFjNnRTWFB5SndvNTJ0X0s1azAtTUZhR1BmZm1mcGxOeXRoSGgweDBsTC1SOHhGeDRtSEo3bkcyTUUyRG9QMnlTSDRNTjk4R29JUHNGQ1dHTlJNMTg2a0tOVFA2X2QyVkMyTWpraVU2S0UzSVJieENXeXEtelFzVUxzOGR3aElTc3VKMWZCWjNoLUl0U3RYQW04SkxSMldRWi1fYlh4WGkyUGthaTFQZTlRdmpTd9IB6AFBVV95cUxPWkY5aHYtXzZGSjRBUEctN0xCSlg0UTNIaGRJdnBXY2ZxREZvTEUxOXFZMVBGZWNIeWp5dm5QOGpfdEd4S0FTemVxWHNsZVppMk1NTjFiOUxMX0NnSVh4empoVWVfeE9TWW9sejN6ZktjWFp3NnpzOThLY0FSdWViamZuMXlwQ1RMQndGNW9aTzJ0SW5GWF9KWHFiMzdwVDNER1B0RHNPNDk1Ri1fR2pJczFjWnBzV3l0SU5IMlJUVjZJZG5iSm5mS0VhQVhZV0FzS3I4MlBjMjN1akxCNEFRYlpnRWdHWHA5?oc=5",
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3VDVGZLRXRNaGpBUTNMMHJjbU03bkxCejNNU3h2ZnhDZzVCWWxSX0xMTTFQUG80ejhQNTFIaDRMdld4aEdQdjZHWUFRUUZLSDBNS1VXOE1LSDRmTHh6LVlZbEM1a19pUFV2N2F1NzZYN3VkdnhKeExReE9lZkljU0U0bkROMFFSc01LUGQ5QVRrcE5EcTdiV3lVd3U?oc=5"
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3VDVGZLRXRNaGpBUTNMMHJjbU03bkxCejNNU3h2ZnhDZzVCWWxSX0xMTTFQUG80ejhQNTFIaDRMdld4aEdQdjZHWUFRUUZLSDBNS1VXOE1LSDRmTHh6LVlZbEM1a19pUFV2N2F1NzZYN3VkdnhKeExReE9lZkljU0U0bkROMFFSc01LUGQ5QVRrcE5EcTdiV3lVd3U?oc=5",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVJMYlFvSFJJYWtYZFV5enBDcE9HYVdnUm9WelJQM0F1RFlTb2kwOGpBeVZhSnMyT28tenlUaDBSSm94V1ZaWlNwY3o5VURPdUd0YkdXMjZJa1Izd2p0NTdZM0xfYWhqMUxjcHZ1YWx1cHpCcmhUSmFrenVXeGJMY2JMS1lYdERKTF9hWjhWcWpOby1XU1FaTm1yRG9XYUxkV3FJazVoem4tZGNrWlFj?oc=5"
  ],
  "problems": [
   "Zoho Books me online paid sales orders direct closed invoice me convert nahi hote.",
@@ -149,7 +150,8 @@
   "Nigerian businesses struggle with manual tax and e-invoicing compliance.",
   "Small businesses overpay for enterprise accounting software while lacking key automated financial features.",
   "Building custom mini-apps and dedicated team views inside Zoho CRM requires hiring developers and writing complex custom widgets.",
-  "GCC enterprise expansion creates complex multi-entity billing tasks that slow down finance teams."
+  "GCC enterprise expansion creates complex multi-entity billing tasks that slow down finance teams.",
+  "Indian businesses struggle to scale email marketing campaigns due to complex regional compliance and technical limits."
  ],
  "scripts": {
   "S0001": {
@@ -847,6 +849,14 @@
    "engine": "flow",
    "job": "20261213-1745-2",
    "created": "2026-12-13T17:51:53"
+  },
+  "S0079": {
+   "problem": "Indian businesses struggle to scale email marketing campaigns due to complex regional compliance and technical limits.",
+   "title": "Zoho Campaigns India Upgrade: Faster Email Deliverability Guide #Shorts",
+   "pillar": "trending",
+   "engine": "flow",
+   "job": "20261215-2312-3",
+   "created": "2026-12-15T23:15:57"
   }
  },
  "slots": [
@@ -1258,9 +1268,9 @@
  "last_photo": "1_jacket.jpg",
  "photo_scenes": [],
  "photo_agent_error": "RuntimeError: image model unavailable: 404 NOT_FOUND. {'error': {'code': 404, 'm",
- "look_index": 71,
- "status_issue": 265,
- "status_line": "PIPELINE ideas=3 clips=0 editing=0 qa_failed=0 scheduled=0 published=57 total=57 today=0 next=-",
+ "look_index": 72,
+ "status_issue": 267,
+ "status_line": "PIPELINE ideas=3 clips=1 editing=0 qa_failed=0 scheduled=0 published=57 total=57 today=0 next=-",
  "rotation": {
   "claude_wealth": 21,
   "claude_wealth_industry": 16,
@@ -1300,7 +1310,8 @@
   "Zoho Unveils Nigeria-Tailored Finance Suite to Simplify Tax and E-Invoicing",
   "Zoho Books Review: Feature-Packed Accounting at a Modest Price - Review 2026",
   "Zoho CRM introduces Vibe, an AI tool that lets users build mini-apps without coding",
-  "Zoho Expands GCC Enterprise Push With Dedicated Vertical Solutions"
+  "Zoho Expands GCC Enterprise Push With Dedicated Vertical Solutions",
+  "Zoho announces India-wide availability of the enhanced version of Zoho Campaigns"
  ],
  "used_outfits": [
   "teal henley t-shirt under an open dark blazer",
@@ -1321,7 +1332,8 @@
   "dark green unstructured blazer over a plain white t-shirt",
   "black linen shirt with the top button open",
   "chocolate brown blazer over a crisp white shirt with no tie",
-  "maroon field jacket over a grey t-shirt"
+  "maroon field jacket over a grey t-shirt",
+  "sky blue suit with a white shirt and no tie"
  ],
  "used_places": [
   29,
@@ -1342,11 +1354,12 @@
   34,
   12,
   24,
-  27
+  27,
+  33
  ],
  "last_grooming": [
-  4,
-  4,
-  1
+  1,
+  3,
+  0
  ]
 }

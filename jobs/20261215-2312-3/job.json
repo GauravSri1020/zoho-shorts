@@ -1,0 +1,259 @@
+{
+ "id": "20261215-2312-3",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-12-15T23:15:57",
+ "title": "Zoho Campaigns India Upgrade: Faster Email Deliverability Guide #Shorts",
+ "description": "Zoho Campaigns has launched an enhanced infrastructure for India. Follow these steps to upgrade your account, configure sender authentication, and boost your email deliverability.\n\n1. Navigate to your Zoho Campaigns dashboard.\n2. Check for the 'Upgrade Available' banner to access the enhanced infrastructure.\n3. Re-configure your sender authentication (SPF/DKIM) in the 'Deliverability' settings to boost inbox placement.\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVJMYlFvSFJJYWtYZFV5enBDcE9HYVdnUm9WelJQM0F1RFlTb2kwOGpBeVZhSnMyT28tenlUaDBSSm94V1ZaWlNwY3o5VURPdUd0YkdXMjZJa1Izd2p0NTdZM0xfYWhqMUxjcHZ1YWx1cHpCcmhUSmFrenVXeGJMY2JMS1lYdERKTF9hWjhWcWpOby1XU1FaTm1yRG9XYUxkV3FJazVoem4tZGNrWlFj?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 3,
+  "pillar": "trending",
+  "region": "india",
+  "product": "Zoho Campaigns",
+  "app": "campaigns",
+  "problem": "Indian businesses struggle to scale email marketing campaigns due to complex regional compliance and technical limits.",
+  "fix_type": "native",
+  "solution": "Upgrade to the newly enhanced Zoho Campaigns version now available across India.",
+  "steps": [
+   "Navigate to your Zoho Campaigns dashboard.",
+   "Check for the 'Upgrade Available' banner to access the enhanced infrastructure.",
+   "Re-configure your sender authentication (SPF/DKIM) in the 'Deliverability' settings to boost inbox placement."
+  ],
+  "api": null,
+  "result": "Faster campaign deployment and improved deliverability for the Indian market.",
+  "wow": "The enhanced version includes specific infrastructure updates for faster bulk processing.",
+  "hook": "Zoho Campaigns just got a massive upgrade in India - turn it on now!"
+ },
+ "story": {
+  "title": "Zoho announces India-wide availability of the enhanced version of Zoho Campaigns",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVJMYlFvSFJJYWtYZFV5enBDcE9HYVdnUm9WelJQM0F1RFlTb2kwOGpBeVZhSnMyT28tenlUaDBSSm94V1ZaWlNwY3o5VURPdUd0YkdXMjZJa1Izd2p0NTdZM0xfYWhqMUxjcHZ1YWx1cHpCcmhUSmFrenVXeGJMY2JMS1lYdERKTF9hWjhWcWpOby1XU1FaTm1yRG9XYUxkV3FJazVoem4tZGNrWlFj?oc=5",
+  "summary": "Zoho announces India-wide availability of the enhanced version of Zoho Campaigns varindia",
+  "source": "varindia",
+  "ts": 1797343566,
+  "type": "news",
+  "publishers": 1,
+  "trend": 8,
+  "age_hours": 8,
+  "score": 12,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Zoho Campaigns India Upgrade: Faster Email Deliverability Guide",
+  "hook_text": "Zoho just launched a massive infrastructure upgrade for Campaigns in India!",
+  "thumb_text": "Zoho *Campaigns* India Update",
+  "app_label": "Zoho Campaigns",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.",
+    "tts": "Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.",
+    "card": "Zoho Campaigns India Upgrade",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Are you losing valuable customers because your marketing emails keep landing in spam folders or getting delayed by strict regional delivery bottlenecks?",
+    "tts": "Are you losing valuable customers because your marketing emails keep landing in spam folders or getting delayed by strict regional delivery bottlenecks?",
+    "card": "Scaling Email Marketing Issues",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "You need to upgrade to the newly enhanced Zoho Campaigns version now available across India to bypass these exact limitations.",
+    "tts": "You need to upgrade to the newly enhanced Zoho Campaigns version now available across India to bypass these exact limitations.",
+    "card": "Enable Enhanced Infrastructure",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/getting_started",
+     "click": "Settings",
+     "tip": "Locate the upgrade option in your settings menu."
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "Open your web browser right now and navigate directly to your main Zoho Campaigns dashboard to get started immediately.",
+    "tts": "Open your web browser right now and navigate directly to your main Zoho Campaigns dashboard to get started immediately.",
+    "card": "Open Zoho Campaigns Dashboard",
+    "screen": {
+     "app": "campaigns",
+     "view": "home",
+     "real": "campaigns/getting_started",
+     "click": "Dashboard",
+     "tip": "Ensure you are logged into your administrator account."
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Look closely for the prominent upgrade available banner displayed on your screen to access the brand new enhanced infrastructure.",
+    "tts": "Look closely for the prominent upgrade available banner displayed on your screen to access the brand new enhanced infrastructure.",
+    "card": "Activate Infrastructure Upgrade",
+    "screen": {
+     "app": "campaigns",
+     "view": "home",
+     "real": "campaigns/getting_started",
+     "click": "Upgrade Now",
+     "tip": "The banner typically appears at the top of the main view."
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Re-configure your critical sender authentication protocols like SPF and DKIM directly within the updated deliverability settings menu.",
+    "tts": "Re-configure your critical sender authentication protocols like SPF and DKIM directly within the updated deliverability settings menu.",
+    "card": "Update Sender Authentication",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/getting_started",
+     "click": "Deliverability",
+     "tip": "Check your DNS records for domain verification."
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.",
+    "tts": "You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.",
+    "card": "Faster Deliverability Achieved",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Verify your account region is set to India",
+   "Check for the presence of the upgrade banner in the dashboard"
+  ],
+  "description": "Zoho Campaigns has launched an enhanced infrastructure for India. Follow these steps to upgrade your account, configure sender authentication, and boost your email deliverability.",
+  "tags": [
+   "ZohoCampaigns",
+   "EmailMarketing",
+   "IndiaBusiness",
+   "DigitalMarketing",
+   "ZohoIndia",
+   "EmailDeliverability",
+   "MarketingAutomation",
+   "TechNews",
+   "SaaS",
+   "Zoho"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.",
+   "tts": "Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.",
+   "card": "Zoho Campaigns India Upgrade",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "Are you losing valuable customers because your marketing emails keep landing in spam folders or getting delayed by strict regional delivery bottlenecks?",
+   "tts": "Are you losing valuable customers because your marketing emails keep landing in spam folders or getting delayed by strict regional delivery bottlenecks?",
+   "card": "Scaling Email Marketing Issues",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "You need to upgrade to the newly enhanced Zoho Campaigns version now available across India to bypass these exact limitations.",
+   "tts": "You need to upgrade to the newly enhanced Zoho Campaigns version now available across India to bypass these exact limitations.",
+   "card": "Enable Enhanced Infrastructure",
+   "screen": {
+    "app": "campaigns",
+    "view": "settings",
+    "real": "campaigns/getting_started",
+    "click": "Settings",
+    "tip": "Locate the upgrade option in your settings menu."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "Open your web browser right now and navigate directly to your main Zoho Campaigns dashboard to get started immediately.",
+   "tts": "Open your web browser right now and navigate directly to your main Zoho Campaigns dashboard to get started immediately.",
+   "card": "Open Zoho Campaigns Dashboard",
+   "screen": {
+    "app": "campaigns",
+    "view": "home",
+    "real": "campaigns/getting_started",
+    "click": "Dashboard",
+    "tip": "Ensure you are logged into your administrator account."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Look closely for the prominent upgrade available banner displayed on your screen to access the brand new enhanced infrastructure.",
+   "tts": "Look closely for the prominent upgrade available banner displayed on your screen to access the brand new enhanced infrastructure.",
+   "card": "Activate Infrastructure Upgrade",
+   "screen": {
+    "app": "campaigns",
+    "view": "home",
+    "real": "campaigns/getting_started",
+    "click": "Upgrade Now",
+    "tip": "The banner typically appears at the top of the main view."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Re-configure your critical sender authentication protocols like SPF and DKIM directly within the updated deliverability settings menu.",
+   "tts": "Re-configure your critical sender authentication protocols like SPF and DKIM directly within the updated deliverability settings menu.",
+   "card": "Update Sender Authentication",
+   "screen": {
+    "app": "campaigns",
+    "view": "settings",
+    "real": "campaigns/getting_started",
+    "click": "Deliverability",
+    "tip": "Check your DNS records for domain verification."
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.",
+   "tts": "You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.",
+   "card": "Faster Deliverability Achieved",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he stands with relaxed shoulders, shakes his head once with a half smile and holds up one hand as if saying stop. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing sky blue suit with a white shirt and no tie, in a spacious loft office with big industrial windows and long wooden tables; in this whole video he has a short neatly trimmed beard, thick neatly combed-back medium-length dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Zoho just launched a massive infrastructure upgrade for Campaigns in India, completely transforming how local businesses send emails.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Are you losing valuable customers because your marketing emails keep landing",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he crosses his arms for a moment, then uncrosses them and gestures to the side in mild frustration. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing sky blue suit with a white shirt and no tie, in a spacious loft office with big industrial windows and long wooden tables; in this whole video he has a short neatly trimmed beard, thick neatly combed-back medium-length dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Are you losing valuable customers because your marketing emails keep landing\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "in spam folders or getting delayed by strict regional delivery bottlenecks?",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he counts the wasted hours on his fingers with a slightly annoyed face. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing sky blue suit with a white shirt and no tie, in a spacious loft office with big industrial windows and long wooden tables; in this whole video he has a short neatly trimmed beard, thick neatly combed-back medium-length dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"in spam folders or getting delayed by strict regional delivery bottlenecks?\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he relaxes his shoulders, smiles and gives a small satisfied nod with an open-hand gesture. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing sky blue suit with a white shirt and no tie, in a spacious loft office with big industrial windows and long wooden tables; in this whole video he has a short neatly trimmed beard, thick neatly combed-back medium-length dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"You will instantly get much faster campaign deployment and drastically improved inbox deliverability across the entire Indian market.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing sky blue suit with a white shirt and no tie, in a spacious loft office with big industrial windows and long wooden tables; in this whole video he has a short neatly trimmed beard, thick neatly combed-back medium-length dark hair, no glasses - exactly the same in every shot of this video",
+ "issue": 266
+}
