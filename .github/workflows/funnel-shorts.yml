@@ -8,6 +8,9 @@
 # right app) -> YouTube scheduled + custom thumbnail -> docs/longform/uploaded/<id>.json (or failed/<id>.json).
 name: funnel-shorts
 on:
+  push:  # only so GitHub registers this workflow (a dispatch-only file on a non-default branch is unknown to the API)
+    branches: [long-videos]
+    paths: [".github/workflows/funnel-shorts.yml"]
   workflow_dispatch:
     inputs:
       id: {description: "Short id, e.g. w1220a-uae-asp-31-march", required: true}
@@ -19,6 +22,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   short:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:

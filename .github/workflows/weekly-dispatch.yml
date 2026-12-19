@@ -5,6 +5,9 @@
 #  - Shorts still without clips -> one open issue "Flow clips missing" (updated, not repeated)
 name: weekly-dispatch
 on:
+  push:  # only so GitHub registers this workflow (a dispatch-only file on a non-default branch is unknown to the API)
+    branches: [long-videos]
+    paths: [".github/workflows/weekly-dispatch.yml"]
   workflow_dispatch:
     inputs:
       dry_run: {description: "yes = only show what would be started", default: "no"}
@@ -17,6 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   dispatch:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
