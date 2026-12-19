@@ -40,6 +40,7 @@ jobs:
             for i in 1 2 3 4; do git push -q origin "HEAD:$b" && break; sleep $((i * 5)); git fetch -q origin "$b"; git rebase -q "origin/$b"; done
           done
           git fetch -q origin long-videos && git checkout -q -f -B cleanup origin/long-videos
-          if ls ./*.patch.b64 >/dev/null 2>&1; then
-            git rm -q ./*.patch.b64 && git commit -qm "apply-patch: patch files removed" && git push -q origin HEAD:long-videos
+          left=$(git ls-files '*.patch.b64')
+          if [ -n "$left" ]; then
+            git rm -q $left && git commit -qm "apply-patch: patch files removed" && git push -q origin HEAD:long-videos
           fi
