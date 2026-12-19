@@ -6,10 +6,8 @@
 # Scheduled workflows only run from the default branch, so this file lives on main.
 name: daily-robot
 on:
-  schedule:
-    - cron: "47 23 * * *"   # 05:17 IST  brain
-    - cron: "23 0 * * *"    # 05:53 IST  keeper
-    - cron: "37 9 * * *"    # 15:07 IST  keeper
+  # 19 Dec 2026: the clock times moved to timer.yml (Gaurav: one scheduler that only schedules). timer.yml starts
+  # this workflow at 05:17 IST (brain; Saturday = brain + next week's content calendar) and 05:53 / 15:07 IST (keeper).
   workflow_dispatch:
     inputs:
       job:
@@ -115,6 +113,11 @@ jobs:
             (docs/longform/calendar/README.md) as a separate lane: calendar long videos due in the next 4 days and Flow
             specs for calendar Shorts due in the next 10 days; never move or rewrite calendar items. Every script is
             written by the script-writer subagent (Task tool, .claude/agents/script-writer.md).
+            WEEKLY CONTENT CALENDAR (Gaurav 19 Dec 2026, from 20 Dec it REPLACES the calendar lane above): follow
+            docs/calendar/README.md - every run fact-check the videos of the next 3 days in docs/calendar/<week>/plan.json
+            (long scripts + the "steps" of Shorts; never change a Short's Flow hook line or CTA), write the long scripts that are
+            "to write" and due within 4 days, and never dispatch calendar videos yourself (weekly-dispatch does it the
+            day before). On days that have a calendar long video your own long video goes to queue/long.
             Today is the date the shell prints with `date -u`. Work autonomously; nobody will answer questions.
             HARD RULES (Gaurav 25 Nov 2026 - on 25 Nov the run ended after 29 turns with NOTHING made and no report):
             1. GitHub Actions is free and unlimited now (the repo is public) - do the full run, do not stop early to
