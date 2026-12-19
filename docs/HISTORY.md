@@ -1,5 +1,14 @@
 # Project history and current status
 
+## 19 Dec 2026 (daily brain run, manual) - 2 calendar longs + 1 evergreen long + 3 Flow specs, NO longform-daily dispatched
+Backup: backup-2026-12-19-daily-run. Gaurav's rule this run: no longform-daily dispatch; the 3 queued longs were moved by hand.
+- Scripts (validated, plan-only render + stills looked at; no black/cut frames): uae-einvoicing-small-business (13.2 min, calendar 20 Dec),
+  zatca-wave25-explained (10.3 min, calendar 23 Dec), zoho-analytics-beginners-faq (11.4 min, queue/long). The two calendar ones have
+  daily/<id>.json with publish_at but were NOT dispatched -> dispatch them (20 Dec 13:00Z is tomorrow!).
+- Flow specs: calendar/flow-specs 24 Dec ZATCA Books, 26 Dec WorkDrive, 28 Dec UAE 4 days. Calendar 18 Dec VAT-credits long was never made (missed, VAT-credit facts had no official source).
+- Doubts bank: +5. Unverified (said aloud in scripts): ZATCA Phase 2 penalty amounts, Wave 26, Zoho Analytics paid prices, Tableau, B2C scope.
+- Old daily/ files with no uploaded/failed result: nvidia-huang-u-turn, uae-einvoicing, uae-einvoicing-countdown, uae-einvoicing-faq, uae-einvoicing-penalties, uae-pdf-not-einvoice, zoho-analytics-claude, zoho-books-bill-approval, zoho-books-credit-notes, zoho-books-beginners-faq (running now).
+
 Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kare.
 
 ## 22 Nov 2026 raat (22:00-23:00 IST) - whiteboard / cartoon news Shorts wapas (bina Flow), Nvidia pehla
