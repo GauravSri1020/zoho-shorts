@@ -107,7 +107,7 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q --depth=1 origin long-videos && git checkout -q -f -B record FETCH_HEAD || { sleep 10; continue; }
             mkdir -p docs/longform && cp -r "$rec"/. docs/longform/
-            git add docs/longform/uploaded docs/longform/failed docs/longform/tested 2>/dev/null || true
+            for d in uploaded failed tested; do if [ -d "docs/longform/$d" ]; then git add "docs/longform/$d"; fi; done
             git diff --cached --quiet && { ok=yes; break; }
             git commit -qm "longform-daily result: $ID" && git push -q origin HEAD:long-videos && { ok=yes; break; }
             sleep $((i * 10))
