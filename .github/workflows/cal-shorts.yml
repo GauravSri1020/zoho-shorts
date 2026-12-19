@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: cal-shorts
+  group: cal-shorts-${{ inputs.id || github.sha }}   # 19 Dec 2026: per Short, so a waiting run is never cancelled
   cancel-in-progress: false
 jobs:
   short:

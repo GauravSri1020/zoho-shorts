@@ -16,7 +16,9 @@ permissions:
   contents: write
   actions: write
 concurrency:
-  group: longform-daily
+  # 19 Dec 2026: one group per request. With one shared group GitHub keeps only ONE waiting run and cancels the
+  # older waiting one ("higher priority waiting request") - that killed run #48 (zoho-crm-whatsapp-setup).
+  group: longform-daily-${{ inputs.request || github.sha }}
   cancel-in-progress: false
 jobs:
   make:

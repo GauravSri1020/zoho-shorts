@@ -1,0 +1,69 @@
+# WEEKLY DISPATCH (19 Dec 2026): makes the content calendar happen. Started by the "timer" workflow on main
+# (4 times a day) or by hand. No AI. Reads docs/calendar/<week>/plan.json (longform/weekly.py):
+#  - long video of tomorrow (or today / up to 2 days late) -> docs/longform/daily/<id>.json + longform-daily
+#  - funnel Shorts of tomorrow (or late ones) whose Flow clips are on flow-clips -> funnel-shorts
+#  - Shorts still without clips -> one open issue "Flow clips missing" (updated, not repeated)
+name: weekly-dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: "yes = only show what would be started", default: "no"}
+permissions:
+  contents: write
+  actions: write
+  issues: write
+concurrency:
+  group: weekly-dispatch
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: long-videos, fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Decide
+        run: |
+          git fetch -q --depth=1 --filter=blob:none origin flow-clips:refs/remotes/origin/flow-clips
+          A=$(gh run list -R "$GITHUB_REPOSITORY" --workflow longform-daily.yml --limit 20 --json status -q '[.[] | select(.status=="in_progress" or .status=="queued" or .status=="pending" or .status=="waiting")] | length' || echo 0)
+          echo "longform-daily runs still going: $A"
+          LONG_RUNS_ACTIVE="$A" python -m longform.weekly due
+      - name: Save + start the makers
+        if: inputs.dry_run != 'yes'
+        run: |
+          git config user.name calendar-bot; git config user.email calendar-bot@users.noreply.github.com
+          git add docs/calendar docs/longform/daily
+          if ! git diff --cached --quiet; then
+            git commit -qm "calendar: dispatch $(date -u +%FT%H:%MZ)"
+            for i in 1 2 3 4; do git pull -q --rebase origin long-videos && git push -q origin HEAD:long-videos && break; sleep $((i * 8)); done
+          fi
+          for F in $(python3 -c "import json;print(' '.join(json.load(open('out/weekly.json'))['long']))"); do
+            gh workflow run longform-daily.yml -R "$GITHUB_REPOSITORY" --ref long-videos -f request="$F"
+          done
+          for S in $(python3 -c "import json;print(' '.join(json.load(open('out/weekly.json'))['shorts']))"); do
+            gh workflow run funnel-shorts.yml -R "$GITHUB_REPOSITORY" --ref long-videos -f id="$S"
+          done
+      - name: Missing Flow clips -> issue
+        if: inputs.dry_run != 'yes'
+        run: |
+          python3 - <<'PY' > missing.md
+          import json
+          r = json.load(open("out/weekly.json"))
+          m = r["missing"]
+          if m:
+              print("These Shorts need their Flow clips on branch `flow-clips` (prompts: docs/calendar/<week>/FLOW-CLIPS.md):\n")
+              for x in m:
+                  print(f"- {x['date']} **{x['id']}**: `{x['hook']}` + `{x['cta']}`")
+              print(f"\n(checked {r['when']} by weekly-dispatch; this comment updates by itself)")
+          PY
+          N=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "Flow clips missing in:title" --json number -q '.[0].number')
+          if [ ! -s missing.md ]; then
+            [ -n "$N" ] && gh issue close "$N" -R "$GITHUB_REPOSITORY" -c "All Flow clips for the next days are there." || true
+            exit 0
+          fi
+          if [ -z "$N" ]; then gh issue create -R "$GITHUB_REPOSITORY" --assignee "${GITHUB_REPOSITORY_OWNER}" --title "Flow clips missing" --body-file missing.md
+          else gh issue edit "$N" -R "$GITHUB_REPOSITORY" --body-file missing.md; fi

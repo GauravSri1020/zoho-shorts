@@ -1,0 +1,45 @@
+# APPLY PATCH (20 Dec 2026): lets a Claude chat WITHOUT GitHub access land a big change through the web page.
+# The chat uploads <branch>.patch.b64 to the root of long-videos (base64 of an xz-compressed `git diff` against that
+# branch); this run applies it to <branch> (long-videos or main) with a 3-way merge, commits it as patch-bot and
+# deletes the patch file. Workflow files can never be in a patch (the GitHub token may not change them).
+name: apply-patch
+on:
+  push:
+    branches: [long-videos]
+    paths: ["*.patch.b64"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: apply-patch
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: long-videos, fetch-depth: 0}
+      - name: Apply
+        run: |
+          git config user.name patch-bot; git config user.email patch-bot@users.noreply.github.com
+          mkdir -p /tmp/p; cp ./*.patch.b64 /tmp/p/ 2>/dev/null || { echo "no patch files"; exit 0; }
+          git fetch -q origin main long-videos
+          for f in /tmp/p/*.patch.b64; do
+            b=$(basename "$f" .patch.b64)
+            case "$b" in long-videos|main) ;; *) echo "unknown branch $b"; exit 1 ;; esac
+            echo "sha256 $(sha256sum "$f" | cut -c1-16)  $f"
+            base64 -d "$f" | xz -d > "/tmp/p/$b.diff"
+            if grep -q '^diff --git a/.github/workflows/' "/tmp/p/$b.diff"; then echo "workflow files are not allowed in a patch"; exit 1; fi
+            git checkout -q -f -B "apply-$b" "origin/$b"
+            git apply --3way --whitespace=nowarn "/tmp/p/$b.diff"
+            git rm -q --cached --ignore-unmatch ./*.patch.b64 || true
+            git add -A -- . ':!*.patch.b64'
+            git commit -qm "Claude chat 19-20 Dec 2026: weekly content calendar + funnel Shorts ($b, via apply-patch)"
+            git diff --stat HEAD~1 HEAD | tail -1
+            for i in 1 2 3 4; do git push -q origin "HEAD:$b" && break; sleep $((i * 5)); git fetch -q origin "$b"; git rebase -q "origin/$b"; done
+          done
+          git fetch -q origin long-videos && git checkout -q -f -B cleanup origin/long-videos
+          if ls ./*.patch.b64 >/dev/null 2>&1; then
+            git rm -q ./*.patch.b64 && git commit -qm "apply-patch: patch files removed" && git push -q origin HEAD:long-videos
+          fi
