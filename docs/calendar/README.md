@@ -34,6 +34,8 @@ longform/funnel.py turns the Short into a job for main's engine (autopilot/flow.
 - QA blocks the upload on: black frames, frozen picture > 3 s, silence > 1.3 s, loudness off, wrong size or length
   (28-60 s), cover visible after frame 1, no face in a Flow clip, a real screen of another app.
 
+Making the clips (tested 20 Dec 2026): Flow on Golu Sri (flow.google.com/u/1) -> new project -> prompt box "+" -> Avatars -> "Me" -> Add to prompt (it falls off after every send - add it again each time) -> paste the prompt -> settings Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s / x1 (24 credits; Veo 3.1 Fast is gone). Several clips can render at once. Before uploading, look at each clip: burned-in captions, a thread / bracelet / ring, a different shirt or room, a cut line -> retake that one clip. Upload through the GitHub web page at most 3 clips per commit (a 14-clip commit failed: "file is too large").
+
 Flow credits are spent once: a clip is never remade because a script changed. When a hook clip exists, set
 `"flow": {"locked": true}` in the Short's json; from then on only the steps may change.
 

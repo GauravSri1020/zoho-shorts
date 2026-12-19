@@ -160,6 +160,49 @@ def job_for(spec, hook_clip=None):
             "lines": lines, "clips": clips}
 
 
+def _anchor_captions(flow, job):
+    """20 Dec 2026: the first real funnel Shorts had captions running up to 4.6 s ahead of the voice (the CTA words
+    were shown on the last STEP board): main's aligner spreads the script over whisper's words of the WHOLE track,
+    and whisper heard 91 words for a 100-word script. Here every line is timed INSIDE its own part (the hook clip,
+    each TTS step, the CTA clip - their exact lengths come from the parts that are joined), so a caption can never
+    move into the next part. Only for this build; main's own Shorts are not touched. Falls back to main's aligner
+    when the parts are not one per line."""
+    from autopilot import editor
+    state = {"lens": None}
+    orig_join, orig_align = flow.join, editor.align_to_script
+
+    def join(parts, work):
+        state["lens"] = [flow._dur(a) for _, a in parts]
+        return orig_join(parts, work)
+
+    def align(words, script_text, audio=None):
+        lens = state["lens"]
+        texts = [flow._say(l) for l in job["lines"]]
+        if not lens or len(lens) != len(texts) or " ".join(texts).split() != (script_text or "").split():
+            print("[funnel] captions: parts are not one per line -> main's aligner")
+            return orig_align(words, script_text, audio)
+        spans = editor.speech_spans(audio) if audio is not None else []
+        out, t, used = [], 0.0, 0
+        for text, ln in zip(texts, lens):
+            a, b = t, t + ln
+            t = b
+            sw = text.split()
+            if not sw:
+                continue
+            ws = [w for w in (words or []) if a <= (w[0] + w[1]) / 2 < b]
+            al = editor._align_whisper(ws, text) if ws else []
+            if al and editor._timings_sane(al):
+                used += 1
+            else:
+                sp = [(max(s, a), min(e, b)) for s, e in spans if min(e, b) - max(s, a) > 0.05]
+                al = editor._spread(sw, sp or [(a + 0.05, max(a + 0.15, b - 0.1))])
+            out += [(min(max(s, a), b - 0.05), min(max(e, s + 0.05), b), w) for s, e, w in al]
+        print(f"[funnel] captions: {len(texts)} lines timed inside their own parts ({used} on whisper words)")
+        return out
+
+    flow.join, editor.align_to_script = join, align
+
+
 def build(spec_path, hook, cta, out):
     spec_path, hook, cta, out = (Path(x).resolve() for x in (spec_path, hook, cta, out))
     spec = json.loads(spec_path.read_text())
@@ -173,6 +216,7 @@ def build(spec_path, hook, cta, out):
     flow = _engine()
     job = job_for(spec, files[0])
     eng = work / "engine"
+    _anchor_captions(flow, job)
     mp4, notes = flow.build(job, files, eng)
     for n in notes:
         print("[funnel] engine note:", n)

@@ -2,9 +2,11 @@
 
 Every Short = Flow HOOK clip -> STEP screens with voice (made automatically, the same frame as the channel's earlier Shorts) -> Flow CTA clip. The HOOK only asks the Short's question and the CTA is universal, so a script change never needs a new clip (no Flow credits wasted).
 
-Flow: avatar "Me", Veo 3.1 Fast, 9:16, x1. The prompts are written exactly like the old Shorts' prompts (autopilot/flow.py), with ONE fixed look for every funnel clip (the universal CTA clips are reused with every hook, so the look must never change). Check each clip: same look, no tilak, lips match, the whole line is said.
+Flow: avatar "Me", Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s / x1 = 24 credits (Veo 3.1 Fast is no longer offered in Flow). The prompts are written exactly like the old Shorts' prompts (autopilot/flow.py), with ONE fixed look for every funnel clip (the universal CTA clips are reused with every hook, so the look must never change). Check each clip: same look, no tilak, lips match, the whole line is said.
 
 Upload: branch `flow-clips`, at the exact path given for each clip. weekly-dispatch finds them by these names and builds the Short the day before it goes out.
+
+**STATUS 20 Dec 2026, 02:30 IST: ALL 17 CLIPS DONE** - made by Claude in Gaurav's Chrome on Golu Sri (flow.google.com/u/1, project "Dec 20 - 01:50", 19 generations x 24 = 456 credits, 838 before). Uploaded to `flow-clips` (6ed392a ... 72e40d9), SHA-256 checked against the Flow files. Every clip looked at (9 frames each): 2 retakes - w1220b had a red thread on the wrist, w1221a had burned-in captions. All 720x1280, 8.04 s, voice from the first second, no black frames. The 14 Shorts are now `"flow": {"locked": true}`.
 
 ## A. Universal CTA clips - make ONCE (every future Short reuses them)
 

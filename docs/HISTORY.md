@@ -1,5 +1,22 @@
 # Project history and current status
 
+## 20 Dec 2026 01:50-03:10 IST (same chat) - FLOW DAY done by Claude, first 4 funnel Shorts scheduled, caption fix
+Gaurav 01:49: "clips bana ke Flow". Chat: docs/sessions/2026-12-19-weekly-funnel-system.md.
+- Flow on Golu Sri (flow.google.com/u/1), project "Dec 20 - 01:50": Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s
+  / x1 = 24 credits (Veo 3.1 Fast is no longer offered). 17 clips + 2 retakes = 456 credits (838 -> 382, reset 13 Jan).
+  Retakes: w1220b red thread on the wrist, w1221a burned-in captions. All looked at (9 frames each), 720x1280, 8.04 s.
+- Upload: blob in the Flow tab -> postMessage -> GitHub upload page -> branch flow-clips (6ed392a ... 72e40d9), max 3 clips per
+  commit (14 in one commit failed "file is too large"), SHA-256 of every file checked. The 14 Shorts json: flow.locked = true.
+- timer (what=dispatch) -> weekly-dispatch #3 -> funnel-shorts #2-#5, all QA ok + uploaded + scheduled:
+  w1220a 9m8UE3JrtbM (20 Dec 19:30 IST), w1220b kfsJ-LX2WE4 (20 Dec 21:30), w1221a qgFDVsQOQXQ (21 Dec 19:30),
+  w1221b rVSWEPjDtsU (21 Dec 21:30). Whisper text match hook 0.94, CTA 1.00 (w1220a). Steps voice = edge (Gemini TTS out).
+- BUG found in the previews: captions ran up to 4.6 s AHEAD of the voice (CTA words shown on the last STEP board; picture and
+  voice were in sync). Cause: main's align_to_script spreads the script over whisper's words of the whole track (91 heard
+  vs 100 script words). FIX (longform/funnel.py _anchor_captions, funnel builds only, main untouched): every line is timed
+  inside its own part (exact part lengths from the join). Tested locally: every caption inside its part.
+- OPEN: the 4 Shorts above were built before the fix (captions drift) - Gaurav decides: replace them (delete the scheduled
+  ones + rebuild) or let them go out. Shorts from 22 Dec on are built with the fix.
+
 ## 19 Dec 2026 night (Claude chat in Gaurav's Chrome side panel, 21:10-23:00 IST) - WEEKLY CONTENT CALENDAR + FUNNEL SHORTS
 Full chat + decisions: docs/sessions/2026-12-19-weekly-funnel-system.md. Backups: backup-2026-12-19-long-videos-before-weekly-calendar
 (long-videos) and backup-2026-12-19-main-before-timer (main).

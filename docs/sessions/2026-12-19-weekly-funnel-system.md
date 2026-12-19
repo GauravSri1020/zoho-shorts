@@ -107,6 +107,29 @@ Noto Sans captions with the yellow word; cover = main's thumbnail.cover. longfor
 app_label. Tested offline (Kokoro instead of edge voice, no whisper): 35.2 s, QA pass, frames identical to the old Shorts.
 Flow prompts regenerated with main's flow.prompt() and ONE fixed look (CTA clips are reused).
 
+**Gaurav 20 Dec 01:10:** ठीक है, आगे का काम शुरू कर, ये अच्छा लगा, बट थोड़ा कलर वलर देख लेना, थोड़ा मिक्स सा कर लेना ...
+बैकग्राउंड की, स्टेप्स की, बाकी सारी चीज़ों की ... अपने से चेंज करते रहना अकॉर्डिंग टू द फ्रेम ... फ्लोस के फ्रेम है, वैसे
+ही फ्रेम्स इसमें भी होने चाहिए ... और आगे चलो, अब अगला काम करते हैं जो भी हमें करना है।
+
+**Claude:** 8 colour themes (ocean, royal, plum, rose, ember, amber, forest, teal); each Short takes the theme closest to its Flow
+hook clip's colours, the 2 Shorts of a day always differ (background, STEP badges, board, hook box, cover). Everything pushed
+to GitHub through the web page + apply-patch (the GitHub link still could not be connected) and tested: timer -> weekly-dispatch
+-> issue "Flow clips missing".
+
+**Gaurav 20 Dec 01:46:** Need to connect the need to correct the connect the no era git नहीं हो रहा तो API से डाल
+
+**Claude:** No API needed - everything is already on GitHub via the web page in his logged-in Chrome (checksums matched). Do not
+paste a token in chat; connecting GitHub in claude.ai Settings -> Connectors is optional and only makes it faster.
+
+**Gaurav 20 Dec 01:49:** Close one up, close one. Close बना के flow. (= "clips bana ke Flow" - make the Flow clips)
+
+**Claude (01:50-02:40):** Made all 17 clips on Golu Sri (flow.google.com/u/1, project "Dec 20 - 01:50"): Video / Ingredients /
+9:16 / Omni 1.2 Flash / 720p / 8 s / x1 = 24 credits each (Veo 3.1 Fast is no longer offered). 19 generations = 456 credits
+(838 before). Clips fetched in the Flow tab, sent to the GitHub upload page by postMessage, uploaded to branch flow-clips at
+the FLOW-CLIPS.md paths (3 per commit - a 14-clip commit failed "file is too large"), SHA-256 checked. Every clip looked at
+(9 frames): w1220b had a red thread on the wrist and w1221a had burned-in captions -> both retaken and replaced. Then timer
+(what=dispatch) -> weekly-dispatch #3 -> funnel-shorts #2-#5 (Sun + Mon Shorts). The 14 Shorts are now flow.locked = true.
+
 ## 2. What was built (branch long-videos unless noted)
 
 - `docs/calendar/README.md` - the whole system. `docs/calendar/2026-12-20/` - week 20-26 Dec: plan.json, PLAN.md, FLOW-CLIPS.md,
@@ -125,13 +148,12 @@ Flow prompts regenerated with main's flow.prompt() and ONE fixed look (CTA clips
   into the plan. HISTORY.md top entry.
 - main: `.github/workflows/timer.yml` = the only clock (brain 05:17, Saturday = brain + next week's plan, keeper 05:53/15:07,
   dispatch 08:37/12:37/16:37/20:37 IST); `daily-robot.yml` lost its cron, its prompt knows the weekly calendar.
-- Archive: one-off folders longform/d05, jh24, nvidia24, prototype, trend (no code or workflow uses them) -> repo zoho-shorts-archive.
+- Archive: one-off folders longform/d05, jh24, nvidia24, prototype, trend (no code or workflow uses them) -> branch archive-unused-2026-12 (a separate repo needs the GitHub link; docs/ARCHIVE.md).
 
 ## 3. Open / next steps
-1. Gaurav: make the clips in FLOW-CLIPS.md (3 universal CTA once + 14 hooks) and upload to branch flow-clips at the given paths.
-   Sunday's 2 Shorts need theirs before ~17:30 IST Sunday (dispatcher runs 08:37, 12:37, 16:37, 20:37).
+1. DONE 20 Dec 02:40 IST: all 17 clips (3 universal CTA + 14 hooks) on branch flow-clips; Sun + Mon Shorts dispatched.
 2. After each Short is live: Related video = the day's long video (Studio; the API cannot).
 3. Brain token must stay valid (CLAUDE_CODE_OAUTH_TOKEN / ANTHROPIC_API_KEY secret), else no fact-checks and no scripts for 25 + 26 Dec.
-4. zoho-crm-whatsapp-setup: re-made by weekly-dispatch on 21 Dec for 22 Dec 18:30 IST.
+4. zoho-crm-whatsapp-setup was re-made and goes out 20 Dec 12:30 IST; 22 Dec has the new long zoho-crm-whatsapp-automation (brain writes it).
 5. Ideas not done yet: end screens / pinned comments via a Studio session; playlists per series; "Zoho setup help" line in
    descriptions (needs Gaurav's contact link).
