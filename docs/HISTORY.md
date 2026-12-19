@@ -20,7 +20,7 @@ Full chat + decisions: docs/sessions/2026-12-19-weekly-funnel-system.md. Backups
   hMFbeu6eNjk (re-made, 20 Dec 12:30), zoho-sign-legal-secure LaFAxJb_mFo (21 Dec), zatca-wave25-explained 3GI6zOb4sZw (23 Dec).
   22 Dec got a new long (zoho-crm-whatsapp-automation, brain writes it). Funnel Shorts got a colour theme per Short (picked from the
   Flow hook clip's colours, the 2 Shorts of a day differ) - main's premium.py / composer.py take an optional sc["theme"].
-- Unused one-off folders longform/d05, jh24, nvidia24, prototype, trend -> archive repo zoho-shorts-archive (if created).
+- Unused one-off folders longform/d05, jh24, nvidia24, prototype, trend -> branch archive-unused-2026-12 (docs/ARCHIVE.md).
 - OPEN: Gaurav makes 3 universal CTA clips + 14 hook clips (docs/calendar/2026-12-20/FLOW-CLIPS.md) -> branch flow-clips; set each
   Short's Related video in Studio; brain token must stay valid (else no fact-checks / no new long scripts); longs 25 + 26 Dec
   still "to write" (brain by 23/24 Dec).
