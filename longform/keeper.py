@@ -46,6 +46,24 @@ def _live(f):
         return False
 
 
+def planned_long():
+    """19 Dec 2026: days of the weekly content calendar (docs/calendar/<week>/plan.json) already have their long
+    video - count them as scheduled, so the queue never adds a second long video on a calendar day."""
+    now, out = dt.datetime.now(dt.timezone.utc), []
+    for p in sorted((ROOT / "docs/calendar").glob("*/plan.json")):
+        try:
+            for day in json.loads(p.read_text()).get("days", []):
+                lg = day.get("long") or {}
+                if not lg or str(lg.get("status", "")).startswith("blocked") or (D / "uploaded" / f"{lg.get('id')}.json").exists():
+                    continue
+                t = dt.datetime.fromisoformat(str(lg.get("publish_at", "")).replace("Z", "+00:00"))
+                if t > now:
+                    out.append(t)
+        except Exception as e:
+            print(f"[keeper] {p}: {e}")
+    return out
+
+
 def in_flight(folder, done_folders):
     """Request files pushed but without a result yet (being made right now)."""
     done = {f.stem for d in done_folders if (D / d).exists() for f in (D / d).glob("*.json")}
@@ -64,7 +82,7 @@ def main():
         subprocess.run(["git", "mv", str(f), str(dst)], check=True)
         res["shorts"].append(str(dst.relative_to(ROOT)))
     # ---- long videos
-    fl = future("uploaded")
+    fl = future("uploaded") + planned_long()
     busy = in_flight("daily", ["uploaded", "failed", "tested"])
     lq = sorted((D / "queue/long").glob("*.json")) if (D / "queue/long").exists() else []
     if len(fl) + len(busy) < BUFFER_DAYS and lq and not busy:   # one long render at a time

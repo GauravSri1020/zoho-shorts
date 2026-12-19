@@ -1,0 +1,66 @@
+{
+ "id": "w1223a-zatca-wave25-who",
+ "format": "funnel-short",
+ "title": "ZATCA Wave 25: Does SAR 187,500 Include You? (Deadline 1 Feb 2027)",
+ "hook_text": "ZATCA WAVE 25: SAR 187,500",
+ "app_label": "ZATCA",
+ "links_to": {
+  "id": "zatca-wave25-explained",
+  "title": "ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027"
+ },
+ "publish_at": "2026-12-23T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Saudi business owners, does ZATCA's Wave Twenty Five include you? Check one number.",
+   "gesture": "He points to the camera on 'you', then holds up one finger"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Wave 25 covers taxpayers whose VAT subject revenue went above 187,500 riyals.",
+   "card": "Above SAR 187,500",
+   "tip": "VAT-subject revenue > SAR 187,500"
+  },
+  {
+   "say": "In any one of the years 2022, 2023, 2024 or 2025.",
+   "card": "Any year 2022 to 2025",
+   "tip": "2022, 2023, 2024, 2025"
+  },
+  {
+   "say": "They must integrate with the Fatoora platform no later than 1 February 2027.",
+   "card": "Fatoora by 1 Feb 2027",
+   "tip": "Integrate > Fatoora > 1 Feb 2027"
+  },
+  {
+   "say": "That is half the line of Wave 24, which was 375,000 riyals. ZATCA says it notifies targeted taxpayers directly.",
+   "card": "Half of Wave 24",
+   "tip": "Wave 24 > SAR 375,000 > Wave 25 > SAR 187,500"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZATCA: Wave 25 announcement",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+  },
+  {
+   "name": "EY: 25th wave",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration"
+  },
+  {
+   "name": "EY: 24th wave",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration"
+  }
+ ],
+ "tags": [
+  "zatca wave 25",
+  "zatca wave 25 deadline",
+  "zatca phase 2 wave 25",
+  "sar 187500 e-invoicing",
+  "fatoora integration 2027",
+  "saudi e-invoicing phase 2"
+ ],
+ "description": "ZATCA Wave 25 (Phase 2, Integration): taxpayers whose VAT-subject revenue exceeded SAR 187,500 in any of 2022, 2023, 2024 or 2025 must integrate with Fatoora by 1 February 2027. Wave 24's line was SAR 375,000 (EY). ZATCA says it notifies targeted taxpayers directly. General information, not tax advice.\n\nFull video: ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027\n\nSources (checked 19 Dec 2026):\n- ZATCA: Wave 25 announcement: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n- EY: 25th wave: https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration\n- EY: 24th wave: https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\nAre you in Wave 25? Tell us in the comments.\n\n#ZATCA #SaudiArabia #EInvoicing #Fatoora #KSA #Shorts"
+}

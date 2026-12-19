@@ -1,0 +1,62 @@
+{
+ "id": "w1222a-crm-whatsapp-before-setup",
+ "format": "funnel-short",
+ "title": "Zoho CRM WhatsApp Integration: 4 Things You Need Before Setup",
+ "hook_text": "ZOHO CRM + WHATSAPP: CHECK FIRST",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-whatsapp-setup",
+  "title": "Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)"
+ },
+ "publish_at": "2026-12-22T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Want to send WhatsApp messages straight from Zoho CRM? Check these things before you start.",
+   "gesture": "He holds up his phone briefly, then points at the camera"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho says WhatsApp works in the trial and all paid editions of Zoho CRM, and only an administrator can set it up.",
+   "card": "Paid editions, admin only",
+   "tip": "Trial > All paid editions > Admin"
+  },
+  {
+   "say": "You need a Facebook Business Manager account, a verified business, and a WhatsApp Business account.",
+   "card": "Meta business accounts",
+   "tip": "Business Manager > Verified business > WhatsApp Business"
+  },
+  {
+   "say": "And a phone number that is not already on WhatsApp. Zoho says moving an existing number is not supported.",
+   "card": "Use an unused number",
+   "tip": "New number > Not on WhatsApp"
+  },
+  {
+   "say": "Then go to Setup, Channels, Business Messaging, WhatsApp, and click Integrate.",
+   "card": "Setup > WhatsApp > Integrate",
+   "tip": "Setup > Channels > Business Messaging > WhatsApp"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: WhatsApp integration",
+   "url": "https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration"
+  },
+  {
+   "name": "Meta: WhatsApp Business pricing",
+   "url": "https://developers.facebook.com/docs/whatsapp/pricing"
+  }
+ ],
+ "tags": [
+  "zoho crm whatsapp integration",
+  "zoho crm whatsapp setup",
+  "whatsapp business api zoho crm",
+  "zoho crm whatsapp requirements",
+  "connect whatsapp to zoho crm",
+  "zoho crm business messaging"
+ ],
+ "description": "Before you connect WhatsApp to Zoho CRM: it works in the trial and all paid editions, only an administrator can set it up, and you need a Facebook Business Manager account, a verified business, a WhatsApp Business account and a phone number that is not already on WhatsApp (Zoho says migrating an existing number is not supported). Path: Setup > Channels > Business Messaging > WhatsApp > Integrate.\n\nFull video: Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)\n\nSources (checked 19 Dec 2026):\n- Zoho CRM help: WhatsApp integration: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration\n- Meta: WhatsApp Business pricing: https://developers.facebook.com/docs/whatsapp/pricing\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich number will you use for WhatsApp? Tell us in the comments.\n\n#ZohoCRM #WhatsApp #WhatsAppBusiness #Zoho #CRM #Shorts"
+}

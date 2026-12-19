@@ -1,0 +1,62 @@
+{
+ "id": "w1224a-analytics-free-plan",
+ "format": "funnel-short",
+ "title": "Is Zoho Analytics Free? The Free Plan Limits (2026)",
+ "hook_text": "IS ZOHO ANALYTICS FREE?",
+ "app_label": "Zoho Analytics",
+ "links_to": {
+  "id": "zoho-analytics-beginners-faq",
+  "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)"
+ },
+ "publish_at": "2026-12-24T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Is Zoho Analytics really free? Yes, but there is one number you need to watch.",
+   "gesture": "He smiles and nods, then raises one finger"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho Analytics has an Always Free plan with 2 users, 5 workspaces, and unlimited reports and dashboards.",
+   "card": "Always Free plan",
+   "tip": "2 users > 5 workspaces > Unlimited dashboards"
+  },
+  {
+   "say": "The number to watch is rows: 10,000 in total, counted across every table in every workspace.",
+   "card": "10,000 rows in total",
+   "tip": "All tables > All workspaces > 10,000 rows"
+  },
+  {
+   "say": "If you go over, your data stays, but you cannot add new rows until you upgrade.",
+   "card": "Over the limit?",
+   "tip": "Data stays > No new rows > Upgrade"
+  },
+  {
+   "say": "You can try the paid features for 15 days without a credit card. Then the account moves to Free.",
+   "card": "15-day trial, no card",
+   "tip": "Trial > 15 days > Then Free"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Analytics pricing",
+   "url": "https://www.zoho.com/analytics/pricing.html"
+  },
+  {
+   "name": "Zoho Analytics help: pricing and payments",
+   "url": "https://help.zoho.com/portal/en/kb/analytics/administrative-guide/subscriptions/articles/pricing-and-payments"
+  }
+ ],
+ "tags": [
+  "is zoho analytics free",
+  "zoho analytics free plan",
+  "zoho analytics pricing",
+  "zoho analytics rows limit",
+  "zoho analytics trial",
+  "zoho analytics"
+ ],
+ "description": "Is Zoho Analytics free? The Always Free plan: 2 users, 5 workspaces, unlimited reports and dashboards, up to 10,000 rows in total (counted across all tables and workspaces). Over the limit, your data stays but you cannot add rows until you upgrade. Paid features: 15-day trial, no credit card.\n\nFull video: What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)\n\nSources (checked 19 Dec 2026):\n- Zoho Analytics pricing: https://www.zoho.com/analytics/pricing.html\n- Zoho Analytics help: pricing and payments: https://help.zoho.com/portal/en/kb/analytics/administrative-guide/subscriptions/articles/pricing-and-payments\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHow many rows does your data have? Tell us in the comments.\n\n#ZohoAnalytics #Zoho #BI #Dashboards #FreePlan #Shorts"
+}

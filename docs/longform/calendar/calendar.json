@@ -229,9 +229,10 @@
    "length": "12-15 min",
    "links_to": "Long 6 Dec (setup walkthrough)",
    "hook": "Timeline graphic, then a 6-step plan",
-   "status": "Script ready - NOT dispatched (manual-run rule 19 Dec)",
+   "status": "superseded: weekly calendar (docs/calendar)",
    "facts_to_check": "Below AED 50M: ASP by 31 Mar 2027, live 1 Jul 2027",
-   "id": "uae-einvoicing-small-business"
+   "id": "uae-einvoicing-small-business",
+   "status_before": "Script ready - NOT dispatched (manual-run rule 19 Dec)"
   },
   {
    "date": "2026-12-21",
@@ -243,8 +244,9 @@
    "length": "30-40 s",
    "links_to": "Long 23 Dec (Wave 25)",
    "hook": "One number decides it: SAR 187,500",
-   "status": "Spec ready",
-   "facts_to_check": "ZATCA news: revenue over SAR 187,500 in 2022-2025, integrate by 1 Feb 2027"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "ZATCA news: revenue over SAR 187,500 in 2022-2025, integrate by 1 Feb 2027",
+   "status_before": "Spec ready"
   },
   {
    "date": "2026-12-23",
@@ -256,9 +258,10 @@
    "length": "10-12 min",
    "links_to": "Long 25 Dec (ZATCA in Zoho Books)",
    "hook": "Who, by when, what happens if you miss it",
-   "status": "Script ready - NOT dispatched (manual-run rule 19 Dec)",
+   "status": "superseded: weekly calendar (docs/calendar)",
    "facts_to_check": "ZATCA official page; re-check for a Wave 26 announcement",
-   "id": "zatca-wave25-explained"
+   "id": "zatca-wave25-explained",
+   "status_before": "Script ready - NOT dispatched (manual-run rule 19 Dec)"
   },
   {
    "date": "2026-12-24",
@@ -270,8 +273,9 @@
    "length": "30-40 s",
    "links_to": "Long 25 Dec (ZATCA in Zoho Books)",
    "hook": "The 3 screens that matter",
-   "status": "Spec ready",
-   "facts_to_check": "Zoho Books KSA help pages; real screens only"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho Books KSA help pages; real screens only",
+   "status_before": "Spec ready"
   },
   {
    "date": "2026-12-25",
@@ -283,8 +287,9 @@
    "length": "15-18 min",
    "links_to": "Long 23 Dec (Wave 25)",
    "hook": "Integrated invoice with QR first",
-   "status": "Idea",
-   "facts_to_check": "Zoho Books KSA help + ZATCA Fatoora portal steps"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho Books KSA help + ZATCA Fatoora portal steps",
+   "status_before": "Idea"
   },
   {
    "date": "2026-12-26",
@@ -296,8 +301,9 @@
    "length": "30-40 s",
    "links_to": "Long 27 Dec (WorkDrive)",
    "hook": "3 differences in 30 seconds",
-   "status": "Spec ready",
-   "facts_to_check": "Zoho WorkDrive official pages; doubts_bank zoho_workdrive"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho WorkDrive official pages; doubts_bank zoho_workdrive",
+   "status_before": "Spec ready"
   },
   {
    "date": "2026-12-27",
@@ -309,8 +315,9 @@
    "length": "10-12 min",
    "links_to": "Long 1 Jan (Books automation)",
    "hook": "Show a CRM record's files opening in WorkDrive",
-   "status": "Idea",
-   "facts_to_check": "Zoho WorkDrive help + pricing page (check date); is it in Zoho One; personal use free?"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho WorkDrive help + pricing page (check date); is it in Zoho One; personal use free?",
+   "status_before": "Idea"
   },
   {
    "date": "2026-12-28",
@@ -322,8 +329,9 @@
    "length": "30-40 s",
    "links_to": "Long 30 Dec (go-live checklist)",
    "hook": "4 days, 4 checks",
-   "status": "Spec ready",
-   "facts_to_check": null
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": null,
+   "status_before": "Spec ready"
   },
   {
    "date": "2026-12-30",
@@ -335,8 +343,9 @@
    "length": "10-12 min",
    "links_to": "Long 16 Dec (FAQ)",
    "hook": "The checklist on screen in the first 10 s",
-   "status": "Idea",
-   "facts_to_check": "Re-check MoF / FTA for any last-minute change"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Re-check MoF / FTA for any last-minute change",
+   "status_before": "Idea"
   },
   {
    "date": "2026-12-31",
@@ -348,8 +357,9 @@
    "length": "30-40 s",
    "links_to": "Long 30 Dec (go-live checklist)",
    "hook": "From tomorrow, this invoice is not valid",
-   "status": "Idea",
-   "facts_to_check": null
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": null,
+   "status_before": "Idea"
   },
   {
    "date": "2027-01-01",
@@ -361,8 +371,9 @@
    "length": "18-20 min",
    "links_to": "Long 3 Jan (CRM Vibe)",
    "hook": "One invoice that chases itself",
-   "status": "Idea",
-   "facts_to_check": "Zoho Books help pages; real Books screens (19 in library)"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho Books help pages; real Books screens (19 in library)",
+   "status_before": "Idea"
   },
   {
    "date": "2027-01-02",
@@ -374,8 +385,9 @@
    "length": "30-40 s",
    "links_to": "Long 1 Jan (automation course)",
    "hook": "Stop chasing invoices by hand",
-   "status": "Idea",
-   "facts_to_check": "Zoho Books help: payment reminders"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "Zoho Books help: payment reminders",
+   "status_before": "Idea"
   },
   {
    "date": "2027-01-03",
@@ -387,8 +399,9 @@
    "length": "12-15 min",
    "links_to": "Long 9 Dec (CRM WhatsApp)",
    "hook": "A finished mini-app first, then the prompt that made it",
-   "status": "Idea",
-   "facts_to_check": "zoho.com/crm/customization/vibe + Zoho blog 'Introducing Vibe'; real CRM screens only; doubts_bank zoho_crm_vibe"
+   "status": "superseded: weekly calendar (docs/calendar)",
+   "facts_to_check": "zoho.com/crm/customization/vibe + Zoho blog 'Introducing Vibe'; real CRM screens only; doubts_bank zoho_crm_vibe",
+   "status_before": "Idea"
   }
  ]
 }

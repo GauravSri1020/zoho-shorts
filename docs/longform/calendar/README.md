@@ -1,3 +1,6 @@
+> **19 Dec 2026: replaced from 20 Dec by the weekly content calendar (docs/calendar/README.md).** Items dated 20 Dec
+> or later have status "superseded: weekly calendar" - the brain's calendar step must not make them.
+
 # CALENDAR LANE (Gaurav, 5 Dec 2026) - planned content, kept apart from the daily research lane
 
 Source of truth: the Sheet "GSX 30-Day Content Calendar" (https://claude.ai/artifact/Truj1gN6jskARcPchpy9HS), copied to

@@ -1,0 +1,63 @@
+{
+ "id": "w1221b-sign-free-plan",
+ "format": "funnel-short",
+ "title": "Zoho Sign Free Plan: What You Get (and the Monthly Limit)",
+ "hook_text": "ZOHO SIGN FREE PLAN LIMIT",
+ "app_label": "Zoho Sign",
+ "links_to": {
+  "id": "zoho-sign-legal-secure",
+  "title": "Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset"
+ },
+ "publish_at": "2026-12-21T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can you use Zoho Sign for free? Yes, but there is a monthly limit you should know.",
+   "gesture": "He nods on 'yes', then holds up his hand as if to say 'wait'"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho's pricing page lists a Free plan for one user, with 5 envelopes per user every month.",
+   "card": "Free: 5 envelopes a month",
+   "tip": "Free plan > 1 user > 5 envelopes"
+  },
+  {
+   "say": "It includes an audit trail and Zoho issued digital signature certificates. Prices are not shown, so check your region.",
+   "card": "Audit trail included",
+   "tip": "Audit trail > Digital certificates"
+  },
+  {
+   "say": "Need more? Standard gives 25 envelopes per user per month, and Professional removes the limit.",
+   "card": "Standard 25, Pro unlimited",
+   "tip": "Standard > 25 envelopes > Professional > Unlimited"
+  },
+  {
+   "say": "Tip: go to Settings, Account settings, Sending options, Recipient authentication, and tick Enforce Authentication.",
+   "card": "Make signers enter a code",
+   "tip": "Settings > Sending options > Recipient authentication"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Sign pricing",
+   "url": "https://www.zoho.com/sign/pricing/"
+  },
+  {
+   "name": "Zoho Sign: recipient authentication",
+   "url": "https://help.zoho.com/portal/en/kb/zoho-sign/admin-guide/account-settings/sending-options/articles/recipient-authentication"
+  }
+ ],
+ "tags": [
+  "zoho sign free plan",
+  "zoho sign pricing",
+  "zoho sign envelopes",
+  "zoho sign free",
+  "zoho sign standard vs professional",
+  "zoho sign recipient authentication",
+  "zoho sign"
+ ],
+ "description": "Zoho Sign has a Free plan: 1 user, 5 envelopes per user per month, audit trail and Zoho-issued digital signature certificates. Standard = 25 envelopes per user per month, Professional = unlimited envelopes. Prices are not shown on the page - check your region. Tip: Settings > Account settings > Sending options > Recipient authentication > Enforce Authentication.\n\nFull video: Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset\n\nSources (checked 19 Dec 2026):\n- Zoho Sign pricing: https://www.zoho.com/sign/pricing/\n- Zoho Sign: recipient authentication: https://help.zoho.com/portal/en/kb/zoho-sign/admin-guide/account-settings/sending-options/articles/recipient-authentication\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nIs the Free plan enough for you? Tell us in the comments.\n\n#ZohoSign #ESignature #Zoho #FreePlan #Shorts"
+}

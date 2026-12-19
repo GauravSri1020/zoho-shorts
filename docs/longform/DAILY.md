@@ -1,5 +1,14 @@
 # DAILY ROBOT - what the daily Claude "brain" does (Gaurav's order, 15 Nov 2026; UPDATED 20 Nov 2026)
 
+## 19 DEC 2026 - WEEKLY CONTENT CALENDAR (Gaurav) - OVERRIDES the calendar lane (point 8 below) from 20 Dec
+Read docs/calendar/README.md. Every day = 1 long video (18:30 IST) + 2 funnel Shorts (19:30, 21:30 IST) from
+docs/calendar/<week>/plan.json. Your job every run: fact-check the next 3 days of the plan (fix long scripts / a Short's
+"steps", never a Short's Flow hook or CTA), write the plan's long scripts due within 4 days, and on SATURDAY plan next
+week. weekly-dispatch (not you) starts the makers the day before. Your own daily-lane long video goes to queue/long.
+Studio 19 Dec: 23 subs, 15 of 3,000/4,000 watch hours; the 6-min "UAE E-Invoicing 2027 in Zoho Books: Step-by-Step"
+= 56% of all watch time (CTR 12.6%), 11-min explainers 8-10 views, Nvidia Shorts 250 views + 0 subs. -> search-intent
+Zoho how-tos on real screens, 7-12 min.
+
 
 ## 5 DEC 2026 PLAYBOOK - READ FIRST (Gaurav + channel review 5 Dec). It OVERRIDES older lines below where they clash.
 Goal: a viewer who lands on GSX Automation leaves with his doubt CLEARED. Monetization (1,000 subs + 4,000 watch

@@ -1,0 +1,62 @@
+{
+ "id": "w1226b-workdrive-already-included",
+ "format": "funnel-short",
+ "title": "Already Paying for Zoho One or Workplace? You May Already Have WorkDrive",
+ "hook_text": "YOU MAY ALREADY HAVE WORKDRIVE",
+ "app_label": "Zoho WorkDrive",
+ "links_to": {
+  "id": "zoho-workdrive-explained",
+  "title": "What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration"
+ },
+ "publish_at": "2026-12-26T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Already paying for Zoho One or Zoho Workplace? You may already have WorkDrive.",
+   "gesture": "He raises his eyebrows and points at the camera"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho says WorkDrive is included in Zoho Workplace Standard, Professional and Enterprise, and in Zoho One.",
+   "card": "Already in Workplace + One",
+   "tip": "Workplace > Zoho One > WorkDrive"
+  },
+  {
+   "say": "The stand-alone plans are Starter, Team and Business, priced per user.",
+   "card": "Starter, Team, Business",
+   "tip": "Starter > Team > Business"
+  },
+  {
+   "say": "On Starter, each extra user adds 100 gigabytes of team storage, up to 20 terabytes.",
+   "card": "+100 GB per user",
+   "tip": "Extra user > +100 GB > Max 20 TB"
+  },
+  {
+   "say": "So check your current Zoho plan first, and do not pay twice for the same storage.",
+   "card": "Check before you buy",
+   "tip": "Your plan > Storage > Then decide"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho WorkDrive plans and storage guide",
+   "url": "https://www.zoho.com/workdrive/digest/workdrive-plans-pricing-storage-guide.html"
+  },
+  {
+   "name": "Zoho WorkDrive pricing",
+   "url": "https://www.zoho.com/workdrive/pricing.html"
+  }
+ ],
+ "tags": [
+  "zoho workdrive included in zoho one",
+  "zoho workplace workdrive",
+  "zoho workdrive pricing",
+  "zoho workdrive storage",
+  "zoho one apps",
+  "zoho workdrive"
+ ],
+ "description": "Zoho says WorkDrive is already included in Zoho Workplace Standard, Professional and Enterprise, and in Zoho One. Stand-alone plans: Starter, Team, Business (per user); on Starter each extra user adds 100 GB of team storage, up to 20 TB. Check your current plan before buying WorkDrive separately. Prices vary by region.\n\nFull video: What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration\n\nSources (checked 19 Dec 2026):\n- Zoho WorkDrive plans and storage guide: https://www.zoho.com/workdrive/digest/workdrive-plans-pricing-storage-guide.html\n- Zoho WorkDrive pricing: https://www.zoho.com/workdrive/pricing.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you pay for Zoho One or Workplace? Tell us in the comments.\n\n#ZohoWorkDrive #ZohoOne #ZohoWorkplace #Zoho #Shorts"
+}

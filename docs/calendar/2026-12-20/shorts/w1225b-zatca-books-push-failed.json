@@ -1,0 +1,66 @@
+{
+ "id": "w1225b-zatca-books-push-failed",
+ "format": "funnel-short",
+ "title": "Zoho Books ZATCA Push Failed? Check Arabic Fields and This Permission",
+ "hook_text": "ZATCA PUSH FAILED?",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zatca-phase2-books-steps",
+  "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)"
+ },
+ "publish_at": "2026-12-25T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Your invoice will not go to ZATCA from Zoho Books? Check these things first.",
+   "gesture": "He taps his temple as if remembering, then points down"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Each invoice shows a push status: yet to be pushed, push initiated, pushed, or failed. A failed one can be fixed and pushed again.",
+   "card": "Check the push status",
+   "tip": "Yet-to-be Pushed > Pushed > Failed",
+   "real": "books/invoices_list",
+   "click": "All Invoices view"
+  },
+  {
+   "say": "First, a full Saudi address in your organisation profile.",
+   "card": "Full Saudi address",
+   "tip": "Organisation profile > Address"
+  },
+  {
+   "say": "Then the customer's name and address in Arabic, and item names in Arabic. For business customers, their national ID.",
+   "card": "Arabic fields filled",
+   "tip": "Customer in Arabic > Items in Arabic > National ID"
+  },
+  {
+   "say": "Last, the user needs permission: Settings, Roles, e-Invoicing section, Push Transactions.",
+   "card": "Permission: Push Transactions",
+   "tip": "Settings > Roles > e-Invoicing > Push Transactions",
+   "real": "books/settings_home",
+   "click": "Users"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books KSA help: e-invoicing Phase 2",
+   "url": "https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html"
+  },
+  {
+   "name": "ZATCA E-invoicing Detailed Guidelines",
+   "url": "https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf"
+  }
+ ],
+ "tags": [
+  "zoho books zatca push failed",
+  "zoho books push to fatoora",
+  "zoho books zatca arabic fields",
+  "zoho books zatca permission",
+  "zatca phase 2 zoho books error",
+  "zoho books zatca"
+ ],
+ "description": "Zoho Books invoice not pushed to ZATCA? Statuses: Yet-to-be Pushed, Push Initiated, Pushed, Failed (fix and push again). Check the mandatory fields from Zoho's help: full Saudi address in the organisation profile, customer name and address in Arabic, item names in Arabic, and for B2B the customer's national ID and full address. Permission: Settings > Roles > e-Invoicing > Push Transactions.\n\nFull video: ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)\n\nSources (checked 19 Dec 2026):\n- Zoho Books KSA help: e-invoicing Phase 2: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n- ZATCA E-invoicing Detailed Guidelines: https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich error did you get? Tell us in the comments.\n\n#ZATCA #ZohoBooks #Fatoora #SaudiArabia #Shorts"
+}

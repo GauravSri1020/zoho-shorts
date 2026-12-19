@@ -1,0 +1,62 @@
+{
+ "id": "w1222b-whatsapp-24-hour-rule",
+ "format": "funnel-short",
+ "title": "Why Zoho CRM Can't Send Your WhatsApp Message: The 24-Hour Rule",
+ "hook_text": "WHATSAPP 24-HOUR RULE",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-whatsapp-setup",
+  "title": "Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)"
+ },
+ "publish_at": "2026-12-22T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Sent a WhatsApp message from Zoho CRM and it never went out? It is usually one rule.",
+   "gesture": "He frowns slightly, then raises one finger"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "WhatsApp opens a 24 hour window when a customer messages you. Inside it, you can reply freely from Zoho CRM.",
+   "card": "24-hour reply window",
+   "tip": "Customer writes > 24 h > Free replies"
+  },
+  {
+   "say": "Outside that window, or to start a new chat, you can only send a template that Meta has approved.",
+   "card": "Outside: templates only",
+   "tip": "New chat > Approved template"
+  },
+  {
+   "say": "Create one under Setup, Automation, Actions, WhatsApp Notification, WhatsApp Templates.",
+   "card": "Create a template",
+   "tip": "Setup > Automation > Actions > WhatsApp Templates"
+  },
+  {
+   "say": "Pick Utility or Marketing and wait for approval. Meta charges per delivered message, by category and country.",
+   "card": "Utility or Marketing",
+   "tip": "Utility > Marketing > Meta review"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: WhatsApp integration",
+   "url": "https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration"
+  },
+  {
+   "name": "Meta: WhatsApp Business pricing",
+   "url": "https://developers.facebook.com/docs/whatsapp/pricing"
+  }
+ ],
+ "tags": [
+  "zoho crm whatsapp template",
+  "whatsapp 24 hour rule",
+  "whatsapp business 24 hour window",
+  "zoho crm whatsapp message not sent",
+  "whatsapp template approval",
+  "zoho crm whatsapp"
+ ],
+ "description": "Why a WhatsApp message from Zoho CRM does not go out: WhatsApp opens a 24-hour window when the customer writes. Inside it you reply freely; outside it, or to start a chat, only a Meta-approved template can be sent. Templates: Setup > Automation > Actions > WhatsApp Notification > WhatsApp Templates (Utility or Marketing; no edits while in review). Meta charges per delivered message, by category and country.\n\nFull video: Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)\n\nSources (checked 19 Dec 2026):\n- Zoho CRM help: WhatsApp integration: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/business-messaging/articles/whatsapp-integration\n- Meta: WhatsApp Business pricing: https://developers.facebook.com/docs/whatsapp/pricing\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHas a WhatsApp template been rejected for you? Tell us in the comments.\n\n#ZohoCRM #WhatsApp #WhatsAppBusiness #Zoho #Shorts"
+}

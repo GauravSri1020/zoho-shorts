@@ -1,0 +1,65 @@
+{
+ "id": "w1220b-books-einvoice-cost",
+ "format": "funnel-short",
+ "title": "Does UAE E-Invoicing Cost Extra in Zoho Books? Plans and Packs Explained",
+ "hook_text": "ZOHO BOOKS E-INVOICING COST?",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "uae-einvoicing-small-business",
+  "title": "UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)"
+ },
+ "publish_at": "2026-12-20T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Does e-invoicing in Zoho Books cost extra in the UAE? Here is what Zoho's own page says.",
+   "gesture": "He shrugs slightly with open palms on 'cost extra', then nods"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho says UAE e-invoicing works on the Professional plan and higher.",
+   "card": "Professional plan and up",
+   "tip": "Zoho Books > Professional+"
+  },
+  {
+   "say": "The first 100 e-invoicing transactions are free. Check the exact wording on Zoho's page for your plan.",
+   "card": "First 100 free",
+   "tip": "E-invoices > Credit notes > 1 each"
+  },
+  {
+   "say": "After that you buy packs: 100 for 41 dirhams, 500 for 185, and 1,000 for 330. Zoho says packs never expire.",
+   "card": "Packs from AED 41",
+   "tip": "100 = AED 41 > 500 = AED 185 > 1,000 = AED 330"
+  },
+  {
+   "say": "To switch it on, open Settings, then E-Invoicing under Taxes and Compliance, and click Setup Now.",
+   "card": "Settings > E-Invoicing",
+   "tip": "Settings > Taxes & Compliance > E-Invoicing",
+   "real": "books/settings_home",
+   "click": "Taxes"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books UAE e-invoicing",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing help",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  }
+ ],
+ "tags": [
+  "zoho books e-invoicing cost",
+  "zoho books uae e-invoicing price",
+  "zoho books e-invoicing transactions",
+  "zoho books uae e-invoicing setup",
+  "uae e-invoicing zoho books",
+  "zoho books professional plan uae",
+  "zoho books e-invoicing packs"
+ ],
+ "description": "Zoho Books UAE e-invoicing: Zoho's page says it works on Professional and higher plans, the first 100 transactions are free (check the exact wording for your plan), then packs: 100 = AED 41, 500 = AED 185, 1,000 = AED 330, and bought packs never expire. Setup: Settings > E-Invoicing (Taxes & Compliance) > Setup Now. Prices can change - check Zoho's page before you buy.\n\nFull video: UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)\n\nSources (checked 19 Dec 2026):\n- Zoho Books UAE e-invoicing: https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Books UAE e-invoicing help: https://www.zoho.com/ae/books/help/e-invoicing/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich Zoho Books plan are you on? Tell us in the comments.\n\n#ZohoBooks #UAEEInvoicing #EInvoicing #UAE #Zoho #Shorts"
+}

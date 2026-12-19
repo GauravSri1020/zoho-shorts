@@ -1,5 +1,30 @@
 # Project history and current status
 
+## 19 Dec 2026 night (Claude chat in Gaurav's Chrome side panel, 21:10-23:00 IST) - WEEKLY CONTENT CALENDAR + FUNNEL SHORTS
+Full chat + decisions: docs/sessions/2026-12-19-weekly-funnel-system.md. Backups: backup-2026-12-19-long-videos-before-weekly-calendar
+(long-videos) and backup-2026-12-19-main-before-timer (main).
+- Earlier chat lost (no saved data); rebuilt from git. Status 19 Dec: zoho-books-beginners-faq uploaded (2-rJlO-SLWA); run #49
+  uae-einvoicing-small-business running; #50 zoho-sign-legal-secure waiting; #48 zoho-crm-whatsapp-setup CANCELLED by GitHub
+  (one shared concurrency group keeps only one waiting run) -> concurrency is now per request (longform-daily, cal-shorts).
+- Why no videos 14-18 Dec: brain token revoked ("OAuth token revoked", issues #263-#271); keeper blocked because results were
+  never recorded (fixed 21:00 IST be83640 + keeper 1316048); Shorts waited for Flow clips.
+- Studio (28 days to 18 Dec): 4,467 views, 27.0 h, +9 subs (23 total); Earn page (data 14 Dec) 15 of 3,000 h, 2.3K of 3M Shorts views.
+  "UAE E-Invoicing 2027 in Zoho Books: Step-by-Step Setup Guide" (5:55) = 15 h = 56% of watch time, CTR 12.6%; Dec 11-min explainers
+  8-10 views; Nvidia Shorts ~250 views, 0 subs; traffic Shorts feed 46% / search 46%; 93% of returning viewers watch both formats.
+- NEW: docs/calendar/ (README = the system). Week 20-26 Dec planned: 7 longs + 14 funnel Shorts (Flow HOOK -> STEP screens in the
+  EARLIER Shorts' frame = main's engine, edge voice -> universal Flow CTA; Gaurav 20 Dec: not the long-video boards), longform/funnel.py (build + strict QA + thumbnail on frame 1 only), longform/weekly.py (dispatcher),
+  workflows funnel-shorts + weekly-dispatch (long-videos) and timer (main = the only clock; daily-robot has no cron any more).
+  Shorts cover 15 frames -> 1 frame (custom Shorts thumbnails allowed for all creators since 23 Nov 2026). keeper skips calendar days.
+  Old 30-day calendar items from 20 Dec = "superseded". queue/long: sign + analytics moved into the week plan.
+- Night 19->20 Dec (checked in Studio): uae-einvoicing-small-business ZXwWySrs6mE (20 Dec 18:30), zoho-crm-whatsapp-setup
+  hMFbeu6eNjk (re-made, 20 Dec 12:30), zoho-sign-legal-secure LaFAxJb_mFo (21 Dec), zatca-wave25-explained 3GI6zOb4sZw (23 Dec).
+  22 Dec got a new long (zoho-crm-whatsapp-automation, brain writes it). Funnel Shorts got a colour theme per Short (picked from the
+  Flow hook clip's colours, the 2 Shorts of a day differ) - main's premium.py / composer.py take an optional sc["theme"].
+- Unused one-off folders longform/d05, jh24, nvidia24, prototype, trend -> archive repo zoho-shorts-archive (if created).
+- OPEN: Gaurav makes 3 universal CTA clips + 14 hook clips (docs/calendar/2026-12-20/FLOW-CLIPS.md) -> branch flow-clips; set each
+  Short's Related video in Studio; brain token must stay valid (else no fact-checks / no new long scripts); longs 25 + 26 Dec
+  still "to write" (brain by 23/24 Dec).
+
 ## 19 Dec 2026 (daily brain run, manual) - 2 calendar longs + 1 evergreen long + 3 Flow specs, NO longform-daily dispatched
 Backup: backup-2026-12-19-daily-run. Gaurav's rule this run: no longform-daily dispatch; the 3 queued longs were moved by hand.
 - Scripts (validated, plan-only render + stills looked at; no black/cut frames): uae-einvoicing-small-business (13.2 min, calendar 20 Dec),

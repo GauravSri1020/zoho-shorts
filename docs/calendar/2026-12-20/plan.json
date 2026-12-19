@@ -1,0 +1,233 @@
+{
+ "week": "2026-12-20",
+ "name": "Week 20-26 Dec 2026",
+ "made": "19 Dec 2026, Claude chat with Gaurav (first weekly plan)",
+ "slots_ist": {
+  "long": "18:30",
+  "short_a": "19:30",
+  "short_b": "21:30"
+ },
+ "rule": "1 long + 2 Shorts a day; both Shorts of a day link to that day's long (funnel). Dispatcher (longform/weekly.py) makes each video the day before. Brain fact-checks the next 3 days every morning.",
+ "days": [
+  {
+   "date": "2026-12-20",
+   "long": {
+    "id": "uae-einvoicing-small-business",
+    "title": "UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)",
+    "status": "uploaded",
+    "note": "made by longform-daily run #49 (19 Dec), scheduled 20 Dec 18:30 IST",
+    "script": "docs/longform/scripts/uae-einvoicing-small-business.json",
+    "publish_at": "2026-12-20T13:00:00Z",
+    "video_id": "ZXwWySrs6mE"
+   },
+   "shorts": [
+    {
+     "id": "w1220a-uae-asp-31-march",
+     "title": "Under AED 50M in the UAE? Appoint Your E-Invoicing ASP by 31 March 2027",
+     "spec": "docs/calendar/2026-12-20/shorts/w1220a-uae-asp-31-march.json",
+     "publish_at": "2026-12-20T14:00:00Z",
+     "hook_clip": "flow/week/w1220a-uae-asp-31-march_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1220b-books-einvoice-cost",
+     "title": "Does UAE E-Invoicing Cost Extra in Zoho Books? Plans and Packs Explained",
+     "spec": "docs/calendar/2026-12-20/shorts/w1220b-books-einvoice-cost.json",
+     "publish_at": "2026-12-20T16:00:00Z",
+     "hook_clip": "flow/week/w1220b-books-einvoice-cost_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "long": {
+    "id": "zoho-sign-legal-secure",
+    "title": "Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset",
+    "status": "uploaded",
+    "note": "longform-daily run #50 (19 Dec), scheduled 21 Dec 18:30 IST",
+    "script": "docs/longform/scripts/zoho-sign-legal-secure.json",
+    "publish_at": "2026-12-21T13:00:00Z",
+    "video_id": "LaFAxJb_mFo"
+   },
+   "shorts": [
+    {
+     "id": "w1221a-sign-legal-uae-india",
+     "title": "Is a Zoho Sign E-Signature Legally Valid? UAE and India Explained",
+     "spec": "docs/calendar/2026-12-20/shorts/w1221a-sign-legal-uae-india.json",
+     "publish_at": "2026-12-21T14:00:00Z",
+     "hook_clip": "flow/week/w1221a-sign-legal-uae-india_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1221b-sign-free-plan",
+     "title": "Zoho Sign Free Plan: What You Get (and the Monthly Limit)",
+     "spec": "docs/calendar/2026-12-20/shorts/w1221b-sign-free-plan.json",
+     "publish_at": "2026-12-21T16:00:00Z",
+     "hook_clip": "flow/week/w1221b-sign-free-plan_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "long": {
+    "id": "zoho-crm-whatsapp-automation",
+    "title": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+    "status": "to write",
+    "script": "docs/longform/scripts/zoho-crm-whatsapp-automation.json",
+    "publish_at": "2026-12-22T13:00:00Z",
+    "note": "zoho-crm-whatsapp-setup (hMFbeu6eNjk) was re-made on 19 Dec night and already goes out 20 Dec 12:30 IST, so 22 Dec gets a new long: brain writes it by 21 Dec (research start: docs/longform/research/zoho-crm-whatsapp-free.md + Zoho help on WhatsApp templates in workflow rules). The 2 Shorts of 22 Dec keep pointing to the setup video (live since 20 Dec)."
+   },
+   "shorts": [
+    {
+     "id": "w1222a-crm-whatsapp-before-setup",
+     "title": "Zoho CRM WhatsApp Integration: 4 Things You Need Before Setup",
+     "spec": "docs/calendar/2026-12-20/shorts/w1222a-crm-whatsapp-before-setup.json",
+     "publish_at": "2026-12-22T14:00:00Z",
+     "hook_clip": "flow/week/w1222a-crm-whatsapp-before-setup_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1222b-whatsapp-24-hour-rule",
+     "title": "Why Zoho CRM Can't Send Your WhatsApp Message: The 24-Hour Rule",
+     "spec": "docs/calendar/2026-12-20/shorts/w1222b-whatsapp-24-hour-rule.json",
+     "publish_at": "2026-12-22T16:00:00Z",
+     "hook_clip": "flow/week/w1222b-whatsapp-24-hour-rule_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "long": {
+    "id": "zatca-wave25-explained",
+    "title": "ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027",
+    "status": "uploaded",
+    "note": "made 19 Dec night (keeper), scheduled 23 Dec 18:30 IST",
+    "script": "docs/longform/scripts/zatca-wave25-explained.json",
+    "publish_at": "2026-12-23T13:00:00Z",
+    "video_id": "3GI6zOb4sZw"
+   },
+   "shorts": [
+    {
+     "id": "w1223a-zatca-wave25-who",
+     "title": "ZATCA Wave 25: Does SAR 187,500 Include You? (Deadline 1 Feb 2027)",
+     "spec": "docs/calendar/2026-12-20/shorts/w1223a-zatca-wave25-who.json",
+     "publish_at": "2026-12-23T14:00:00Z",
+     "hook_clip": "flow/week/w1223a-zatca-wave25-who_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1223b-zatca-clearance-24h",
+     "title": "ZATCA Phase 2: Cleared First or Reported in 24 Hours? Standard vs Simplified Invoices",
+     "spec": "docs/calendar/2026-12-20/shorts/w1223b-zatca-clearance-24h.json",
+     "publish_at": "2026-12-23T16:00:00Z",
+     "hook_clip": "flow/week/w1223b-zatca-clearance-24h_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "long": {
+    "id": "zoho-analytics-beginners-faq",
+    "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
+    "status": "script ready",
+    "note": "moved here from queue/long",
+    "script": "docs/longform/scripts/zoho-analytics-beginners-faq.json",
+    "publish_at": "2026-12-24T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w1224a-analytics-free-plan",
+     "title": "Is Zoho Analytics Free? The Free Plan Limits (2026)",
+     "spec": "docs/calendar/2026-12-20/shorts/w1224a-analytics-free-plan.json",
+     "publish_at": "2026-12-24T14:00:00Z",
+     "hook_clip": "flow/week/w1224a-analytics-free-plan_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1224b-books-analytics-connect",
+     "title": "Zoho Books Dashboard in Zoho Analytics: The 2 Plans You Need",
+     "spec": "docs/calendar/2026-12-20/shorts/w1224b-books-analytics-connect.json",
+     "publish_at": "2026-12-24T16:00:00Z",
+     "hook_clip": "flow/week/w1224b-books-analytics-connect_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "long": {
+    "id": "zatca-phase2-books-steps",
+    "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)",
+    "status": "to write",
+    "note": "brain writes it by 23 Dec (research: docs/longform/research/zatca-phase2-zoho-books.md + zatca-wave25-explained.md). Must not repeat the 15 Nov video zatca-phase2-zoho-books: this one is the click-by-click walkthrough",
+    "script": "docs/longform/scripts/zatca-phase2-books-steps.json",
+    "publish_at": "2026-12-25T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w1225a-zatca-books-3-steps",
+     "title": "ZATCA Phase 2 in Zoho Books: Connect Fatoora in 3 Steps",
+     "spec": "docs/calendar/2026-12-20/shorts/w1225a-zatca-books-3-steps.json",
+     "publish_at": "2026-12-25T14:00:00Z",
+     "hook_clip": "flow/week/w1225a-zatca-books-3-steps_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1225b-zatca-books-push-failed",
+     "title": "Zoho Books ZATCA Push Failed? Check Arabic Fields and This Permission",
+     "spec": "docs/calendar/2026-12-20/shorts/w1225b-zatca-books-push-failed.json",
+     "publish_at": "2026-12-25T16:00:00Z",
+     "hook_clip": "flow/week/w1225b-zatca-books-push-failed_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "long": {
+    "id": "zoho-workdrive-explained",
+    "title": "What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration",
+    "status": "to write",
+    "note": "brain writes it by 24 Dec (research start: docs/longform/research/flow-20261226-workdrive-google-drive.md)",
+    "script": "docs/longform/scripts/zoho-workdrive-explained.json",
+    "publish_at": "2026-12-26T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w1226a-workdrive-vs-google-drive",
+     "title": "Is Zoho WorkDrive Like Google Drive? Free Plan vs Team Plans",
+     "spec": "docs/calendar/2026-12-20/shorts/w1226a-workdrive-vs-google-drive.json",
+     "publish_at": "2026-12-26T14:00:00Z",
+     "hook_clip": "flow/week/w1226a-workdrive-vs-google-drive_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1226b-workdrive-already-included",
+     "title": "Already Paying for Zoho One or Workplace? You May Already Have WorkDrive",
+     "spec": "docs/calendar/2026-12-20/shorts/w1226b-workdrive-already-included.json",
+     "publish_at": "2026-12-26T16:00:00Z",
+     "hook_clip": "flow/week/w1226b-workdrive-already-included_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  }
+ ]
+}

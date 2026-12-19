@@ -1,0 +1,64 @@
+{
+ "id": "w1225a-zatca-books-3-steps",
+ "format": "funnel-short",
+ "title": "ZATCA Phase 2 in Zoho Books: Connect Fatoora in 3 Steps",
+ "hook_text": "ZATCA IN ZOHO BOOKS: 3 STEPS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zatca-phase2-books-steps",
+  "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)"
+ },
+ "publish_at": "2026-12-25T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Connecting Zoho Books to ZATCA's Fatoora platform takes three main steps. Here they are.",
+   "gesture": "He counts one, two, three on his fingers"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Step one, in the Fatoora portal choose Onboard New Solution Unit, enter one device, and copy the one time password.",
+   "card": "Fatoora: get the OTP",
+   "tip": "Fatoora > Onboard New Solution Unit > OTP"
+  },
+  {
+   "say": "Step two, enter that password in Zoho Books within one hour, and Zoho Books generates your CSID.",
+   "card": "Zoho Books: OTP to CSID",
+   "tip": "Zoho Books > Enter OTP > CSID"
+  },
+  {
+   "say": "Step three, open your invoices under Sales, Invoices, and click Push to Fatoora.",
+   "card": "Push to Fatoora",
+   "tip": "Sales > Invoices > Push to Fatoora",
+   "real": "books/invoices_list",
+   "click": "Invoices (sidebar)"
+  },
+  {
+   "say": "Wave 25 businesses must be connected by 1 February 2027.",
+   "card": "Deadline: 1 Feb 2027",
+   "tip": "Wave 25 > Fatoora > 1 Feb 2027"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books KSA help: e-invoicing Phase 2",
+   "url": "https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html"
+  },
+  {
+   "name": "ZATCA: Wave 25 announcement",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+  }
+ ],
+ "tags": [
+  "zatca phase 2 zoho books",
+  "zoho books fatoora integration",
+  "zoho books zatca otp",
+  "zoho books csid",
+  "push to fatoora zoho books",
+  "zatca integration zoho books"
+ ],
+ "description": "ZATCA Phase 2 in Zoho Books, 3 steps (Zoho Books KSA help): 1) Fatoora portal > Onboard New Solution Unit/Device, 1 device, copy the OTP (valid one hour); 2) enter the OTP in Zoho Books to generate the CSID; 3) Sales > Invoices > Push to Fatoora. Wave 25 businesses integrate by 1 February 2027.\n\nFull video: ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)\n\nSources (checked 19 Dec 2026):\n- Zoho Books KSA help: e-invoicing Phase 2: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n- ZATCA: Wave 25 announcement: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHave you connected Fatoora yet? Tell us in the comments.\n\n#ZATCA #ZohoBooks #Fatoora #SaudiArabia #EInvoicing #Shorts"
+}

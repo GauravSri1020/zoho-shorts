@@ -7,3 +7,5 @@ assets/avatar.jpg
 assets/avatars/
 *.b64
 AVATAR_PHOTO_B64.txt
+
+.main-src/

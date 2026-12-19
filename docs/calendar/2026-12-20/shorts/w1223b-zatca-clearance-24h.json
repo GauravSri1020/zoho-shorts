@@ -1,0 +1,62 @@
+{
+ "id": "w1223b-zatca-clearance-24h",
+ "format": "funnel-short",
+ "title": "ZATCA Phase 2: Cleared First or Reported in 24 Hours? Standard vs Simplified Invoices",
+ "hook_text": "ZATCA: CLEARED OR REPORTED?",
+ "app_label": "ZATCA",
+ "links_to": {
+  "id": "zatca-wave25-explained",
+  "title": "ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027"
+ },
+ "publish_at": "2026-12-23T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "In Saudi Phase Two, some invoices need ZATCA's approval before your customer even sees them.",
+   "gesture": "He raises his eyebrows and opens one palm"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Under Phase 2, a standard tax invoice is cleared by ZATCA before you share it with the buyer.",
+   "card": "Standard: cleared first",
+   "tip": "Standard tax invoice > ZATCA clears > Buyer"
+  },
+  {
+   "say": "A simplified tax invoice works the other way. You share it first, then report it within 24 hours.",
+   "card": "Simplified: report in 24 h",
+   "tip": "Simplified invoice > Buyer > Report in 24 h"
+  },
+  {
+   "say": "A paper invoice that you scan or copy is not an e-invoice.",
+   "card": "Scanned paper = not valid",
+   "tip": "Scan > Copy > Not an e-invoice"
+  },
+  {
+   "say": "And your system needs a cryptographic stamp ID, called a CSID, which proves where each invoice came from.",
+   "card": "You need a CSID",
+   "tip": "Solution > CSID > Every invoice"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZATCA E-invoicing Detailed Guidelines",
+   "url": "https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf"
+  },
+  {
+   "name": "ZATCA: Wave 25 announcement",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+  }
+ ],
+ "tags": [
+  "zatca clearance vs reporting",
+  "zatca simplified invoice 24 hours",
+  "zatca standard tax invoice clearance",
+  "zatca phase 2 rules",
+  "zatca csid",
+  "saudi e-invoicing phase 2"
+ ],
+ "description": "ZATCA Phase 2: standard tax invoices must be cleared by ZATCA before you share them with the buyer; simplified tax invoices are shared first and reported within 24 hours. A scanned or copied paper invoice is not an e-invoice, and the solution needs a CSID (cryptographic stamp identifier). General information, not tax advice.\n\nFull video: ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027\n\nSources (checked 19 Dec 2026):\n- ZATCA E-invoicing Detailed Guidelines: https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf\n- ZATCA: Wave 25 announcement: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\nDo you issue standard or simplified invoices? Tell us in the comments.\n\n#ZATCA #SaudiArabia #EInvoicing #Fatoora #Shorts"
+}

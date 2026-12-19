@@ -1,4 +1,4 @@
-"""Shorts cover (5 Dec 2026, Gaurav): the first few frames (~0.13 s) of every Short = its thumbnail.
+"""Shorts cover (5 Dec 2026, Gaurav; 19 Dec: 1 frame): the first frame of every Short = its thumbnail.
 
   python -m longform.cover short.mp4 [--at 0.6] [--thumb out-thumb.jpg]
 
@@ -10,7 +10,10 @@ import subprocess
 import sys
 from pathlib import Path
 
-FRAMES = 15  # 13 Dec 2026 (Gaurav: "Short kholo to thumbnail dikhta hi nahi"): 4 frames (0.13 s) was too short to see -> 0.5 s, tested: no black frames
+FRAMES = 1   # 19 Dec 2026 (Gaurav: "thumbnail milliseconds ka, Short chalte hi dikhna nahi chahiye"): since 23 Nov 2026
+#              YouTube lets every creator upload a custom Shorts thumbnail (Studio + API thumbnails.set), and the upload
+#              sets <name>-thumb.jpg -> the cover in the video is now ONE frame (33 ms), invisible while playing.
+#              (13 Dec it was 15 frames = 0.5 s because the feed showed no thumbnail without it.)
 
 
 def add_cover(mp4, at=0.6, thumb=None):

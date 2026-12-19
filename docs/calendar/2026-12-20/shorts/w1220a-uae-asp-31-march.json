@@ -1,0 +1,73 @@
+{
+ "id": "w1220a-uae-asp-31-march",
+ "format": "funnel-short",
+ "title": "Under AED 50M in the UAE? Appoint Your E-Invoicing ASP by 31 March 2027",
+ "hook_text": "UNDER AED 50M? 31 MARCH 2027",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "uae-einvoicing-small-business",
+  "title": "UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)"
+ },
+ "publish_at": "2026-12-20T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "If your UAE business makes under fifty million dirhams a year, one e-invoicing date matters most.",
+   "gesture": "He raises one finger on 'one date' and leans slightly toward the camera"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Below 50 million dirhams of yearly revenue, the Federal Tax Authority gives you two dates.",
+   "card": "Two dates under AED 50M",
+   "tip": "FTA > Below AED 50M revenue"
+  },
+  {
+   "say": "First, appoint an accredited e-invoicing service provider by 31 March 2027.",
+   "card": "ASP by 31 March 2027",
+   "tip": "Appoint > Accredited provider > 31 Mar 2027"
+  },
+  {
+   "say": "Second, go live with e-invoicing by 1 July 2027.",
+   "card": "Live by 1 July 2027",
+   "tip": "E-invoicing > Live > 1 Jul 2027"
+  },
+  {
+   "say": "A late start costs 5,000 dirhams for each month or part of a month, up to 50,000 in twelve months.",
+   "card": "AED 5,000 a month late",
+   "tip": "Max AED 50,000 > 12 months"
+  },
+  {
+   "say": "So pick a provider from the Ministry of Finance list now. Zoho is on that list.",
+   "card": "Pick an ASP now",
+   "tip": "MoF list > Zoho is accredited"
+  }
+ ],
+ "sources": [
+  {
+   "name": "FTA: e-invoicing deadlines and penalties",
+   "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx"
+  },
+  {
+   "name": "Cabinet Decision No. 173 of 2026 (penalties)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf"
+  },
+  {
+   "name": "MoF list of accredited e-invoicing service providers",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/"
+  }
+ ],
+ "tags": [
+  "uae e-invoicing small business",
+  "uae e-invoicing 2027 deadline",
+  "asp deadline 31 march 2027",
+  "uae e-invoicing 1 july 2027",
+  "uae e-invoicing penalties",
+  "uae e-invoicing aed 50 million",
+  "accredited service provider uae",
+  "zoho books uae e-invoicing"
+ ],
+ "description": "Under AED 50 million of yearly revenue in the UAE? The FTA says: appoint an accredited e-invoicing service provider (ASP) by 31 March 2027 and go live by 1 July 2027. A late start costs AED 5,000 for each month or part of a month, up to AED 50,000 in any 12 consecutive months. Zoho is on the Ministry of Finance ASP list. General information, not tax advice.\n\nFull video: UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)\n\nSources (checked 19 Dec 2026):\n- FTA: e-invoicing deadlines and penalties: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- Cabinet Decision No. 173 of 2026 (penalties): https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf\n- MoF list of accredited e-invoicing service providers: https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHave you picked your ASP yet? Tell us in the comments.\n\n#UAEEInvoicing #EInvoicing #UAE #FTA #ZohoBooks #SmallBusiness #Shorts"
+}

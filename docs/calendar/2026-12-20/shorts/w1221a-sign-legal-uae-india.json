@@ -1,0 +1,63 @@
+{
+ "id": "w1221a-sign-legal-uae-india",
+ "format": "funnel-short",
+ "title": "Is a Zoho Sign E-Signature Legally Valid? UAE and India Explained",
+ "hook_text": "IS ZOHO SIGN LEGAL?",
+ "app_label": "Zoho Sign",
+ "links_to": {
+  "id": "zoho-sign-legal-secure",
+  "title": "Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset"
+ },
+ "publish_at": "2026-12-21T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Is a signature from Zoho Sign actually legal? It depends on the country and the document.",
+   "gesture": "He tilts his head, then counts two on his fingers"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "For the UAE, Zoho points to Federal Decree Law 46 of 2021 on electronic transactions and trust services.",
+   "card": "UAE: Decree-Law 46 of 2021",
+   "tip": "UAE > Electronic > Advanced > Qualified"
+  },
+  {
+   "say": "For India, Zoho points to the IT Act 2000, section 3A, with Aadhaar eSign as one way to sign.",
+   "card": "India: IT Act, Section 3A",
+   "tip": "India > IT Act 2000 > Aadhaar eSign"
+  },
+  {
+   "say": "But in India, negotiable instruments, powers of attorney, trusts and wills are exceptions.",
+   "card": "India: 4 exceptions",
+   "tip": "Negotiable instruments, Powers of attorney, Trusts, Wills"
+  },
+  {
+   "say": "So check the rule for your country and your document. This is general information, not legal advice.",
+   "card": "Check country + document",
+   "tip": "Country > Document type > Then sign"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Sign: legality in the UAE",
+   "url": "https://www.zoho.com/sign/electronic-signatures/legality/united-arab-emirates.html"
+  },
+  {
+   "name": "Zoho Sign: legality in India",
+   "url": "https://www.zoho.com/sign/electronic-signatures/legality/india.html"
+  }
+ ],
+ "tags": [
+  "is zoho sign legally binding",
+  "zoho sign legal uae",
+  "zoho sign india legal",
+  "e-signature legal india",
+  "electronic signature uae law",
+  "aadhaar esign zoho sign",
+  "zoho sign"
+ ],
+ "description": "Is a Zoho Sign e-signature legally valid? For the UAE, Zoho cites Federal Decree-Law No. 46 of 2021 and lists electronic, advanced and qualified signatures. For India, Zoho cites the IT Act 2000 (Section 3A), with Aadhaar eSign as one option - but negotiable instruments, powers of attorney, trusts and wills are exceptions. General information, not legal advice.\n\nFull video: Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset\n\nSources (checked 19 Dec 2026):\n- Zoho Sign: legality in the UAE: https://www.zoho.com/sign/electronic-signatures/legality/united-arab-emirates.html\n- Zoho Sign: legality in India: https://www.zoho.com/sign/electronic-signatures/legality/india.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich documents do you sign online? Tell us in the comments.\n\n#ZohoSign #ESignature #DigitalSignature #UAE #India #Zoho #Shorts"
+}

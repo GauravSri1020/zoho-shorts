@@ -1,0 +1,64 @@
+{
+ "id": "w1224b-books-analytics-connect",
+ "format": "funnel-short",
+ "title": "Zoho Books Dashboard in Zoho Analytics: The 2 Plans You Need",
+ "hook_text": "BOOKS DASHBOARD: 2 PLANS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-analytics-beginners-faq",
+  "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)"
+ },
+ "publish_at": "2026-12-24T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Want your Zoho Books numbers in a Zoho Analytics dashboard? Check two plans before you start.",
+   "gesture": "He holds up two fingers on 'two plans'"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho's help says you need a paid Zoho Analytics plan, Basic or above.",
+   "card": "Analytics: Basic or above",
+   "tip": "Zoho Analytics > Basic+"
+  },
+  {
+   "say": "And Zoho Books Professional or above, or a Zoho One or CRM Plus subscription.",
+   "card": "Books: Professional or above",
+   "tip": "Zoho Books > Professional+ > or Zoho One"
+  },
+  {
+   "say": "In Zoho Books, open Settings, Integrations and Marketplace, then Zoho Apps, and connect Zoho Analytics.",
+   "card": "Settings > Zoho Apps",
+   "tip": "Settings > Integrations & Marketplace > Zoho Apps",
+   "real": "books/integrations",
+   "click": "Zoho Apps (sidebar)"
+  },
+  {
+   "say": "Only an admin can connect it. The sync is one way, from Books into Analytics, and its speed depends on the plan.",
+   "card": "Admin only, one-way sync",
+   "tip": "Admin > Books to Analytics > Sync by plan"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Analytics: Zoho Books connector",
+   "url": "https://www.zoho.com/analytics/help/connectors/zohobooks.html"
+  },
+  {
+   "name": "Zoho Books help: Advanced Analytics",
+   "url": "https://www.zoho.com/en-de/books/help/integrations/advanced-analytics.html"
+  }
+ ],
+ "tags": [
+  "zoho books zoho analytics integration",
+  "zoho books dashboard",
+  "zoho analytics zoho books connector",
+  "zoho books advanced analytics",
+  "zoho books reports analytics",
+  "zoho analytics"
+ ],
+ "description": "Zoho Books data in Zoho Analytics: Zoho's help says you need a paid Zoho Analytics plan (Basic or above) AND Zoho Books Professional or above (or Zoho One / Zoho CRM Plus). Only an account or organization admin can connect it; from Books: Settings > Integrations & Marketplace > Zoho Apps > Connect (Zoho Analytics). The sync is one way, and its frequency depends on the Analytics plan.\n\nFull video: What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)\n\nSources (checked 19 Dec 2026):\n- Zoho Analytics: Zoho Books connector: https://www.zoho.com/analytics/help/connectors/zohobooks.html\n- Zoho Books help: Advanced Analytics: https://www.zoho.com/en-de/books/help/integrations/advanced-analytics.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich report do you want from your Books data? Tell us in the comments.\n\n#ZohoBooks #ZohoAnalytics #Zoho #Dashboards #Shorts"
+}
