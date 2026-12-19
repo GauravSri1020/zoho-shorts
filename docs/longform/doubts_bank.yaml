@@ -120,3 +120,11 @@ apps:
       - {q: "How do I stop AI from seeing customer PII in Zoho Desk tickets?", status: open}
       - {q: "What is the Zia ready-to-use field prediction in Zoho Desk and do I need training data?", status: open}
       - {q: "How do I set up workflow rules for Issues in Zoho Projects?", status: open}
+  added_2026_12_19:
+    found_in: [Zoho Community threads + zoho.com/crm/lp/crm-or-bigin + Zoho Books Saudi e-invoicing help page, searched 19 Dec 2026; not confirmed PAA]
+    questions:
+      - {q: "I sent a wrong invoice to the customer - how do I fix it? (Zoho Books: invoice can't be edited once Sent / e-invoice pushed; credit note / debit note)", status: open, found: "Zoho Community 'how to reissue new invoice to replace a wrong invoice'"}
+      - {q: "Credit note for a Fatoora-pushed (shipped) invoice asks for a Sales Return first - why?", status: open, found: "Zoho Community 'Credit Note for Shipped and Fatoora pushed invoices'"}
+      - {q: "Bigin or Zoho CRM - which one do I need for a solo business / small team? Can I migrate later?", status: open, found: "Zoho Community 'Bigin or CRM for Solo Business' + zoho.com/crm/lp/crm-or-bigin.html"}
+      - {q: "Is Zoho CRM free edition really 3 users? What does Bigin free allow? (verify on pricing page)", status: open, found: "third-party comparison sites, unverified"}
+      - {q: "UAE e-invoicing for small businesses: when must a business under AED 50M act?", status: long, video: uae-einvoicing-small-business}
