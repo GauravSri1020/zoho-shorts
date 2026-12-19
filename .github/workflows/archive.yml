@@ -1,0 +1,36 @@
+# ARCHIVE (20 Dec 2026, Gaurav: "unused cheezein alag rakh do, kabhi chahiye to merge karke use kar lein").
+# Moves one-off folders that no code, workflow or doc uses out of long-videos. They stay complete on branch
+# archive-unused-2026-12 (a separate repo would need a token this workflow does not have). Restore one folder:
+#   git checkout origin/archive-unused-2026-12 -- longform/jh24
+name: archive
+on:
+  push:
+    branches: [long-videos]
+    paths: [".github/workflows/archive.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: long-videos, fetch-depth: 0}
+      - name: Move to the archive branch
+        run: |
+          P="longform/d05 longform/jh24 longform/nvidia24 longform/prototype longform/trend"
+          git config user.name archive-bot; git config user.email archive-bot@users.noreply.github.com
+          ls -d $P >/dev/null 2>&1 || { echo "already archived"; exit 0; }
+          git push -q origin HEAD:refs/heads/archive-unused-2026-12
+          git rm -q -r $P
+          printf '%s\n' "# Archive (20 Dec 2026)" "" \
+            "One-off folders that nothing uses any more were moved off long-videos. Branch archive-unused-2026-12 has" \
+            "them complete (= long-videos on 20 Dec 2026, before the move). To use one again:" "" \
+            '    git checkout origin/archive-unused-2026-12 -- longform/jh24' "" \
+            "Moved: longform/d05 (calendar Short prototype, copied into cal1), longform/jh24 (Jensen Huang Shorts + de-tilak" \
+            "tools), longform/nvidia24 (Nvidia news Shorts), longform/prototype (first cartoon test), longform/trend (trend Short)." > docs/ARCHIVE.md
+          sed -i 's#-> archive repo zoho-shorts-archive (if created)\.#-> branch archive-unused-2026-12 (docs/ARCHIVE.md).#' docs/HISTORY.md
+          git add docs/ARCHIVE.md docs/HISTORY.md
+          git commit -qm "archive: unused one-off folders moved to branch archive-unused-2026-12"
+          git push -q origin HEAD:long-videos
