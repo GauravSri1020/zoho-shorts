@@ -36,10 +36,20 @@ def future(folder):
     return sorted(out)
 
 
+def _live(f):
+    """A request still being made: upload not switched off and publish time not more than a day ago (19 Dec 2026)."""
+    try:
+        r = json.loads(f.read_text())
+        t = dt.datetime.fromisoformat(str(r.get("publish_at", "")).replace("Z", "+00:00"))
+        return r.get("upload") is not False and t > dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=1)
+    except Exception:
+        return False
+
+
 def in_flight(folder, done_folders):
     """Request files pushed but without a result yet (being made right now)."""
     done = {f.stem for d in done_folders if (D / d).exists() for f in (D / d).glob("*.json")}
-    return [f for f in sorted((D / folder).glob("*.json")) if f.stem not in done] if (D / folder).exists() else []
+    return [f for f in sorted((D / folder).glob("*.json")) if f.stem not in done and _live(f)] if (D / folder).exists() else []
 
 
 def main():
