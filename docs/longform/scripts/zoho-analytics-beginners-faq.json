@@ -1,0 +1,1180 @@
+{
+ "id": "zoho-analytics-beginners-faq",
+ "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
+ "structure": "comparison-verdict",
+ "hook_type": "contrarian",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-analytics-beginners-faq.md",
+ "intro_chapter": "The 5 answers",
+ "chapters": [
+  "Is it free?",
+  "Power BI or Tableau?",
+  "Learn it from zero",
+  "Is it in Zoho CRM?",
+  "CRM + Books dashboard",
+  "Verdict and checklist"
+ ],
+ "caption_fix": [
+  [
+   "two minutes fifty one seconds",
+   "2:51"
+  ],
+  [
+   "seventeen minutes eighteen seconds",
+   "17:18"
+  ],
+  [
+   "four minutes forty nine seconds",
+   "4:49"
+  ],
+  [
+   "five minutes seventeen",
+   "5:17"
+  ],
+  [
+   "ten thousand",
+   "10K"
+  ],
+  [
+   "sixty thousand",
+   "60,000"
+  ],
+  [
+   "five hundred plus",
+   "500+"
+  ],
+  [
+   "fifty plus",
+   "50+"
+  ],
+  [
+   "fourteen dollars",
+   "$14"
+  ],
+  [
+   "twenty four dollars",
+   "$24"
+  ],
+  [
+   "fifteen days",
+   "15 days"
+  ],
+  [
+   "fourteen free lessons",
+   "14 free lessons"
+  ],
+  [
+   "forty five to sixty minutes",
+   "45 to 60 minutes"
+  ],
+  [
+   "Seventeen CRM",
+   "17 CRM"
+  ],
+  [
+   "nineteenth of December",
+   "19 December"
+  ],
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "New Table slash Import Data",
+   "New Table / Import Data"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Chapter 1.",
+   "Chapter 1."
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO ANALYTICS",
+  "l1": "IS IT",
+  "l2": "FREE?",
+  "l3": "VS POWER BI",
+  "pill": "5 ANSWERS",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "what is Zoho Analytics",
+  "Zoho Analytics free plan",
+  "Zoho Analytics vs Power BI",
+  "Zoho Analytics vs Tableau",
+  "Zoho Analytics tutorial for beginners",
+  "Zoho Analytics Zoho CRM integration",
+  "Zoho Analytics Zoho Books",
+  "Zoho CRM and Books dashboard",
+  "learn Zoho Analytics",
+  "Zoho Analytics 2026",
+  "Zoho Analytics free",
+  "Zoho BI dashboard"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Analytics pricing",
+   "url": "https://www.zoho.com/analytics/pricing.html"
+  },
+  {
+   "name": "Zoho Analytics help: Pricing and Payments",
+   "url": "https://help.zoho.com/portal/en/kb/analytics/administrative-guide/subscriptions/articles/pricing-and-payments"
+  },
+  {
+   "name": "Advanced Analytics for Zoho CRM",
+   "url": "https://www.zoho.com/analytics/help/connectors/zoho-crm.html"
+  },
+  {
+   "name": "Advanced Analytics for Zoho Books",
+   "url": "https://www.zoho.com/analytics/help/connectors/zohobooks.html"
+  },
+  {
+   "name": "Zoho Analytics video resources",
+   "url": "https://zoho.com/analytics/video-demo.html"
+  },
+  {
+   "name": "Microsoft Power BI pricing (US)",
+   "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing"
+  }
+ ],
+ "description": "What is Zoho Analytics? This video answers the five questions people search: is the Zoho Analytics free plan real, how it compares with Power BI and Tableau, how to learn it from zero, whether it is included in Zoho CRM, and how to put Zoho CRM and Zoho Books data on one dashboard. Facts come from Zoho's own help and pricing pages and Microsoft's Power BI pricing page, checked 19 Dec 2026. The Zoho pricing page showed no paid price amounts that day, so none are quoted.\n\nChapters\n{chapters}\n\nSources (checked 19 Dec 2026)\n- Zoho Analytics pricing: https://www.zoho.com/analytics/pricing.html\n- Zoho Analytics help, Pricing and Payments (Always Free Plan, trial): https://help.zoho.com/portal/en/kb/analytics/administrative-guide/subscriptions/articles/pricing-and-payments\n- Zoho Analytics: https://www.zoho.com/analytics/\n- Advanced Analytics for Zoho CRM: https://www.zoho.com/analytics/help/connectors/zoho-crm.html\n- Advanced Analytics for Zoho Books: https://www.zoho.com/analytics/help/connectors/zohobooks.html\n- Zoho Books help, Advanced Analytics: https://www.zoho.com/en-de/books/help/integrations/advanced-analytics.html\n- Zoho Analytics video resources: https://zoho.com/analytics/video-demo.html\n- Zoho Analytics getting started: https://help.zoho.com/portal/en/kb/analytics/user-guide/getting-started/articles/getting-started-with-zoho-analytics\n- Zoho Community, free lessons for beginners: https://help.zoho.com/portal/en/community/topic/zoho-analytics-free-lessons-for-beginners\n- Microsoft Power BI pricing (US page): https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing\n\nPlans, limits and prices differ by region and change: check your own pricing page. The Tableau comparison was not made because its pricing page could not be opened. The 'which path fits you' verdict and the learning order are my suggestions, not Zoho or Microsoft claims. Whether the CRM and Books connectors work on the Free plan is not stated on Zoho's pages.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or Microsoft. Zoho and Power BI are trademarks of their owners.\nNeed help with Zoho Analytics, CRM or Books setup? Message us through the channel About page for a consultation.\n\nWhere does your data live today: Zoho CRM, Zoho Books or spreadsheets? Tell us in the comments.\n\n#ZohoAnalytics #ZohoCRM #ZohoBooks #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "chart_up",
+      "text": "Zoho Analytics: 5 answers",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "2 users",
+      "label": "Free plan: 10K rows, 5 workspaces",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "Not stated",
+      "label": "as included in Zoho CRM",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "What Is Zoho Analytics?",
+      "sub": "Free plan, vs Power BI, CRM + Books",
+      "chips": [
+       "Free?",
+       "Power BI",
+       "Learn",
+       "CRM + Books"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Does Zoho Analytics have a free plan? Yes. Two users, ten thousand rows, five workspaces, and I checked it on Zoho's own pages on the nineteenth of December.",
+    "Is it included in Zoho CRM? The pages I read do not say that it is. CRM connects to it through a connector, and that is a different thing.",
+    "Is it like Power BI or Tableau? Same kind of job, but different rules for sharing, users and rows. I will compare only what the vendors publish.",
+    "And there is one requirement on the Zoho Books connector that stops many setups. It sits in chapter five, so stay for it."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's help + pricing pages, Microsoft's page"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 19 Dec 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "No paid price quoted",
+      "stamp": "NO GUESSING",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact here comes from Zoho's own help and pricing pages, plus Microsoft's Power BI pricing page, all opened on the nineteenth of December, twenty twenty six.",
+    "One honest warning. On the day I checked, Zoho's pricing page showed plan names, users and rows, but no price amounts. So you will not hear a Zoho paid price in this video.",
+    "When something is not on the page, I will say so, instead of guessing. Plans change, so treat this as a snapshot and open the live page for your country."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Is it free?"
+   },
+   "lines": [
+    "Chapter 1. Is it free?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "Zoho Analytics Free plan (checked 19 Dec 2026)",
+    "stats": [
+     {
+      "value": "2",
+      "label": "users",
+      "note": "Admin + 1 shared user",
+      "color": "teal"
+     },
+     {
+      "value": "10K",
+      "label": "rows",
+      "note": "Across all tables",
+      "color": "amber"
+     },
+     {
+      "value": "5",
+      "label": "workspaces",
+      "note": "Reports + dashboards unlimited",
+      "color": "green"
+     }
+    ],
+    "footer": "Source: Zoho pricing page + help page"
+   },
+   "lines": [
+    "Yes, Zoho Analytics has a free plan. Zoho's help page calls it the Always Free Plan, at zero dollars. First limit: two users, the account administrator plus one shared user.",
+    "Second limit: up to ten thousand rows. Zoho counts rows across every table in every workspace. So two workspaces with three tables of ten thousand rows each already make sixty thousand rows, which is Zoho's own example.",
+    "Third: up to five workspaces. Reports and dashboards are unlimited on the pricing page. So the free cap is about people and data size, not about how many charts you build."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Other Free plan limits (Zoho help page)",
+    "items": [
+     "3 scheduled imports from public web URLs",
+     "3 SQL query tables",
+     "No add-ons can be bought",
+     "No backup, white labeling or multiple admins",
+     "Support by email and forum only"
+    ]
+   },
+   "lines": [
+    "Here are the smaller limits, from Zoho's help page. Only three scheduled data imports, and they come from publicly accessible web URLs.",
+    "Only three SQL query tables.",
+    "No add-ons can be purchased on Free. If you need one, you need a paid plan.",
+    "No backup, no white labeling and no multiple admins.",
+    "And support is by email and forum. Phone support is paid only."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Trial is not Free",
+    "left": {
+     "title": "15-day trial",
+     "items": [
+      "Paid plan features",
+      "No credit card needed",
+      "Starts for any new user"
+     ]
+    },
+    "right": {
+     "title": "After the trial",
+     "items": [
+      "No purchase: moves to Free",
+      "Over 10K rows: no new rows",
+      "Extra users switched off"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0"
+     ],
+     [
+      2,
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Do not confuse the free plan with the trial. Any new user gets fifteen days of paid plan features, and no credit card is needed, according to the pricing page.",
+    "After the trial, if you have not bought a plan, the account moves to the Free plan, per Zoho's help page. Your data stays accessible.",
+    "But if you are over ten thousand rows, you cannot add new rows until you upgrade. And on a downgrade, extra users are deactivated, starting with the most recent."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "What the pages do not say",
+    "items": [
+     {
+      "source": "Zoho pricing page",
+      "date": "19 Dec 2026",
+      "text": "Plan names, users, rows shown. No price amounts in the page text",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho pricing page",
+      "date": "19 Dec 2026",
+      "text": "Paid plans list app connectors. Free column lists none",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho help pages",
+      "date": "19 Dec 2026",
+      "text": "Connector on Free plan: not stated",
+      "color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "Now what the pages do not say. The pricing page showed no price amounts when I read it, so open it yourself for your country's price.",
+    "The paid plans list business app connectors on the page, two on Basic and fifty plus on Standard. The Free column lists none.",
+    "So I cannot tell you that the CRM or Books connector works on Free. Zoho's pages do not say it, and that matters for chapter five."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Power BI or Tableau?"
+   },
+   "lines": [
+    "Chapter 2. Power BI or Tableau?"
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "chart_up",
+      "text": "Same job: data to dashboards"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Different rules: you check them"
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho Analytics like Tableau or Power BI? They do the same kind of job. You connect data, build reports and put them on a dashboard. Zoho's own page calls Analytics an end-to-end BI and analytics platform.",
+    "The differences are in the rules, so I only compare what the vendors publish. And I could not open Tableau's pricing page, so you get no Tableau numbers from me. Use the same questions on any tool."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Zoho Analytics vs Power BI: published facts",
+    "left": {
+     "title": "Zoho Analytics",
+     "items": [
+      "Free: 2 users, 10K rows",
+      "Plans bundle users + rows",
+      "Blend 500+ sources (Zoho page)"
+     ]
+    },
+    "right": {
+     "title": "Power BI (Microsoft US page)",
+     "items": [
+      "Free: cannot share reports",
+      "Pro: per user, billed yearly",
+      "Desktop: free download"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Round one, the free tier. On Microsoft's US page, Power BI free needs no credit card, but reports cannot be shared. Sharing needs Pro or Premium. Zoho's free plan counts two users, you plus one other person.",
+    "Round two, how you pay. Power BI is priced per user. Zoho's plans come with users and rows included, with extra users as an add-on. Which is cheaper depends on your users and rows, so I will not call a winner.",
+    "Round three, data and tools. Zoho's page says you can connect and blend data from five hundred plus live sources. Power BI Desktop is a free download for building reports. I did not verify Power BI's connector count, so no comparison there."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Power BI price check, Microsoft US page, 19 Dec 2026",
+    "stats": [
+     {
+      "value": "$14",
+      "label": "Pro, per user per month",
+      "note": "Billed yearly",
+      "color": "teal"
+     },
+     {
+      "value": "$24",
+      "label": "Premium Per User, per month",
+      "note": "Billed yearly",
+      "color": "amber"
+     }
+    ],
+    "footer": "USD. Microsoft says prices can differ by country."
+   },
+   "lines": [
+    "For the record, Microsoft's page lists Power BI Pro at fourteen dollars, and Premium Per User at twenty four dollars, per user per month, billed yearly. That is in US dollars, and Microsoft says prices can differ by currency, country or region.",
+    "Zoho's matching number I cannot give you honestly, because the page showed no amounts. The fair test is simple. Count your users and your rows, then price both tools on your own country's page."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Compare any BI tool with 4 questions",
+    "items": [
+     "How many people must view dashboards?",
+     "How many rows is your biggest table?",
+     "Where does your data live?",
+     "Who builds reports, who only views?"
+    ]
+   },
+   "lines": [
+    "Here is the test I would use on Zoho, Power BI or Tableau. One, how many people must view dashboards. Per user prices grow with that number.",
+    "Two, how many rows is your biggest table. Zoho counts rows, so a big table can break the free plan fast.",
+    "Three, where does your data live. If it is in Zoho CRM or Books, check the connector requirements first.",
+    "Four, who builds the reports, and who only views them. Some tools price those roles differently."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Learn it from zero"
+   },
+   "lines": [
+    "Chapter 3. Learn it from zero"
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "From zero to first dashboard (order is my suggestion)",
+    "steps": [
+     [
+      "1. Learn 4 words",
+      "Basic Concepts page"
+     ],
+     [
+      "2. Watch the overview",
+      "17 min 18 s"
+     ],
+     [
+      "3. Import a file",
+      "Under 3 min clip"
+     ],
+     [
+      "4. Build a chart",
+      "5 min clip"
+     ],
+     [
+      "5. Make a dashboard",
+      "4 min 49 s clip"
+     ]
+    ],
+    "footer": "Resources are Zoho's. The order is mine."
+   },
+   "lines": [
+    "How can you learn Zoho Analytics from zero? Zoho publishes the material. I turned it into five steps, and the order is my suggestion.",
+    "One, learn four words from the Basic Concepts page: workspace, table, report and dashboard.",
+    "Two, watch Zoho's overview video, which runs seventeen minutes eighteen seconds.",
+    "Three, import a file. Zoho has a clip on importing data from files, under three minutes.",
+    "Four and five, build a chart, then put your charts on a dashboard. Zoho has a short clip for each."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "The 4 words, in Zoho's definitions",
+    "left": {
+     "title": "Holds your data",
+     "items": [
+      "Workspace: groups tables, reports, dashboards",
+      "Table: like a spreadsheet, named columns"
+     ]
+    },
+    "right": {
+     "title": "Shows your data",
+     "items": [
+      "Report: chart, pivot, summary or tabular view",
+      "Dashboard: reports on one page"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Here are the four words in Zoho's help definitions. A workspace is the container that groups your tables, and the reports and dashboards built on them. A table is where the data lives, laid out like a spreadsheet with named columns.",
+    "A report is one view of that data: a chart, a pivot table, a summary view or a tabular view. A dashboard puts several reports on one page, so you see your key numbers at a glance."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Zoho's first video clips (video resources page)",
+    "stats": [
+     {
+      "value": "17:18",
+      "label": "Overview",
+      "note": "Getting Started",
+      "color": "teal"
+     },
+     {
+      "value": "2:51",
+      "label": "Import Data from Files",
+      "note": "Connect with data",
+      "color": "amber"
+     },
+     {
+      "value": "4:49",
+      "label": "Creating Dashboard",
+      "note": "Visualization",
+      "color": "green"
+     }
+    ],
+    "footer": "Plus Creating Charts, 5:17. My sum: about 30 min."
+   },
+   "lines": [
+    "How long is that? The overview runs seventeen minutes eighteen seconds.",
+    "Importing data from files takes two minutes fifty one seconds.",
+    "And creating a dashboard takes four minutes forty nine seconds. Add the charts clip, five minutes seventeen, and my own sum is about thirty minutes for the whole first path."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "More official ways to learn",
+    "items": [
+     {
+      "source": "Zoho Community post",
+      "date": "no date on page",
+      "text": "14 free lessons, YouTube playlist",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho getting started page",
+      "date": "19 Dec 2026",
+      "text": "Webinars of 45 to 60 minutes",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho getting started page",
+      "date": "19 Dec 2026",
+      "text": "Sample Gallery of reports and dashboards",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "If you like lessons, a Zoho Community post points to fourteen free lessons on YouTube, for a first touch with the tool. The post shows no date, so check that it is current.",
+    "Zoho's getting started page also lists webinars of forty five to sixty minutes.",
+    "And a Sample Gallery of reports and dashboards, so you can see what a finished one looks like before you build yours."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Next: is it inside Zoho CRM?"
+     },
+     {
+      "pose": "point",
+      "prop": "warning",
+      "text": "Then: the Books connector catch",
+      "stamp": "CHAPTER 5",
+      "stamp_color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "That is learning from zero. Now the part most videos skip. Is Analytics inside Zoho CRM, and how do you put CRM and Books on one dashboard?",
+    "And I will show the catch I promised on the Books connector. It can save you a failed setup, so keep watching."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Is it in Zoho CRM?"
+   },
+   "lines": [
+    "Chapter 4. Is it in Zoho CRM?"
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Is Analytics included in Zoho CRM?",
+    "items": [
+     {
+      "source": "Zoho CRM connector page",
+      "date": "19 Dec 2026",
+      "text": "A connector exists: Advanced Analytics for Zoho CRM",
+      "color": "teal"
+     },
+     {
+      "source": "Same page",
+      "date": "19 Dec 2026",
+      "text": "Listed for Analytics Basic, Standard, Premium, Enterprise",
+      "color": "amber"
+     },
+     {
+      "source": "Same page",
+      "date": "19 Dec 2026",
+      "text": "Cost: not stated",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho Analytics included in Zoho CRM? The pages I read never say that it is. What they describe is a connector, called Advanced Analytics for Zoho CRM, that sends CRM data into Analytics.",
+    "The connector page lists four Analytics tiers where it is available: Basic, Standard, Premium and Enterprise. Free is not among them.",
+    "And it does not say whether the connector is free or needs its own plan. So I will not tell you it is free. Ask Zoho, or check your own account."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Connect CRM to Analytics, from Zoho CRM",
+    "steps": [
+     [
+      "Marketplace icon",
+      "Side pane, admin only"
+     ],
+     [
+      "Integrations > Zoho",
+      "Advanced Analytics for Zoho CRM"
+     ],
+     [
+      "Get Started",
+      "Pick modules + fields"
+     ],
+     [
+      "Set sync + Save",
+      "First import: minutes to hours"
+     ]
+    ],
+    "footer": "Setup needs an Account admin and Org admin."
+   },
+   "lines": [
+    "How do you connect them? Start in Zoho CRM. You must be an Account admin and an Org admin. Click the Marketplace icon in the side pane.",
+    "Open Integrations, then Zoho, and choose Advanced Analytics for Zoho CRM.",
+    "Click Get Started, then pick the modules and fields to sync. Zoho preselects the mandatory fields.",
+    "Set the sync option and save. The first import can take from a few minutes to a couple of hours."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "What syncs from CRM",
+    "stats": [
+     {
+      "value": "17",
+      "label": "CRM modules",
+      "note": "Leads, Contacts, Accounts, Deals, Quotes, Invoices, Cases ...",
+      "color": "teal"
+     },
+     {
+      "value": "Auto",
+      "label": "managed tables",
+      "note": "No adding or editing inside them",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Zoho CRM connector + help pages"
+   },
+   "lines": [
+    "Seventeen CRM modules can sync, including Leads, Contacts, Accounts, Deals, Quotes, Invoices and Cases.",
+    "The synced tables are managed automatically, so you cannot add or edit data inside them. If something is wrong, fix it in CRM and let it sync."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "dates",
+    "title": "How often does CRM data refresh? (by Analytics plan)",
+    "items": [
+     {
+      "date": "Daily",
+      "label": "Basic and above"
+     },
+     {
+      "date": "3, 6 or 12 h",
+      "label": "Standard and above"
+     },
+     {
+      "date": "1 hour",
+      "label": "Premium and above"
+     },
+     {
+      "date": "Real time",
+      "label": "Enterprise",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "How fresh your dashboard is depends on your Analytics plan, according to the CRM connector page. Basic and above sync daily.",
+    "Standard and above, every three, six or twelve hours.",
+    "Premium and above, every hour.",
+    "And real time sync is Enterprise only."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "CRM + Books dashboard"
+   },
+   "lines": [
+    "Chapter 5. CRM + Books dashboard"
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho Books connector: requirements (Zoho help page)",
+    "items": [
+     "Paid Zoho Analytics plan, Basic or above",
+     "Paid Books plan, Professional or above (or CRM Plus / Zoho One)",
+     "Account Admin or Organization Admin",
+     "Books organization must be live",
+     "Admin access to each org you import"
+    ]
+   },
+   "lines": [
+    "Here is the catch I promised. The Zoho Books connector page lists requirements. One, a paid Zoho Analytics plan, Basic or above. So the Free plan does not qualify.",
+    "Two, a paid Zoho Books plan, Professional or above, or a Zoho CRM Plus or Zoho One subscription. So Books on the free or Standard plan is not enough.",
+    "Three, you must be an Account Admin or Organization Admin.",
+    "Four, the Books organization must be live. Test organizations cannot be integrated.",
+    "Five, you need admin access to each Books organization you import."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Settings",
+     "Integrations & Marketplace",
+     "Zoho Apps"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/integrations",
+      "target": "Integrations & Marketplace (sidebar)",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Zoho Apps (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "Zoho CRM Connect",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "There are two ways to connect. First, from inside Zoho Books. This is a real Zoho Books screen from a sample organization. Open Settings, then Integrations and Marketplace.",
+    "Then Zoho Apps. Zoho's help page says you click Connect next to Zoho Analytics in this list, then Configure. This sample list shows other apps, so look for Analytics in yours.",
+    "Each app has a blue Connect button like this one. After Configure, pick the modules and fields, set a sync schedule and save. This route supports one Books organization only."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Route 2: connect Books from Zoho Analytics",
+    "steps": [
+     [
+      "Import Your Data",
+      "Analytics home page"
+     ],
+     [
+      "Finance > Zoho Books",
+      "Pick the connector"
+     ],
+     [
+      "Workspace name",
+      "Single or multiple orgs"
+     ],
+     [
+      "Modules + sync",
+      "Then click Create"
+     ]
+    ],
+    "footer": "This route can import several Books organizations."
+   },
+   "lines": [
+    "The second route starts in Zoho Analytics. Click Import Your Data on the home page.",
+    "Choose Finance, then Zoho Books.",
+    "Enter a workspace name, choose single or multiple organizations, and select them.",
+    "Pick the modules and fields, set the sync frequency, and click Create. This route can bring in several Books organizations."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "One dashboard: add Books to your CRM workspace",
+    "steps": [
+     [
+      "CRM workspace",
+      "Connected first"
+     ],
+     [
+      "Create (+)",
+      "New Table / Import Data"
+     ],
+     [
+      "Zoho Books",
+      "Authenticate, pick modules"
+     ],
+     [
+      "Lookup link",
+      "Auto, or Change to Lookup Column"
+     ]
+    ],
+    "footer": "Source: Zoho CRM connector help"
+   },
+   "lines": [
+    "Now the one dashboard. Build it inside your CRM workspace. Click Create, the plus icon, then New Table slash Import Data.",
+    "Select Zoho Books, sign in to authorize it, and choose the modules and fields.",
+    "Set a schedule and click Create. Zoho's CRM page says Analytics automatically creates lookup relationships between Zoho CRM and Zoho Books.",
+    "If you ever need to link tables yourself, right click a common column and choose Change to Lookup Column."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "chart_up",
+      "text": "CRM knows the deals",
+      "stamp": "MY EXAMPLE",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Books knows the invoices"
+     },
+     {
+      "pose": "cheer",
+      "prop": "laptop",
+      "text": "Query Tables mix tables"
+     }
+    ]
+   },
+   "lines": [
+    "Here is my own example, not a Zoho claim. CRM holds your deals. Books holds your invoices. With a lookup between them, one dashboard can show them side by side.",
+    "For custom combinations, Zoho says Query Tables combine data from different tables to create reports, and there is an SQL query suggester to help you write them.",
+    "That is a good second step. Get the plain connector working first, then add query tables."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "3 gotchas from Zoho's pages",
+    "stats": [
+     {
+      "value": "1-way",
+      "label": "Books to Analytics",
+      "note": "Books connector help",
+      "color": "teal"
+     },
+     {
+      "value": "5",
+      "label": "Sync Now clicks between schedules",
+      "note": "Data Sources page",
+      "color": "amber"
+     },
+     {
+      "value": "Admin",
+      "label": "opens the workspace first",
+      "note": "When set up from Books",
+      "color": "coral"
+     }
+    ],
+    "footer": "Check your own account before relying on this."
+   },
+   "lines": [
+    "Three gotchas from Zoho's pages. The Books sync is one way, from Books into Analytics. Changes you make in Analytics do not go back.",
+    "If you cannot wait for the schedule, use Sync Now on the Data Sources page, up to five times between scheduled syncs.",
+    "And when you set it up from Books, only that admin can open the workspace by default. Other users, even other admins, must be added to it."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Verdict and checklist"
+   },
+   "lines": [
+    "Chapter 6. Verdict and checklist"
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "compare",
+    "title": "Which path fits you? (my suggestion)",
+    "left": {
+     "title": "Free can fit",
+     "items": [
+      "You plus 1 other person",
+      "Under 10K rows in total",
+      "Data from files or web links"
+     ]
+    },
+    "right": {
+     "title": "Look at paid plans",
+     "items": [
+      "You want CRM or Books connectors",
+      "Many people need dashboards",
+      "You need hourly refresh"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0"
+     ],
+     [
+      2,
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "This verdict is my own suggestion, not a Zoho or Microsoft claim. Free can fit you if it is you plus one other person, your data stays under ten thousand rows in total, and it comes from files or public web links.",
+    "Look at paid plans if you want the CRM or Books connectors, because the connector pages list paid tiers, and the Books page says a paid Analytics plan, Basic or above.",
+    "And look harder at the numbers if many people need dashboards, or you want data refreshed every hour. Count users and rows, and price it on your own country's page."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your Zoho Analytics checklist",
+    "items": [
+     "Count your rows (Free: 10K)",
+     "Count your users (Free: 2)",
+     "Open your country's pricing page",
+     "Watch overview + import clips (~30 min)",
+     "Check connector requirements",
+     "Connect one app, build one chart"
+    ]
+   },
+   "lines": [
+    "One, count your rows. Free stops at ten thousand, across all tables.",
+    "Two, count your users. Free means two.",
+    "Three, open the pricing page for your own country, because I saw no price amounts on the day I checked.",
+    "Four, spend about thirty minutes on Zoho's overview and import clips.",
+    "Five, if your data lives in CRM or Books, check the connector requirements first.",
+    "Six, connect one app, build one chart, then add the second app. Small steps beat one big failed setup."
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Analytics",
+    "big": "Start free",
+    "sub": "Then count rows + users"
+   },
+   "lines": [
+    "That is Zoho Analytics for beginners: a real free plan, honest limits, and a connector route for CRM and Books. If this cleared your doubt, subscribe, so the next Zoho answer finds you.",
+    "And if one question is still open, comment it. The most asked one becomes the next video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Analytics 7.0: Ask Zia AI Agents + Connect Claude Desktop (2026)",
+    "badge": "ANALYTICS",
+    "badge_sub": "Zia + Claude",
+    "note": "Check your own country's pricing page"
+   },
+   "lines": [
+    "Where does your data live today: Zoho CRM, Zoho Books, or spreadsheets? Tell me in the comments, and I will check the connector for it.",
+    "Next, watch my Zoho Analytics video on Zia AI agents and connecting Claude Desktop.",
+    "Subscribe for more Zoho tutorials, and see you in the next one."
+   ]
+  }
+ ]
+}

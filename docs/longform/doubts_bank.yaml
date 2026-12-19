@@ -94,10 +94,10 @@ apps:
       - {q: "Is a PDF invoice valid as an e-invoice in the UAE?", status: long, video: uae-pdf-not-einvoice}
       - {q: "What is PINT AE?", status: long, video: uae-pdf-not-einvoice}
       - {q: "Is Zoho Books an accredited ASP for UAE e-invoicing / do I need a separate Peppol provider?", status: long, video: uae-pdf-not-einvoice}
-      - {q: "Does UAE e-invoicing apply to B2C?", status: open}
+      - {q: "Does UAE e-invoicing apply to B2C?", status: long, video: uae-einvoicing-small-business}
       - {q: "What is the penalty for not appointing an ASP? Is there a per-invoice fine? Is there a grace period?", status: long, video: uae-einvoicing-penalties}
       - {q: "Do I get fined if I only receive invoices?", status: long, video: uae-einvoicing-penalties}
-      - {q: "What happens if I send a wrong e-invoice (pushed documents are locked) - credit note?", status: open}
+      - {q: "What happens if I send a wrong e-invoice (pushed documents are locked) - credit note?", status: long, video: uae-einvoicing-small-business}
   zoho_crm_whatsapp_new:
     found_in: [help.zoho.com WhatsApp in Zoho CRM + Meta pricing docs 10 Dec 2026; not confirmed PAA]
     questions:

@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261228-uae-einvoicing-4-days",
+ "priority": "calendar",
+ "structure": "deadline-countdown",
+ "hook_type": "number",
+ "title": "UAE E-Invoicing Starts in 4 Days: Final Checklist #Shorts",
+ "description": "UAE e-invoicing starts on 1 January 2027 for businesses with annual revenue of AED 50 million or more. Four checks for the last 4 days: 1) Know your tier: AED 50M or more goes live 1 January 2027, under AED 50M on 1 July 2027. 2) Your Accredited Service Provider must be appointed (the deadline for AED 50M or more was 30 October 2026). 3) Test your systems and customer data. 4) Make sure your team knows the process. The Federal Tax Authority says an administrative penalty of AED 5,000 applies for each month or part of a month of delay in implementing e-invoicing. Check with your adviser how your revenue is counted.\n\nFull video: UAE E-Invoicing Go-Live Checklist: Last 48 Hours Before 1 January 2027\n\nSources (checked 19 Dec 2026):\n- Federal Tax Authority news, 25 Oct 2026: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- Clyde & Co, UAE eInvoicing goes live on 1 January 2027: https://www.clydeco.com/en/insights/2026/12/uae-einvoicing-goes-live-on-1-january\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\n\nWhich check is still open for you? Tell us in the comments.\n\n#UAE #EInvoicing #FTA #UAETax #Checklist #Shorts",
+ "tags": [
+  "uae e-invoicing checklist",
+  "uae e-invoicing 1 january 2027",
+  "uae e-invoicing 4 days",
+  "uae e-invoicing go live",
+  "uae e-invoicing asp",
+  "uae e-invoicing penalty aed 5000",
+  "fta e-invoicing deadline",
+  "uae e-invoicing final checklist"
+ ],
+ "banner": "4 DAYS · 4 CHECKS",
+ "source": "Sources: FTA news 25 Oct 2026, Clyde & Co (checked 19 Dec 2026)",
+ "look": "He wears a plain light-blue shirt with sleeves rolled up, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "u4_1.mp4",
+   "say": "Four days left. Four checks before UAE e-invoicing goes live on the first of January.",
+   "text": "4 days left. 4 checks before UAE e-invoicing goes live on 1 January.",
+   "lower": null,
+   "gesture": "He holds up four fingers and looks serious"
+  },
+  {
+   "file": "u4_2.mp4",
+   "say": "One: know your tier. Fifty million dirhams or more is first January. Under that, first July.",
+   "text": "1: Know your tier. AED 50M or more: 1 January. Under that: 1 July.",
+   "lower": "Source: FTA (checked 19 Dec 2026)",
+   "gesture": "He holds up one finger, then moves his hand low for the smaller group"
+  },
+  {
+   "file": "u4_3.mp4",
+   "say": "Two: a provider appointed. Three: systems and data tested. Four: staff know the process.",
+   "text": "2: Provider appointed. 3: Systems and data tested. 4: Staff know the process.",
+   "lower": null,
+   "gesture": "He counts two, three, four on his fingers, ticking items off in the air"
+  },
+  {
+   "file": "u4_4.mp4",
+   "say": "A delay costs five thousand dirhams a month. Which check is still open? Tell me below.",
+   "text": "A delay costs AED 5,000 a month. Which check is still open? Tell me below.",
+   "lower": null,
+   "gesture": "He shakes one finger as a warning, then smiles and points down"
+  }
+ ]
+}

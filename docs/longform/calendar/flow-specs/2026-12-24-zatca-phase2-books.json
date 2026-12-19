@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261224-zatca-phase2-books",
+ "priority": "calendar",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "result-first",
+ "title": "ZATCA Phase 2 in Zoho Books: 3 Steps #Shorts",
+ "description": "Three steps take a Zoho Books invoice to ZATCA's Fatoora portal. 1) In the Fatoora portal choose Onboard New Solution Unit/Device (enter 1 device if you use only Zoho Books) and copy the OTP. 2) Enter the OTP in Zoho Books within one hour to generate your CSID. 3) Go to Sales, Invoices, open an invoice and click Push to Fatoora. Standard invoices are pushed before you send them; simplified invoices within 24 hours of sending. Billing address, customer name and item names must be in Arabic. Steps follow the Zoho Books Saudi Arabia help page.\n\nFull video: ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)\n\nSources (checked 19 Dec 2026):\n- Zoho Books help, ZATCA Phase 2 e-invoicing: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n\nGeneral information, not tax or legal advice.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above. Not affiliated with Zoho.\n\nWhich step is stuck for you? Tell us in the comments.\n\n#ZohoBooks #ZATCA #Fatoora #Saudi #EInvoicing #Shorts",
+ "tags": [
+  "zatca phase 2 zoho books",
+  "zoho books zatca integration",
+  "zoho books fatoora",
+  "zoho books otp csid",
+  "zatca csid zoho books",
+  "saudi e-invoicing zoho books",
+  "push to fatoora zoho books",
+  "zoho books ksa e-invoicing"
+ ],
+ "banner": "ZATCA IN ZOHO BOOKS · 3 STEPS",
+ "source": "Source: Zoho Books help, ZATCA Phase 2 (checked 19 Dec 2026)",
+ "look": "He wears a plain light-blue shirt with sleeves rolled up, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "zb_1.mp4",
+   "say": "Three steps take a Zoho Books invoice to the ZATCA Fatoora portal. Here they are.",
+   "text": "3 steps take a Zoho Books invoice to ZATCA's Fatoora portal.",
+   "lower": null,
+   "gesture": "He holds up three fingers and nods at the viewer"
+  },
+  {
+   "file": "zb_2.mp4",
+   "say": "One: in the Fatoora portal, onboard a new solution unit, and copy the OTP.",
+   "text": "1: In Fatoora, Onboard New Solution Unit/Device. Copy the OTP.",
+   "lower": null,
+   "gesture": "He holds up one finger and mimes copying with two fingers"
+  },
+  {
+   "file": "zb_3.mp4",
+   "say": "Two: enter that OTP in Zoho Books within one hour, and it creates your CSID.",
+   "text": "2: Enter the OTP in Zoho Books within 1 hour to create your CSID.",
+   "lower": "Source: Zoho Books help (checked 19 Dec 2026)",
+   "gesture": "He holds up two fingers, then taps his wrist like a watch"
+  },
+  {
+   "file": "zb_4.mp4",
+   "say": "Three: Sales, Invoices, Push to Fatoora. Which step is stuck for you? Comment below.",
+   "text": "3: Sales > Invoices > Push to Fatoora. Which step is stuck for you?",
+   "lower": null,
+   "gesture": "He holds up three fingers, then smiles and points down"
+  }
+ ]
+}

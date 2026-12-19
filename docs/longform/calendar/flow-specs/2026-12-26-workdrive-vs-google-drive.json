@@ -1,0 +1,51 @@
+{
+ "id": "flow-20261226-workdrive-google-drive",
+ "priority": "calendar",
+ "structure": "comparison-verdict",
+ "hook_type": "question",
+ "title": "Is Zoho WorkDrive Like Google Drive? #Shorts",
+ "description": "Is Zoho WorkDrive like Google Drive? Same basic idea: cloud files, sharing and online editors (Writer, Sheet, Show). But WorkDrive is sold team first. Paid plans (Starter, Team, Business) start at 3 users, and Starter gives 1 TB of team storage for 3 to 10 users. The free plan is for one person: 5 GB, no Team Folders. Zoho says WorkDrive is included in Zoho One. Plans and prices vary by region, so check the pricing page for your country.\n\nFull video: What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration\n\nSources (checked 19 Dec 2026):\n- Zoho WorkDrive pricing: https://www.zoho.com/workdrive/pricing.html\n- Zoho WorkDrive plans and storage guide: https://www.zoho.com/workdrive/digest/workdrive-plans-pricing-storage-guide.html\n- Zoho WorkDrive: https://www.zoho.com/workdrive/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above. Not affiliated with Zoho.\n\nDo you use Google Drive or WorkDrive? Tell us in the comments.\n\n#ZohoWorkDrive #GoogleDrive #Zoho #ZohoOne #CloudStorage #Shorts",
+ "tags": [
+  "zoho workdrive vs google drive",
+  "is zoho workdrive like google drive",
+  "what is zoho workdrive",
+  "zoho workdrive free plan",
+  "zoho workdrive zoho one",
+  "zoho workdrive team folders",
+  "zoho workdrive pricing",
+  "zoho workdrive 5 gb"
+ ],
+ "banner": "WORKDRIVE VS GOOGLE DRIVE",
+ "source": "Sources: Zoho WorkDrive pricing + plans guide (checked 19 Dec 2026)",
+ "look": "He wears a plain light-blue shirt with sleeves rolled up, short neat hair, trimmed light stubble, standing in a bright modern office with a white wall and a green plant behind him",
+ "clips": [
+  {
+   "file": "wd_1.mp4",
+   "say": "Is Zoho WorkDrive like Google Drive? Same idea, cloud files, but it is sold team first.",
+   "text": "Is Zoho WorkDrive like Google Drive? Same idea, but it is sold team first.",
+   "lower": null,
+   "gesture": "He tilts his head with a questioning look, then makes a small circle with his hand"
+  },
+  {
+   "file": "wd_2.mp4",
+   "say": "Paid plans start at three users, and Starter gives one terabyte of shared team storage.",
+   "text": "Paid plans start at 3 users. Starter: 1 TB team storage (3 to 10 users).",
+   "lower": "Source: Zoho WorkDrive pricing (checked 19 Dec 2026)",
+   "gesture": "He holds up three fingers, then spreads both hands wide"
+  },
+  {
+   "file": "wd_3.mp4",
+   "say": "Just you? The free plan is five gigabytes for one person, with no Team Folders.",
+   "text": "Just you? Free plan: 5 GB for one person, no Team Folders.",
+   "lower": null,
+   "gesture": "He points to himself and shows a small gap between finger and thumb"
+  },
+  {
+   "file": "wd_4.mp4",
+   "say": "Zoho says it is included in Zoho One. Drive or WorkDrive, which do you use? Tell me below.",
+   "text": "Zoho says it's included in Zoho One. Drive or WorkDrive, which do you use?",
+   "lower": null,
+   "gesture": "He nods, then holds out both hands like a scale and points down"
+  }
+ ]
+}

@@ -40,3 +40,7 @@
 2026-12-12 | flow-spec (calendar) | flow-20261221-zatca-wave25 | Saudi ZATCA Wave 25: Does SAR 187,500 Include You? | spec ready (21 Dec)
 2026-12-13 | long | zoho-sign-legal-secure | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset | evergreen/semi-news, queue/long (13 Dec slot = calendar penalties video)
 2026-12-13 | flow-short | flow-20261213-zoho-sign-links | Zoho Sign Link Says Expired? Why and What to Do #Shorts | spec ready, needs Flow session
+2026-12-19 | long (calendar) | uae-einvoicing-small-business | UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March) | script ready, daily/ file publish 20 Dec 18:30 IST, NOT dispatched (manual-run rule)
+2026-12-19 | long (calendar) | zatca-wave25-explained | ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027 | script ready, daily/ file publish 23 Dec 18:30 IST, NOT dispatched
+2026-12-19 | long | zoho-analytics-beginners-faq | What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026) | evergreen, queue/long (no news passed fact rules)
+2026-12-19 | flow-spec x3 (calendar) | 24/26/28 Dec | zatca-phase2-books, workdrive-vs-google-drive, uae-einvoicing-4-days | spec ready

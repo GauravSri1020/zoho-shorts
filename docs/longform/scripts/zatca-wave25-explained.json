@@ -1,0 +1,1057 @@
+{
+ "id": "zatca-wave25-explained",
+ "title": "ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027",
+ "structure": "deadline-countdown",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zatca-wave25-explained.md",
+ "intro_chapter": "The deadline: 1 February 2027",
+ "chapters": [
+  "Who is in Wave 25",
+  "How you will be told",
+  "What if you miss the deadline",
+  "What integration means",
+  "Your plan until 1 February"
+ ],
+ "caption_fix": [
+  [
+   "Z A T C A",
+   "ZATCA"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "O T P",
+   "OTP"
+  ],
+  [
+   "C S I D",
+   "CSID"
+  ],
+  [
+   "E Y",
+   "EY"
+  ],
+  [
+   "K P M G",
+   "KPMG"
+  ],
+  [
+   "B to B",
+   "B2B"
+  ],
+  [
+   "B to C",
+   "B2C"
+  ],
+  [
+   "P D F",
+   "PDF"
+  ],
+  [
+   "one hundred eighty seven thousand five hundred riyals",
+   "SAR 187,500"
+  ],
+  [
+   "three hundred seventy five thousand riyals",
+   "SAR 375,000"
+  ],
+  [
+   "five thousand riyals",
+   "SAR 5,000"
+  ],
+  [
+   "ten thousand riyals",
+   "SAR 10,000"
+  ],
+  [
+   "first of February, twenty twenty seven",
+   "1 February 2027"
+  ],
+  [
+   "fourth of December, twenty twenty one",
+   "4 December 2021"
+  ],
+  [
+   "first of January, twenty twenty three",
+   "1 January 2023"
+  ],
+  [
+   "thirtieth of June, twenty twenty six",
+   "30 June 2026"
+  ],
+  [
+   "twenty fourth of July",
+   "24 July"
+  ],
+  [
+   "nineteenth of December, twenty twenty six",
+   "19 December 2026"
+  ]
+ ],
+ "thumb": {
+  "chip": "SAUDI E-INVOICING",
+  "l1": "WAVE 25",
+  "l2": "ARE YOU IN?",
+  "pill": "DEADLINE 1 FEB 2027",
+  "pose": "point",
+  "accent": "#3ddc84"
+ },
+ "tags": [
+  "ZATCA wave 25",
+  "zatca wave 25 deadline",
+  "ZATCA phase 2",
+  "Fatoora integration",
+  "Saudi e-invoicing 2027",
+  "SAR 187,500 e-invoicing",
+  "who must integrate with Fatoora",
+  "ZATCA e-invoicing wave 25 criteria",
+  "Zoho Books Saudi e-invoicing",
+  "Saudi Arabia e-invoicing",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "ZATCA news: Wave 25 of e-invoicing (24 July 2026)",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+  },
+  {
+   "name": "ZATCA e-invoicing: Phase 2 (preparing your business)",
+   "url": "https://zatca.gov.sa/en/E-Invoicing/PreparingYourBusiness/Phase2/Pages/How-to-prepare.aspx"
+  },
+  {
+   "name": "ZATCA news: e-invoicing violations and fines (Phase 1)",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/E-invoicing-Violations-Fines.aspx"
+  },
+  {
+   "name": "ZATCA e-invoicing Detailed Guidelines",
+   "url": "https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf"
+  },
+  {
+   "name": "EY Tax Alert: Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration"
+  },
+  {
+   "name": "KPMG: Saudi Arabia e-invoicing mandatory for taxpayers with revenue above SAR 187,500",
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/saudi-arabia-e-invoicing-mandatory-for-taxpayers-with-revenue-above-sar-187500.html"
+  },
+  {
+   "name": "EY Tax Alert: 24th wave of Phase 2 e-invoicing integration",
+   "url": "https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration"
+  },
+  {
+   "name": "Zoho Books Saudi Arabia e-invoicing Phase 2 help",
+   "url": "https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html"
+  }
+ ],
+ "description": "ZATCA Wave 25 explained: who must integrate with the Fatoora platform by 1 February 2027. VAT-subject revenue above SAR 187,500 in any of 2022, 2023, 2024 or 2025, how ZATCA notifies you, what we could and could not confirm about penalties, what integration means (clearance, reporting, CSID) and how Zoho Books onboards with Fatoora.\n\nChapters\n{chapters}\n\nSources (checked 19 Dec 2026)\n- ZATCA news: Wave 25 of e-invoicing (24 July 2026): https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n- ZATCA e-invoicing: Phase 2 (preparing your business): https://zatca.gov.sa/en/E-Invoicing/PreparingYourBusiness/Phase2/Pages/How-to-prepare.aspx\n- ZATCA news: e-invoicing violations and fines (Phase 1): https://zatca.gov.sa/en/MediaCenter/News/Pages/E-invoicing-Violations-Fines.aspx\n- ZATCA e-invoicing Detailed Guidelines: https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf\n- EY Tax Alert: Saudi Arabia announces 25th wave of Phase 2 e-invoicing integration: https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-25th-wave-of-phase-2-e-invoicing-integration\n- KPMG: Saudi Arabia e-invoicing mandatory for taxpayers with revenue above SAR 187,500: https://kpmg.com/us/en/taxnewsflash/news/2026/07/saudi-arabia-e-invoicing-mandatory-for-taxpayers-with-revenue-above-sar-187500.html\n- EY Tax Alert: 24th wave of Phase 2 e-invoicing integration: https://www.ey.com/en_gl/technical/tax-alerts/saudi-arabia-announces-24th-wave-of-phase-2-e-invoicing-integration\n- Zoho Books Saudi Arabia e-invoicing Phase 2 help: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n\nGeneral information, not tax advice. Rules and dates can change; always check the latest ZATCA notices.\nThis video was made with AI-generated voice and visuals; facts were checked against the sources above (checked 19 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or ZATCA.\nNeed help with Zoho Books or ZATCA setup? Contact GSX Automation.\n\nAre you in Wave 25? Tell us in the comments: yes, no or not sure.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "1 FEB 2027",
+      "label": "Saudi Wave 25: integrate with Fatoora by this date",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "ZATCA",
+      "date": "24 Jul 2026",
+      "text": "Wave 25: VAT-subject revenue above SAR 187,500 in 2022, 2023, 2024 or 2025",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "calendar",
+      "text": "Who, by when, what if you miss it",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "ZATCA Wave 25 Explained",
+      "sub": "Are you in? Check in 3 minutes",
+      "chips": [
+       "Who",
+       "Deadline",
+       "Notice",
+       "Penalty",
+       "Zoho Books"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Saudi businesses with revenue above one hundred eighty seven thousand five hundred riyals must connect to ZATCA's Fatoora platform by the first of February, twenty twenty seven.",
+    "ZATCA published this on the twenty fourth of July, twenty twenty six. It is wave twenty five of e-invoicing Phase 2.",
+    "In this video you will know three things: are you in, by when, and what happens if you miss it. The third one is where blog numbers disagree.",
+    "I only use what ZATCA's own page says, plus Big Four alerts. Anything I could not confirm, I will tell you."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "dates",
+    "title": "The Wave 25 timeline",
+    "items": [
+     {
+      "date": "4 Dec 2021",
+      "label": "Phase 1 starts: generation of e-invoices"
+     },
+     {
+      "date": "1 Jan 2023",
+      "label": "Phase 2 starts: integration, in waves"
+     },
+     {
+      "date": "30 Jun 2026",
+      "label": "Wave 24 deadline: above SAR 375,000"
+     },
+     {
+      "date": "24 Jul 2026",
+      "label": "ZATCA announces Wave 25"
+     },
+     {
+      "date": "1 Feb 2027",
+      "label": "Wave 25: integrate with Fatoora",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Here is the timeline. Phase 1 started on the fourth of December, twenty twenty one. That was about generating e-invoices.",
+    "Phase 2 started on the first of January, twenty twenty three. That one is integration with ZATCA's Fatoora platform, and it rolls out in groups called waves.",
+    "Wave twenty four had a deadline of the thirtieth of June, twenty twenty six, for revenue above three hundred seventy five thousand riyals.",
+    "ZATCA announced wave twenty five on the twenty fourth of July. The deadline is no later than the first of February, twenty twenty seven.",
+    "When you watch this, there are under six weeks left. So let us go straight to the question that matters first."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "stat",
+    "title": "Wave 25 in three numbers",
+    "stats": [
+     {
+      "value": "SAR 187,500",
+      "label": "revenue subject to VAT",
+      "note": "the Wave 25 threshold",
+      "color": "coral"
+     },
+     {
+      "value": "4 years",
+      "label": "2022, 2023, 2024, 2025",
+      "note": "any one of them counts",
+      "color": "amber"
+     },
+     {
+      "value": "6 months",
+      "label": "minimum notice per wave",
+      "note": "ZATCA's own rule",
+      "color": "teal"
+     }
+    ],
+    "footer": "Source: ZATCA news page, 24 July 2026"
+   },
+   "lines": [
+    "Three numbers explain the whole announcement. One hundred eighty seven thousand five hundred riyals is the revenue line.",
+    "Four years can trigger it: twenty twenty two, twenty twenty three, twenty twenty four and twenty twenty five. Any single year above the line is enough.",
+    "And six months is the minimum notice ZATCA promises before a wave deadline. We will use that number later to explain what is likely to come next.",
+    "Stay to the end for the one thing in ZATCA's wording that many owners misread."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Who is in Wave 25"
+   },
+   "lines": [
+    "Part one. Who is in Wave 25."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "VAT-subject revenue above SAR 187,500"
+     },
+     {
+      "pose": "point",
+      "prop": "calendar",
+      "text": "In ANY of 2022, 2023, 2024, 2025"
+     },
+     {
+      "pose": "worried",
+      "prop": "magnifier",
+      "text": "One year is enough"
+     }
+    ]
+   },
+   "lines": [
+    "The rule on ZATCA's page is short. Taxpayers whose revenues subject to VAT exceeded one hundred eighty seven thousand five hundred riyals.",
+    "And it says in any of twenty twenty two, twenty twenty three, twenty twenty four or twenty twenty five. You do not need to cross the line in all four years.",
+    "Example, my own illustration: a trading company with two hundred thousand riyals of VAT-subject revenue in twenty twenty three is above the line, even if later years were smaller."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Wave 24 vs Wave 25",
+    "left": {
+     "title": "Wave 24",
+     "items": [
+      "Above SAR 375,000",
+      "Years 2022 to 2024",
+      "Deadline 30 Jun 2026"
+     ]
+    },
+    "right": {
+     "title": "Wave 25",
+     "items": [
+      "Above SAR 187,500",
+      "Years 2022 to 2025",
+      "Deadline 1 Feb 2027"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now compare it with the last wave, because that shows what changed.",
+    "Wave twenty four: revenue above three hundred seventy five thousand riyals, in twenty twenty two to twenty twenty four. Deadline: the thirtieth of June, twenty twenty six.",
+    "Wave twenty five: the threshold is cut in half, to one hundred eighty seven thousand five hundred. And twenty twenty five is added to the years that count.",
+    "Deadline: the first of February, twenty twenty seven. So smaller businesses that were safe in wave twenty four can now be inside.",
+    "Remember the arithmetic. A business with two hundred thousand riyals of revenue was outside wave twenty four and can be inside wave twenty five."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Two sources, same facts",
+    "items": [
+     {
+      "source": "ZATCA news page",
+      "date": "24 Jul 2026",
+      "text": "Targeted taxpayers must integrate with the Fatoora Platform by no later than February 1, 2027",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "source": "EY Tax Alert",
+      "date": "Aug 2026",
+      "text": "First wave to use calendar year 2025 revenue as a criterion",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "I checked ZATCA's own news page, and EY and KPMG both reported the same numbers.",
+    "ZATCA's wording: targeted taxpayers must integrate with the Fatoora platform by no later than the first of February, twenty twenty seven.",
+    "EY adds a useful detail. This is the first wave that uses twenty twenty five revenue as a criterion.",
+    "That matters for a young company. If you grew fast in twenty twenty five, you can be in this wave even if you were tiny in twenty twenty two."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "ANY ONE YEAR",
+    "big": "SAR 187,500",
+    "sub": "VAT-subject revenue, 2022 to 2025"
+   },
+   "lines": [
+    "So the test in one line: any one year, from twenty twenty two to twenty twenty five, with VAT-subject revenue above one hundred eighty seven thousand five hundred riyals.",
+    "Pause and check your own numbers now. Your accountant can pull those four annual figures in a few minutes."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "How you will be told"
+   },
+   "lines": [
+    "Part two. How ZATCA tells you that you are in."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "How a wave reaches you",
+    "steps": [
+     [
+      "ZATCA announces",
+      "criteria published, 24 Jul 2026"
+     ],
+     [
+      "At least 6 months",
+      "notice before the deadline"
+     ],
+     [
+      "ZATCA notifies you",
+      "directly, per the official page"
+     ],
+     [
+      "You integrate",
+      "with Fatoora by 1 Feb 2027"
+     ]
+    ],
+    "footer": "Source: ZATCA news page"
+   },
+   "lines": [
+    "Here is the viewer question I picked from real searches: who must integrate, and how will I be notified?",
+    "Step one: ZATCA publishes the criteria. For this wave that was the twenty fourth of July.",
+    "Step two: the promise of at least six months before the integration date. From the twenty fourth of July to the first of February is a little over six months, so that promise was kept.",
+    "Step three: ZATCA says it will notify all targeted taxpayers directly.",
+    "Step four: you integrate by the deadline. Nothing in this chain says you can wait for the deadline to find out whether you are in."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Direct notice: channel not stated"
+     },
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "No notice yet? Still check"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Ask your accountant, check ZATCA"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the honest gap. ZATCA's page says it will notify taxpayers directly. It does not say how, by email, by text or inside the portal, and it does not give a date for the notices.",
+    "So I cannot tell you that no message means you are safe. Nobody can read that from the official page.",
+    "What you can do: test yourself against the criteria, ask your accountant, and look at your ZATCA account for notices."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "What the page says and does not say",
+    "items": [
+     {
+      "source": "ZATCA says",
+      "date": "24 Jul 2026",
+      "text": "ZATCA will notify all targeted taxpayers directly",
+      "color": "teal"
+     },
+     {
+      "source": "Not stated",
+      "date": "as of 19 Dec 2026",
+      "text": "Notice channel, notice date, or what happens if you were not notified",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Two cards. Left: what ZATCA says. It will notify all targeted taxpayers directly.",
+    "Right: what is not stated. The channel, the date of the notice, and what happens if a notice never reaches you.",
+    "When an official page is silent, I do not fill the gap. I tell you to ask a licensed adviser."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "This week: find out if you are in",
+    "items": [
+     "Pull revenue for 2022 to 2025",
+     "Compare each year to SAR 187,500",
+     "Write down which year is above"
+    ]
+   },
+   "lines": [
+    "Step one: pull your VAT-subject revenue for twenty twenty two to twenty twenty five.",
+    "Step two: compare each year against one hundred eighty seven thousand five hundred riyals.",
+    "Step three: write down which year is above the line. If any one is, treat yourself as in scope and plan for the first of February."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "What if you miss the deadline"
+   },
+   "lines": [
+    "Part three. What happens if you miss it. This is the part with the most myths."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Blogs quote Phase 2 penalty ranges"
+     },
+     {
+      "pose": "shrug",
+      "prop": "doc",
+      "text": "ZATCA's Wave 25 page: no penalty amount"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Check the current ZATCA schedule"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part you came for. What happens if you miss the first of February? Search it and you will find blogs quoting exact fine ranges for Phase 2.",
+    "I looked for those amounts on ZATCA's own pages. The wave twenty five announcement does not state any penalty amount, and the penalty page I opened covers Phase 1 only.",
+    "So I will not quote a Phase 2 fine. Check the current penalty schedule on ZATCA's website or with your adviser before you rely on any number."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Confirmed vs not confirmed",
+    "left": {
+     "title": "Confirmed by ZATCA",
+     "items": [
+      "Deadline: 1 Feb 2027",
+      "Integrate with Fatoora",
+      "Direct notice to taxpayers"
+     ]
+    },
+    "right": {
+     "title": "Not confirmed",
+     "items": [
+      "Phase 2 fine amount",
+      "How the notice is sent",
+      "Grace period"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0",
+      "R1"
+     ],
+     [
+      2,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Keep these two columns in mind. Confirmed by ZATCA: the deadline, the duty to integrate with Fatoora, and direct notice.",
+    "Not confirmed in the official text I read: the amount of a Phase 2 fine, how the notice is sent, and any grace period.",
+    "If you hear a grace period promised, ask for the ZATCA link. I found none."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Official context: Phase 1 fines",
+    "stats": [
+     {
+      "value": "SAR 5,000",
+      "label": "not issuing e-invoices",
+      "note": "ZATCA Phase 1 notice, 2021",
+      "color": "coral"
+     },
+     {
+      "value": "SAR 10,000",
+      "label": "deleting or amending after issue",
+      "note": "ZATCA Phase 1 notice, 2021",
+      "color": "amber"
+     }
+    ],
+    "footer": "Phase 1 only. Not the Phase 2 fine."
+   },
+   "lines": [
+    "For context only, here are fines ZATCA officially published for Phase 1 in twenty twenty one.",
+    "Five thousand riyals for not issuing e-invoices. Ten thousand riyals for deleting or amending an e-invoice after it is issued.",
+    "ZATCA also said fines depend on the type of violation and on repetition. Some first offences were just a warning.",
+    "This is Phase 1, not the Phase 2 fine. I show it because it tells you ZATCA does enforce e-invoicing, not because it is your exposure."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "The cost nobody counts",
+    "items": [
+     {
+      "source": "Plain reasoning",
+      "date": "my view, not ZATCA",
+      "text": "The real cost of a late start is rushed setup: wrong data, failed invoices, no testing time",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Here is my view, not a ZATCA fact. Even without a fine amount, the real risk of starting late is rushed setup.",
+    "Failed invoices, missing customer data, nobody trained to fix an error. Those cost days of work.",
+    "And with under six weeks left, including the end of year period, there is little room for a test run."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "UNDER 6 WEEKS",
+    "big": "1 FEB 2027",
+    "sub": "no later than, per ZATCA"
+   },
+   "lines": [
+    "So the practical answer: treat the first of February, twenty twenty seven as a hard date.",
+    "Do not plan around a grace period nobody has confirmed."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "What integration means"
+   },
+   "lines": [
+    "Part four. What does integrate actually mean?"
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Phase 1 vs Phase 2",
+    "left": {
+     "title": "Phase 1: generation",
+     "items": [
+      "Since 4 Dec 2021",
+      "Create e-invoices",
+      "Store them"
+     ]
+    },
+    "right": {
+     "title": "Phase 2: integration",
+     "items": [
+      "Waves since 1 Jan 2023",
+      "Connect to Fatoora",
+      "Specific format + more fields"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "If you already issue e-invoices, you may think you are done. You are not. That is Phase 1.",
+    "Phase 1 is generation and storage, since the fourth of December, twenty twenty one.",
+    "Phase 2 adds integration with Fatoora, e-invoices in a specific format, and additional invoice fields. That is what the first of February is about.",
+    "So even a business with neat Phase 1 invoices has real work to do."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Two kinds of invoice, two routes",
+    "steps": [
+     [
+      "Standard tax invoice",
+      "cleared by ZATCA"
+     ],
+     [
+      "Then you share it",
+      "with the buyer"
+     ],
+     [
+      "Simplified invoice",
+      "reported to ZATCA"
+     ],
+     [
+      "Report to Fatoora",
+      "within 24 hours"
+     ]
+    ],
+    "footer": "ZATCA Detailed Guidelines v2"
+   },
+   "lines": [
+    "Two routes, from ZATCA's detailed guidelines.",
+    "A standard tax invoice must be cleared by ZATCA before you share it with the buyer.",
+    "A simplified invoice is different. You report it to Fatoora within twenty four hours of issuing it.",
+    "Both need your software to talk to ZATCA, which is why a plain PDF process cannot work."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Scan or PDF: not an e-invoice",
+      "stamp": "NO",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "einvoice",
+      "text": "Cryptographic stamp: origin + integrity"
+     },
+     {
+      "pose": "present",
+      "prop": "server",
+      "text": "CSID links your software to ZATCA"
+     }
+    ]
+   },
+   "lines": [
+    "The guidelines say a paper invoice converted by copying or scanning is not an electronic invoice. So a scanned PDF will not do.",
+    "Each invoice carries a cryptographic stamp. It proves who issued it and that nobody changed it.",
+    "And the CSID, the cryptographic stamp identifier, is the unique identifier that links your invoicing software unit to ZATCA. You will meet this word in the Zoho Books setup."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Fatoora and Zoho Books: onboarding",
+    "steps": [
+     [
+      "Fatoora portal",
+      "Onboard New Solution Unit/Device"
+     ],
+     [
+      "Devices: 1",
+      "if you use only Zoho Books"
+     ],
+     [
+      "Copy the OTP",
+      "valid one hour"
+     ],
+     [
+      "Zoho Books",
+      "enter OTP, generate CSID"
+     ],
+     [
+      "Fatoora",
+      "View List Of Solutions and Devices"
+     ]
+    ],
+    "footer": "As described on Zoho's Saudi help page"
+   },
+   "lines": [
+    "Now the practical flow, as Zoho's Saudi help page describes it. I am showing it as steps, not a screen recording, because the first screen of this step is covered in the next video.",
+    "In the Fatoora portal, click Onboard New Solution Unit or Device. Enter the number of devices. If you use only Zoho Books, enter one.",
+    "Copy the one time password. It is valid for one hour only.",
+    "Enter it in Zoho Books to generate your CSID.",
+    "Then go back to Fatoora and open View List Of Solutions And Devices to confirm the connection."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Onboarding numbers to remember",
+    "stats": [
+     {
+      "value": "1 hour",
+      "label": "OTP validity",
+      "note": "enter it before it expires",
+      "color": "coral"
+     },
+     {
+      "value": "1",
+      "label": "device",
+      "note": "when only Zoho Books is used",
+      "color": "teal"
+     }
+    ],
+    "footer": "Zoho Books Saudi help page"
+   },
+   "lines": [
+    "Two numbers. The OTP lasts one hour, so open Zoho Books before you generate it.",
+    "And enter one device when Zoho Books is your only invoicing solution.",
+    "Zoho also says users need the Push Transactions permission under the e-Invoicing section of their role. Check that before invoice day.",
+    "If you ever need to renew, Zoho Books has Settings, Taxes and Compliance, e-Invoicing, Renew CSID."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your plan until 1 February"
+   },
+   "lines": [
+    "Part five. Your plan until the first of February."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "dates",
+    "title": "A 6-week plan (my suggestion)",
+    "items": [
+     {
+      "date": "This week",
+      "label": "Test your revenue against SAR 187,500"
+     },
+     {
+      "date": "Next week",
+      "label": "Ask your adviser about your notice"
+     },
+     {
+      "date": "Week 3",
+      "label": "Start Fatoora onboarding"
+     },
+     {
+      "date": "Week 4",
+      "label": "Test invoices end to end"
+     },
+     {
+      "date": "Before 1 Feb",
+      "label": "Live, with a named person on call",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Here is a plan, my suggestion and not an official schedule.",
+    "This week, test your revenue against the line. Next week, ask your adviser whether you have a notice.",
+    "In week three, start the Fatoora onboarding. In week four, test invoices end to end.",
+    "And be live before the first of February, with a named person who knows what to do when an invoice fails."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "5 actions for Wave 25",
+    "items": [
+     "Check 2022 to 2025 revenue",
+     "Ask about your ZATCA notice",
+     "Onboard in Fatoora",
+     "Test every invoice type",
+     "Name an owner for errors"
+    ]
+   },
+   "lines": [
+    "Recap one: check the four years of revenue.",
+    "Two: ask whether you have a ZATCA notice.",
+    "Three: onboard in Fatoora with your solution.",
+    "Four: test standard and simplified invoices, both routes.",
+    "Five: name one person who owns errors. That person saves you on day one."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Watch next: Wave 26?",
+    "items": [
+     {
+      "source": "My search, 19 Dec 2026",
+      "date": "EY, KPMG, ZATCA",
+      "text": "No Wave 26 announcement found. Newest wave: Wave 25",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "What comes next? When I searched on the nineteenth of December, I found no wave twenty six announcement. The newest is wave twenty five.",
+    "ZATCA says it informs each following wave at least six months before its date. So any wave twenty six deadline before about June twenty twenty seven would need to be announced around now.",
+    "That is my arithmetic, not a ZATCA statement. Follow the channel and I will update this the day a new wave appears."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "office",
+      "text": "Owner: check your revenue"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Accountant: check notices + data"
+     },
+     {
+      "pose": "happy",
+      "prop": "server",
+      "text": "Zoho partner: book onboarding now"
+     }
+    ]
+   },
+   "lines": [
+    "If you are an owner, your job is the revenue check and the decision to start now.",
+    "If you are an accountant, your job is notices, customer data and the test invoices.",
+    "If you are a Zoho partner, book your Saudi clients' onboarding this week. Time is short, and the OTP step is quick when someone is prepared."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Check it yourself",
+    "items": [
+     {
+      "source": "ZATCA, EY, KPMG, Zoho help",
+      "date": "checked 19 Dec 2026",
+      "text": "Links in the description. Rules and dates can change.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not trust me, trust the sources. Every link is in the description, checked on the nineteenth of December, twenty twenty six.",
+    "If this saved you a mistake, subscribe to G S X Automation. I cover Zoho and tax deadlines for the Gulf, India and the rest of the world.",
+    "The next video shows ZATCA Phase 2 in Zoho Books, step by step, so you can follow the setup on your own account."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "ZATCA Phase 2 in Zoho Books: Step by Step (25 Dec)",
+    "badge": "STEP BY STEP",
+    "badge_sub": "Fatoora onboarding, 25 Dec",
+    "note": "Are you in Wave 25? Comment yes, no or not sure"
+   },
+   "lines": [
+    "Tell me in the comments: are you in wave twenty five, yes, no, or not sure? I read every reply.",
+    "Next: ZATCA Phase 2 in Zoho Books, step by step, coming on the twenty fifth of December.",
+    "This is general information, not tax advice. Check the latest ZATCA notices. See you in the next one."
+   ]
+  }
+ ]
+}

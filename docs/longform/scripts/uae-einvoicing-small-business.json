@@ -1,0 +1,1348 @@
+{
+ "id": "uae-einvoicing-small-business",
+ "title": "UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)",
+ "structure": "timeline-update",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/uae-einvoicing-small-business.md",
+ "intro_chapter": "Your deadline: 101 days",
+ "chapters": [
+  "What changed since our first UAE videos",
+  "Your timeline: four dates",
+  "Steps 1 to 3: know, count, check",
+  "Steps 4 to 6: provider, data, test",
+  "Your questions: B2C, wrong invoices, fines"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "T I N",
+   "TIN"
+  ],
+  [
+   "T R N",
+   "TRN"
+  ],
+  [
+   "A S P",
+   "ASP"
+  ],
+  [
+   "A S Ps",
+   "ASPs"
+  ],
+  [
+   "Emara Tax",
+   "EmaraTax"
+  ],
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "P D F",
+   "PDF"
+  ],
+  [
+   "P D Fs",
+   "PDFs"
+  ],
+  [
+   "L L C",
+   "LLC"
+  ],
+  [
+   "X M L",
+   "XML"
+  ],
+  [
+   "E Y",
+   "EY"
+  ],
+  [
+   "B to B",
+   "B2B"
+  ],
+  [
+   "B to C",
+   "B2C"
+  ],
+  [
+   "B to G",
+   "B2G"
+  ],
+  [
+   "P I N T A E",
+   "PINT AE"
+  ],
+  [
+   "fifty million dirhams",
+   "AED 50 million"
+  ],
+  [
+   "five thousand dirhams",
+   "AED 5,000"
+  ],
+  [
+   "one hundred dirhams",
+   "AED 100"
+  ],
+  [
+   "two hundred fifty dirhams",
+   "AED 250"
+  ],
+  [
+   "fifty thousand dirhams",
+   "AED 50,000"
+  ],
+  [
+   "forty one dirhams",
+   "AED 41"
+  ],
+  [
+   "first of January, twenty twenty seven",
+   "1 January 2027"
+  ],
+  [
+   "first of July, twenty twenty seven",
+   "1 July 2027"
+  ],
+  [
+   "first of October, twenty twenty seven",
+   "1 October 2027"
+  ],
+  [
+   "thirtieth of October, twenty twenty six",
+   "30 October 2026"
+  ],
+  [
+   "thirty first of March, twenty twenty seven",
+   "31 March 2027"
+  ],
+  [
+   "thirty first of December, twenty twenty eight",
+   "31 December 2028"
+  ],
+  [
+   "one seventy three",
+   "173"
+  ],
+  [
+   "one oh six",
+   "106"
+  ],
+  [
+   "one twenty one nine eight eight",
+   "121988"
+  ],
+  [
+   "zero two three five",
+   "0235"
+  ],
+  [
+   "one two one nine eight eight",
+   "121988"
+  ],
+  [
+   "one hundred eighty five dirhams",
+   "AED 185"
+  ],
+  [
+   "three hundred thirty",
+   "330"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "101 DAYS",
+  "l2": "TO APPOINT",
+  "l3": "YOUR ASP",
+  "pill": "BELOW AED 50M",
+  "pose": "point",
+  "accent": "#f5a524"
+ },
+ "tags": [
+  "UAE e-invoicing small business",
+  "UAE e-invoicing 2027",
+  "UAE e-invoicing deadline 31 March 2027",
+  "UAE e-invoicing below AED 50 million",
+  "accredited service provider UAE",
+  "how to appoint ASP UAE",
+  "Zoho Books UAE e-invoicing",
+  "Zoho Books e-invoicing cost",
+  "UAE e-invoicing penalties",
+  "UAE e-invoicing B2C",
+  "EmaraTax e-invoicing",
+  "FTA e-invoicing",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "FTA: persons subject to e-invoicing must comply with the legal deadlines and avoid administrative penalties",
+   "url": "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx"
+  },
+  {
+   "name": "UAE Ministry of Finance: e-invoicing initiative (what is and is not an e-invoice, PINT AE)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "UAE Ministry of Finance: pre-approved e-invoicing service providers (list of ASPs)",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/"
+  },
+  {
+   "name": "MoF: Cabinet Decision No. 173 of 2026 on violations and administrative penalties (English PDF)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf"
+  },
+  {
+   "name": "MoF announcement, 30 Oct 2026: updated administrative penalties, UAE e-invoicing",
+   "url": "https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/"
+  },
+  {
+   "name": "Vertex: UAE e-invoicing scope",
+   "url": "https://www.vertexinc.com/index.php/en-gb/node/8087"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing (plans, price, government date)",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing help (setup steps)",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  },
+  {
+   "name": "KPMG TaxNewsFlash: UAE phased implementation of e-invoicing",
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-uae-phased-implementation-of-e-invoicing-beginning-january-1-2027.html"
+  }
+ ],
+ "description": "UAE e-invoicing for small businesses: the 2027 plan for businesses with revenue below AED 50 million. Your provider (ASP) deadline is 31 March 2027 and your go-live date is 1 July 2027 (FTA notice, 25 Oct 2026). Six steps: confirm your side of AED 50M, count your documents, check your Zoho Books plan and the AED 41 per 100 packs, appoint your provider through EmaraTax, fix your data, and test before go-live. Plus B2C, what to do after a wrong e-invoice (credit note) and the fines under Cabinet Decision 173 of 2026.\n\nChapters\n{chapters}\n\nSources (checked 19 Dec 2026)\n- FTA: persons subject to e-invoicing must comply with the legal deadlines and avoid administrative penalties: https://tax.gov.ae/en/media.centre/news/federal.tax.authority.calls.on.persons.subject.to.einvoicing.to.comply.wit.the.prescribed.legal.deadlines.and.avoid.administrative.penalties.aspx\n- UAE Ministry of Finance: e-invoicing initiative (what is and is not an e-invoice, PINT AE): https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- UAE Ministry of Finance: pre-approved e-invoicing service providers (list of ASPs): https://mof.gov.ae/en/about-us/initiatives/einvoicing/pre-approved-einvoicing-service-providers/\n- MoF: Cabinet Decision No. 173 of 2026 on violations and administrative penalties (English PDF): https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf\n- MoF announcement, 30 Oct 2026: updated administrative penalties, UAE e-invoicing: https://mof.gov.ae/en/news/mof-announces-updated-administrative-penalties-related-to-the-uae-einvoicing-system-to-enhance-clarity-and-support-business-compliance/\n- Vertex: UAE e-invoicing scope: https://www.vertexinc.com/index.php/en-gb/node/8087\n- Zoho Books UAE e-invoicing (plans, price, government date): https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Books UAE e-invoicing help (setup steps): https://www.zoho.com/ae/books/help/e-invoicing/\n- KPMG TaxNewsFlash: UAE phased implementation of e-invoicing: https://kpmg.com/us/en/taxnewsflash/news/2026/07/tnf-uae-phased-implementation-of-e-invoicing-beginning-january-1-2027.html\n\nGeneral information, not tax or legal advice. Rules and dates can change; always check the latest notices from the Ministry of Finance and the Federal Tax Authority.\nThis video was made with AI-generated voice and visuals; facts were checked against the sources above (checked 19 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or the UAE government.\nNeed help with Zoho Books or UAE e-invoicing setup? Contact GSX Automation.\n\nWhich of the 6 steps worries you most? Tell us in the comments and we will help.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "101 DAYS",
+      "label": "to appoint your provider (from 20 Dec)",
+      "color": "coral"
+     },
+     {
+      "t": "headline",
+      "source": "Federal Tax Authority",
+      "date": "25 Oct 2026",
+      "text": "Below AED 50M: provider by 31 Mar 2027, e-invoicing by 1 Jul 2027",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "calendar",
+      "text": "6 steps, in order",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "UAE E-Invoicing: Small Business Plan",
+      "sub": "Your dates, your steps, your fines",
+      "chips": [
+       "Dates",
+       "Cost",
+       "Zoho Books",
+       "Fines"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "One hundred and one days. That is how long you have, counting from the twentieth of December, to appoint your e-invoicing provider if your business earns less than fifty million dirhams a year.",
+    "The deadline is the thirty first of March, twenty twenty seven, and you must be live by the first of July. The Federal Tax Authority published both dates on the twenty fifth of October, twenty twenty six.",
+    "This video is the plan: six steps, in order, with the Zoho Books setup path, the real cost and the real fines.",
+    "Stay for step four. It is the one that starts a five thousand dirham a month meter if you miss it, and it is the step most owners leave to the last week."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "What changed since our first UAE videos"
+   },
+   "lines": [
+    "First, what changed since our earlier videos."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "calendar",
+      "text": "Last time: 1 Jan 2027 for AED 50M+"
+     },
+     {
+      "pose": "shrug",
+      "prop": "office",
+      "text": "Smaller firms got a short mention"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Today: your dates in full"
+     }
+    ]
+   },
+   "lines": [
+    "Here is what I said last time. In our first UAE e-invoicing videos, the spotlight was the first of January, twenty twenty seven, for businesses with revenue of fifty million dirhams or more.",
+    "If you are smaller, you got a short mention, and then the video moved on to the big companies.",
+    "This video is for you. Your dates, your steps, and your fines, in full."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "What changed in 2026",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "10 May 2026",
+      "text": "Provider deadline for revenue AED 50M or more moved from 31 July to 30 October 2026. Go-live stayed 1 January 2027.",
+      "color": "amber"
+     },
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "Cabinet Decision 173 of 2026 replaces Decision 106 of 2025 on fines. The system-failure fine is removed.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Two things changed this year, and both are official.",
+    "On the tenth of May, the Ministry of Finance moved the provider deadline for the big businesses from the thirty first of July to the thirtieth of October. Their go live date did not move.",
+    "On the thirtieth of October, a new penalty decision replaced the old one. It is Cabinet Decision one seventy three of twenty twenty six.",
+    "The old fine for system failure is gone. If an article still quotes it, that article is out of date."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Changed, and your dates today",
+    "left": {
+     "title": "What changed",
+     "items": [
+      "Big firms: provider deadline 30 Oct 2026",
+      "Fines: Decision 173 replaces 106",
+      "System-failure fine removed"
+     ]
+    },
+    "right": {
+     "title": "Your dates today",
+     "items": [
+      "Provider by 31 Mar 2027",
+      "Live by 1 Jul 2027",
+      "Source: FTA, 25 Oct 2026"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0"
+     ],
+     [
+      1,
+      "L1"
+     ],
+     [
+      2,
+      "L2"
+     ],
+     [
+      3,
+      "R0"
+     ],
+     [
+      3,
+      "R1"
+     ],
+     [
+      3,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Put it side by side.",
+    "On the left, what changed in twenty twenty six. The big firms got more time to pick a provider, and the fines were rewritten.",
+    "The old system failure fine disappeared.",
+    "On the right, your dates as the Federal Tax Authority published them: provider by the thirty first of March, live by the first of July.",
+    "I checked those dates again on the nineteenth of December, and I found no newer notice that changes them."
+   ]
+  },
+  {
+   "id": "s04b",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "The 6-step plan",
+    "items": [
+     "1. Confirm your side of AED 50M",
+     "2. Count your documents",
+     "3. Check your Zoho Books plan",
+     "4. Appoint your provider",
+     "5. Fix your data and statuses",
+     "6. Test before 1 July"
+    ]
+   },
+   "lines": [
+    "Here is the whole plan on one screen. Step one: confirm which side of fifty million dirhams you are on.",
+    "Step two. Count your invoices and credit notes.",
+    "Step three. Check your Zoho Books plan and credits.",
+    "Step four. Appoint your provider. This is the deadline step.",
+    "Step five. Fix your data and learn the statuses.",
+    "Step six. Test before the first of July."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Your timeline: four dates"
+   },
+   "lines": [
+    "Now your timeline. Four dates."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "timeline",
+    "title": "UAE e-invoicing timeline",
+    "rows": [
+     {
+      "who": "Pilot + voluntary",
+      "steps": [
+       [
+        "1 Jul 2026",
+        "System opens"
+       ]
+      ],
+      "color": "sky"
+     },
+     {
+      "who": "Revenue AED 50M+",
+      "steps": [
+       [
+        "30 Oct 2026",
+        "Appoint ASP"
+       ],
+       [
+        "1 Jan 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "coral"
+     },
+     {
+      "who": "Revenue under AED 50M",
+      "steps": [
+       [
+        "31 Mar 2027",
+        "Appoint ASP"
+       ],
+       [
+        "1 Jul 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "teal"
+     },
+     {
+      "who": "Government entities",
+      "steps": [
+       [
+        "31 Mar 2027",
+        "Appoint ASP"
+       ],
+       [
+        "1 Oct 2027",
+        "GO LIVE"
+       ]
+      ],
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "This is the full timeline. Find the teal row. That is you.",
+    "The system opened for pilot and voluntary use on the first of July, twenty twenty six. That is reported by Vertex, so treat it as a secondary source.",
+    "Revenue of fifty million or more: provider by the thirtieth of October, live on the first of January.",
+    "Under fifty million: provider by the thirty first of March, twenty twenty seven, and live on the first of July.",
+    "Government entities share your provider deadline but go live later, on the first of October. That date comes from Zoho's page and KPMG, not from the F T A notice."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "dates",
+    "title": "Your three dates",
+    "items": [
+     {
+      "date": "20 Dec 2026",
+      "label": "Today: 101 days to your provider deadline"
+     },
+     {
+      "date": "31 Mar 2027",
+      "label": "Last day to appoint your ASP",
+      "big": true
+     },
+     {
+      "date": "1 Jul 2027",
+      "label": "Your go-live date"
+     }
+    ]
+   },
+   "lines": [
+    "Now only your three dates. Today, the twentieth of December. You have one hundred and one days to the provider deadline. That is my arithmetic from the dates.",
+    "The thirty first of March is the last day to appoint your accredited service provider, or A S P.",
+    "The first of July is your go live date. After that day, your invoices to businesses must travel as e-invoices.",
+    "Notice the gap. There are three months between the provider deadline and go live. Those three months are for testing, not for starting.",
+    "If you appoint your provider in the last week of March, you have almost no time left to find mistakes."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "The numbers that frame your plan",
+    "stats": [
+     {
+      "value": "101",
+      "label": "days to 31 March",
+      "note": "counted from 20 Dec 2026",
+      "color": "coral"
+     },
+     {
+      "value": "3",
+      "label": "months between deadline and go-live",
+      "note": "31 Mar to 1 Jul 2027",
+      "color": "teal"
+     },
+     {
+      "value": "AED 5,000",
+      "label": "per month of delay",
+      "note": "FTA, 25 Oct 2026",
+      "color": "amber"
+     }
+    ],
+    "footer": "Dates and fine: FTA notice, 25 Oct 2026. Day count: my arithmetic"
+   },
+   "lines": [
+    "Three numbers frame everything that follows.",
+    "One hundred and one days to the provider deadline.",
+    "Three months between that deadline and your go live date.",
+    "And five thousand dirhams for each month, or part of a month, of delay. The F T A says that includes failing to appoint a provider on time.",
+    "Keep that last number in mind. We will come back to it in step four."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "YOUR PROVIDER DEADLINE",
+    "big": "101 DAYS",
+    "sub": "from 20 Dec 2026 to 31 Mar 2027"
+   },
+   "lines": [
+    "One hundred and one days is more than it feels like in December.",
+    "But it includes holidays, year end closing and your normal work. So plan backwards from the thirty first of March, not forwards from today."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Steps 1 to 3: know, count, check"
+   },
+   "lines": [
+    "Steps one to three. Know, count, check."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Step 1: Which side of AED 50M are you?",
+    "left": {
+     "title": "AED 50M or more",
+     "items": [
+      "Provider deadline passed: 30 Oct 2026",
+      "Live from 1 Jan 2027"
+     ]
+    },
+    "right": {
+     "title": "Below AED 50M (this video)",
+     "items": [
+      "Provider by 31 Mar 2027",
+      "Live from 1 Jul 2027"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Step one. Find out which side of fifty million dirhams you are on.",
+    "If your annual revenue is fifty million or more, your provider deadline was the thirtieth of October, and your go live date is the first of January. Watch our penalties and FAQ videos instead.",
+    "If it is below fifty million, you are in this plan: provider by the thirty first of March, live on the first of July.",
+    "Do this today. Ask your accountant which revenue figure counts."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Step 1: the official wording",
+    "items": [
+     {
+      "source": "Federal Tax Authority",
+      "date": "25 Oct 2026",
+      "text": "Persons whose annual revenues are below AED 50 million must appoint an Accredited Service Provider no later than 31 March 2027.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "The Federal Tax Authority's wording is annual revenues, below fifty million dirhams.",
+    "Now an honest limit. I could not confirm how that revenue is measured, or which year counts.",
+    "I also could not confirm whether a business that is not VAT registered is covered. Two outlets I read disagree on it.",
+    "So if you are close to the line, or not VAT registered, ask your adviser before you decide you are out. Do not guess in either direction."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Step 2: Count your documents",
+    "steps": [
+     [
+      "E-invoices you send",
+      "each one is 1 transaction"
+     ],
+     [
+      "E-credit notes you send",
+      "each one is 1 transaction"
+     ],
+     [
+      "Vendor bills you fetch",
+      "each one is 1 transaction"
+     ]
+    ],
+    "footer": "Zoho Books counts each as one e-invoicing transaction"
+   },
+   "lines": [
+    "Step two. Count your documents, because in Zoho Books, documents are what you pay for.",
+    "Zoho says each e-invoice or credit note you send counts as one transaction, and each vendor bill you fetch counts as one as well.",
+    "So take last year. How many sales invoices did you issue? How many credit notes?",
+    "And if you plan to fetch supplier bills into Zoho Books, add those too.",
+    "Write down one number for the year. You will use it in a moment."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Step 2: What Zoho Books charges",
+    "stats": [
+     {
+      "value": "100",
+      "label": "free transactions",
+      "note": "Professional plan and higher",
+      "color": "teal"
+     },
+     {
+      "value": "AED 41",
+      "label": "per 100 transactions",
+      "note": "packs never expire",
+      "color": "amber"
+     },
+     {
+      "value": "AED 185",
+      "label": "per 500 transactions",
+      "note": "AED 330 per 1,000",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho Books UAE e-invoicing page, checked 19 Dec 2026"
+   },
+   "lines": [
+    "Here is the price list from Zoho's own page, checked on the nineteenth of December.",
+    "The first one hundred transactions are free on the Professional plan and higher. The page I read says that free hundred is per year, so check the wording on the day you buy.",
+    "After that, a pack of one hundred costs forty one dirhams, five hundred cost one hundred eighty five, and one thousand cost three hundred thirty.",
+    "Packs you buy never expire. These are Zoho's prices, not government fees, and they can change."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Step 2: A worked example",
+    "items": [
+     {
+      "source": "My arithmetic, not a quote",
+      "date": "example",
+      "text": "44 documents a month x 12 = 528 a year. Minus 100 free = 428 to buy.",
+      "color": "amber"
+     },
+     {
+      "source": "My arithmetic, not a quote",
+      "date": "example",
+      "text": "One 500 pack costs AED 185. Five 100 packs would cost AED 205.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Let me use an example, and this is my own arithmetic.",
+    "Say you send forty documents a month, and four of them are credit notes. That is forty four a month, five hundred twenty eight a year.",
+    "Take off the free one hundred. You need four hundred twenty eight more.",
+    "One pack of five hundred covers that for one hundred eighty five dirhams. Buying five packs of one hundred would cost two hundred five.",
+    "So the bigger pack is cheaper here. Do your own sum with your own number."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "EXAMPLE COST",
+    "big": "AED 185",
+    "sub": "one 500 pack covers 428 documents"
+   },
+   "lines": [
+    "One hundred eighty five dirhams. That is the example cost, for a business sending forty four documents a month.",
+    "It is an example, not a quote. Your own volume decides it."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Step 3: Is your plan enough?",
+    "left": {
+     "title": "Professional and higher",
+     "items": [
+      "E-invoicing available",
+      "First 100 transactions free"
+     ]
+    },
+    "right": {
+     "title": "Plans below Professional",
+     "items": [
+      "No e-invoicing",
+      "Upgrade first"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Step three. Check your Zoho Books plan.",
+    "E-invoicing is on the Professional plan and higher, with the free hundred transactions.",
+    "Plans below Professional do not have it, so you would upgrade first, and that means a budget decision before March.",
+    "Open your subscription page now, and write down which plan you are on. Two minutes today saves a surprise in March."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "calendar",
+      "text": "Steps 1 to 3: done in a week"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Steps 4 to 6: where owners slip"
+     },
+     {
+      "pose": "point",
+      "prop": "clock",
+      "text": "The one that starts a meter: step 4"
+     }
+    ]
+   },
+   "lines": [
+    "Halfway through the plan. Steps one to three cost you almost nothing and take about a week.",
+    "Next I show you the three steps people skip: your provider, your data, and a free test.",
+    "And one of those starts a fine meter if you miss its date. That is step four."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Steps 4 to 6: provider, data, test"
+   },
+   "lines": [
+    "Steps four to six. Provider, data, test."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Step 4: Who can be your provider?",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "list updated 16 Dec 2026",
+      "text": "Zoho Software Trading LLC is on the accredited provider list, accreditation 121988.",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books UAE page",
+      "date": "checked 19 Dec 2026",
+      "text": "You appoint Zoho as your provider through EmaraTax.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Step four. Appoint your provider. This is the step with the deadline.",
+    "Your invoice data does not go straight to the tax authority. It travels through an accredited provider, and the F T A tells businesses to appoint one.",
+    "If you use Zoho Books, Zoho Software Trading L L C is on the Ministry of Finance list, accreditation one two one nine eight eight. The list I opened was updated on the sixteenth of December.",
+    "The list changes, so check it again on the day you decide.",
+    "If you use other software, check that its provider is on the same Ministry list."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Step 4: Appoint Zoho as your provider",
+    "steps": [
+     [
+      "Settings",
+      "E-Invoicing, under Taxes & Compliance"
+     ],
+     [
+      "Setup Now",
+      "Verify your details, Save & Continue"
+     ],
+     [
+      "EmaraTax",
+      "E-Invoicing, list of ASPs"
+     ],
+     [
+      "Zoho Software Trading LLC",
+      "Proceed to ASP, submit"
+     ],
+     [
+      "Verify & Complete Setup",
+      "back in Zoho Books"
+     ]
+    ],
+    "footer": "As described on Zoho's help page. Follow the labels on your screen"
+   },
+   "lines": [
+    "Here is the path, from Zoho's own help page. Taxes must be enabled and your T R N entered first.",
+    "In Zoho Books, open Settings, then E-Invoicing under Taxes and Compliance, and click Setup Now.",
+    "Check your details, and click Save and Continue. Then click Go to Emara Tax and log in.",
+    "In Emara Tax, choose E-Invoicing, tick the confirmation, and look at the list of providers.",
+    "Select Zoho Software Trading L L C, click Proceed to A S P, and enter your Emara Tax email and T I N on the Zoho page.",
+    "Back in Zoho Books, click Verify and Complete Setup.",
+    "The Emara Tax step needs your tax login. Do not wait for the last week to find out who holds the password."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Step 4: What a missed deadline costs",
+    "stats": [
+     {
+      "value": "AED 5,000",
+      "label": "first instance",
+      "note": "+ AED 5,000 each further month or part",
+      "color": "coral"
+     },
+     {
+      "value": "AED 50,000",
+      "label": "maximum",
+      "note": "in any 12 consecutive months",
+      "color": "amber"
+     }
+    ],
+    "footer": "Cabinet Decision 173 of 2026, annex row 1; FTA 25 Oct 2026"
+   },
+   "lines": [
+    "Now the meter. Cabinet Decision one seventy three sets five thousand dirhams for the first instance of not meeting the obligation.",
+    "Then another five thousand for each further month, or part of a month, while it continues. The total cannot pass fifty thousand in any twelve consecutive months.",
+    "On paper, that is the first charge plus nine monthly charges to reach the cap. That is my arithmetic.",
+    "I could not confirm the exact day fines start for your group, or how first instance is counted. So the safe plan is simple: appoint your provider before the thirty first of March."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Step 5: Data to check in Zoho Books",
+    "items": [
+     "Registered business name",
+     "TIN",
+     "TRN",
+     "Organisation address",
+     "FTA registered email",
+     "Tell your ASP when data changes"
+    ]
+   },
+   "lines": [
+    "Step five. Fix your data. Zoho's setup page asks for these five details, plus one habit.",
+    "Your registered business name, exactly as the authority has it.",
+    "Your T I N.",
+    "Your T R N.",
+    "Your organisation address.",
+    "And the email you use to sign in to Emara Tax. Then the habit: tell your provider whenever registered data changes, because a late update costs two hundred fifty dirhams a day, capped at five thousand a month."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Yet To Be Pushed: a draft"
+     },
+     {
+      "pose": "point",
+      "prop": "einvoice",
+      "text": "Pushed: validated, UUID created"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Failed: fix the errors, resend"
+     }
+    ]
+   },
+   "lines": [
+    "Step five also means learning three statuses, from Zoho's help page. Yet To Be Pushed means a draft, not yet sent.",
+    "Pushed means the document was sent and validated with no errors, and an I D was created.",
+    "Failed means something is missing. Fix the fields and send it again. A failed document is not a sent document, so check the status, not just the green button."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Step 6: Test early or wait?",
+    "left": {
+     "title": "Voluntary use",
+     "items": [
+      "Open since 1 Jul 2026",
+      "Excepted from the fines (Art. 2.2)"
+     ]
+    },
+    "right": {
+     "title": "After your mandatory date",
+     "items": [
+      "1 Jul 2027 for you",
+      "Penalty table applies"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Step six. Test before the first of July.",
+    "Voluntary use has been open since the first of July, twenty twenty six, and Article two point two of Decision one seventy three excepts voluntary users from its fines.",
+    "After your own mandatory date, the penalty table applies to you.",
+    "One limit. I could not confirm how a voluntary start turns into a mandatory one, so ask your adviser before you rely on that exception."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "timeline",
+    "title": "A suggested plan for 101 days",
+    "rows": [
+     {
+      "who": "This week",
+      "steps": [
+       [
+        "Dec 2026",
+        "Steps 1 to 3"
+       ]
+      ],
+      "color": "sky"
+     },
+     {
+      "who": "January",
+      "steps": [
+       [
+        "Jan 2027",
+        "Step 4: appoint ASP"
+       ]
+      ],
+      "color": "teal"
+     },
+     {
+      "who": "February",
+      "steps": [
+       [
+        "Feb 2027",
+        "Steps 5 and 6"
+       ]
+      ],
+      "color": "amber"
+     },
+     {
+      "who": "Deadline",
+      "steps": [
+       [
+        "31 Mar 2027",
+        "Hard stop for ASP"
+       ]
+      ],
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Here is how I would spread the six steps over the hundred and one days. This is my suggestion, not an official schedule.",
+    "This week: steps one to three. Know your side, count your documents, check your plan.",
+    "In January: step four. Appoint your provider while nothing is urgent.",
+    "In February: steps five and six. Fix your data and send test documents.",
+    "That leaves all of March as a buffer. The thirty first of March is a hard stop, not a target."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your questions: B2C, wrong invoices, fines"
+   },
+   "lines": [
+    "Last part. Your questions, and the fines."
+   ]
+  },
+  {
+   "id": "s24",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Does it apply to B2C?",
+    "left": {
+     "title": "In scope first",
+     "items": [
+      "B2B: business to business",
+      "B2G: business to government"
+     ]
+    },
+    "right": {
+     "title": "Not now, per Vertex",
+     "items": [
+      "B2C: consumers",
+      "Excluded until a later phase"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "A question many small shops ask. Does this apply to B to C, meaning sales to consumers?",
+    "Vertex says the mandate starts with business to business and business to government, and that consumer sales are currently excluded until a later phase is announced.",
+    "Zoho's own page says it is primarily for B to B and B to G.",
+    "That is two sources, one of them Zoho, so treat it as a guide, not a promise. A shop that sells only to walk in customers is probably not hit first, but ask your adviser.",
+    "One more detail from Zoho's help page. If a customer is not on the network, or not eligible, you can send that invoice as a P D F by email. I could not confirm the tax rule behind that, so check before you rely on it."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Sent a wrong e-invoice? Use a credit note",
+    "steps": [
+     [
+      "Invoice pushed",
+      "validated, locked"
+     ],
+     [
+      "Mistake found",
+      "cannot edit data fields or delete"
+     ],
+     [
+      "Credit note",
+      "created against that invoice"
+     ],
+     [
+      "Send and validate",
+      "same flow as an invoice"
+     ]
+    ],
+    "footer": "Zoho Books UAE help page, checked 19 Dec 2026"
+   },
+   "lines": [
+    "Next question. What if I send a wrong e-invoice?",
+    "Zoho's help page says a pushed transaction cannot be edited in the fields that affect the e-invoice data, and it cannot be deleted.",
+    "To correct it, you create a credit note against the invoice. That credit note goes through the same send and validate flow.",
+    "After that, you create the correct invoice as normal. That last bit is my reading, so confirm it with your adviser.",
+    "The lesson is simple. Check before you push, because a pushed invoice is permanent."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "The other fines, per document and per day",
+    "stats": [
+     {
+      "value": "AED 100",
+      "label": "per e-invoice not issued",
+      "note": "max AED 5,000 a month",
+      "color": "amber"
+     },
+     {
+      "value": "AED 100",
+      "label": "per e-credit note not issued",
+      "note": "max AED 5,000 a month",
+      "color": "coral"
+     },
+     {
+      "value": "AED 250",
+      "label": "per day of late data update",
+      "note": "max AED 5,000 a month",
+      "color": "teal"
+     }
+    ],
+    "footer": "Cabinet Decision 173 of 2026, annex rows 2 to 4"
+   },
+   "lines": [
+    "Besides the provider fine, there are three more lines in the penalty table.",
+    "One hundred dirhams for each e-invoice not issued and sent through the system, up to five thousand dirhams a calendar month.",
+    "The same for each e-credit note.",
+    "And two hundred fifty dirhams per day for not telling your provider about changed data, also capped at five thousand a month.",
+    "A quick sum: fifty missed invoices at one hundred dirhams reach that five thousand cap. That is my arithmetic.",
+    "If you are both the issuer and the recipient for the same violation, the decision says only one penalty applies."
+   ]
+  },
+  {
+   "id": "s27",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Check the date on what you read",
+    "items": [
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "updated 16 Dec 2026",
+      "text": "An e-invoice is structured data. PDF, Word, images, scanned copies and emails are not e-invoices.",
+      "color": "sky"
+     },
+     {
+      "source": "UAE Ministry of Finance",
+      "date": "30 Oct 2026",
+      "text": "The old system-failure fine is removed. Many older articles still quote it.",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Two last facts worth keeping.",
+    "The Ministry of Finance says an e-invoice is structured data. A P D F, a Word file, an image, a scan or an email is not an e-invoice.",
+    "So the habit of creating a P D F and emailing it will not be enough for your business customers after the first of July.",
+    "And always check the date of what you read. Old pages still quote the removed system failure fine."
+   ]
+  },
+  {
+   "id": "s28",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Recap: your 6 steps",
+    "items": [
+     "Confirm your side of AED 50M",
+     "Count documents, price the packs",
+     "Check Professional plan or higher",
+     "Appoint your ASP by 31 March",
+     "Fix data, learn the statuses",
+     "Test before 1 July"
+    ]
+   },
+   "lines": [
+    "Here is the recap, so pause and screenshot it. One: confirm your side of fifty million dirhams.",
+    "Two. Count your documents and price the packs.",
+    "Three. Check that you are on the Professional plan or higher.",
+    "Four. Appoint your provider by the thirty first of March.",
+    "Five. Fix your data and learn the three statuses.",
+    "Six. Test before the first of July."
+   ]
+  },
+  {
+   "id": "s29",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Check it yourself",
+    "items": [
+     {
+      "source": "FTA, MoF, Cabinet Decision 173",
+      "date": "checked 19 Dec 2026",
+      "text": "All sources are linked in the description. Rules and dates can still change.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not trust me. Trust the sources. Every link is in the description, and I checked them on the nineteenth of December, twenty twenty six.",
+    "If this plan saved you time, subscribe to G S X Automation. I update this topic whenever a date changes.",
+    "And if you are an accountant or a Zoho partner, send this to your small business clients. They are the ones with the next deadline."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books)",
+    "badge": "UAE",
+    "badge_sub": "E-invoicing checklist",
+    "note": "Which of the 6 steps worries you most? Comment below"
+   },
+   "lines": [
+    "Now tell me in the comments: which of the six steps worries you most? I read every comment.",
+    "Next, watch the four week checklist, where we walk through the Zoho Books setup in more detail.",
+    "Rules can still change, so check the latest notices from the Ministry of Finance and the F T A. This is general information, not tax or legal advice. See you in the next one."
+   ]
+  }
+ ]
+}

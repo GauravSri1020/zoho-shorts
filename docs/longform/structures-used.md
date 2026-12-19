@@ -33,3 +33,9 @@ date | type | id | structure | hook_type | title
 2026-12-12 | long | uae-einvoicing-faq | rapid-faq | question | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027
 2026-12-13 | long | zoho-sign-legal-secure | news-impact-action | news | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset
 2026-12-13 | short | flow-20261213-zoho-sign-links | step-by-step-tutorial | question | Zoho Sign Link Says Expired? Why and What to Do
+2026-12-24 | short | flow-20261224-zatca-phase2-books | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: 3 Steps
+2026-12-26 | short | flow-20261226-workdrive-google-drive | comparison-verdict | question | Is Zoho WorkDrive Like Google Drive?
+2026-12-28 | short | flow-20261228-uae-einvoicing-4-days | deadline-countdown | number | UAE E-Invoicing Starts in 4 Days: Final Checklist
+2026-12-23 | long | zatca-wave25-explained | deadline-countdown | number | ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027
+2026-12-20 | long | uae-einvoicing-small-business | timeline-update | number | UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)
+2026-12-19 | long | zoho-analytics-beginners-faq | comparison-verdict | contrarian | What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)
