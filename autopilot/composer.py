@@ -457,9 +457,13 @@ def _premium_items(sc, lines, segs, frames_of):
         beat = str(l.get("beat", "")).upper()
         m = re.match(r"STEP\s*(\d+)", beat)
         title = l.get("card") or (spec.get("tip") or l.get("say", ""))[:40]
+        th = sc.get("theme") or {}  # 20 Dec 2026: funnel Shorts bring their own colours (longform/funnel.py)
+        acc = th.get("accents") or []
+        n = int(m.group(1)) if m else 1
         it = {"frames": frames_of(k), "step": int(m.group(1)) if m else None, "steps": steps, "title": title,
-              "tip": spec.get("tip", ""), "say": l.get("say", ""), "accent": accent, "header": header,
-              "chips": premium.chips_for(spec.get("tip", ""), title), "mode": "board"}
+              "tip": spec.get("tip", ""), "say": l.get("say", ""), "accent": acc[(n - 1) % len(acc)] if acc else accent,
+              "header": header, "chips": premium.chips_for(spec.get("tip", ""), title), "mode": "board",
+              "theme": {k2: v for k2, v in th.items() if k2 != "accents"}}
         real = spec.get("real")
         if real and real in lib:
             item = lib[real]
@@ -535,7 +539,11 @@ def _premium_hook(ass_path, sc, segs):
     l1 = " ".join(word(i, w) for i, w in enumerate(ws[:half]))
     l2 = " ".join(word(i + half, w) for i, w in enumerate(ws[half:]))
     end = min(segs[0]["t1"], 4.0)
-    style = "Style: HookP,Anton,118,&H00FFFFFF,&H00FFFFFF,&H00222BE4,&H80000000,0,0,0,0,100,100,1,0,3,24,6,8,50,50,230,1"
+    box = "&H00222BE4"
+    hx = str((sc.get("theme") or {}).get("hook") or "")  # 20 Dec 2026: funnel Shorts colour the hook box too
+    if re.fullmatch(r"#[0-9a-fA-F]{6}", hx):
+        box = f"&H00{hx[5:7]}{hx[3:5]}{hx[1:3]}".upper()
+    style = f"Style: HookP,Anton,118,&H00FFFFFF,&H00FFFFFF,{box},&H80000000,0,0,0,0,100,100,1,0,3,24,6,8,50,50,230,1"
     txt = ass_path.read_text(encoding="utf-8").replace("\n[Events]", "\n" + style + "\n\n[Events]", 1)
     ev = (f"Dialogue: 3,{_ts(0)},{_ts(end)},HookP,,0,0,0,,{{\\fad(60,180)\\fscx135\\fscy135\\t(0,220,\\fscx100\\fscy100)}}"
           f"{l1}\\N{l2}")

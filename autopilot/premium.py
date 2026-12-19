@@ -11,7 +11,8 @@ Every frame moves - nothing is ever a still photo:
 The presenter photo card is gone for good. Rendered frame by frame in headless Chromium (deterministic render(t)).
 
 segments(items, outdir) -> list of mp4 paths; each item: {"frames", "mode", "step", "steps", "title", "tip",
-"say", "accent", "img", "box", "header"}.
+"say", "accent", "img", "box", "header", "theme"}. theme (optional, 20 Dec 2026) = colours of the stage:
+{"bg", "glow2", "paper", "ink", "chipsh", "say"} - without it the original dark-navy look.
 """
 import html
 import json
@@ -62,7 +63,7 @@ PAGE = r"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 @font-face{font-family:Anton;src:url(__FONTS__/Anton-Regular.ttf)}
 @font-face{font-family:Pop;src:url(__FONTS__/Poppins-Bold.ttf);font-weight:700}
 @font-face{font-family:Pop;src:url(__FONTS__/Poppins-Medium.ttf);font-weight:500}
-*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#070a10}
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg,#070a10)}
 #st{position:absolute;inset:0;overflow:hidden;font-family:Pop,sans-serif;color:#fff}
 #bg{position:absolute;inset:-120px;background:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px) 0 0/80px 80px,
  linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px) 0 0/80px 80px}
@@ -83,15 +84,15 @@ PAGE = r"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 #tipb{position:absolute;padding:12px 22px;border-radius:14px;font:700 30px Pop;color:#07090c;white-space:nowrap}
 #cur{position:absolute;width:56px;height:56px}
 #rip{position:absolute;border-radius:50%;border:6px solid}
-#board{position:absolute;left:60px;width:960px;top:560px;height:780px;border-radius:30px;background:#fbfaf6;
+#board{position:absolute;left:60px;width:960px;top:560px;height:780px;border-radius:30px;background:var(--paper,#fbfaf6);
  box-shadow:0 40px 120px rgba(0,0,0,.7);overflow:hidden}
 #board:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 58px,rgba(30,60,120,.05) 58px 60px)}
 #ico{position:absolute;left:370px;top:50px}
 #col{position:absolute;left:40px;right:40px;top:300px;text-align:center}#chips{min-height:100px}
-.chip{display:inline-block;margin:12px 6px;padding:16px 26px;border-radius:18px;font:700 36px Pop;color:#13203a;
- background:#fff;border:4px solid #13203a;box-shadow:6px 6px 0 #13203a}
-.arr{display:inline-block;font:700 44px Pop;color:#13203a;margin:0 2px;vertical-align:middle}
-#say{margin:26px 30px 0;font:500 36px/1.35 Pop;color:#3a4357}
+.chip{display:inline-block;margin:12px 6px;padding:16px 26px;border-radius:18px;font:700 36px Pop;color:var(--ink,#13203a);
+ background:#fff;border:4px solid var(--ink,#13203a);box-shadow:6px 6px 0 var(--chipsh,var(--ink,#13203a))}
+.arr{display:inline-block;font:700 44px Pop;color:var(--ink,#13203a);margin:0 2px;vertical-align:middle}
+#say{margin:26px 30px 0;font:500 36px/1.35 Pop;color:var(--say,#3a4357)}
 #chipsR{position:absolute;left:60px;right:60px;top:1350px;text-align:center}
 #chipsR .chip{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:none;font-size:30px;padding:12px 20px}
 #chipsR .arr{color:rgba(255,255,255,.6);font-size:34px}
@@ -104,12 +105,14 @@ __BODY__
 <div id="fl"></div></div>
 <script>
 const D=__DATA__;const $=i=>document.getElementById(i);
+// 20 Dec 2026 (Gaurav: "colour thoda mix, har Short alag"): optional colour theme per Short (stage, glow, board, ink)
+if(D.theme){const r=document.documentElement.style;for(const [k,v] of Object.entries(D.theme)){if(typeof v==='string'&&k!=='glow2')r.setProperty('--'+k,v);}}
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ease=x=>1-Math.pow(1-cl(x),3);
 const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
 $('hdr').textContent=D.header||'';$('badge').textContent=D.step?('STEP '+D.step):'HOW IT WORKS';$('badge').style.background=D.accent;
 for(let i=1;i<=(D.steps||0);i++){const e=document.createElement('i');if(i==D.step)e.style.background=D.accent;if(i<D.step)e.style.background='rgba(255,255,255,.6)';$('dots').appendChild(e);}
 $('g1').style.cssText+=`left:-260px;top:300px;width:900px;height:900px;background:radial-gradient(circle,${D.accent}55,transparent 65%)`;
-$('g2').style.cssText+=`right:-300px;top:900px;width:1000px;height:1000px;background:radial-gradient(circle,#2f6feb44,transparent 65%)`;
+$('g2').style.cssText+=`right:-300px;top:900px;width:1000px;height:1000px;background:radial-gradient(circle,${(D.theme&&D.theme.glow2)||'#2f6feb'}44,transparent 65%)`;
 const TW=D.title.split(' ');
 function chipsHTML(list,t,t0){let s='';list.forEach((c,i)=>{const p=back((t-t0-i*0.32)/0.35);if(p<=0.01)return;
  if(i)s+=`<span class="arr" style="opacity:${cl((t-t0-i*0.32)/.2)}">→</span>`;
@@ -164,7 +167,7 @@ BODY_REAL = """<div id="dev"><div id="bar"><i style="left:22px;background:#ff5f5
 </div></div><div id="chipsR"></div>"""
 
 BODY_BOARD = """<div id="board"><svg id="ico" width="220" height="220" viewBox="0 0 120 120">
-<path d="__ICON__" fill="none" stroke="#13203a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<path d="__ICON__" fill="none" style="stroke:var(--ink,#13203a)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <div id="col"><div id="chips"></div><div id="say">__SAY__</div></div>
 <svg width="140" height="140" viewBox="0 0 120 120" style="position:absolute;right:36px;top:36px">
 <circle cx="60" cy="60" r="50" fill="#1db954" opacity=".12"/><path id="ck" d="M30 62l20 20 40-44" fill="none" stroke="#1db954"
@@ -182,7 +185,8 @@ def _page(item):
             "step": item.get("step"), "steps": item.get("steps", 0), "accent": item.get("accent", "#E42527"),
             "chips": [html.escape(c) for c in item.get("chips", [])], "box": item.get("box") or [0, 0, 10, 10],
             "zoom": item.get("zoom", 1.3), "dur": item["frames"] / FPS,
-            "click": html.escape(item.get("click", ""))[:32]}
+            "click": html.escape(item.get("click", ""))[:32],
+            "theme": {k: v for k, v in (item.get("theme") or {}).items() if isinstance(v, str) and re.fullmatch(r"#[0-9a-fA-F]{3,8}", v)}}
     return PAGE.replace("__FONTS__", FONTS.resolve().as_uri()).replace("__BODY__", body).replace("__DATA__", json.dumps(data))
 
 
