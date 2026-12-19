@@ -866,7 +866,9 @@
    "pillar": "trending",
    "engine": "flow",
    "job": "20261218-1002-3",
-   "created": "2026-12-18T10:10:40"
+   "created": "2026-12-18T10:10:40",
+   "video_id": "kj9SHu_vQLc",
+   "publish_at": "2026-12-19T21:30:00+05:30"
   }
  },
  "slots": [
@@ -1268,6 +1270,13 @@
    "minute": 1290,
    "video_id": "1aIiJMISHZc",
    "title": "Zoho Desk Now Has Blended AI Agents: Turn Them On in 3 Steps #Shorts"
+  },
+  {
+   "date": "2026-12-19",
+   "window": "21:30",
+   "minute": 1290,
+   "video_id": "kj9SHu_vQLc",
+   "title": "Migrate WhatsApp to Zoho Desk INR Billing Without Losing Number #Shorts"
   }
  ],
  "failures": {},
@@ -1279,8 +1288,8 @@
  "photo_scenes": [],
  "photo_agent_error": "RuntimeError: image model unavailable: 404 NOT_FOUND. {'error': {'code': 404, 'm",
  "look_index": 73,
- "status_issue": 273,
- "status_line": "PIPELINE ideas=3 clips=1 editing=0 qa_failed=0 scheduled=0 published=57 total=57 today=0 next=-",
+ "status_issue": 276,
+ "status_line": "PIPELINE ideas=3 clips=0 editing=0 qa_failed=0 scheduled=1 published=57 total=58 today=1 next=2026-12-19T21:30",
  "rotation": {
   "claude_wealth": 21,
   "claude_wealth_industry": 16,

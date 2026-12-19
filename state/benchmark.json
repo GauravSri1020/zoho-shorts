@@ -1,93 +1,64 @@
 {
- "updated": "2026-11-16T08:59:25",
+ "updated": "2026-12-19T14:56:10",
  "references": [
   {
-   "length_s": 78,
-   "hook": "Host opens with a direct, intriguing question about Zoho's culture of innovation and why they choose never to go public.",
-   "layout": "Vertical 9:16 layout featuring a persistent top title card ('Our CEO, Manikandan Vembu...'), a central 1:1 video frame for speaker/B-roll footage, a dedicated subtitle box directly under the frame, and a logo badge at the bottom.",
+   "length_s": 81,
+   "hook": "Interviewer asks directly about Zoho's core culture of innovation and why they choose not to go public.",
+   "layout": "Three-tier vertical layout: persistent title box and logo at top, main video/B-roll panel in center, rounded caption box in lower-third, brand logo at bottom.",
    "visuals": [
-    "Medium shot of host speaking into podcast microphone",
-    "Medium shot of Manikandan Vembu speaking",
-    "Split-screen view showing both host and speaker reacting",
-    "B-roll of employee working on laptop",
-    "B-roll of hardware R&D (robot arm, circuit wiring, wheeled robot test)",
-    "Aerial drone shot of Zoho campus and surrounding town"
+    "Medium close-up speaker shots",
+    "Medium close-up interviewer shots",
+    "B-roll of engineer working on laptop outdoors",
+    "B-roll of developer working on hardware/circuitry",
+    "B-roll of robotic arm and rover testing",
+    "Aerial drone shot of campus/locality",
+    "Split-screen view of speaker and interviewer"
    ],
-   "cuts_per_10s": 2.3,
-   "captions": "Dark grey text inside a light beige rounded rectangular box beneath the video frame, featuring word-by-word highlight synced with speech.",
-   "presenter": "Host (CNBC interviewer) asking concise questions; Speaker (Manikandan Vembu) dressed casually in a red shirt, speaking articulately and calmly with expressive hand gestures.",
-   "music": "Soft background instrumental music low in the mix to maintain speech clarity.",
-   "on_screen_text": "Top header: 'Our CEO, Manikandan Vembu on why Zoho will never go public'; Bottom logo: 'CNBC TV18'; End card: 'ZOHO' animated logo.",
+   "cuts_per_10s": 1.9,
+   "captions": "Dark sans-serif text inside a rounded light beige/cream rectangle box placed consistently in the lower third.",
+   "presenter": "Manikandan Vembu speaking expressively with hand gestures in a red shirt, alternating with a female interviewer in a white top.",
+   "music": "Soft background corporate/inspirational synth track played quietly underneath the spoken dialogue.",
+   "on_screen_text": "Top box: 'Our CEO, Manikandan Vembu on why Zoho will never go public' with Zoho logo; Bottom box: CNBC TV18 logo.",
    "what_to_copy": [
-    "Structured 3-part vertical layout (Title top -> Video middle -> Captions bottom) to keep screen clean and organized.",
-    "Dedicated caption box positioned outside the main video area so visual content is never obscured.",
-    "B-roll inserts (product footage, screen work, R&D/hardware clips) overlaid while speaker explains core concepts.",
-    "Split-screen view during dual-person dialogue moments to show host reaction and engagement.",
-    "Persistent channel/brand header at top to build immediate topic context for scrollers."
+    "Fixed top title header stating the exact core question/topic throughout the entire Short",
+    "Dedicated lower-third caption card with a solid background box for maximum legibility",
+    "Inserting relevant B-roll clips (lab, software work, hardware) while audio dialogue continues seamlessly",
+    "Clean vertical split-screen or 1:1 middle frame layout ideal for 9:16 mobile feeds",
+    "Subtle background music balanced low enough to keep voice track clear and prominent"
    ],
    "avoid": [
-    "Long talking-head segments over 10 seconds without visual B-roll cuts.",
-    "Covering onscreen action or faces with overlay text/captions.",
-    "Overly aggressive or flashy animations that distract from the main message."
+    "Third-party television broadcast logos or news branding",
+    "Long uninterrupted talking-head shots without visual B-roll cuts",
+    "Split screens showing two people when explaining single-narrator tutorial steps"
    ],
    "url": "https://www.youtube.com/shorts/iw5N2XbH3m0",
    "weight": 3,
    "note": "MOST PREFERRED - title on top, video panel in the middle, caption box below, b-roll cuts"
   },
   {
-   "length_s": 99,
-   "hook": "Female host immediately asks a direct question about language controversies in India.",
-   "layout": "Vertical split screen (50/50 top/bottom split) separated by a red and blue News18 branding banner across the middle.",
-   "visuals": [
-    "Static medium close-up of interviewer (top half)",
-    "Static medium close-up of interviewee (bottom half)"
-   ],
-   "cuts_per_10s": 0.0,
-   "captions": "None present on screen.",
-   "presenter": "Top box: female journalist in red collared top asking questions and listening. Bottom box: male guest in light pink shirt with beard, speaking calmly with expressive hand gestures.",
-   "music": "None (dialogue audio only)",
-   "on_screen_text": "News18 logo at top right / center split banner",
-   "what_to_copy": [
-    "Clean 50/50 vertical split-screen format for dialog-driven content",
-    "Branded separator line in the middle to structure the split layout",
-    "Medium close-up framing focused on speaker faces and upper body gestures",
-    "Clear, direct question-and-answer interview format",
-    "Natural expressive hand gestures from the presenter while explaining concepts"
-   ],
-   "avoid": [
-    "Complete absence of captions/subtitles (Shorts require text for silent viewers)",
-    "Lack of dynamic visuals or cuts over a long duration (99 seconds static)"
-   ],
-   "url": "https://www.youtube.com/shorts/SiT0DF2jkyw",
-   "weight": 2,
-   "note": "news-interview style, like this but with AI faces"
-  },
-  {
    "length_s": 49,
-   "hook": "Speaker states an actionable hook within 2 seconds: 'The first thing you should check before starting the finalization in Zoho books.' paired with a fast visual cutaway.",
-   "layout": "Vertical 9:16 portrait video; alternating between full-frame talking head presenter and full-frame vector illustration graphics, ending with a centered branded call-to-action screen.",
+   "hook": "The speaker poses a professional challenge directly: 'The first thing you should check before starting the finalization in Zoho Books' with vector graphic checklist cutaway.",
+   "layout": "Vertical 9:16 mobile video with full-screen talking head interspersed with full-screen vector animation cutaways.",
    "visuals": [
-    "Talking head speaker talking directly to camera",
-    "2D vector animation cutaway of a person checking a list",
-    "2D vector animation graphic of an exclamation mark with business characters",
-    "Animated end screen with company logo and interactive subscribe button"
+    "Talking head speaker in black branded t-shirt against neutral background",
+    "Vector illustration of businessman checking a checklist on giant paper",
+    "Vector illustration of people discussing with a giant exclamation mark"
    ],
-   "cuts_per_10s": 1.0,
-   "captions": "Lower-third position, bold black font inside a yellow rectangular highlight box for ultra-clear legibility",
-   "presenter": "Female Zoho Certified Trainer in a black shirt, speaking directly to camera with clear voice and natural hand gestures",
-   "music": "None; relies solely on clear, crisp voiceover audio",
-   "on_screen_text": "Dynamic lower-third captions, bullet points ('NO: 1', 'NO: 2', 'NO: 3'), and 'CLOUD BOOKS ACADEMY' end screen text",
+   "cuts_per_10s": 2,
+   "captions": "Dynamic animated captions centered at the bottom, highlighting key words in yellow, white text against black outline/backdrop.",
+   "presenter": "Indian female certified trainer speaking directly to camera in engaging, authoritative tone with hand gestures.",
+   "music": "None",
+   "on_screen_text": "Highlighted keywords in captions (finalization, chart of accounts, financial reports, etc.)",
    "what_to_copy": [
-    "High-contrast yellow background box for lower-third captions to maximize readability",
-    "On-screen numbered callouts (NO: 1, NO: 2, NO: 3) when listing key points",
-    "Direct value-focused problem hook in the first 2 seconds",
-    "Short 1-2 second vector animation cutaways to maintain visual rhythm",
-    "Clean, branded end screen with animated call-to-action (Like/Subscribe)"
+    "Direct professional hook in the first 2 seconds",
+    "Vector animation cutaways to visualize accounting concepts",
+    "Yellow text highlighting on key terms within captions",
+    "Clear numbered points (NO: 1, 2, 3) for complex lists",
+    "Call to action at the end with channel branding"
    ],
    "avoid": [
-    "Monotonous single shot talking head without visual graphic breaks",
-    "Subtitles without background color contrast overlays",
-    "Unlit presenter setup with harsh facial shadows"
+    "Complex backgrounds behind the speaker",
+    "Monotone delivery without hand gestures"
    ],
    "url": "https://www.youtube.com/shorts/XtZQSylRrF4",
    "weight": 2,
@@ -95,30 +66,34 @@
   },
   {
    "length_s": 126,
-   "hook": "Thumbnail poster overlay followed by the main mobile app dashboard.",
-   "layout": "Vertical 9:16 mobile view showing full app UI and menu overlays.",
+   "hook": "Creator avatar in top right over an Indian-style bold title card 'ENTER EMPLOYEE SALARY PAYMENT in Zoho Books (Hindi)' with calendar/currency graphics.",
+   "layout": "Top third AI talking-head avatar with corporate shirt and tie against gray background; bottom two-thirds Zoho mobile app screen recording in light mode.",
    "visuals": [
-    "Mobile app screen recording",
-    "UI dropdown navigation",
-    "Form filling and text input",
-    "Confirmation details view"
+    "AI avatar talking upper-body shot",
+    "Zoho Books mobile app navigation (Dashboard -> Purchases -> Expenses -> Plus sign -> Record Expense form)",
+    "Typing in search bars and number keypad entries"
    ],
-   "cuts_per_10s": 0.1,
-   "captions": "No burned-in subtitles; native app text displayed.",
-   "presenter": "Off-screen female narrator speaking Hindi while demonstrating app navigation.",
-   "music": "None; voiceover narration only.",
-   "on_screen_text": "Introductory thumbnail card: 'ENTER EMPLOYEE SALARY PAYMENT in Zoho Books (Hindi)'; Standard Zoho Books mobile UI labels.",
+   "cuts_per_10s": 1,
+   "captions": "None on screen (tutorial relies purely on spoken Hindi and visible UI highlights)",
+   "presenter": "Male AI avatar with neatly combed hair, blue button-down shirt and red tie, speaking Hindi with clear pronunciation and natural gestures.",
+   "music": "None (pure voiceover with mobile screen interaction taps)",
+   "on_screen_text": [
+    "ENTER EMPLOYEE SALARY PAYMENT in Zoho Books (Hindi)",
+    "Record Payment",
+    "Expense Account: Salaries and Wages",
+    "Paid Through: HDFC Bank",
+    "Amount: 25,000.00"
+   ],
    "what_to_copy": [
-    "Bold title card overlay at the very beginning to state the problem/topic clearly.",
-    "Clear step-by-step UI workflow showing menu navigation path.",
-    "Realistic data inputs (specific employee name, exact salary amount, notes).",
-    "End-screen verification showing saved expense summary details.",
-    "Clear, concise call-to-action asking viewers to like and subscribe."
+    "Use a professional AI talking-head avatar in the top corner for trust and personality",
+    "Keep mobile screen recordings clean, crisp, and zoomed-in on the exact fields being tapped",
+    "Use real-world scenarios (e.g., employee name Rahul, salary month September) in the tutorial voiceover",
+    "Demonstrate end-to-end flow from dashboard to saving the transaction",
+    "Keep the language regional (Hindi) as requested by target audience"
    ],
    "avoid": [
-    "Unedited typing mistakes during search input.",
-    "Long pauses while navigating dropdown menus.",
-    "Absence of on-screen animated captions or subtitles."
+    "Cluttered title cards with too many competing colors (red, yellow, blue, white all at once)",
+    "Misleading thumbnail mockups that differ from the actual app UI workflow inside"
    ],
    "url": "https://www.youtube.com/shorts/9Yna9kWjysU",
    "weight": 2,
@@ -126,187 +101,220 @@
   },
   {
    "length_s": 25,
-   "hook": "An animated shocked emoji and Zoho logo graphic appear over scenic landscapes with fast narrative voiceover.",
-   "layout": "Vertical 9:16 format utilizing full-screen graphics, animated map overlays, and 2-to-3 row vertical split-screen photo/video collages.",
+   "hook": "A scenic sunset window backdrop paired with a surprised face emoji and an exclamation about Zoho's success.",
+   "layout": "Vertical short format with full-screen dynamic backgrounds, chroma-keyed presenter cutouts, and multi-panel image collages.",
    "visuals": [
-    "Animated logo pop-ups and icons",
-    "Geopolitical map graphics and animations",
-    "Split-screen photo montage of ads and public places",
-    "Archival video clips and street footage",
-    "Dynamic graphic overlays (ticks, crosses, boxes)"
+    "AI avatar presenter cutouts",
+    "scenic animated backgrounds",
+    "zoomed collage of Chinese subway stations with Zoho CRM ads",
+    "map graphics with shipping boxes",
+    "flag overlays"
    ],
-   "cuts_per_10s": 5.2,
-   "captions": "Minimal English subtitles centered at the bottom for foreign speech clips; main voiceover relies on bold graphics and pop-up text logos instead of full speech captions.",
-   "presenter": "Off-screen male Hindi narrator with high energy and fast delivery, accompanied by floating cutouts and pictures of tech leaders and political figures.",
-   "music": "Upbeat, energetic electronic background beat kept at medium volume under the narration.",
-   "on_screen_text": "Animated brand logos (Zoho, Google, Microsoft, Arattai), text labels ('Zoho in China'), and status overlay icons (red cross, green checkmark).",
+   "cuts_per_10s": 3,
+   "captions": "White text with black outlines and colorful highlights positioned in the lower-middle screen.",
+   "presenter": "Indian male creator in ethnic wear, green screen cutout placed over moving backgrounds.",
+   "music": "Upbeat, energetic background track at moderate volume.",
+   "on_screen_text": "ZOHO, Ulaa, Zoho CRM, Arattai, use Zoho",
    "what_to_copy": [
-    "Fast visual cut pacing (change visuals every 2s) to maintain viewer attention.",
-    "Graphic overlays like green ticks and red crosses to instantly contrast software options.",
-    "Split-screen layouts showing multiple real-world UI screens or graphics simultaneously.",
-    "Upbeat background music track to maintain high energy throughout the short.",
-    "Clear logo callouts popping on screen when mentioning specific platforms or products."
+    "Use dynamic chroma-keyed presenter cutouts over relevant topic backgrounds",
+    "Incorporate real-world photo collages as visual proof",
+    "Keep cuts frequent to match the fast narration pace",
+    "Use clear app icons and brand logos to visually explain tech topics",
+    "End with an engaging call-to-action question"
    ],
    "avoid": [
-    "Geopolitical commentary, news memes, and unrelated viral street clips that distract from core software solutions."
+    "Overloading the screen with too many meme emojis at once",
+    "Using unrelated scenic nature videos as random background fillers"
    ],
    "url": "https://www.youtube.com/shorts/KQeXrvncz_k",
    "weight": 1,
    "note": "AI visuals, fast cuts, music"
   },
   {
-   "length_s": 50,
-   "hook": "Fast animation showing Zoho logo over India map with a provocative geopolitical question.",
-   "layout": "9:16 vertical full screen with animated layer cutouts, map overlays, and center captions.",
+   "length_s": 51,
+   "hook": "A loud hand gesture and map graphic showing a Zoho launch with Modi, immediately questioning why it was hidden.",
+   "layout": "Vertical 9:16 layout, dynamic map backgrounds, floating cutouts, AI avatars, text overlays, and mock news cards.",
    "visuals": [
-    "Animated cutout collages (political figures, tech logos)",
-    "3D text motion graphics",
-    "News headline pop-ups",
-    "Map zooms and graphics overlays"
+    "Animated map zooms with fighter jets and political figures",
+    "AI-generated exaggerated reaction shots of leaders",
+    "Mock news headlines and tariff cards",
+    "Corporate office buildings and digital icons"
    ],
-   "cuts_per_10s": 10,
-   "captions": "Center-aligned animated Hindi subtitles with bold white/yellow text and dark outlines.",
-   "presenter": "High-energy male AI voiceover accompanied by animated cutout caricatures of public figures.",
-   "music": "Upbeat, fast-paced background electronic rhythm layered under punchy sound effects.",
-   "on_screen_text": "Bold titles ('ZOHO', 'LUNCHED'), date badges, news pop-ups, and highlighted key numbers.",
+   "cuts_per_10s": 5,
+   "captions": "Big bold Hindi captions centered on screen with vibrant colors (red, white, yellow) and dynamic stroke highlights.",
+   "presenter": "No live human presenter; features AI-generated deepfake avatars of Modi, Trump, and Sridhar Vembu in dramatic sketches.",
+   "music": "High-energy geopolitical thriller background music with dramatic sound effects (whooshes, explosions, stomps), loud volume.",
+   "on_screen_text": [
+    "ZOHO",
+    "LUNCHED",
+    "AGUST 2025",
+    "GEO-WILD",
+    "EXTRA 25% PRICE NO INDIA PRODUCTS",
+    "50% TARIFF TO IN",
+    "SANCTION",
+    "GEO-NEWS",
+    "ASHWINI VAISHNAW DITCHES GLOBAL TOOLS, SHIFTS TO ZOHO & BACKS SWADESHI PUSH"
+   ],
    "what_to_copy": [
-    "High-energy opening hook asking a clear question in the first 2 seconds.",
-    "Dynamic pop-up graphics and animated badges to highlight key terms.",
-    "Fast pacing with rapid visual changes every 1-2 seconds.",
-    "Clear, bold animated subtitles centered on screen for accessibility.",
-    "Energetic background music matched to voiceover tempo."
+    "Use a strong geopolitical or economic hook in the first 3 seconds",
+    "Incorporate animated map graphics and mock news cards for high engagement",
+    "Include exaggerated AI visuals and fast pacing to maintain attention",
+    "Leverage relatable local vs global tech tension for Indian audiences",
+    "Maintain high cut frequency to keep viewers hooked"
    ],
    "avoid": [
-    "Clickbait hypothetical geopolitical narratives.",
-    "Overly cluttered graphic collages that distract from core technical content."
+    "Avoid static, boring title cards",
+    "Do not use low-energy background audio"
    ],
    "url": "https://www.youtube.com/shorts/Q9rWfCbDhk8",
    "weight": 1,
    "note": "AI visuals, music, strong hook"
   },
   {
-   "length_s": 35,
-   "hook": "Opens with an intriguing question 'What if you could manage your business smarter simply by asking AI?' accompanied by a sleek search bar animation over a futuristic skyline visual.",
-   "layout": "9:16 vertical full screen with a dark blue futuristic gradient theme, animated UI mockup cards centered in the frame, and bold dynamic text locked in the lower third.",
+   "length_s": 36,
+   "hook": "Glowing city skyline animation paired with the provocative question 'What if you could manage your business smarter, simply by asking AI?'",
+   "layout": "Vertical mobile format (9:16) featuring top branding bar, central floating UI cards displaying AI prompt interactions, and bold bottom title text",
    "visuals": [
-    "Animated UI mockup panels and chat prompts",
-    "Dynamic chart animations (line graphs, progress bars, workflow diagrams)",
-    "Vector outline city skyline background art",
-    "Kinetic typography text overlays",
-    "Clean white branding endcard with call-to-action buttons"
+    "dark starry night gradient background with skyline silhouette",
+    "glowing translucent UI glassmorphism panels showing simulated Zoho + AI chats",
+    "animated charts for finance cash flow, project timelines, inventory stock levels, and procurement workflow diagrams"
    ],
-   "cuts_per_10s": 3.4,
-   "captions": "Large bold sans-serif capital typography in white with bright purple highlight accents, positioned prominently in the bottom third of the frame.",
-   "presenter": "No visual presenter on screen; narrated by a smooth, authoritative male voiceover.",
-   "music": "Low-volume ambient tech synth track complemented by subtle UI click and swoosh sound effects.",
-   "on_screen_text": "YOUR BUSINESS. POWERED BY AI. | ZOHO + AI INTEGRATION. | 01/05 FINANCE. | 02/05 PROJECTS. | 03/05 INVENTORY. | 04/05 REPORTING. | 05/05 AUTOMATION. | LESS MANUAL WORK. SMARTER DECISIONS. | GET YOUR DEMO TODAY",
+   "cuts_per_10s": 2,
+   "captions": "Clean sans-serif typography centered near the bottom of the screen in bold white lettering",
+   "presenter": "No human presenter on screen; uses automated UI simulations and floating assistant cards",
+   "music": "Futuristic electronic synth beat with moderate volume setting the tone for tech integration",
+   "on_screen_text": [
+    "YOUR BUSINESS. POWERED BY AI.",
+    "ZOHO + AI INTEGRATION.",
+    "01 / 05 FINANCE.",
+    "02 / 05 PROJECTS.",
+    "03 / 05 INVENTORY.",
+    "04 / 05 REPORTING.",
+    "05 / 05 AUTOMATION.",
+    "LESS MANUAL WORK. SMARTER DECISIONS.",
+    "GET YOUR DEMO TODAY",
+    "www.sysvera.com"
+   ],
    "what_to_copy": [
-    "Sleek UI mockup graphics that visually demonstrate software integrations in action",
-    "Numbered modular breakdown (e.g., 01/05 Finance, 02/05 Projects) to structure multi-part video value points",
-    "Subtle sound design (pops, clicks, whooshes) mapped precisely to visual element animations",
-    "High-contrast text hierarchy keeping key messaging easily readable on mobile screens",
-    "Professional endcard containing clear authority markers like official partner badges and web URL"
+    "Use glassmorphism UI cards to visually demonstrate AI prompt interactions with Zoho data",
+    "Structure features into numbered step-by-step sections (Finance, Projects, Inventory, Reporting, Automation)",
+    "Include a clear call-to-action screen with website URL, phone number, and authorized partner badge",
+    "Keep background atmospheric and professional with dark gradients and subtle particle effects",
+    "Feature conversational AI prompts like 'Show overdue Invoices and project margins for this month'"
    ],
    "avoid": [
-    "Abstract marketing messaging that delays showing actual problem-solving functionality",
-    "Overly fast transitions on UI screens that prevent viewers from reading mock report data",
-    "Relying entirely on graphic mockups without showing real workflow UI when teaching step-by-step technical fixes"
+    "Cluttered layouts with too much text visible simultaneously",
+    "Static screenshots without animated graph updates or data progression",
+    "Low contrast subtitles that blend into dark backgrounds"
    ],
    "url": "https://www.youtube.com/shorts/pG33IJnJ7Y4",
    "weight": 1,
    "note": "Manage Your Business by Asking AI | Zoho + Claude &amp; ChatGPT Integration | SysVera"
   },
   {
-   "length_s": 9,
-   "hook": "Bold headline text announcing India's first indigenous AI chip with team picture and chip render.",
-   "layout": "Vertical stack: top logo and team photo panel, center dark background text block, bottom product render.",
+   "length_s": 144,
+   "hook": "Bold title 'BANK RECONCILIATION' pops up instantly over a dynamic red background while the narrator frames a relatable pain point (hours vs minutes), capturing interest in 2 seconds.",
+   "layout": "Vertical 9:16 layout featuring a persistent branded header ('GALTech School of Technology Pvt. Ltd.'), centralized dynamic text and UI animations, and clean step-by-step UI mockups for software demos.",
    "visuals": [
-    "Static graphic poster",
-    "Product render graphic"
+    "Animated typography slides and pops",
+    "App/Desktop screen recordings demonstrating folder selection and prompt engineering",
+    "Spreadsheet views highlighting matched vs unmatched rows",
+    "WhatsApp message drafting UI"
    ],
-   "cuts_per_10s": 0,
-   "captions": "None (uses static embedded infographic text).",
-   "presenter": "No live presenter; static team photo displayed at top.",
-   "music": "Soft orchestral instrumental background audio.",
-   "on_screen_text": "Netrasemi logo, news headline detailing Zoho-backed AI SoC A2000 chip launch and specs.",
+   "cuts_per_10s": 2,
+   "captions": "Large, bold, high-contrast white and yellow Malayalam text styled cleanly in the center of the screen for maximum readability on mobile.",
+   "presenter": "No live talking-head presenter; instead, relies entirely on a clear, professional Malayalam voiceover synchronized with dynamic UI interactions.",
+   "music": "Upbeat, motivational background track at a moderate volume that keeps momentum without overpowering the voiceover.",
+   "on_screen_text": "BANK RECONCILIATION, Every month, HOURS MINUTES, SIMPLE EXAMPLE, Your notebook, Bank SMS, IN A COMPANY, Why don't they match?, 100s of lines every month, LIVE DEMO, RECONCILIATION STATEMENT READY, 3 quick tips, Try it on next month's reconciliation",
    "what_to_copy": [
-    "Structured 3-tier vertical panel layout",
-    "High-contrast white text on black background",
-    "Bold highlighting of key summary terms",
-    "Clear visual branding logo at top",
-    "Product graphic anchor at bottom"
+    "Start with a direct pain point relatable to the target audience (hours wasted on reconciliation)",
+    "Use a concrete, easy-to-understand numerical example early on",
+    "Show a live screen demo breaking down the exact AI prompt used",
+    "Include actionable quick tips at the end for practical value",
+    "Maintain consistent branding with a clean logo header throughout the video"
    ],
    "avoid": [
-    "Completely static video frame without motion or cuts",
-    "Absence of voiceover narration",
-    "Overly dense text blocks"
+    "Cluttered screens with too many unformatted blocks of text",
+    "Vague instructions during software demos",
+    "Excessive background music volume that drowns out narration"
    ],
-   "url": "https://www.youtube.com/shorts/nzEqNqDXYZ4",
+   "url": "https://www.youtube.com/shorts/6jp3lOUfaXc",
    "weight": 1,
-   "note": "India Unveils First Indigenous AI Chip A2000 🇮🇳🤖 #shorts #currentaffair91 #AI #news #india #zoho"
+   "note": "Accountants, മണിക്കൂറുകൾ വേണ്ട! Claude AI Bank Reconciliation #Shorts"
   },
   {
-   "length_s": 63,
-   "hook": "Split screen showing food delivery B-roll with bold on-screen text 'zomato is not a food delivery company anymore' while the presenter delivers a contrarian, curiosity-inducing opening line.",
-   "layout": "Vertical split-screen: lower half features the talking presenter with microphone and branded mug; upper half displays fast-paced contextual B-roll, UI captures, and company logos.",
+   "length_s": 172,
+   "hook": "Presenter asks a high-curiosity question about the biggest AI accounting breakthrough of the week.",
+   "layout": "Vertical 9:16 format, alternating between full-screen talking head, split-screen with B-roll, and graphic overlays.",
    "visuals": [
-    "Talking head presenter at desk with podcast mic",
-    "B-roll footage of delivery riders and corporate offices",
-    "Interview clips of founder Deepinder Goyal",
-    "Logo grids of competing tech/B2B platforms (Zoho, Freshdesk, Moglix)",
-    "Product interface screen recordings of Nugget AI",
-    "Red rejection cross overlays and bold threat/warning callouts"
+    "Talking head close-up",
+    "Split-screen with stock video",
+    "Integration diagram overlays"
    ],
-   "cuts_per_10s": 5,
-   "captions": "Punchy synchronized white captions centered above the presenter, displaying 2 to 4 words at a time in a clean modern sans-serif font.",
-   "presenter": "Approachable female narrator sitting at a desk with an external mic, speaking directly to camera with clear, conversational, and authoritative delivery.",
-   "music": "Low-volume, pulse-driven tech documentary background track creating suspense and momentum without overpowering the voiceover.",
-   "on_screen_text": "Bold opening statement ('zomato is not a food delivery company anymore'), product headlines ('ZOMATO'S NUGGET', 'AI-Powered Customer Support Platform'), warning alerts ('SERIOUS THREAT', 'HEAVY INVESTMENT').",
+   "cuts_per_10s": 1.2,
+   "captions": "Center-bottom, bold uppercase white font with red keyword highlights and black outline.",
+   "presenter": "Casual tech professional in a black t-shirt talking directly to camera with engaging gestures.",
+   "music": "Low volume background tech beat.",
+   "on_screen_text": "Animated captions, app logos (QuickBooks, Xero, Gusto, HubSpot), and process icons.",
    "what_to_copy": [
-    "Use a vertical split screen with your AI avatar in the lower half and the Zoho Books UI demo in the top half.",
-    "Open with a provocative, high-stakes hook in the first 2 seconds (e.g., 'Stop doing invoices manually in Zoho Books').",
-    "Switch top-panel visuals every 1.5–2 seconds using red highlight stamps or crossed-out error states to hold attention.",
-    "Show actual UI screen captures rather than conceptual stock images when explaining tech solutions.",
-    "Keep background synth music driving subtle urgency beneath clear voice narration."
+    "Start with a direct, high-value problem/breakthrough question hook.",
+    "Use split-screen layout showing the presenter while illustrating concepts above.",
+    "Highlight key trigger words in captions with contrasting accent colors.",
+    "Display visual integration flowcharts when explaining multi-app workflows.",
+    "Maintain high energy and fast talking pace to preserve watch time."
    ],
    "avoid": [
-    "Hindi narration (keep scripts strictly in clear, concise English for your target audience).",
-    "Pure talking head shots without relevant Zoho interface demos on screen.",
-    "Slow transitions or lengthy setup before revealing the core Zoho fix/automation benefit."
-   ],
-   "url": "https://www.youtube.com/shorts/KKRv1bRVbhY",
-   "weight": 1,
-   "note": "Zomato Ne Zoho Ko Challenge Kar Diya? 😳 AI Tool FREE! #Zomato #NuggetAI #DeepinderGoyal"
-  },
-  {
-   "length_s": 173,
-   "hook": "Direct question asking about the week's biggest AI accounting breakthrough.",
-   "layout": "Talking-head full screen with lower captions, switching to split-screen stock clips and full-screen graphic overlays.",
-   "visuals": [
-    "Talking-head in home office",
-    "B-roll stock footage of coding and office work",
-    "Animated app integration workflow diagrams"
-   ],
-   "cuts_per_10s": 1.6,
-   "captions": "Lower-third centered animated text in white with red keyword emphasis.",
-   "presenter": "Casual male speaker in a black t-shirt talking directly and enthusiastically to camera.",
-   "music": "Low-volume upbeat background electronic track.",
-   "on_screen_text": "Dynamic spoken captions, software logos (QuickBooks, Xero, Gusto, ADP), workflow categories.",
-   "what_to_copy": [
-    "Open with a high-curiosity question highlighting a specific breakthrough.",
-    "Use split-screen visuals to show stock footage/demos while maintaining host presence.",
-    "Highlight key concepts with clean diagrams showing multi-app integrations.",
-    "Apply word-by-word bold captions with color highlights on key terms.",
-    "Focus on solving real-world friction for accountants and CFOs."
-   ],
-   "avoid": [
-    "Long monotonous single-shot talking head without visual cuts",
-    "Overly dense technical jargon without visual diagrams",
-    "Static text overlays that do not sync to speech cadence"
+    "Static single-angle shots without visual transitions.",
+    "Long unedited monologues lacking graphic context."
    ],
    "url": "https://www.youtube.com/shorts/JAkPMyxDH4s",
    "weight": 1,
    "note": "Connect UNLIMITED QuickBooks &amp; Xero Entities to Claude 🤯"
+  },
+  {
+   "length_s": 49,
+   "hook": "The speaker bluntly says accounting roles will become redundant in 3-5 years with bold countdown typography.",
+   "layout": "Split-screen interview setup with two men in discussion; upper/lower panels alternate or anchor the visual stream with B-roll pop-ins.",
+   "visuals": [
+    "talking head interview clips",
+    "animated icons representing accountants",
+    "industrial robot arm footage",
+    "clock icon and paperwork stacks",
+    "data entry to advisory flowcharts",
+    "brand logo for Zoho"
+   ],
+   "cuts_per_10s": 3,
+   "captions": "Large bold white/yellow subtitles centered dynamically on screen with emphasis on keyword color shifts.",
+   "presenter": "Two professional men in casual button-ups/polos discussing business automation with expressive hand gestures.",
+   "music": "Subtle corporate tech background beat, medium-low volume, not overpowering voiceover.",
+   "on_screen_text": [
+    "3-5 YEARS",
+    "REDUNDANT",
+    "CFO ANGLE",
+    "DATA ENTRY",
+    "ADVISORY",
+    "6 MONTHS",
+    "YOU",
+    "COMPETITORS",
+    "ZOHO"
+   ],
+   "what_to_copy": [
+    "Bold hook in the first 2 seconds predicting industry disruption",
+    "Use of clean animated workflow diagrams (Data Entry -> Advisory)",
+    "Dynamic keyword coloring in captions to maintain viewer attention",
+    "Clear transition from problem statement to software solution (Zoho)",
+    "Split-screen interview framing with polished lighting"
+   ],
+   "avoid": [
+    "Cluttered background text",
+    "Overly rapid cuts that cause visual fatigue",
+    "Monotonous presenter delivery without hand gestures",
+    "Low contrast subtitle fonts",
+    "Abrupt audio endings"
+   ],
+   "url": "https://www.youtube.com/shorts/au0pvJcaSb0",
+   "weight": 1,
+   "note": "AI Will Replace Accountants in 3–5 Years? 🤖📊"
   }
  ],
  "criteria": {
