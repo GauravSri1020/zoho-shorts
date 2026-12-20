@@ -1,0 +1,251 @@
+{
+ "id": "20261220-0715-2",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-12-20T07:21:10",
+ "title": "Zoho Campaigns Agentic AI: Auto-Generate Dynamic Email Journeys #Shorts",
+ "description": "Zoho Campaigns now supports agentic AI to automate complex email journeys. Learn how to set up AI-powered workflows to segment and send perfectly timed emails automatically.\n\n1. In Zoho Campaigns, navigate to Automation -› Autoresponders -› Create Workflow.\n2. Enable Zia Smart Subject Line & Content Assistant to tailor copy by recipient segment.\n3. Set conditional branches based on engagement score to route contacts automatically.\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dhVnRfaURoeWRwb1BIZHotZjJKVktUbmhLM2Z5elJOUVZlYTUzTmk5bkpqZ253bngtOGhHWlY4SWdxNFRSMWpQakFuYm1QZWdtcFJFZlBKaXE3RUE3dEJHQm1zSlZiWTI2N0doSUxrOXNJeW5ybUNKNFJsRkIyeHZwWG4wdEFsZmJ3djV3SUh5Z2xOMDc3SlpGN3M2MHR1eldqTjQzZ2pmMkl3WG5vTWh0TnRZekJvWGpDTw?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 4,
+  "pillar": "trending",
+  "region": "global",
+  "product": "Zoho Campaigns",
+  "app": "campaigns",
+  "problem": "Marketing managers spend hours manually drafting segmented email follow-ups for different customer stages.",
+  "fix_type": "native",
+  "solution": "Use Zoho's agentic AI in Campaigns to auto-generate adaptive dynamic email journeys.",
+  "steps": [
+   "In Zoho Campaigns, navigate to Automation -> Autoresponders -> Create Workflow.",
+   "Enable Zia Smart Subject Line & Content Assistant to tailor copy by recipient segment.",
+   "Set conditional branches based on engagement score to route contacts automatically."
+  ],
+  "api": null,
+  "result": "Launches multi-branch nurture campaigns in 5 minutes instead of 3 days.",
+  "wow": "Zia automatically adjusts the delivery send time per individual recipient based on open history.",
+  "hook": "Zoho brings agentic AI to multichannel marketing: set it up now!"
+ },
+ "story": {
+  "title": "Beyond AI-generated content: Zoho brings agentic AI to multichannel marketing",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dhVnRfaURoeWRwb1BIZHotZjJKVktUbmhLM2Z5elJOUVZlYTUzTmk5bkpqZ253bngtOGhHWlY4SWdxNFRSMWpQakFuYm1QZWdtcFJFZlBKaXE3RUE3dEJHQm1zSlZiWTI2N0doSUxrOXNJeW5ybUNKNFJsRkIyeHZwWG4wdEFsZmJ3djV3SUh5Z2xOMDc3SlpGN3M2MHR1eldqTjQzZ2pmMkl3WG5vTWh0TnRZekJvWGpDTw?oc=5",
+  "summary": "Beyond AI-generated content: Zoho brings agentic AI to multichannel marketing Express Computer",
+  "source": "Express Computer",
+  "ts": 1797353440,
+  "type": "news",
+  "publishers": 1,
+  "trend": 6,
+  "age_hours": 110,
+  "score": 7,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Zoho Campaigns Agentic AI: Auto-Generate Dynamic Email Journeys",
+  "hook_text": "Zoho just brought agentic AI to multichannel marketing!",
+  "thumb_text": "Zoho *Agentic AI* Update",
+  "app_label": "Zoho Campaigns",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+    "tts": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+    "card": "Zoho Agentic AI Launch",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+    "tts": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+    "card": "Stop manual drafting",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+    "tts": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+    "card": "Zoho Campaigns AI Automation",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/getting_started",
+     "click": "Automation",
+     "tip": "Click Automation in the sidebar."
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+    "tts": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+    "card": "Open Automation Section",
+    "screen": {
+     "app": "campaigns",
+     "view": "form",
+     "real": "campaigns/create_workflow",
+     "click": "Create Workflow",
+     "tip": "Select 'Build your own' workflow."
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+    "tts": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+    "card": "Enable AI Assistant",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/workflow_builder",
+     "click": "Email Action",
+     "tip": "AI tailors content by segment."
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+    "tts": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+    "card": "Route via Engagement Score",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/workflow_builder",
+     "click": "Launch",
+     "tip": "AI adjusts send time per recipient."
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+    "tts": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+    "card": "Save days of work",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Ensure you have an active Zoho Campaigns account",
+   "Verify your contacts are synced from CRM"
+  ],
+  "description": "Zoho Campaigns now supports agentic AI to automate complex email journeys. Learn how to set up AI-powered workflows to segment and send perfectly timed emails automatically.",
+  "tags": [
+   "Zoho",
+   "ZohoCampaigns",
+   "AgenticAI",
+   "MarketingAutomation",
+   "EmailMarketing",
+   "ZiaAI",
+   "DigitalMarketing",
+   "WorkflowAutomation",
+   "SaaS",
+   "Productivity"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+   "tts": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+   "card": "Zoho Agentic AI Launch",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+   "tts": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+   "card": "Stop manual drafting",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+   "tts": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+   "card": "Zoho Campaigns AI Automation",
+   "screen": {
+    "app": "campaigns",
+    "view": "settings",
+    "real": "campaigns/getting_started",
+    "click": "Automation",
+    "tip": "Click Automation in the sidebar."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+   "tts": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+   "card": "Open Automation Section",
+   "screen": {
+    "app": "campaigns",
+    "view": "form",
+    "real": "campaigns/create_workflow",
+    "click": "Create Workflow",
+    "tip": "Select 'Build your own' workflow."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+   "tts": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+   "card": "Enable AI Assistant",
+   "screen": {
+    "app": "campaigns",
+    "view": "settings",
+    "real": "campaigns/workflow_builder",
+    "click": "Email Action",
+    "tip": "AI tailors content by segment."
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+   "tts": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+   "card": "Route via Engagement Score",
+   "screen": {
+    "app": "campaigns",
+    "view": "settings",
+    "real": "campaigns/workflow_builder",
+    "click": "Launch",
+    "tip": "AI adjusts send time per recipient."
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+   "tts": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+   "card": "Save days of work",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he turns from looking to the side to face the camera, leans in slightly and raises his eyebrows. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing teal unstructured blazer over a plain white t-shirt, on a seaside promenade with palm trees and modern towers behind him in the late afternoon; in this whole video he has a neat light stubble, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he crosses his arms for a moment, then uncrosses them and gestures to the side in mild frustration. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing teal unstructured blazer over a plain white t-shirt, on a seaside promenade with palm trees and modern towers behind him in the late afternoon; in this whole video he has a neat light stubble, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he snaps his fingers once and smiles as if the problem just disappeared. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing teal unstructured blazer over a plain white t-shirt, on a seaside promenade with palm trees and modern towers behind him in the late afternoon; in this whole video he has a neat light stubble, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing teal unstructured blazer over a plain white t-shirt, on a seaside promenade with palm trees and modern towers behind him in the late afternoon; in this whole video he has a neat light stubble, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video",
+ "issue": 281
+}
