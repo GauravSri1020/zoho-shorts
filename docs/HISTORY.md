@@ -6,6 +6,24 @@ Is file ko har session ke end pe update karo, taaki agla chat yahin se shuru kar
 
 Gaurav jab bhi kuch bhi change karne bole: SABSE PEHLE backup - `backup-YYYY-MM-DD-<kya-badal-rahe-ho>` branch main se banao (aur agar video ka kaam hai to latest Short ka artifact download karo). Tabhi code chhuo. Kuch bigde to us branch se purana code wapas lo.
 
+## 19-20 Dec 2026 - weekly content calendar, funnel Shorts, the timer (chat: docs/sessions/2026-12-19-weekly-funnel-system.md)
+
+Full story + all of Gaurav's messages: docs/sessions/2026-12-19-weekly-funnel-system.md (same file on branch long-videos)
+and docs/HISTORY.md on branch long-videos (that branch holds the calendar and the long videos).
+- Plan: every day 1 long video (18:30 IST) + 2 funnel Shorts (19:30, 21:30) that point to it; the week is planned on
+  Saturday (docs/calendar/<week>/ on long-videos); Gaurav makes the week's Flow clips in one sitting.
+- Funnel Short = Flow HOOK clip -> STEP screens with voice in THIS engine's frame -> universal Flow CTA clip
+  (long-videos longform/funnel.py drives autopilot/ from this branch). autopilot/premium.py + composer.py: optional
+  colour theme per Short (without a theme the old look is unchanged).
+- .github/workflows/timer.yml = the ONLY clock. It keeps itself going (tick, 25 min "clock", next run; GitHub's schedule
+  every 2 h is only a spare wheel, because GitHub dropped all scheduled runs on 20 Dec morning) and starts what is due:
+  brain from 05:17 IST (Saturday = + next week's plan), keeper from 05:53 / 15:07, weekly-dispatch once per window
+  08:37 / 12:37 / 16:37 / 20:37 IST. daily-robot.yml: no cron, run titles "daily-robot brain|keeper",
+  allowed_bots: "github-actions" (without it the brain stops at once when the timer starts it).
+- 20 Dec: 17 Flow clips made on Golu Sri (Omni 1.2 Flash, 24 credits each, 382 credits left), first 4 funnel Shorts
+  scheduled (20 + 21 Dec; captions slightly early, Gaurav keeps them), brain #154 wrote the 22 Dec long video.
+- Pushing without the GitHub link: GitHub web upload page + workflow apply-patch (branch long-videos) - see the chat file.
+
 ## 13 Dec 2026 (23:05-00:30 IST) - real screens for Flow / Campaigns / SalesIQ, Flow day (Golu Sri), cover 0.5 s, FAQ thumbnail
 
 - Zoho: logged in with Google (gauravsri069), orgs named GSX Automation: Flow org (flow.zoho.in, org 60100538533 - a deletion
