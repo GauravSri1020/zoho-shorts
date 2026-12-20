@@ -1,0 +1,1042 @@
+{
+ "id": "zoho-books-wrong-invoice-fix",
+ "title": "Sent a Wrong Invoice in Zoho Books? How to Fix It: Edit, Void, Delete or Credit Note (2026)",
+ "structure": "mistakes-to-avoid",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-wrong-invoice-fix.md",
+ "intro_chapter": "The fix in 15 seconds",
+ "chapters": [
+  "Mistake 1: Ignoring the status",
+  "Mistake 2: Deleting too fast",
+  "Mistake 3: Fighting a locked invoice",
+  "Mistake 4: The wrong note",
+  "The sales return puzzle",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "A E D",
+   "AED"
+  ],
+  [
+   "S A R four hundred and fifty",
+   "SAR 450"
+  ],
+  [
+   "S A R four hundred",
+   "SAR 400"
+  ],
+  [
+   "S A R three hundred and fifty",
+   "SAR 350"
+  ],
+  [
+   "S A R five hundred",
+   "SAR 500"
+  ],
+  [
+   "S A R fifty",
+   "SAR 50"
+  ],
+  [
+   "I R P",
+   "IRP"
+  ],
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twentieth of December",
+   "20 December"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "WRONG",
+  "l2": "INVOICE?",
+  "l3": "FIX IT",
+  "pill": "VOID? DELETE?",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books wrong invoice",
+  "fix wrong invoice Zoho Books",
+  "Zoho Books void invoice",
+  "Zoho Books delete invoice",
+  "Zoho Books edit sent invoice",
+  "Zoho Books credit note",
+  "Zoho Books debit note",
+  "Zoho Books clone invoice",
+  "Zoho Books e-invoicing correction",
+  "UAE e-invoice credit note",
+  "ZATCA credit note Zoho Books",
+  "Zoho Books tutorial",
+  "Zoho Books 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Invoice other actions",
+   "url": "https://www.zoho.com/en-de/books/help/invoice/other-actions.html"
+  },
+  {
+   "name": "Zoho Books help: Delete invoice",
+   "url": "https://www.zoho.com/books/help/invoice/delete-invoice.html"
+  },
+  {
+   "name": "Zoho Books UAE help: e-Invoicing",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books Saudi help: e-Invoicing",
+   "url": "https://www.zoho.com/sa/books/help/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books India KB: void or delete e-invoiced transactions",
+   "url": "https://www.zoho.com/in/books/kb/e-invoicing/void-delete-einvoiced-transactions.md"
+  },
+  {
+   "name": "Zoho Inventory help: Sales returns",
+   "url": "https://www.zoho.com/ae/inventory/help/sales-returns/sales-returns-overview.html"
+  }
+ ],
+ "description": "Sent a wrong invoice in Zoho Books? This video shows when you can edit an invoice (draft), what Void and Delete do and when Delete is blocked, how to correct a locked e-invoice with a credit note or a debit note, how to Clone an invoice to replace it, and what Zoho says about e-invoicing in the UAE, Saudi Arabia and India. It also covers the question 'why does a credit note ask for a sales return first?', with what Zoho documents and what it does not. Amounts are examples only.\n\nChapters\n{chapters}\n\nSources (checked 20 Dec 2026)\n- Zoho Books help - Invoice other actions (edit, clone, void): https://www.zoho.com/en-de/books/help/invoice/other-actions.html\n- Zoho Books help - Delete invoice: https://www.zoho.com/books/help/invoice/delete-invoice.html\n- Zoho Books KB - Show Payment History when deleting: https://www.zoho.com/sa/books/kb/invoices/no-delete-invoice.md\n- Zoho Books UAE help - e-Invoicing: https://www.zoho.com/ae/books/help/e-invoicing/\n- Zoho Books Saudi help - e-Invoicing: https://www.zoho.com/sa/books/help/e-invoicing/\n- Zoho Books India KB - Void or delete e-invoiced transactions: https://www.zoho.com/in/books/kb/e-invoicing/void-delete-einvoiced-transactions.md\n- Zoho Books KB - Peppol correction invoices (Belgium): https://www.zoho.com/books/kb/e-invoicing/belgium/correction-invoices-peppol.html\n- Zoho Books help - Credit Notes: https://www.zoho.com/books/help/credit-note/\n- Zoho Inventory help - Sales returns: https://www.zoho.com/ae/inventory/help/sales-returns/sales-returns-overview.html\n- Zoho Community - Credit Note for Shipped and Fatoora pushed invoices (user post, no Zoho answer found): https://help.zoho.com/portal/en/community/topic/credit-note-for-shipped-invoices\n\nZoho's pages differ by country and change over time. This video covers the steps only, not tax treatment. For tax or legal questions, check with your accountant or Zoho support.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich was your wrong invoice: the wrong customer, the wrong amount, or the wrong date? Tell me in the comments.\n\n#ZohoBooks #Invoice #CreditNote #EInvoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Wrong invoice sent?",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "1",
+      "label": "thing decides the fix: its status",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "4",
+      "label": "tools: edit, void, delete, credit note",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Fix a Wrong Invoice",
+      "sub": "Zoho Books 2026",
+      "chips": [
+       "Edit",
+       "Void",
+       "Delete",
+       "Credit note"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Sent a wrong invoice in Zoho Books? The fix depends on one thing: the status of that invoice.",
+    "You have four tools: edit, void, delete, and a credit note. Pick the wrong one, and you can delete something you can never get back.",
+    "And if your invoice already went through e-invoicing, the UAE or Saudi way, the rules change completely.",
+    "I will also answer the Saudi question about a credit note asking for a sales return first. That is at the end, and I will be honest about what Zoho does and does not say."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own help pages"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Checked 20 Dec 2026"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Example amounts, not tax advice",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I checked on the twentieth of December, twenty twenty six.",
+    "Zoho's pages differ by country, so for every rule I will tell you which country page it comes from.",
+    "Amounts are examples, and this is not tax advice. For tax treatment, ask your accountant."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Mistake 1: Ignoring the status"
+   },
+   "lines": [
+    "Mistake number one. Fixing the invoice before you check its status."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Same mistake, two situations",
+    "left": {
+     "title": "Draft: not sent",
+     "items": [
+      "Customer has not seen it",
+      "Edit icon, then Save",
+      "You can fix it yourself"
+     ]
+    },
+    "right": {
+     "title": "Sent invoice",
+     "items": [
+      "Customer already has it",
+      "Rules depend on your country",
+      "E-invoicing can lock it"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "First, the status. It decides everything.",
+    "A draft is an invoice you saved but did not send, so the customer has not seen it.",
+    "To fix a draft, open the invoice, click the Edit icon, change what is wrong, and click Save.",
+    "A sent invoice is different. The customer already has it, and what you can do depends on your country and your setup."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "All Invoices view",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Search",
+      "zoom": 1.7,
+      "at": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "In Zoho Books, open Sales, then Invoices. This is your invoice list, with the All Invoices view.",
+    "Find the wrong invoice, with the search box or by scrolling, and open it. On the invoice page you will find the Edit icon and the three dots menu, and we will use both."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Invoice#",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Invoice Date",
+      "zoom": 2.0,
+      "at": 0.6
+     },
+     {
+      "cue": 2,
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 3,
+      "target": "Save and Send",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "The cheapest fix happens before you send. This is the New Invoice form, and the first field is Customer Name. Check it twice.",
+    "Then check the invoice number and the invoice date.",
+    "If you want a second look, click Save as Draft. The customer receives nothing.",
+    "Only click Save and Send when you are sure. Zoho's Saudi page warns that once an invoice is marked as Sent, the values on the PDF cannot be edited, and the invoice cannot be deleted."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Mistake 1",
+    "items": [
+     {
+      "source": "The mistake",
+      "date": "Before you send",
+      "text": "Send first, check later",
+      "color": "coral"
+     },
+     {
+      "source": "The fix",
+      "date": "Before sending",
+      "text": "Save as Draft, check, then send",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "So mistake one is sending first and checking later.",
+    "A draft costs you ten seconds, and it can save you from a locked invoice."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Mistake 2: Deleting too fast"
+   },
+   "lines": [
+    "Mistake number two. Deleting an invoice when you should have voided it."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Void vs Delete",
+    "left": {
+     "title": "Void",
+     "items": [
+      "The record stays",
+      "Not in sales reports",
+      "Convert to Draft restores it"
+     ]
+    },
+    "right": {
+     "title": "Delete",
+     "items": [
+      "The record is gone",
+      "Recorded payments go first",
+      "Cannot be retrieved"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Void and delete sound similar, but they are not.",
+    "Void keeps the record. Delete removes it.",
+    "Zoho says a voided invoice will not reflect on any of your sales transactions or reports. A deleted invoice needs its recorded payments deleted first.",
+    "A voided invoice can come back, with Convert to Draft. A deleted invoice, Zoho says, you will not be able to retrieve again."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Void an invoice",
+    "steps": [
+     [
+      "Select the invoice",
+      "Sales > Invoices"
+     ],
+     [
+      "Three dots",
+      "choose Void"
+     ],
+     [
+      "Enter a reason",
+      "why it is void"
+     ],
+     [
+      "Void it",
+      "confirm"
+     ]
+    ],
+    "footer": "Zoho Books help: Other actions"
+   },
+   "lines": [
+    "Here is how to void.",
+    "Go to Sales, Invoices, and select the invoice. Click the three dots, and select Void.",
+    "Enter a reason.",
+    "Then click Void it. To bring it back later, select it, click Convert to Draft, enter a reason, and confirm."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Delete an invoice",
+    "steps": [
+     [
+      "Payments first",
+      "delete recorded payments"
+     ],
+     [
+      "Select the invoice",
+      "Sales > Invoices"
+     ],
+     [
+      "Three dots",
+      "choose Delete"
+     ],
+     [
+      "Delete it",
+      "no undo"
+     ]
+    ],
+    "footer": "Zoho Books help: Delete invoice"
+   },
+   "lines": [
+    "Delete works the same way, with one condition.",
+    "If a payment is recorded on the invoice, delete the payment first. Zoho shows a Show Payment History option, and you can remove the payment from the Payments Made tab.",
+    "Then select the invoice, click the three dots, and select Delete.",
+    "Click Delete it to confirm. There is no undo."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Mistake 2",
+    "items": [
+     {
+      "source": "The mistake",
+      "date": "Careful",
+      "text": "Deleted: nothing left on record",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho Books help tip",
+      "date": "20 Dec 2026",
+      "text": "Void keeps a copy out of reports and accounts",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "So mistake two is deleting an invoice you may still need on record.",
+    "Zoho's own tip: if you want to keep a copy but not have it in your reports or accounts, void it instead."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Mistake 3: Fighting a locked invoice"
+   },
+   "lines": [
+    "Mistake number three. Fighting an invoice that is locked."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "envelope",
+      "text": "Already sent to the tax network?"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Locked: usual tools stop"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part most people hit by surprise. What if the invoice already went through e-invoicing?",
+    "In those countries, Zoho Books locks the invoice, and the usual tools stop working. Here is what the help pages say, country by country."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Locked invoices: what Zoho says",
+    "items": [
+     {
+      "source": "Zoho Books UAE help",
+      "date": "Checked 20 Dec 2026",
+      "text": "Pushed: no edits to e-invoice data, no delete",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Books Saudi help",
+      "date": "Checked 20 Dec 2026",
+      "text": "Marked Sent: PDF values locked, no delete",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho Books India help",
+      "date": "Checked 20 Dec 2026",
+      "text": "Pushed to IRP: cannot void or delete",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "In the UAE, once a transaction is successfully pushed, you cannot edit any fields that affect the pushed e-invoice data, and you cannot delete it.",
+    "In Saudi Arabia, once an invoice is marked as Sent, the values on the PDF cannot be edited, and the invoice cannot be deleted.",
+    "In India, once an invoice or credit note is pushed to the I R P, you cannot void or delete it in Zoho Books."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "UAE e-invoice statuses",
+    "steps": [
+     [
+      "Draft saved",
+      "Yet To Be Pushed"
+     ],
+     [
+      "Send Invoice",
+      "goes via Peppol"
+     ],
+     [
+      "Pushed",
+      "no errors, now locked"
+     ],
+     [
+      "Failed",
+      "fix, then Send again"
+     ]
+    ],
+    "footer": "Zoho Books UAE help: e-invoicing"
+   },
+   "lines": [
+    "In the UAE, Zoho shows an e-invoicing status on every transaction. A draft is Yet To Be Pushed.",
+    "You click Send Invoice on the invoice page, and Zoho sends it through the Peppol network.",
+    "If it goes through with no errors, the status is Pushed, and from here it is locked.",
+    "If something is wrong, the status is Failed. Zoho says you can correct the errors and click Send Invoice again."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Failed vs Pushed",
+    "items": [
+     {
+      "source": "Zoho Books UAE help",
+      "date": "20 Dec 2026",
+      "text": "Failed: correct the errors, Send Invoice again",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books UAE help",
+      "date": "20 Dec 2026",
+      "text": "Pushed: locked. Void is not mentioned",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "That is good news if your invoice shows Failed. It has not been pushed, so you correct it and send it again.",
+    "But if it shows Pushed, stop trying to edit or delete it. The UAE page does not mention voiding at all, so do not count on it."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Mistake 4: The wrong note"
+   },
+   "lines": [
+    "Mistake number four. Choosing the wrong kind of note."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Credit note or debit note?",
+    "left": {
+     "title": "Credit note",
+     "items": [
+      "Billed too much",
+      "Decreases the amount",
+      "SAR 400 vs 350: credit 50"
+     ]
+    },
+    "right": {
+     "title": "Debit note",
+     "items": [
+      "Billed too little",
+      "Increases the amount",
+      "SAR 50 vs 500: debit 450"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "When the invoice is locked, Zoho's Saudi page says you correct it with a credit note or a debit note.",
+    "Billed too much, you create a credit note. Billed too little, a debit note.",
+    "A credit note decreases the invoice amount, and a debit note increases it.",
+    "Zoho's own example: S A R four hundred billed instead of S A R three hundred and fifty, so a credit note of S A R fifty. And S A R fifty billed instead of S A R five hundred, so a debit note of S A R four hundred and fifty."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Credit Notes",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/creditnote_new",
+      "target": "Customer Name",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Credit Note#",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Save as Open",
+      "zoom": 2.0,
+      "at": 0.6
+     }
+    ]
+   },
+   "lines": [
+    "Open the wrong invoice, click the More icon, and select Create Credit Note. Zoho opens the New Credit Note page with the invoice details filled in. This is that form.",
+    "Review the items, and check the credit note number.",
+    "Save as Draft if you want to check it first. Or Save as Open when you are ready."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "server",
+      "text": "UAE: credit note follows the same workflow"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "UAE debit note: not on the page I checked",
+      "stamp": "CHECK",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "In the UAE, Zoho says the credit note follows the same send and validate workflow as the invoice, so it goes through the same e-invoicing route.",
+    "The UAE page I checked only talks about credit notes. For debit notes, ask Zoho support or your accountant."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "All Invoices view",
+      "zoom": 1.5,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "To replace a wrong invoice, a fast start is Clone. Go to Sales, Invoices, select the invoice, click the three dots, and select Clone.",
+    "Adjust the details on the New Invoice page, and click Save."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Replacing a locked invoice",
+    "items": [
+     "India: cancel, then new unique number",
+     "UAE page: credit note only, confirm the rest"
+    ]
+   },
+   "lines": [
+    "Zoho's India page says to cancel the invoice and create a new one with a unique invoice number. Its Belgium Peppol page says to credit the wrong invoice, then issue a new one.",
+    "The UAE page only says to create a credit note against the pushed invoice, so for a full replacement, confirm the steps with your accountant first."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "The sales return puzzle"
+   },
+   "lines": [
+    "Now the Saudi question. Why does a credit note ask for a sales return first?"
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Credit note says: Sales Return first"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Zoho Community: no answer found"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "No official reason in Books help"
+     }
+    ]
+   },
+   "lines": [
+    "A Zoho Community post describes it. A sales order was shipped, an invoice was created and pushed to Fatoora, and the credit note asks for a sales return.",
+    "When I opened that post, it had no answer from Zoho.",
+    "I also looked for an official reason in the Zoho Books help pages, and I could not find one, so I will not guess. Here is what Zoho does document."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Sales return to credit note",
+    "steps": [
+     [
+      "Open the sales order",
+      "Create > Sales Return"
+     ],
+     [
+      "Enter quantities",
+      "not for drop shipped"
+     ],
+     [
+      "Receive the goods",
+      "stock rises on receipt"
+     ],
+     [
+      "More > Create Credit Note",
+      "from the return"
+     ]
+    ],
+    "footer": "Zoho Inventory help: Sales returns"
+   },
+   "lines": [
+    "In Zoho Inventory's help, a sales return starts from the sales order. You open the order, click Create, and choose Sales Return.",
+    "You enter the quantities. Zoho says you cannot create returns for orders that are drop shipped or manually fulfilled.",
+    "Receiving is a separate step. Zoho says the physical stock goes up only when you receive the goods.",
+    "Then, on the sales return, you click More, and Create Credit Note."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What to do",
+    "items": [
+     {
+      "source": "My reading, not confirmed",
+      "date": "Zoho Inventory help",
+      "text": "Shipped order: sales return first, then credit note",
+      "color": "amber"
+     },
+     {
+      "source": "If still blocked",
+      "date": "Next step",
+      "text": "Send Zoho support the exact error message",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "So if your invoice came from a shipped sales order, Zoho may expect the return to be recorded first, and the credit note created from it. That is my reading of its help pages. I cannot confirm it is the exact rule in your Books edition.",
+    "If you are still blocked, send Zoho support the exact error message, and ask your accountant before changing any e-invoiced records."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Time to put it together."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "stat",
+    "title": "Status decides the tool",
+    "stats": [
+     {
+      "value": "Draft",
+      "label": "Edit icon, then Save",
+      "note": "customer has not seen it",
+      "color": "teal"
+     },
+     {
+      "value": "Sent",
+      "label": "Void, delete or a note",
+      "note": "depends on your country",
+      "color": "amber"
+     },
+     {
+      "value": "Pushed",
+      "label": "Credit note",
+      "note": "UAE page: against the invoice",
+      "color": "coral"
+     }
+    ],
+    "footer": "Zoho Books help, checked 20 Dec 2026"
+   },
+   "lines": [
+    "Here is the whole video on one board.",
+    "A draft: edit it and save. A sent invoice: void it, delete it, or correct it with a note, depending on your country.",
+    "A pushed invoice in the UAE: you create a credit note against it."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Wrong invoice checklist",
+    "items": [
+     "Check the status first",
+     "Draft? Edit icon, Save",
+     "Keep a record? Void, do not delete",
+     "Pushed or Sent in UAE or KSA: no delete",
+     "Too high: credit. Too low: debit",
+     "Need a new one? Clone, fix, Save"
+    ]
+   },
+   "lines": [
+    "Here is your checklist.",
+    "First, check the status. It decides the tool.",
+    "If it is still a draft, use the Edit icon and save it. If you need to keep a record, void it, do not delete it.",
+    "If it is pushed in the UAE, or marked Sent in Saudi Arabia, it cannot be deleted, so use a note.",
+    "Billed too much, a credit note. Billed too little, a debit note, where your country supports it.",
+    "And to replace it, clone the invoice, fix the details, and save. Then tell your customer which invoice to ignore."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "1 RULE",
+    "big": "STATUS",
+    "sub": "check it first"
+   },
+   "lines": [
+    "That is the fix. Check the status first, then pick the right tool, with no guessing."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Credit Note: Refund vs Apply to Invoice (5 Mistakes)",
+    "badge": "BOOKS",
+    "badge_sub": "Credit notes",
+    "note": "Wrong invoice? Check the status first"
+   },
+   "lines": [
+    "Quick question for the comments. Was your wrong invoice the wrong customer, the wrong amount, or the wrong date?",
+    "Next, watch my Zoho Books credit note video, where I show refund versus apply to invoice, step by step.",
+    "Subscribe for more Zoho Books fixes, and see you in the next one."
+   ]
+  }
+ ]
+}

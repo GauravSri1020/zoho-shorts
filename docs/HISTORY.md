@@ -13,6 +13,17 @@ by the timer stops after 51 s: claude-code-action refuses an "actor github-actio
 - The brain writes the 22 Dec long (zoho-crm-whatsapp-automation, due within 4 days); 25 + 26 Dec on the next days.
 - Still OPEN: Gaurav's answer on replacing the 4 scheduled Shorts with drifting captions (first goes public 19:30 IST).
 
+## 20 Dec 2026 05:17 IST - daily brain run (backup branch backup-2026-12-20-daily-run, from main)
+- Fact-check of 21-23 Dec (weekly plan): Zoho Sign pricing/legal pages, ZATCA Wave 25 page (SAR 187,500, 1 Feb 2027; no Wave 26
+  found) and Zoho CRM WhatsApp help re-opened. Fixes: w1222a/b "Full video" line now the 22 Dec long title; w1222b wording
+  (Zoho: only the customer starts a chat; Meta charges -> rate card). Hooks and CTAs untouched. `checked: 2026-12-20` set.
+- Calendar long written: zoho-crm-whatsapp-automation (22 Dec, rapid-faq, 7.7 min, plan status = script ready). Unconfirmed: exact
+  WhatsApp action label in workflow rules, Blueprint / Journey Builder steps (script says so).
+- Daily-lane long: zoho-books-wrong-invoice-fix (mistakes-to-avoid, 8.1 min, 4 real-screen scenes) -> queue/long (every day of
+  the week has a calendar long, so the keeper uses it on a free day). Not dispatched.
+- doubts_bank: +4 questions (recurring invoices not sent / Unable to send / Next Invoice Date passed / WorkDrive vs Drive), 2 marked answered.
+- No Flow queue written: Flow clips now come from the weekly Flow day (docs/calendar/README.md).
+
 ## 20 Dec 2026 01:50-03:10 IST (same chat) - FLOW DAY done by Claude, first 4 funnel Shorts scheduled, caption fix
 Gaurav 01:49: "clips bana ke Flow". Chat: docs/sessions/2026-12-19-weekly-funnel-system.md.
 - Flow on Golu Sri (flow.google.com/u/1), project "Dec 20 - 01:50": Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s

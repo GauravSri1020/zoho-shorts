@@ -1,0 +1,348 @@
+{
+ "id": "zoho-crm-whatsapp-automation",
+ "title": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+ "structure": "rapid-faq",
+ "hook_type": "mistake",
+ "voice": {"engine": "kokoro", "voice": "am_onyx", "speed": 1.1},
+ "research": "docs/longform/research/zoho-crm-whatsapp-automation.md",
+ "intro_chapter": "Why your WhatsApp rule sends nothing",
+ "chapters": [
+  "Q1: Why only templates?",
+  "Q2: Rule before approval?",
+  "Q3: Template rejected or locked?",
+  "Q4: Utility or Marketing?",
+  "Q5: Which module and recipient?",
+  "Q6: What will it cost?",
+  "Build, test, checklist"
+ ],
+ "caption_fix": [
+  ["twenty twenty six", "2026"],
+  ["twenty twenty seven", "2027"],
+  ["twenty twenty five", "2025"],
+  ["twentieth of December", "20 December"],
+  ["first of July", "1 July"],
+  ["first of January", "1 January"],
+  ["twenty four hours", "24 hours"],
+  ["twenty four hour", "24-hour"],
+  ["Chapter one", "Chapter 1"],
+  ["Chapter two", "Chapter 2"],
+  ["Chapter three", "Chapter 3"],
+  ["Chapter four", "Chapter 4"],
+  ["Chapter five", "Chapter 5"],
+  ["Chapter six", "Chapter 6"],
+  ["Chapter seven", "Chapter 7"]
+ ],
+ "thumb": {
+  "chip": "ZOHO CRM",
+  "l1": "WHATSAPP",
+  "l2": "AUTOMATION",
+  "l3": "6 ANSWERS",
+  "pill": "TEMPLATES",
+  "pose": "point_up",
+  "accent": "#25d366"
+ },
+ "tags": [
+  "Zoho CRM WhatsApp automation",
+  "Zoho CRM WhatsApp workflow",
+  "Zoho CRM WhatsApp templates",
+  "WhatsApp template approval Zoho CRM",
+  "WhatsApp template rejected",
+  "WhatsApp 24 hour rule",
+  "Zoho CRM workflow rules WhatsApp",
+  "Zoho CRM WhatsApp message not sending",
+  "Zoho CRM WhatsApp Utility Marketing template",
+  "Zoho CRM Blueprint WhatsApp",
+  "Zoho CRM tutorial 2026"
+ ],
+ "sources": [
+  {"name": "Zoho Help: WhatsApp integration in Zoho CRM", "url": "https://help.zoho.com/portal/en/kb/crm/connect-with-customers/whatsapp/articles/whatsapp-integration"},
+  {"name": "Zoho Help: Configuring Workflow Rules", "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules"},
+  {"name": "Meta: WhatsApp Business Platform pricing", "url": "https://developers.facebook.com/docs/whatsapp/pricing"},
+  {"name": "Meta: Message templates", "url": "https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates"},
+  {"name": "Meta: Template review", "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review"},
+  {"name": "Meta: Template categorization", "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization"}
+ ],
+ "description": "Zoho CRM WhatsApp automation (2026): a workflow rule can only send a WhatsApp template that Meta has approved. Six questions answered: why only templates, building the rule before approval, what to do when a template is rejected or locked, Utility or Marketing, the right module and recipient, and the bill. Also covers the 24-hour window, where approved templates can be used (Workflow Rules, Blueprint, Journey Builder) and a test checklist. Real Zoho CRM screens are used for Workflow Rules; the WhatsApp screens are shown as boards. No message prices are quoted.\n\nChapters\n{chapters}\n\nSources (checked 20 Dec 2026)\n- Zoho Help, WhatsApp integration in Zoho CRM: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/whatsapp/articles/whatsapp-integration\n- Zoho Help, Configuring Workflow Rules: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules\n- Meta, WhatsApp Business Platform pricing: https://developers.facebook.com/docs/whatsapp/pricing\n- Meta, Message templates: https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates\n- Meta, Template review: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review\n- Meta, Template categorization: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization\n\nZoho's help gives the workflow step for WhatsApp only as a screenshot and does not list WhatsApp in its workflow action lists, so I could not confirm the exact button label. Menus can differ by CRM version: confirm each path on your own account and ask your admin or Zoho partner before changing production settings.\nNeed help setting up Zoho CRM automation? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nHas a WhatsApp template been rejected for you, and what did Meta say? Tell me in the comments.\n\n#ZohoCRM #WhatsApp #ZohoWhatsApp #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01", "type": "HOOK", "chapter": 0,
+   "visual": {"kind": "hook2", "beats": [
+    {"t": "guy", "pose": "shrug", "prop": "phone", "text": "Rule is on. Nothing sends.", "color": "coral"},
+    {"t": "stat", "value": "6", "label": "questions that decide if it sends", "color": "amber"},
+    {"t": "stat", "value": "24 h", "label": "customer window, then templates only", "color": "teal"},
+    {"t": "title", "title": "Zoho CRM WhatsApp Automation", "sub": "Approved templates in workflow rules", "chips": ["Templates", "Rejected?", "Category", "Bill"]}
+   ]},
+   "lines": [
+    "Your Zoho CRM workflow rule can only send a WhatsApp template that Meta has already approved. If the template is still in review, nothing goes out, however perfect the rule is.",
+    "I checked Zoho's help articles and Meta's documentation on the twentieth of December, twenty twenty six, and found the six questions that decide whether a WhatsApp automation sends.",
+    "One of them is a rule about twenty four hours. Another one can quietly change what a message costs you, and I will show you which one at question four.",
+    "So here is how to send approved WhatsApp templates from Zoho CRM workflow rules, and what to do when a template is rejected."
+   ]
+  },
+  {
+   "id": "s02", "type": "BOARD", "chapter": 0,
+   "visual": {"kind": "headline", "title": "Where these facts come from", "items": [
+    {"source": "Zoho help: WhatsApp integration", "date": "20 Dec 2026", "text": "Templates, approval, window, charges", "color": "teal"},
+    {"source": "Zoho help: Configuring Workflow Rules", "date": "20 Dec 2026", "text": "Create a rule, actions, status", "color": "sky"},
+    {"source": "Meta WhatsApp documentation", "date": "20 Dec 2026", "text": "Review, rejection, categories, pricing", "color": "amber"}
+   ]},
+   "lines": [
+    "Every fact here comes from official pages: Zoho's help article on the WhatsApp integration, Zoho's article on configuring workflow rules, and Meta's WhatsApp documentation. I opened all of them on the twentieth of December.",
+    "I quote no message prices. Meta prices depend on the category and the country, so open Meta's rate card for yours.",
+    "One honest limit. Zoho shows the WhatsApp step inside a workflow rule only as a screenshot, so where I could not confirm the exact wording, I will say so.",
+    "And this video starts after the connection. If your number is not connected yet, watch my setup video first. I link it at the end."
+   ]
+  },
+  {
+   "id": "c1", "type": "CHAPTER", "chapter": 1,
+   "visual": {"num": 1, "title": "Q1: Why only templates?"},
+   "lines": ["Chapter 1. Question one. Why only templates?"]
+  },
+  {
+   "id": "s03", "type": "BOARD", "chapter": 1,
+   "visual": {"kind": "compare", "title": "Why automation means templates",
+    "left": {"title": "Customer wrote in the last 24 h", "items": ["Window is open", "CRM users can reply", "Non-template messages allowed"]},
+    "right": {"title": "Nobody wrote to you", "items": ["No window", "CRM users cannot start a chat", "Approved template only"]},
+    "cues": [[0, "L0", "R0"], [1, "L1", "R1"], [2, "L2", "R2"]]},
+   "lines": [
+    "Start with the rule behind every WhatsApp automation. When a customer messages you, a twenty four hour window opens, and inside it your CRM users can reply.",
+    "Outside it, Meta says only template messages can reach the customer. Zoho adds that CRM users cannot start a conversation themselves, and that WhatsApp enforces this.",
+    "So an automation that fires when nobody has written to you can only ever send an approved template. That is why every question in this video comes back to templates."
+   ]
+  },
+  {
+   "id": "c2", "type": "CHAPTER", "chapter": 2,
+   "visual": {"num": 2, "title": "Q2: Rule before approval?"},
+   "lines": ["Chapter 2. Question two. Can I build the rule before the approval?"]
+  },
+  {
+   "id": "s04", "type": "BOARD", "chapter": 2,
+   "visual": {"kind": "flow2", "title": "Template first, rule second", "steps": [
+    ["Setup > Automation > Actions", "Start"],
+    ["WhatsApp Notification tab", "Open it"],
+    ["WhatsApp Templates", "Select it"],
+    ["+ New WhatsApp Template", "Name, module, language, category, message"],
+    ["Save", "Submitted to Meta"]
+   ], "footer": "Path from Zoho help, checked 20 Dec 2026"},
+   "lines": [
+    "Question two. Can you build the rule first? You can, but build the template first. Go to Setup, then Automation, then Actions.",
+    "Open the WhatsApp Notification tab.",
+    "Select WhatsApp Templates.",
+    "Click New WhatsApp Template, and fill in a name, the module, the language, the category and the message. The message can hold merge fields from that module.",
+    "Click Save. Saving submits the template to Meta for review."
+   ]
+  },
+  {
+   "id": "s05", "type": "BOARD", "chapter": 2,
+   "visual": {"kind": "dates", "title": "What happens after you save", "items": [
+    {"date": "Save", "label": "Submitted to Meta for review"},
+    {"date": "Up to 24 h", "label": "Meta's stated time for a decision", "big": true},
+    {"date": "Approved", "label": "Can be sent or appended"},
+    {"date": "Rejected", "label": "Cannot be sent"}
+   ]},
+   "lines": [
+    "After you save, the template waits for Meta. Zoho says only Meta approved templates can be sent or appended to an automation.",
+    "How long does that take? Zoho says approval time varies with content and language. Meta's documentation says a decision can take up to twenty four hours.",
+    "Approved means you can use it. Rejected means it cannot be sent.",
+    "So write the template a day before your campaign, not an hour before."
+   ]
+  },
+  {
+   "id": "p1", "type": "PODCAST", "chapter": 2,
+   "visual": {"path": ["Setup", "Automation", "Workflow Rules"], "actions": [
+    {"cue": 0, "screen": "crm/workflow_rules", "target": "Create Rule", "zoom": 1.8},
+    {"cue": 1, "target": "Actions", "zoom": 1.9},
+    {"cue": 2, "target": "Status", "zoom": 1.9}
+   ]},
+   "lines": [
+    "Now the rule. Open Setup, then Automation, then Workflow Rules. Click Create Rule, pick the module, give the rule a name, and continue.",
+    "Zoho's own workflow article says you cannot save a rule without at least one instant or scheduled action. Your approved template belongs in that action step.",
+    "And look at the Status toggle on every rule. Keep it off until your template shows as approved. Then switch it on."
+   ]
+  },
+  {
+   "id": "c3", "type": "CHAPTER", "chapter": 3,
+   "visual": {"num": 3, "title": "Q3: Template rejected or locked?"},
+   "lines": ["Chapter 3. Question three. What if the template is rejected or locked?"]
+  },
+  {
+   "id": "s06", "type": "BOARD", "chapter": 3,
+   "visual": {"kind": "checklist", "title": "Meta's common rejection reasons", "items": [
+    "Special characters in a variable: #, $, %",
+    "Starts or ends with a variable",
+    "Duplicate of an existing template"
+   ]},
+   "lines": [
+    "Question three. What if a template is rejected? Do not guess. Meta documents common reasons. One, a variable contains a special character, such as a hash, a dollar sign or a percent sign.",
+    "Two, the message starts or ends with a variable. Meta calls these dangling parameters, and they are not allowed.",
+    "Three, the template is a duplicate of one that already exists."
+   ]
+  },
+  {
+   "id": "s07", "type": "CARTOON", "chapter": 3,
+   "visual": {"kind": "story", "beats": [
+    {"pose": "present", "prop": "doc", "text": "Meta: edit and resubmit, or appeal"},
+    {"pose": "point", "prop": "lock", "text": "Zoho: no edits in review or after approval", "stamp": "LOCKED", "stamp_color": "red"},
+    {"pose": "shrug", "prop": "warning", "text": "Rejected screen in CRM: not documented", "stamp": "NOT VERIFIED", "stamp_color": "amber"},
+    {"pose": "type", "prop": "laptop", "text": "Fix the wording, make a new template"}
+   ]},
+   "lines": [
+    "What now? Meta says a rejected template can be edited and resubmitted, or you can appeal, and an appeal must include a sample. Meta says it decides an appeal within twenty four hours.",
+    "But Zoho's article says you cannot edit a template while it is in review or after it is approved, so choose your words carefully before you save.",
+    "Zoho's article does not describe what a rejected template looks like in CRM, so I cannot show you that screen.",
+    "The route I can document is simple. Fix the wording, create a new template with New WhatsApp Template, and check your own account for any other option."
+   ]
+  },
+  {
+   "id": "c4", "type": "CHAPTER", "chapter": 4,
+   "visual": {"num": 4, "title": "Q4: Utility or Marketing?"},
+   "lines": ["Chapter 4. Question four. Utility or Marketing?"]
+  },
+  {
+   "id": "s08", "type": "BOARD", "chapter": 4,
+   "visual": {"kind": "compare", "title": "Utility or Marketing?",
+    "left": {"title": "Utility", "items": ["Tied to a transaction", "Order or payment notice", "Priced by category"]},
+    "right": {"title": "Marketing", "items": ["Promotional", "Offers, welcome texts", "Priced by category"]},
+    "cues": [[0, "L0", "R0"], [1, "L1", "R1"], [2, "L2", "R2"]]},
+   "lines": [
+    "Now the part most guides skip. Zoho gives you two categories when you create a template. Utility is for information tied to a transaction. Marketing is for promotional messages.",
+    "Utility examples are order confirmations and payment failure notices. Marketing examples are offers, welcome texts and abandoned cart reminders.",
+    "Why does it matter? Meta's documentation says the category factors into pricing."
+   ]
+  },
+  {
+   "id": "s09", "type": "BOARD", "chapter": 4,
+   "visual": {"kind": "stat", "title": "When Meta changes your category", "stats": [
+    {"value": "1 day", "label": "normal notice before the change", "note": "Meta docs, 20 Dec 2026", "color": "amber"},
+    {"value": "Marketing", "label": "new category, template stays Approved", "note": "Utility that is really promotional", "color": "coral"}
+   ], "footer": "Misuse warning: no notice, instant change"},
+   "lines": [
+    "Here is the part that quietly changes a bill. If Meta decides your Utility template is really marketing, WhatsApp changes the category to Marketing for you.",
+    "Meta says you normally get one day of notice, and the template stays approved, so it keeps sending.",
+    "Businesses that received a misuse warning get no notice, and the change is instant. So never label a promotion as Utility just to get it through. Check your template categories from time to time."
+   ]
+  },
+  {
+   "id": "c5", "type": "CHAPTER", "chapter": 5,
+   "visual": {"num": 5, "title": "Q5: Which module and recipient?"},
+   "lines": ["Chapter 5. Question five. Which module and which recipients?"]
+  },
+  {
+   "id": "p2", "type": "PODCAST", "chapter": 5,
+   "visual": {"path": ["Setup", "Automation", "Workflow Rules"], "actions": [
+    {"cue": 0, "screen": "crm/workflow_rules", "target": "Execute On", "zoom": 1.8},
+    {"cue": 1, "target": "Workflow Rules", "zoom": 1.7},
+    {"cue": 2, "target": "Actions", "zoom": 1.9},
+    {"cue": 3, "target": "Actions", "zoom": 1.5, "at": 0.5},
+    {"cue": 4, "target": "Create Rule", "zoom": 1.8}
+   ]},
+   "lines": [
+    "Question five. Can a rule message anybody? No. A workflow rule belongs to one module, and the Execute On column shows when each rule fires.",
+    "Zoho says approved templates can be appended as actions in Workflow Rules, Blueprint and Journey Builder. The same template, three places.",
+    "The Actions column shows what each rule does.",
+    "Zoho's WhatsApp article shows the step that adds the template only as a screenshot, and its workflow help page does not list WhatsApp among its action types.",
+    "So I cannot read you the exact button label. Look for the WhatsApp option in the actions step of your own rule."
+   ]
+  },
+  {
+   "id": "s10", "type": "CARTOON", "chapter": 5,
+   "visual": {"kind": "story", "beats": [
+    {"pose": "present", "prop": "phone", "text": "Templates go to leads or contacts only", "stamp": "LEADS / CONTACTS", "stamp_color": "teal"},
+    {"pose": "point", "prop": "stack", "text": "Merge fields: only the module you chose"},
+    {"pose": "worried", "prop": "clock", "text": "Nobody wrote in 24 h? Template only", "stamp": "TEMPLATE ONLY", "stamp_color": "amber"}
+   ]},
+   "lines": [
+    "Zoho says templates can only be sent to leads or contacts. The module you pick for the template only changes which data fields are available.",
+    "In the message body, merge fields come only from that module, so a field from another module is not there. Choose the module before you write the message.",
+    "And remember the window rule. If the customer has not written in twenty four hours, an approved template is the only message your rule can send."
+   ]
+  },
+  {
+   "id": "c6", "type": "CHAPTER", "chapter": 6,
+   "visual": {"num": 6, "title": "Q6: What will it cost?"},
+   "lines": ["Chapter 6. Question six. What will it cost?"]
+  },
+  {
+   "id": "s11", "type": "BOARD", "chapter": 6,
+   "visual": {"kind": "stat", "title": "Who charges what", "stats": [
+    {"value": "Credits", "label": "Zoho: messages the company sends", "note": "Setup > Channels > Business Messaging", "color": "teal"},
+    {"value": "Per message", "label": "Meta, since 1 Jul 2025", "note": "Zoho page still says per conversation", "color": "amber"},
+    {"value": "1 Jan 2027", "label": "Meta rate-card update", "note": "USD, INR, IDR cards", "color": "coral"}
+   ], "footer": "No rates quoted. Check Meta's rate card."},
+   "lines": [
+    "Question six. What will it cost? Check before you switch the automation on. Zoho says messages sent by the company are charged, and you buy credits under Setup, Channels, Business Messaging.",
+    "Zoho's page still says Meta charges per conversation. Meta's own documentation says per message, since the first of July, twenty twenty five. For Meta's charges, trust Meta, and open its rate card for your country.",
+    "Meta also lists a rate card update on the first of January, twenty twenty seven, for the dollar, rupee and rupiah cards. Rates move, so check before you promise a budget."
+   ]
+  },
+  {
+   "id": "c7", "type": "CHAPTER", "chapter": 7,
+   "visual": {"num": 7, "title": "Build, test, checklist"},
+   "lines": ["Chapter 7. Build it, test it, and your checklist."]
+  },
+  {
+   "id": "p3", "type": "PODCAST", "chapter": 7,
+   "visual": {"path": ["Setup", "Automation", "Workflow Rules"], "actions": [
+    {"cue": 0, "screen": "crm/workflow_rules", "target": "Create Rule", "zoom": 1.7},
+    {"cue": 1, "target": "Execute On", "zoom": 1.9},
+    {"cue": 2, "target": "Actions", "zoom": 1.9},
+    {"cue": 3, "target": "Status", "zoom": 1.9}
+   ]},
+   "lines": [
+    "Here is the build on the real screen. Workflow Rules, Create Rule, and pick the same module you chose for the template.",
+    "Choose when it runs. Zoho's workflow article lists a record action, a date field value or a score value, and you add conditions if only some records should qualify.",
+    "Add your approved WhatsApp template in the actions step.",
+    "Then test on a sample lead with a phone number you own, and only after that switch the Status toggle on. Never test on real customers."
+   ]
+  },
+  {
+   "id": "s12", "type": "CARTOON", "chapter": 7,
+   "visual": {"kind": "story", "beats": [
+    {"pose": "present", "prop": "laptop", "text": "Blueprint and Journey Builder: same template"},
+    {"pose": "point", "prop": "envelope", "text": "By hand: dropdown next to Send Email"},
+    {"pose": "cheer", "prop": "doc", "text": "One approved template, many places"}
+   ]},
+   "lines": [
+    "Workflow Rules are one place. Zoho says approved templates can also be appended as actions in Blueprint and in Journey Builder. I did not verify their steps, so I will not walk through them.",
+    "For a one off message, open a record, use the dropdown next to Send Email, and choose Send WhatsApp Template.",
+    "In every case it is the same approved template, so the answers in this video apply everywhere."
+   ]
+  },
+  {
+   "id": "s13", "type": "BOARD", "chapter": 7,
+   "visual": {"kind": "checklist", "title": "Before you switch it on", "items": [
+    "Template saved under WhatsApp Notification",
+    "Category chosen honestly",
+    "Wording checked against Meta's reasons",
+    "Meta approved it, rule still off",
+    "Right module, tested with your number",
+    "Budget checked: credits + Meta rate card"
+   ]},
+   "lines": [
+    "Here is your checklist. One, save the template under Setup, Automation, Actions, WhatsApp Notification.",
+    "Two, choose the category honestly, Utility or Marketing.",
+    "Three, check the wording against Meta's rejection reasons.",
+    "Four, wait until Meta approves it, and keep the rule off until then.",
+    "Five, build the rule on the right module and test it with your own number.",
+    "Six, check your budget, Zoho credits and Meta's rate card, before you go live."
+   ]
+  },
+  {
+   "id": "s14", "type": "CARTOON", "chapter": 7,
+   "visual": {"kind": "celebrate2", "top": "WhatsApp automation", "big": "Template first", "sub": "Rule second, bill checked"},
+   "lines": [
+    "That is the whole automation. Approved template first, workflow rule second, and the bill checked before you switch it on.",
+    "If this saved you a failed test, subscribe for more Zoho CRM how tos."
+   ]
+  },
+  {
+   "id": "o1", "type": "OUTRO", "chapter": 7,
+   "visual": {"kind": "outro", "next": "Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)", "badge": "CRM", "badge_sub": "WhatsApp setup", "note": "Check Zoho and Meta pages for your country"},
+   "lines": [
+    "Here is my question for you. Has a WhatsApp template been rejected for you, and what did Meta say? Tell me in the comments.",
+    "Next, watch my Zoho CRM WhatsApp setup video, which shows how to connect your number before any of this works.",
+    "Subscribe for more Zoho how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

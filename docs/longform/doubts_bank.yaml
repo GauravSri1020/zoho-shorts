@@ -31,7 +31,7 @@ apps:
       - {q: "Is WhatsApp integration with Zoho CRM free? (Zoho part yes, Meta charges per template message)", status: open}
       - {q: "What do I need first: Facebook Business Manager, WhatsApp Business account, approved templates?", status: open}
       - {q: "Native CRM WhatsApp channel vs SalesIQ vs Marketplace extensions - which one?", status: open}
-      - {q: "How do I send an automatic WhatsApp message from a CRM workflow?", status: open}
+      - {q: "How do I send an automatic WhatsApp message from a CRM workflow?", status: long, video: zoho-crm-whatsapp-automation}
   zoho_analytics:
     found_in: [Google PAA 5 Dec 2026]
     questions:
@@ -103,7 +103,7 @@ apps:
     questions:
       - {q: "Which Zoho CRM edition do I need for WhatsApp?", status: open}
       - {q: "Do I need Meta Business verification for Zoho CRM WhatsApp?", status: open}
-      - {q: "How do WhatsApp template messages get approved?", status: open}
+      - {q: "How do WhatsApp template messages get approved?", status: long, video: zoho-crm-whatsapp-automation}
   added_2026_12_12:
     found_in: [search results + official/Big-4 pages opened 12 Dec 2026 (EY, KPMG, Zoho e-invoicing page, Zoho blog 11 Dec); not confirmed PAA]
     questions:
@@ -123,8 +123,15 @@ apps:
   added_2026_12_19:
     found_in: [Zoho Community threads + zoho.com/crm/lp/crm-or-bigin + Zoho Books Saudi e-invoicing help page, searched 19 Dec 2026; not confirmed PAA]
     questions:
-      - {q: "I sent a wrong invoice to the customer - how do I fix it? (Zoho Books: invoice can't be edited once Sent / e-invoice pushed; credit note / debit note)", status: open, found: "Zoho Community 'how to reissue new invoice to replace a wrong invoice'"}
-      - {q: "Credit note for a Fatoora-pushed (shipped) invoice asks for a Sales Return first - why?", status: open, found: "Zoho Community 'Credit Note for Shipped and Fatoora pushed invoices'"}
+      - {q: "I sent a wrong invoice to the customer - how do I fix it? (Zoho Books: invoice can't be edited once Sent / e-invoice pushed; credit note / debit note)", status: long, video: zoho-books-wrong-invoice-fix, found: "Zoho Community 'how to reissue new invoice to replace a wrong invoice'"}
+      - {q: "Credit note for a Fatoora-pushed (shipped) invoice asks for a Sales Return first - why?", status: long, video: zoho-books-wrong-invoice-fix, found: "Zoho Community 'Credit Note for Shipped and Fatoora pushed invoices'"}
       - {q: "Bigin or Zoho CRM - which one do I need for a solo business / small team? Can I migrate later?", status: open, found: "Zoho Community 'Bigin or CRM for Solo Business' + zoho.com/crm/lp/crm-or-bigin.html"}
       - {q: "Is Zoho CRM free edition really 3 users? What does Bigin free allow? (verify on pricing page)", status: open, found: "third-party comparison sites, unverified"}
       - {q: "UAE e-invoicing for small businesses: when must a business under AED 50M act?", status: long, video: uae-einvoicing-small-business}
+  added_2026_12_20:
+    found_in: [Zoho Community threads + Zoho Books KB "contact person details missing", searched 20 Dec 2026; not confirmed PAA]
+    questions:
+      - {q: "My Zoho Books recurring invoices are not sent to the customer automatically - why?", status: open, found: "Zoho Community 'bug reccuring invoices not send to customers automatically'; KB: customer needs an email and the same email selected under Email Communications in the recurring profile"}
+      - {q: "Recurring profile says 'Unable to send invoice' - what is wrong?", status: open, found: "Zoho Community thread 'Recurring profile - Unable to send invoice' (template placeholders can block sending)"}
+      - {q: "Recurring invoice profile is Active but the Next Invoice Date passed and nothing was generated - why?", status: open, found: "Zoho Community 'Recurring Invoices not generating - Next Invoice Date has passed despite Active status'"}
+      - {q: "Is Zoho WorkDrive like Google Drive - team storage vs per-user storage?", status: short, video: w1226a-workdrive-vs-google-drive, found: "zoho.com/workplace/transition/google-drive-to-zoho-workdrive.html (vendor framing), Capterra compare"}

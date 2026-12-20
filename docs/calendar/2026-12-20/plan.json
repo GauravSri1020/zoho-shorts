@@ -52,7 +52,8 @@
     "note": "longform-daily run #50 (19 Dec), scheduled 21 Dec 18:30 IST",
     "script": "docs/longform/scripts/zoho-sign-legal-secure.json",
     "publish_at": "2026-12-21T13:00:00Z",
-    "video_id": "LaFAxJb_mFo"
+    "video_id": "LaFAxJb_mFo",
+    "checked": "2026-12-20"
    },
    "shorts": [
     {
@@ -63,7 +64,8 @@
      "hook_clip": "flow/week/w1221a-sign-legal-uae-india_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "in production",
-     "dispatched": "2026-12-19T20:56:25Z"
+     "dispatched": "2026-12-19T20:56:25Z",
+     "checked": "2026-12-20"
     },
     {
      "id": "w1221b-sign-free-plan",
@@ -73,7 +75,8 @@
      "hook_clip": "flow/week/w1221b-sign-free-plan_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "in production",
-     "dispatched": "2026-12-19T20:56:25Z"
+     "dispatched": "2026-12-19T20:56:25Z",
+     "checked": "2026-12-20"
     }
    ]
   },
@@ -82,10 +85,11 @@
    "long": {
     "id": "zoho-crm-whatsapp-automation",
     "title": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
-    "status": "to write",
+    "status": "script ready",
     "script": "docs/longform/scripts/zoho-crm-whatsapp-automation.json",
     "publish_at": "2026-12-22T13:00:00Z",
-    "note": "zoho-crm-whatsapp-setup (hMFbeu6eNjk) was re-made on 19 Dec night and already goes out 20 Dec 12:30 IST, so 22 Dec gets a new long: brain writes it by 21 Dec (research start: docs/longform/research/zoho-crm-whatsapp-free.md + Zoho help on WhatsApp templates in workflow rules). The 2 Shorts of 22 Dec keep pointing to the setup video (live since 20 Dec)."
+    "note": "zoho-crm-whatsapp-setup (hMFbeu6eNjk) was re-made on 19 Dec night and already goes out 20 Dec 12:30 IST, so 22 Dec gets a new long: brain writes it by 21 Dec (research start: docs/longform/research/zoho-crm-whatsapp-free.md + Zoho help on WhatsApp templates in workflow rules). The 2 Shorts of 22 Dec keep pointing to the setup video (live since 20 Dec).",
+    "checked": "2026-12-20"
    },
    "shorts": [
     {
@@ -95,7 +99,8 @@
      "publish_at": "2026-12-22T14:00:00Z",
      "hook_clip": "flow/week/w1222a-crm-whatsapp-before-setup_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-20"
     },
     {
      "id": "w1222b-whatsapp-24-hour-rule",
@@ -104,7 +109,8 @@
      "publish_at": "2026-12-22T16:00:00Z",
      "hook_clip": "flow/week/w1222b-whatsapp-24-hour-rule_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-20"
     }
    ]
   },
@@ -117,7 +123,8 @@
     "note": "made 19 Dec night (keeper), scheduled 23 Dec 18:30 IST",
     "script": "docs/longform/scripts/zatca-wave25-explained.json",
     "publish_at": "2026-12-23T13:00:00Z",
-    "video_id": "3GI6zOb4sZw"
+    "video_id": "3GI6zOb4sZw",
+    "checked": "2026-12-20"
    },
    "shorts": [
     {
@@ -127,7 +134,8 @@
      "publish_at": "2026-12-23T14:00:00Z",
      "hook_clip": "flow/week/w1223a-zatca-wave25-who_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-20"
     },
     {
      "id": "w1223b-zatca-clearance-24h",
@@ -136,7 +144,8 @@
      "publish_at": "2026-12-23T16:00:00Z",
      "hook_clip": "flow/week/w1223b-zatca-clearance-24h_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-20"
     }
    ]
   },
