@@ -100,6 +100,9 @@ jobs:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           claude_code_oauth_token: ${{ secrets.ANTHROPIC_API_KEY == '' && secrets.CLAUDE_CODE_OAUTH_TOKEN || '' }}
           github_token: ${{ github.token }}
+          # 20 Dec 2026: timer.yml starts this run with the Actions token (actor github-actions[bot]); without this line
+          # the action stops at once: "Workflow initiated by non-human actor: github-actions (type: Bot)".
+          allowed_bots: "github-actions"
           prompt: |
             You are the daily content robot of the YouTube channel "GSX Automation" (Zoho how-tos and Zoho / tax news for
             businesses in the Gulf, India and worldwide; goal: views, subscribers, monetization, later leads).

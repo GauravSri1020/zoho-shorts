@@ -39,9 +39,13 @@ jobs:
           now=$(( 10#$(TZ=Asia/Kolkata date +%H) * 60 + 10#$(TZ=Asia/Kolkata date +%M) ))
           m() { echo $(( 10#${1%:*} * 60 + 10#${1#*:} )); }                       # "05:17" -> minutes
           utc() { date -u -d "@$(TZ=Asia/Kolkata date -d "$day $1" +%s)" +%Y-%m-%dT%H:%M:%SZ; }  # IST today -> UTC
-          started() {  # workflow file, IST time, title regex -> runs started (manually or by this timer) since then
-            gh api "repos/$R/actions/workflows/$1/runs?event=workflow_dispatch&per_page=40" \
-              --jq "[.workflow_runs[] | select(.created_at >= \"$(utc "$2")\" and (.display_title | test(\"$3\")))] | length"
+          started() {  # workflow file, IST time, title regex -> 1 if it already runs / ran fine since then (manually or
+                       # by this timer) or failed twice since then, else 0 (= start it: a failed run is tried once more)
+            gh api "repos/$R/actions/workflows/$1/runs?event=workflow_dispatch&per_page=40" --jq "
+              [.workflow_runs[] | select(.created_at >= \"$(utc "$2")\" and (.display_title | test(\"$3\")))]
+              | if (map(select(.conclusion == null or .conclusion == \"success\")) | length) > 0
+                   or (map(select(.conclusion == \"failure\" or .conclusion == \"cancelled\" or .conclusion == \"timed_out\" or .conclusion == \"startup_failure\")) | length) >= 2
+                then 1 else 0 end"
           }
           brain() {
             if [ "$dow" = 6 ]; then gh workflow run daily-robot.yml -R "$R" --ref main -f job=brain -f extra="$PLANNER"; echo "started: brain + weekly planner"
