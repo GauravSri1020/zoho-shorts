@@ -28,7 +28,7 @@
      "publish_at": "2026-12-20T14:00:00Z",
      "hook_clip": "flow/week/w1220a-uae-asp-31-march_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "dispatched": "2026-12-19T20:56:25Z"
     },
     {
@@ -38,7 +38,7 @@
      "publish_at": "2026-12-20T16:00:00Z",
      "hook_clip": "flow/week/w1220b-books-einvoice-cost_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "dispatched": "2026-12-19T20:56:25Z"
     }
    ]
@@ -63,7 +63,7 @@
      "publish_at": "2026-12-21T14:00:00Z",
      "hook_clip": "flow/week/w1221a-sign-legal-uae-india_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "dispatched": "2026-12-19T20:56:25Z",
      "checked": "2026-12-20"
     },
@@ -74,7 +74,7 @@
      "publish_at": "2026-12-21T16:00:00Z",
      "hook_clip": "flow/week/w1221b-sign-free-plan_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "dispatched": "2026-12-19T20:56:25Z",
      "checked": "2026-12-20"
     }
