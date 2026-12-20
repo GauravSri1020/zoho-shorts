@@ -150,6 +150,19 @@ brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
 **Claude 12:15:** this file is kept up to date in BOTH branches: long-videos (the calendar's home) and main (the repo's front
 branch, next to the older chats in docs/sessions); main's docs/HISTORY.md got the 19-20 Dec entry too.
 
+**Gaurav 20 Dec 19:03:** इसमें ना जो तुझे बनाना है ना, फ्लोज, वो बना ले। वो बना के तू इसके फ्लोज डाल के तू सही कर दे इन्हें। और देख लेना पहले से ही ना, ये जनरेटेड तो नहीं है ना। और भी अगर वीडियोस बनानी है तो फ्लोज बना के रख ले अपने पास। कैलेंडर के हिसाब से। और सब कुछ देख ले कि सही चल रहा है ना, जैसे हमने प्लान किया था। लास्ट
+
+**Claude (19:05-19:50):** issues page: only #281 (main robot's daily Short 20261220-0715-2, Zoho Campaigns agentic AI,
+3 Flow clips) was waiting. Not generated before (no new Flow project on Golu Sri or gauravsri069). Made the 3 clips on
+Golu Sri (Omni 1.2 Flash, project "Dec 20 - 19:06", 72 credits), looked at 9 frames each (same teal blazer / seaside look,
+no captions, no thread), uploaded to main jobs/20261220-0715-2/clips (732bcca, SHA-256 checked) -> GSX Automation Shorts
+#445: QA 95 approved, uploaded xZN8L8bry74, scheduled 22 Dec 07:30 IST. #261 + #266 (robot had skipped them: no clips in
+time, old news) closed with the reason. Calendar: all 17 clips of 20-26 Dec already on flow-clips; nothing else waiting.
+Checked: 20 Dec longs live (12:30 WhatsApp setup, 18:30 UAE small business), Short w1220a live 19:30, w1220b 21:30
+scheduled; timer ticking (brain 07:28, keepers 07:30 + 15:xx, weekly-dispatch 08:53 / 12:42 / 16:56); 22 Dec long + Shorts
+built tomorrow from 08:37. FLOW CREDITS: Golu Sri 310 (reset 13 Jan), gauravsri069 60. Next week = 14 hooks x 24 = 336,
+and every daily robot Short = 72 -> not enough for both: Gaurav decides.
+
 ## 2. What was built (branch long-videos unless noted)
 
 - `docs/calendar/README.md` - the whole system. `docs/calendar/2026-12-20/` - week 20-26 Dec: plan.json, PLAN.md, FLOW-CLIPS.md,
