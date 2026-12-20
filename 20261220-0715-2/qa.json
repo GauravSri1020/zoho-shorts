@@ -1,0 +1,30 @@
+{
+ "engine": "flow",
+ "min_score": 70,
+ "min_criterion": 55,
+ "voice": "edge",
+ "tech_problems": [],
+ "scores": {
+  "hook": 95,
+  "avatar": 95,
+  "continuity": 98,
+  "voice": 95,
+  "zoho_screens": 95,
+  "pacing": 96,
+  "captions": 95,
+  "audio": 96,
+  "value": 96,
+  "polish": 96
+ },
+ "overall": 95.0,
+ "issues": [],
+ "approved": true,
+ "fatal": false,
+ "black_frames": [],
+ "voice_changes": [],
+ "blockers": [],
+ "fixes": [
+  "Maintain the current high production standard for all upcoming Zoho AI feature releases."
+ ],
+ "vs_references": "This Short matches the clean multi-tier layout, professional UI screen recordings, and high-pacing standards of the best reference videos in the niche."
+}

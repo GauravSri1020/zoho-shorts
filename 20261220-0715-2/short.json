@@ -1,0 +1,104 @@
+{
+ "title": "Zoho Campaigns Agentic AI: Auto-Generate Dynamic Email Journeys #Shorts",
+ "description": "Zoho Campaigns now supports agentic AI to automate complex email journeys. Learn how to set up AI-powered workflows to segment and send perfectly timed emails automatically.\n\n1. In Zoho Campaigns, navigate to Automation -› Autoresponders -› Create Workflow.\n2. Enable Zia Smart Subject Line & Content Assistant to tailor copy by recipient segment.\n3. Set conditional branches based on engagement score to route contacts automatically.\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dhVnRfaURoeWRwb1BIZHotZjJKVktUbmhLM2Z5elJOUVZlYTUzTmk5bkpqZ253bngtOGhHWlY4SWdxNFRSMWpQakFuYm1QZWdtcFJFZlBKaXE3RUE3dEJHQm1zSlZiWTI2N0doSUxrOXNJeW5ybUNKNFJsRkIyeHZwWG4wdEFsZmJ3djV3SUh5Z2xOMDc3SlpGN3M2MHR1eldqTjQzZ2pmMkl3WG5vTWh0TnRZekJvWGpDTw?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "script": {
+  "title": "Zoho Campaigns Agentic AI: Auto-Generate Dynamic Email Journeys",
+  "hook_text": "Zoho just brought agentic AI to multichannel marketing!",
+  "thumb_text": "Zoho *Agentic AI* Update",
+  "app_label": "Zoho Campaigns",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+    "tts": "Zoho just brought agentic AI to multichannel marketing, transforming how you handle customer engagement.",
+    "card": "Zoho Agentic AI Launch",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+    "tts": "Busy marketing managers waste countless hours every week manually drafting tedious segmented email follow-ups.",
+    "card": "Stop manual drafting",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+    "tts": "Use Zoho's innovative new agentic AI directly within Campaigns to completely automate your subscriber journeys.",
+    "card": "Zoho Campaigns AI Automation",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/getting_started",
+     "click": "Automation",
+     "tip": "Click Automation in the sidebar."
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+    "tts": "First, open your campaigns dashboard and head over to the main automation section to get started.",
+    "card": "Open Automation Section",
+    "screen": {
+     "app": "campaigns",
+     "view": "form",
+     "real": "campaigns/create_workflow",
+     "click": "Create Workflow",
+     "tip": "Select 'Build your own' workflow."
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+    "tts": "Next, activate the new AI-powered assistance features to generate your email content and subject lines quickly.",
+    "card": "Enable AI Assistant",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/workflow_builder",
+     "click": "Email Action",
+     "tip": "AI tailors content by segment."
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+    "tts": "Then, set up intelligent routing rules based on individual engagement scores to guide your contacts.",
+    "card": "Route via Engagement Score",
+    "screen": {
+     "app": "campaigns",
+     "view": "settings",
+     "real": "campaigns/workflow_builder",
+     "click": "Launch",
+     "tip": "AI adjusts send time per recipient."
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+    "tts": "You can now launch complex multi-branch nurture campaigns in just five minutes instead of three whole days.",
+    "card": "Save days of work",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Ensure you have an active Zoho Campaigns account",
+   "Verify your contacts are synced from CRM"
+  ],
+  "description": "Zoho Campaigns now supports agentic AI to automate complex email journeys. Learn how to set up AI-powered workflows to segment and send perfectly timed emails automatically.",
+  "tags": [
+   "Zoho",
+   "ZohoCampaigns",
+   "AgenticAI",
+   "MarketingAutomation",
+   "EmailMarketing",
+   "ZiaAI",
+   "DigitalMarketing",
+   "WorkflowAutomation",
+   "SaaS",
+   "Productivity"
+  ]
+ }
+}

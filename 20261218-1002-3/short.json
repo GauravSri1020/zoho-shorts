@@ -1,0 +1,112 @@
+{
+ "title": "Migrate WhatsApp to Zoho Desk INR Billing Without Losing Number #Shorts",
+ "description": "Migrate your WhatsApp Business account inside Zoho Desk to local INR billing without losing your phone number or chat history. This ensures continuous support operations.\n\n1. In Zoho Desk Setup, navigate to Channels and click Instant Messaging.\n2. Select your active WhatsApp channel and confirm admin authorization inside Meta Business Manager.\n3. Complete the INR migration flow to re-bind your existing number while preserving automated ticket assignment rules.\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMigwFBVV95cUxPczdwbFJMVVpnVVQ4Rk5KbDdma0RpWDFiaWVqemtwbXpBek5tYy1SYTdtWnAtVkNkSVJhMlUyUU5pWVhWbGVTZ05FXzNmZTVjVGRwbnAwdzFsay04UGFvMTlDZTNYaEgyeFU4NFpyaWEwT3B1eXpWUFMwbDZZTGNud1pBZw?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "script": {
+  "title": "Migrate WhatsApp to Zoho Desk INR Billing Without Losing Number",
+  "hook_text": "Zoho Desk WhatsApp billing update",
+  "thumb_text": "Keep *WhatsApp* Number in *Zoho*",
+  "app_label": "Zoho Desk",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho Desk just changed WhatsApp billing. Here is how to keep your number.",
+    "tts": "Zoho Desk just changed WhatsApp billing. Here is how to keep your number.",
+    "card": "WhatsApp Billing Update",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "You risk losing your business chat history during the INR migration.",
+    "tts": "You risk losing your business chat history during the INR migration.",
+    "card": "Avoid Losing Chat History",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "Migrate your WhatsApp account directly inside your Zoho Desk settings.",
+    "tts": "Migrate your WhatsApp account directly inside your Zoho Desk settings.",
+    "card": "Migrate WhatsApp in Desk",
+    "screen": {
+     "app": "desk",
+     "view": "settings",
+     "real": "desk/setup_channels",
+     "click": "Instant Messaging"
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "Go to Channels and select Instant Messaging.",
+    "tts": "Go to Channels and select Instant Messaging.",
+    "card": "Setup > Channels",
+    "screen": {
+     "app": "desk",
+     "view": "settings",
+     "real": "desk/setup_channels",
+     "click": "Instant Messaging"
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Select your active WhatsApp channel and confirm authorization in Meta.",
+    "tts": "Select your active WhatsApp channel and confirm authorization in Meta.",
+    "card": "Authorize Meta Business",
+    "screen": {
+     "app": "desk",
+     "view": "settings",
+     "real": "desk/setup_channels",
+     "click": "WhatsApp"
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Complete the INR migration flow to re-bind your number.",
+    "tts": "Complete the INR migration flow to re-bind your number.",
+    "card": "Complete INR Migration",
+    "screen": {
+     "app": "desk",
+     "view": "settings",
+     "real": "desk/setup_channels",
+     "click": "WhatsApp"
+    }
+   },
+   {
+    "beat": "STEP 4",
+    "say": "Your ticket rules and chat bots remain active throughout the process.",
+    "tts": "Your ticket rules and chat bots remain active throughout the process.",
+    "card": "Preserve Automation Rules",
+    "screen": {
+     "app": "desk",
+     "view": "settings",
+     "real": "desk/setup_automation",
+     "click": "Assignment Rules"
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "You keep your verified number and prevent support ticket failures.",
+    "tts": "You keep your verified number and prevent support ticket failures.",
+    "card": "Business Continuity Secured",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Verify existing WhatsApp Business channel status in Zoho Desk",
+   "Ensure Admin access to Meta Business Manager"
+  ],
+  "description": "Migrate your WhatsApp Business account inside Zoho Desk to local INR billing without losing your phone number or chat history. This ensures continuous support operations.",
+  "tags": [
+   "ZohoDesk",
+   "WhatsAppBusiness",
+   "CustomerSupport",
+   "WhatsAppMigration",
+   "BusinessAutomation",
+   "INRbilling",
+   "Zoho",
+   "TechTips",
+   "CustomerExperience",
+   "SupportTickets"
+  ]
+ }
+}
