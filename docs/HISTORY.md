@@ -17,7 +17,8 @@ by the timer stops after 51 s: claude-code-action refuses an "actor github-actio
   schedule is now only a spare wheel every 2 h. Started by hand once (timer #5, 08:27 IST: brain + keeper already done).
 - Brain #154 (07:28-07:58 IST) did its run: 22 Dec long zoho-crm-whatsapp-automation "script ready", fact-check
   21-23 Dec (w1222b middle lines corrected, hooks untouched), evergreen zoho-books-wrong-invoice-fix in queue/long.
-- Still OPEN: Gaurav's answer on replacing the 4 scheduled Shorts with drifting captions (first goes public 19:30 IST).
+- DECIDED 11:23 IST (Gaurav: "NHI"): the 4 scheduled Shorts with drifting captions stay as they are - do NOT delete or
+  rebuild them. From 22 Dec on every funnel Short is built with the caption fix. Clock alive: timer #11 at 11:20 IST.
 
 ## 20 Dec 2026 05:17 IST - daily brain run (backup branch backup-2026-12-20-daily-run, from main)
 - Fact-check of 21-23 Dec (weekly plan): Zoho Sign pricing/legal pages, ZATCA Wave 25 page (SAR 187,500, 1 Feb 2027; no Wave 26
@@ -44,8 +45,7 @@ Gaurav 01:49: "clips bana ke Flow". Chat: docs/sessions/2026-12-19-weekly-funnel
   voice were in sync). Cause: main's align_to_script spreads the script over whisper's words of the whole track (91 heard
   vs 100 script words). FIX (longform/funnel.py _anchor_captions, funnel builds only, main untouched): every line is timed
   inside its own part (exact part lengths from the join). Tested locally: every caption inside its part.
-- OPEN: the 4 Shorts above were built before the fix (captions drift) - Gaurav decides: replace them (delete the scheduled
-  ones + rebuild) or let them go out. Shorts from 22 Dec on are built with the fix.
+- The 4 Shorts above were built before the fix (captions drift). Gaurav 20 Dec 11:23: keep them (no delete / rebuild).
 
 ## 19 Dec 2026 night (Claude chat in Gaurav's Chrome side panel, 21:10-23:00 IST) - WEEKLY CONTENT CALENDAR + FUNNEL SHORTS
 Full chat + decisions: docs/sessions/2026-12-19-weekly-funnel-system.md. Backups: backup-2026-12-19-long-videos-before-weekly-calendar

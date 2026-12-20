@@ -167,3 +167,4 @@ no keeper at 05:53 (GitHub dropped the schedule), and a timer-started brain is r
 twice an hour, starts what is due, retries a failure once) and daily-robot.yml (run titles, allowed_bots). Started the
 brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
 
+**Gaurav 20 Dec 11:23:** NHI  (= no: keep the 4 scheduled Shorts, do not delete / rebuild them.)
