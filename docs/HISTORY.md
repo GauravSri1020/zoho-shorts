@@ -1,5 +1,12 @@
 # Project history and current status
 
+## 20 Dec 2026 19:05-19:50 IST (same chat) - robot Short #281 clips, health check, Flow credits
+- #281 (main robot's daily Short 20261220-0715-2, 3 Flow clips): made on Golu Sri (72 credits), checked, uploaded to main
+  (732bcca) -> GSX #445 QA 95, xZN8L8bry74 scheduled 22 Dec 07:30 IST. #261 / #266 (skipped by the robot) closed.
+- All good: 20 Dec longs live, w1220a live, w1220b scheduled 21:30, timer ticking, dispatch windows ran.
+- FLOW CREDITS LOW: Golu Sri 310 (resets 13 Jan), gauravsri069 60. Next week's calendar needs 14 hooks = 336 credits and
+  each robot daily Short needs 72 -> both will not fit; Gaurav decides (robot Shorts pause / more credits / fewer Shorts).
+
 ## 20 Dec 2026 07:05-08:00 IST (same chat) - the clock did not tick; fixed
 Gaurav 07:05: "aage ki cheezein banana shuru kar". Found: NO timer run at 05:17 (brain) or 05:53 (keeper) - GitHub
 dropped the new schedule (the GSX Shorts schedule also ran 35 min - 2 h 18 min late or not at all). And a brain started
