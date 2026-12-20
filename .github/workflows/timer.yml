@@ -1,25 +1,25 @@
 # TIMER (19 Dec 2026, Gaurav: "scheduler ka naam badlo, wo sirf schedule kare"). The ONLY file with clock times.
-# It does no work itself: at each time it starts the workflow that does the job.
-#  05:17 IST  daily-robot brain  (research, fact-check of the next 3 calendar days, scripts, report)
-#             on SATURDAY the same run also plans NEXT week's content calendar (docs/calendar/README.md)
-#  05:53 + 15:07 IST  daily-robot keeper (queue -> production when fewer than 3 days are scheduled)
-#  08:37 / 12:37 / 16:37 / 20:37 IST  weekly-dispatch (branch long-videos): makes tomorrow's long video + 2 Shorts
+# It does no work itself: it starts the workflow that does the job.
+# 20 Dec 2026: GitHub dropped the first scheduled times (the 05:17 brain and 05:53 keeper never started; the other
+# scheduled workflow here started up to 2 h late or not at all). So the timer now ticks TWICE AN HOUR and each tick
+# starts what is due and has not been started yet today (IST). A late tick still does the job, a second tick never
+# starts it twice:
+#  brain            from 05:17 IST, once a day (SATURDAY: brain + plan NEXT week's content calendar)
+#  keeper           once from 05:53 IST and once from 15:07 IST
+#  weekly-dispatch  once in each window 08:37 / 12:37 / 16:37 / 20:37 IST (tomorrow's long video + 2 Shorts)
+# Manual run: what = auto (the same check), brain, planner, keeper or dispatch (starts it now).
 # Scheduled workflows only run from the default branch, so this file lives on main.
 name: timer
 on:
   schedule:
-    - cron: "47 23 * * *"   # 05:17 IST  brain (+ weekly planning on Saturday IST)
-    - cron: "23 0 * * *"    # 05:53 IST  keeper
-    - cron: "37 9 * * *"    # 15:07 IST  keeper
-    - cron: "7 3 * * *"     # 08:37 IST  calendar dispatch
-    - cron: "7 7 * * *"     # 12:37 IST  calendar dispatch
-    - cron: "7 11 * * *"    # 16:37 IST  calendar dispatch
-    - cron: "7 15 * * *"    # 20:37 IST  calendar dispatch
+    - cron: "17 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
     inputs:
-      what: {description: "brain, planner (brain + next week's plan), keeper or dispatch", default: "dispatch"}
+      what: {description: "auto, brain, planner (brain + next week's plan), keeper or dispatch", default: "auto"}
 permissions:
   actions: write
+concurrency: {group: timer, cancel-in-progress: false}
 jobs:
   tick:
     runs-on: ubuntu-latest
@@ -32,20 +32,44 @@ jobs:
         docs/calendar/README.md section 3 says (7 long videos + 14 funnel Shorts linked to them, plan.json, PLAN.md,
         shorts/<id>.json, FLOW-CLIPS.md, the first 3 long scripts, the "Flow day" issue for Gaurav).
     steps:
-      - name: Start the job for this time
+      - name: Start what is due
         run: |
-          S="${{ github.event.schedule }}"; W="${{ inputs.what }}"
-          case "$S" in
-            "47 23 * * *") W=brain ;;
-            "23 0 * * *"|"37 9 * * *") W=keeper ;;
-            "7 3 * * *"|"7 7 * * *"|"7 11 * * *"|"7 15 * * *") W=dispatch ;;
-          esac
-          if [ "$W" = brain ] && [ "$(TZ=Asia/Kolkata date +%u)" = 6 ]; then W=planner; fi
-          echo "time: ${S:-manual} -> $W"
+          W="${{ inputs.what }}"; [ -z "$W" ] && W=auto
+          day=$(TZ=Asia/Kolkata date +%F); dow=$(TZ=Asia/Kolkata date +%u)
+          now=$(( 10#$(TZ=Asia/Kolkata date +%H) * 60 + 10#$(TZ=Asia/Kolkata date +%M) ))
+          m() { echo $(( 10#${1%:*} * 60 + 10#${1#*:} )); }                       # "05:17" -> minutes
+          utc() { date -u -d "@$(TZ=Asia/Kolkata date -d "$day $1" +%s)" +%Y-%m-%dT%H:%M:%SZ; }  # IST today -> UTC
+          started() {  # workflow file, IST time, title regex -> runs started (manually or by this timer) since then
+            gh api "repos/$R/actions/workflows/$1/runs?event=workflow_dispatch&per_page=40" \
+              --jq "[.workflow_runs[] | select(.created_at >= \"$(utc "$2")\" and (.display_title | test(\"$3\")))] | length"
+          }
+          brain() {
+            if [ "$dow" = 6 ]; then gh workflow run daily-robot.yml -R "$R" --ref main -f job=brain -f extra="$PLANNER"; echo "started: brain + weekly planner"
+            else gh workflow run daily-robot.yml -R "$R" --ref main -f job=brain; echo "started: brain"; fi
+          }
+          keeper()   { gh workflow run daily-robot.yml -R "$R" --ref main -f job=keeper; echo "started: keeper"; }
+          dispatch() { gh workflow run weekly-dispatch.yml -R "$R" --ref long-videos; echo "started: weekly-dispatch"; }
+          echo "IST $day $(TZ=Asia/Kolkata date +%H:%M) (day $dow), what=$W, event=${{ github.event_name }} ${{ github.event.schedule }}"
           case "$W" in
-            brain)    gh workflow run daily-robot.yml -R "$R" --ref main -f job=brain ;;
-            planner)  gh workflow run daily-robot.yml -R "$R" --ref main -f job=brain -f extra="$PLANNER" ;;
-            keeper)   gh workflow run daily-robot.yml -R "$R" --ref main -f job=keeper ;;
-            dispatch) gh workflow run weekly-dispatch.yml -R "$R" --ref long-videos ;;
+            brain) brain ;;
+            planner) dow=6; brain ;;
+            keeper) keeper ;;
+            dispatch) dispatch ;;
+            auto)
+              if [ $now -ge $(m 05:17) ]; then
+                if [ "$(started daily-robot.yml 00:00 brain)" = 0 ]; then brain; else echo "brain: already started today"; fi
+              fi
+              for k in 15:07 05:53; do
+                if [ $now -ge $(m $k) ]; then
+                  if [ "$(started daily-robot.yml $k keeper)" = 0 ]; then keeper; else echo "keeper: already started since $k"; fi
+                  break
+                fi
+              done
+              for d in 20:37 16:37 12:37 08:37; do
+                if [ $now -ge $(m $d) ]; then
+                  if [ "$(started weekly-dispatch.yml $d .)" = 0 ]; then dispatch; else echo "dispatch: already started since $d"; fi
+                  break
+                fi
+              done ;;
             *) echo "unknown: $W"; exit 1 ;;
           esac

@@ -5,6 +5,8 @@
 #  - keeper (05:53 + 15:07 IST, no AI): keeps >= 3 days scheduled by moving ready scripts out of the queue.
 # Scheduled workflows only run from the default branch, so this file lives on main.
 name: daily-robot
+# 20 Dec 2026: the run title says brain / keeper, so the timer can see what already ran today.
+run-name: "daily-robot ${{ inputs.job || github.event_name }}"
 on:
   # 19 Dec 2026: the clock times moved to timer.yml (Gaurav: one scheduler that only schedules). timer.yml starts
   # this workflow at 05:17 IST (brain; Saturday = brain + next week's content calendar) and 05:53 / 15:07 IST (keeper).
