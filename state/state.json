@@ -878,7 +878,9 @@
    "pillar": "trending",
    "engine": "flow",
    "job": "20261220-0715-2",
-   "created": "2026-12-20T07:21:10"
+   "created": "2026-12-20T07:21:10",
+   "video_id": "xZN8L8bry74",
+   "publish_at": "2026-12-22T07:30:00+05:30"
   }
  },
  "slots": [
@@ -1287,6 +1289,13 @@
    "minute": 1290,
    "video_id": "kj9SHu_vQLc",
    "title": "Migrate WhatsApp to Zoho Desk INR Billing Without Losing Number #Shorts"
+  },
+  {
+   "date": "2026-12-22",
+   "window": "07:30",
+   "minute": 450,
+   "video_id": "xZN8L8bry74",
+   "title": "Zoho Campaigns Agentic AI: Auto-Generate Dynamic Email Journeys #Shorts"
   }
  ],
  "failures": {},
@@ -1298,8 +1307,8 @@
  "photo_scenes": [],
  "photo_agent_error": "RuntimeError: image model unavailable: 404 NOT_FOUND. {'error': {'code': 404, 'm",
  "look_index": 74,
- "status_issue": 282,
- "status_line": "PIPELINE ideas=3 clips=1 editing=0 qa_failed=0 scheduled=0 published=58 total=58 today=0 next=-",
+ "status_issue": 283,
+ "status_line": "PIPELINE ideas=3 clips=0 editing=0 qa_failed=0 scheduled=1 published=58 total=59 today=0 next=2026-12-22T07:30",
  "rotation": {
   "claude_wealth": 21,
   "claude_wealth_industry": 16,
