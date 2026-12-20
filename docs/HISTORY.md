@@ -11,6 +11,12 @@ by the timer stops after 51 s: claude-code-action refuses an "actor github-actio
 - Tested offline (fake gh) and live: timer #3 started brain #151 (failed: bot actor) + keeper #152; after the fix timer #4
   started brain #154 - Claude Code running (claude-sonnet-5-5). Issue #279 closed with the reason.
 - The brain writes the 22 Dec long (zoho-crm-whatsapp-automation, due within 4 days); 25 + 26 Dec on the next days.
+- 08:00-08:30: still NO scheduled run of any workflow here since 23:58 UTC (timer :17/:47 ticks, GSX 00:40 + 01:47,
+  dedupe 01:15 all missing). main ccd9aeb: the timer keeps ITSELF going - job "tick", then job "clock" sleeps 25 min and
+  starts the next timer run (concurrency timer-clock: one clock at a time, so the chain cannot multiply); the GitHub
+  schedule is now only a spare wheel every 2 h. Started by hand once (timer #5, 08:27 IST: brain + keeper already done).
+- Brain #154 (07:28-07:58 IST) did its run: 22 Dec long zoho-crm-whatsapp-automation "script ready", fact-check
+  21-23 Dec (w1222b middle lines corrected, hooks untouched), evergreen zoho-books-wrong-invoice-fix in queue/long.
 - Still OPEN: Gaurav's answer on replacing the 4 scheduled Shorts with drifting captions (first goes public 19:30 IST).
 
 ## 20 Dec 2026 05:17 IST - daily brain run (backup branch backup-2026-12-20-daily-run, from main)

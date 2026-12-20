@@ -41,10 +41,11 @@ Flow credits are spent once: a clip is never remade because a script changed. Wh
 
 ## 3. Who does what, when (all times IST; clock = .github/workflows/timer.yml on main)
 
-The timer ticks twice an hour (:17 and :47 UTC) and each tick starts what is DUE and not yet started today
-(GitHub dropped the fixed 05:17 / 05:53 runs on 20 Dec). So the times below are "from" times: a dropped tick only
-makes a job a little later, never skips it, and a job that failed is tried once more. Manual: Actions > timer >
-Run workflow (auto = the same check; brain / planner / keeper / dispatch = start that now).
+The timer keeps itself going: every run does one tick, waits 25 minutes (job "clock") and starts the next run
+(GitHub's own schedule dropped every run on 20 Dec morning; it is now only a spare wheel every 2 h that restarts
+the chain). Each tick starts what is DUE and not yet started today, so the times below are "from" times: a late tick
+only makes a job a little later, never skips it, and a job that failed is tried once more. Manual: Actions > timer >
+Run workflow (auto = tick + keep the clock going; brain / planner / keeper / dispatch = start only that, now).
 
 | When | Who | What |
 |---|---|---|
