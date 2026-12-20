@@ -130,6 +130,22 @@ the FLOW-CLIPS.md paths (3 per commit - a 14-clip commit failed "file is too lar
 (9 frames): w1220b had a red thread on the wrist and w1221a had burned-in captions -> both retaken and replaced. Then timer
 (what=dispatch) -> weekly-dispatch #3 -> funnel-shorts #2-#5 (Sun + Mon Shorts). The 14 Shorts are now flow.locked = true.
 
+**Claude 03:10:** asked whether to delete the 4 scheduled Shorts (captions drift, built before the fix) and rebuild them.
+
+**Gaurav 20 Dec 07:05:** आगे की चीज़ें बनाना शुरू कर।
+
+**Claude (07:05-08:00):** (no answer on the 4 Shorts -> left as they are.) Found the clock had not ticked: no brain at 05:17,
+no keeper at 05:53 (GitHub dropped the schedule), and a timer-started brain is refused as a bot. Fixed timer.yml (ticks
+twice an hour, starts what is due, retries a failure once) and daily-robot.yml (run titles, allowed_bots). Started the
+brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
+
+**Gaurav 20 Dec 11:23:** NHI  (= no: keep the 4 scheduled Shorts, do not delete / rebuild them.)
+
+**Gaurav 20 Dec 11:38:** इस चाय का बैकअप लेके रख ले  (= "is chat ka backup leke rakh le": save this chat.)
+
+**Claude 11:40:** this file made complete: all of Gaurav's messages + Claude's 20 Dec answers word for word (section 4); copy sent into the chat as a file too.
+
+
 ## 2. What was built (branch long-videos unless noted)
 
 - `docs/calendar/README.md` - the whole system. `docs/calendar/2026-12-20/` - week 20-26 Dec: plan.json, PLAN.md, FLOW-CLIPS.md,
@@ -146,25 +162,138 @@ the FLOW-CLIPS.md paths (3 per commit - a 14-clip commit failed "file is too lar
 - `longform/keeper.py`: days with a calendar long video count as covered (no second long video that day).
 - `docs/longform/DAILY.md` (top), old `docs/longform/calendar` (items from 20 Dec = superseded), queue/long: sign + analytics moved
   into the plan. HISTORY.md top entry.
-- main: `.github/workflows/timer.yml` = the only clock (brain 05:17, Saturday = brain + next week's plan, keeper 05:53/15:07,
-  dispatch 08:37/12:37/16:37/20:37 IST); `daily-robot.yml` lost its cron, its prompt knows the weekly calendar.
+- main: `.github/workflows/timer.yml` = the only clock. 20 Dec: it keeps ITSELF going (tick, 25 min "clock", next run; GitHub's
+  schedule every 2 h only as spare wheel) and each tick starts what is due today (brain from 05:17, Saturday = brain + next
+  week's plan; keeper from 05:53 / 15:07; dispatch once per window 08:37/12:37/16:37/20:37 IST); a failed job is tried once
+  more. `daily-robot.yml`: no cron, run titles "daily-robot brain|keeper", allowed_bots github-actions, prompt knows the calendar.
+- `longform/funnel.py` 20 Dec: captions timed inside each part (`_anchor_captions`) - the first 4 Shorts (20 + 21 Dec) were built
+  before this fix and keep slightly early captions (Gaurav: keep them).
 - Archive: one-off folders longform/d05, jh24, nvidia24, prototype, trend (no code or workflow uses them) -> branch archive-unused-2026-12 (a separate repo needs the GitHub link; docs/ARCHIVE.md).
 
-## 3. Open / next steps
-1. DONE 20 Dec 02:40 IST: all 17 clips (3 universal CTA + 14 hooks) on branch flow-clips; Sun + Mon Shorts dispatched.
-2. After each Short is live: Related video = the day's long video (Studio; the API cannot).
-3. Brain token must stay valid (CLAUDE_CODE_OAUTH_TOKEN / ANTHROPIC_API_KEY secret), else no fact-checks and no scripts for 25 + 26 Dec.
-4. zoho-crm-whatsapp-setup was re-made and goes out 20 Dec 12:30 IST; 22 Dec has the new long zoho-crm-whatsapp-automation (brain writes it).
+## 3. Open / next steps (state 20 Dec 11:40 IST)
+1. DONE: 17 Flow clips on flow-clips; Shorts 20 + 21 Dec scheduled (9m8UE3JrtbM, kfsJ-LX2WE4, qgFDVsQOQXQ, rVSWEPjDtsU), kept as
+   they are (Gaurav "NHI"). 22 Dec long script written by the brain (#154). Clock running (timer #11 at 11:20 IST).
+2. Gaurav: after each Short is live, Related video = the day's long video (Studio; the API cannot).
+3. Automatic: 21 Dec from 08:37 IST -> 22 Dec long + 2 Shorts; brain writes 25 + 26 Dec longs on 21 / 22 Dec; Saturday 26 Dec
+   the brain plans 27 Dec - 2 Jan -> Flow day issue for Gaurav (382 Flow credits left on Golu Sri, reset 13 Jan).
+4. Brain token must stay valid (ANTHROPIC_API_KEY / CLAUDE_CODE_OAUTH_TOKEN secret) - it worked on 20 Dec.
 5. Ideas not done yet: end screens / pinned comments via a Studio session; playlists per series; "Zoho setup help" line in
    descriptions (needs Gaurav's contact link).
 
-**Claude 03:10:** asked whether to delete the 4 scheduled Shorts (captions drift, built before the fix) and rebuild them.
+## 4. Claude's answers on 20 Dec, word for word (the answers of 19 Dec night are shortened in section 1)
 
-**Gaurav 20 Dec 07:05:** आगे की चीज़ें बनाना शुरू कर।
+### 20 Dec ~01:40 (after "ये अच्छा लगा ... कलर ... मिक्स")
 
-**Claude (07:05-08:00):** (no answer on the 4 Shorts -> left as they are.) Found the clock had not ticked: no brain at 05:17,
-no keeper at 05:53 (GitHub dropped the schedule), and a timer-started brain is refused as a bot. Fixed timer.yml (ticks
-twice an hour, starts what is due, retries a failure once) and daily-robot.yml (run titles, allowed_bots). Started the
-brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
+पूरा system अब GitHub पर चल रहा है। Shorts का frame वही पुराना है, बस रंग अब हर Short में अलग होंगे।
 
-**Gaurav 20 Dec 11:23:** NHI  (= no: keep the 4 scheduled Shorts, do not delete / rebuild them.)
+**रंग:** हर Short का अपना रंग-set होगा: background, STEP badge, board, hook box और cover, सब उसी में। रंग Flow वाली hook clip के रंगों से मिलाकर चुने जाते हैं, और एक दिन के दोनों Shorts के रंग कभी एक जैसे नहीं होंगे। "Colour test (forest theme).jpg" में एक उदाहरण है।
+
+**GitHub पर क्या गया:** GitHub अब भी इस चैट से नहीं जुड़ा था, इसलिए मैंने सब कुछ GitHub के web पेज से डाला। हर फ़ाइल जाँची है, GitHub पर अब वही है जो मैंने यहाँ बनाया था।
+- **Calendar:** 20-26 Dec का content calendar, 14 Shorts, और सारे rules।
+- **Scheduler:** `timer` अब अकेली घड़ी है।
+  - सुबह 5:17 बजे brain चलेगा, और शनिवार को अगले हफ्ते की planning भी करेगा।
+  - दिन में 4 बार dispatcher चलेगा, जो अगले दिन की long video और Shorts बनवाता है।
+- **Test:** मैंने timer एक बार हाथ से चलाया, dispatcher ठीक चला। उसने "Flow clips missing" नाम का issue भी बना दिया, जिसमें लिखा है कि कौन-सी clips चाहिए।
+- **Archive:** 5 फ़ालतू folders branch `archive-unused-2026-12` में चले गए। अलग repo GitHub जुड़े बिना नहीं बन सकता था। किसी folder को वापस लाने का तरीका `docs/ARCHIVE.md` में लिखा है।
+- **चैट और history:** `docs/sessions/2026-12-19-weekly-funnel-system.md` और `docs/HISTORY.md` में सेव हैं।
+
+**Long videos (YouTube Studio में देखा):**
+- 20 Dec: UAE small business (शाम 6:30) और WhatsApp setup (दोपहर 12:30)। WhatsApp वाली video रात में दोबारा बनी और 20 Dec पर लग गई।
+- 21 Dec: Zoho Sign
+- 22 Dec: WhatsApp वाली video 20 Dec को निकल चुकी है, इसलिए इस दिन एक नई long video रखी है: WhatsApp automation। इसकी script brain आज लिखेगा।
+- 23 Dec: ZATCA
+- 24 Dec: Analytics
+- 25 और 26 Dec की scripts brain 23-24 Dec तक लिखेगा।
+
+**आपका काम:**
+1. "FLOW-CLIPS 20-26 Dec.md" से clips बनाइए: 3 CTA clips (सिर्फ़ एक बार) और 14 hook clips। इन्हें `flow-clips` branch पर फ़ाइल में लिखे path पर डालिए।
+2. रविवार के Shorts के लिए clips शाम 4:30 बजे तक डाल दें, तो वो 7:30 और 9:30 बजे निकल जाएँगे।
+3. हर Short live होने के बाद Studio में उसका Related video उस दिन की long video पर set करें।
+
+सुबह 5:17 का brain run बताएगा कि Claude token ठीक है या नहीं। अगर token फिर revoke हुआ, तो 22, 25 और 26 Dec की scripts नहीं बनेंगी। तब मुझे बताइए, मैं token का issue देखूँगा।
+
+### 20 Dec 01:46 (after "git नहीं हो रहा तो API से डाल")
+
+API की ज़रूरत नहीं पड़ी, सब कुछ पहले ही GitHub पर पहुँच चुका है। GitHub connect नहीं हो रहा था, इसलिए मैंने वही काम GitHub के web पेज से किया, जो आपके Chrome में पहले से logged in है। फिर हर फ़ाइल का checksum मिलाकर पक्का किया कि GitHub पर बिल्कुल वही गया जो यहाँ बना था।
+
+GitHub पर अभी के आख़िरी commits:
+- **long-videos:** `520920c` archive, `f133bcc`, `0b0851a`, `4dced97` (पूरा calendar, funnel Shorts, रंग, scheduler के हिस्से)
+- **main:** `171a0fc` timer, `84ea972` (पुराने frame में रंग वाला बदलाव)
+- **Test:** timer → weekly-dispatch चलाया, दोनों सफल रहे। "Flow clips missing" वाला issue भी बन गया।
+
+आगे भी अगर connect न हो, तो अगली चैट इसी तरीके से काम डाल सकती है। इसके लिए repo में `apply-patch` workflow रख दिया है, जो बड़े बदलाव web पेज से लगा देता है।
+
+GitHub का कोई token या password चैट में मत भेजना। मुझे उसकी ज़रूरत नहीं है, और चैट में डालना सुरक्षित नहीं है। आगे connect करना हो, तो claude.ai पर Settings → Connectors → GitHub से आप ख़ुद कर लीजिए। उससे काम बस तेज़ होगा, ज़रूरी नहीं है।
+
+अब बस Flow clips बनाकर `flow-clips` branch पर डालनी हैं, बाकी सब अपने-आप चलेगा।
+
+### 20 Dec ~03:10 (after "Close बना के flow" = make the Flow clips)
+
+पूरे हफ्ते की 17 Flow clips बन गईं और GitHub पर डाल दी हैं। आज और कल के 4 Shorts भी बनकर YouTube पर scheduled हैं, पर उनमें एक गड़बड़ी है, जिस पर आपका फ़ैसला चाहिए (नीचे)।
+
+**Clips:**
+- Golu Sri account पर 3 CTA और 14 hook clips बनीं। Veo 3.1 Fast अब Flow में नहीं मिलता, इसलिए Omni 1.2 Flash इस्तेमाल किया।
+- 456 credits लगे, 382 बचे हैं।
+- हर clip को फ़्रेम-दर-फ़्रेम देखा। 2 दोबारा बनानी पड़ीं:
+  - w1220b में हाथ पर लाल धागा था।
+  - w1221a में वीडियो के अंदर ही captions छप गए थे।
+- सभी `flow-clips` branch पर सही नाम से हैं, और checksum मिलाकर पक्का किया कि GitHub पर वही files गईं।
+
+**YouTube पर scheduled Shorts:**
+
+| Short | कब |
+|---|---|
+| UAE ASP 31 March | आज शाम 7:30 |
+| Books e-invoice cost | आज रात 9:30 |
+| Zoho Sign legal | कल शाम 7:30 |
+| Zoho Sign free plan | कल रात 9:30 |
+
+चारों ने सारी जाँच पास की और custom thumbnail भी लग गया। Flow clip में वो सही line बोल रहे हैं या नहीं, ये सिर्फ़ पहले Short (UAE ASP) के log में देखा, वहाँ सही निकला।
+
+**गड़बड़ी:** बने हुए Shorts देखे तो captions आवाज़ से 4.6 सेकंड तक आगे चल रहे थे। आख़िरी STEP board पर ही "link is right below" लिखा आ जाता है। तस्वीर और आवाज़ आपस में सही हैं, गड़बड़ सिर्फ़ captions की timing में है।
+- मैंने ठीक कर दिया है: अब हर line के captions उसी हिस्से के अंदर रहते हैं जहाँ वो line बोली जाती है।
+- Fix सिर्फ़ इन funnel Shorts पर लगा है, आपके रोज़ वाले Shorts का code नहीं छुआ।
+- यहाँ 2 Shorts बनाकर जाँचा, captions सही आए। ये GitHub पर है, तो 22 Dec से हर Short सही बनेगा।
+
+आपके लिए: हर Short live होने के बाद Studio में उसका Related video उस दिन की long video पर लगाना है।
+
+ऊपर के 4 Shorts पुराने code से बने हैं, इसलिए उनमें captions आगे-पीछे हैं। आप कहें तो मैं इन्हें ठीक captions के साथ दोबारा बनाकर उसी समय पर scheduled कर दूँ। इसके लिए Studio से चारों scheduled Shorts हमेशा के लिए delete करने होंगे, ये वापस नहीं होगा। पहला Short आज शाम 7:30 बजे है, उससे पहले बताइए।
+
+क्या मैं आपके YouTube channel से ये 4 scheduled Shorts delete करके इन्हें दोबारा बनाऊँ?
+
+### 20 Dec ~08:55 (after "आगे की चीज़ें बनाना शुरू कर")
+
+GitHub की अपनी घड़ी आज सुबह चली ही नहीं, इसलिए कुछ नहीं बन रहा था। मैंने timer ठीक किया और brain चलाया: 22 Dec की long video की script तैयार है, और आगे का काम अब अपने-आप चल रहा है।
+
+**क्या गड़बड़ थी:**
+- सुबह 5:17 पर brain (जो scripts लिखता है) और 5:53 पर keeper शुरू ही नहीं हुए। रात 23:58 UTC के बाद इस repo का कोई भी scheduled workflow नहीं चला। Repo के बाकी scheduled workflows भी 35 मिनट से 2 घंटे देर से चल रहे थे या चूक रहे थे।
+- दूसरी गड़बड़: timer जब brain को चलाता, तो Claude वाला step उसे bot मानकर 51 सेकंड में रोक देता। मतलब पुराना timer चल भी जाता, तो brain फिर भी नहीं चलता।
+
+**क्या ठीक किया:**
+- **Brain:** अब timer के start करने पर भी चलता है।
+- **Timer:** अब GitHub की घड़ी पर निर्भर नहीं है। हर run अपना काम करके 25 मिनट रुकता है और अगला run ख़ुद शुरू कर देता है। एक वक़्त पर एक ही timer चलता है, इसलिए ये बेकाबू नहीं हो सकता।
+- **देर होने पर:** timer हर बार देखता है कि आज का कौन-सा काम बाकी है और वही शुरू करता है। देर हुई तो काम बस थोड़ा लेट होगा, छूटेगा नहीं, और किसी काम के fail होने पर वो एक बार फिर चलाया जाता है।
+- **Backup:** GitHub की अपनी schedule अब बस हर 2 घंटे का backup है। ये उसी हालत के लिए है जब timer की chain कभी टूट जाए।
+- **जाँच:** मैंने इसे live देखा। 8:27 वाले run ने 25 मिनट बाद अगला run ख़ुद शुरू किया, और उसने 8:53 पर weekly-dispatch चलाया।
+
+**Brain ने क्या बनाया (7:28–7:58):**
+- 22 Dec की long video (Zoho CRM WhatsApp automation) की script तैयार है।
+- 21 से 23 Dec की videos के facts दोबारा जाँचे। 22 Dec के एक Short (WhatsApp 24-घंटे वाला नियम) के बीच वाले हिस्से की 2 lines ठीक कीं, Flow hook नहीं छुआ।
+- Queue में एक extra long video रखी है (Zoho Books में गलत invoice कैसे ठीक करें)।
+
+**आगे अपने-आप होगा:**
+- कल (21 Dec) सुबह 8:37 के बाद 22 Dec की long video और उसके 2 Shorts बनकर schedule होंगे।
+- 25 और 26 Dec की scripts brain अगले दिनों में लिखेगा।
+- शनिवार 26 Dec को brain अगले हफ्ते का calendar बनाएगा, फिर Flow clips वाला दिन आएगा।
+
+कल रात वाले सवाल का जवाब नहीं मिला, इसलिए वो 4 Shorts वैसे ही scheduled हैं। उनके captions आवाज़ से आगे-पीछे चलते हैं, और पहला Short आज शाम 7:30 बजे live होगा। बदलने के लिए Studio से चारों को delete करना पड़ेगा, और delete वापस नहीं होता।
+
+क्या मैं आपके YouTube channel से ये 4 scheduled Shorts delete करके इन्हें सही captions के साथ दोबारा बनाऊँ?
+
+### 20 Dec 11:25 (after "NHI")
+
+ठीक है, चारों Shorts वैसे ही रहेंगे, कुछ delete या दोबारा नहीं बनेगा। आपका ये फ़ैसला GitHub पर history और सेव की हुई चैट में लिख दिया है, ताकि अगली चैट या brain इन्हें न छेड़े।
+
+इनके पुराने code से बने होने का असर ये है: आख़िरी हिस्सों में captions आवाज़ से कुछ सेकंड आगे चलेंगे। Video और आवाज़ आपस में ठीक हैं। 22 Dec से हर Short के captions सही बनेंगे।
+
+Timer की घड़ी अपने-आप चल रही है, अभी 11 बजे वाला 11वाँ run चल रहा है।
