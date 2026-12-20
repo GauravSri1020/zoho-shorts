@@ -157,3 +157,13 @@ the FLOW-CLIPS.md paths (3 per commit - a 14-clip commit failed "file is too lar
 4. zoho-crm-whatsapp-setup was re-made and goes out 20 Dec 12:30 IST; 22 Dec has the new long zoho-crm-whatsapp-automation (brain writes it).
 5. Ideas not done yet: end screens / pinned comments via a Studio session; playlists per series; "Zoho setup help" line in
    descriptions (needs Gaurav's contact link).
+
+**Claude 03:10:** asked whether to delete the 4 scheduled Shorts (captions drift, built before the fix) and rebuild them.
+
+**Gaurav 20 Dec 07:05:** आगे की चीज़ें बनाना शुरू कर।
+
+**Claude (07:05-08:00):** (no answer on the 4 Shorts -> left as they are.) Found the clock had not ticked: no brain at 05:17,
+no keeper at 05:53 (GitHub dropped the schedule), and a timer-started brain is refused as a bot. Fixed timer.yml (ticks
+twice an hour, starts what is due, retries a failure once) and daily-robot.yml (run titles, allowed_bots). Started the
+brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
+

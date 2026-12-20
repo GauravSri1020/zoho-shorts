@@ -1,5 +1,18 @@
 # Project history and current status
 
+## 20 Dec 2026 07:05-08:00 IST (same chat) - the clock did not tick; fixed
+Gaurav 07:05: "aage ki cheezein banana shuru kar". Found: NO timer run at 05:17 (brain) or 05:53 (keeper) - GitHub
+dropped the new schedule (the GSX Shorts schedule also ran 35 min - 2 h 18 min late or not at all). And a brain started
+by the timer stops after 51 s: claude-code-action refuses an "actor github-actions (Bot)".
+- main cfb719c + 2ccdae8 (uploaded through the web page, checked identical): timer.yml ticks at :17 and :47 every hour,
+  each tick starts what is due and not started yet today (brain from 05:17, keeper from 05:53 and 15:07, weekly-dispatch
+  once per window from 08:37 / 12:37 / 16:37 / 20:37 IST); a failed job is tried once more, never more. daily-robot.yml:
+  run-name "daily-robot brain|keeper" (so the timer can see what ran) + allowed_bots: "github-actions".
+- Tested offline (fake gh) and live: timer #3 started brain #151 (failed: bot actor) + keeper #152; after the fix timer #4
+  started brain #154 - Claude Code running (claude-sonnet-5-5). Issue #279 closed with the reason.
+- The brain writes the 22 Dec long (zoho-crm-whatsapp-automation, due within 4 days); 25 + 26 Dec on the next days.
+- Still OPEN: Gaurav's answer on replacing the 4 scheduled Shorts with drifting captions (first goes public 19:30 IST).
+
 ## 20 Dec 2026 01:50-03:10 IST (same chat) - FLOW DAY done by Claude, first 4 funnel Shorts scheduled, caption fix
 Gaurav 01:49: "clips bana ke Flow". Chat: docs/sessions/2026-12-19-weekly-funnel-system.md.
 - Flow on Golu Sri (flow.google.com/u/1), project "Dec 20 - 01:50": Video / Ingredients / 9:16 / Omni 1.2 Flash / 720p / 8 s

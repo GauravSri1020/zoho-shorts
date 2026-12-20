@@ -41,6 +41,11 @@ Flow credits are spent once: a clip is never remade because a script changed. Wh
 
 ## 3. Who does what, when (all times IST; clock = .github/workflows/timer.yml on main)
 
+The timer ticks twice an hour (:17 and :47 UTC) and each tick starts what is DUE and not yet started today
+(GitHub dropped the fixed 05:17 / 05:53 runs on 20 Dec). So the times below are "from" times: a dropped tick only
+makes a job a little later, never skips it, and a job that failed is tried once more. Manual: Actions > timer >
+Run workflow (auto = the same check; brain / planner / keeper / dispatch = start that now).
+
 | When | Who | What |
 |---|---|---|
 | 05:17 daily | brain (daily-robot) | Fact-check every video of the next 3 days in the current plan: open the sources again; if a fact changed, fix the long script or the Short's middle and write `"checked": "<date>"` on the item. If a Short's HOOK became wrong, set its status `blocked: <why>` and say it in the Daily report. Write the long scripts with status `to write` that are due within 4 days (script-writer agent, validate, test render, look at stills), then set `script ready`. Never dispatch calendar videos yourself. |
