@@ -1,29 +1,32 @@
 # TIMER (19 Dec 2026, Gaurav: "scheduler ka naam badlo, wo sirf schedule kare"). The ONLY file with clock times.
 # It does no work itself: it starts the workflow that does the job.
-# 20 Dec 2026: GitHub dropped the first scheduled times (the 05:17 brain and 05:53 keeper never started; the other
-# scheduled workflow here started up to 2 h late or not at all). So the timer now ticks TWICE AN HOUR and each tick
-# starts what is due and has not been started yet today (IST). A late tick still does the job, a second tick never
-# starts it twice:
+# 20 Dec 2026: GitHub's own clock is not reliable here: the 05:17 brain and 05:53 keeper never started, the other
+# scheduled workflows of this repo started 35 min - 2 h 18 min late or not at all, and no timer tick came at all.
+# So the timer keeps ITSELF going: every run does one tick and then (job "clock") waits 25 minutes and starts the next
+# timer run. GitHub's schedule below is only the spare wheel that restarts the chain if it ever stops. Each tick starts
+# what is due and has not been started yet today (IST) - a late tick still does the job, a second tick never starts
+# it twice, a failed job is tried once more:
 #  brain            from 05:17 IST, once a day (SATURDAY: brain + plan NEXT week's content calendar)
 #  keeper           once from 05:53 IST and once from 15:07 IST
 #  weekly-dispatch  once in each window 08:37 / 12:37 / 16:37 / 20:37 IST (tomorrow's long video + 2 Shorts)
-# Manual run: what = auto (the same check), brain, planner, keeper or dispatch (starts it now).
+# Only one clock can wait at a time (concurrency), so the chain can never multiply.
+# Manual run: what = auto (tick + keep the clock going), brain, planner, keeper or dispatch (starts only that, now).
 # Scheduled workflows only run from the default branch, so this file lives on main.
 name: timer
+run-name: "timer ${{ inputs.what || 'auto' }}"
 on:
   schedule:
-    - cron: "17 * * * *"
-    - cron: "47 * * * *"
+    - cron: "17 */2 * * *"   # spare wheel only (see above)
   workflow_dispatch:
     inputs:
       what: {description: "auto, brain, planner (brain + next week's plan), keeper or dispatch", default: "auto"}
 permissions:
   actions: write
-concurrency: {group: timer, cancel-in-progress: false}
 jobs:
   tick:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency: {group: timer-tick, cancel-in-progress: false}
     env:
       GH_TOKEN: ${{ github.token }}
       R: ${{ github.repository }}
@@ -77,3 +80,21 @@ jobs:
               done ;;
             *) echo "unknown: $W"; exit 1 ;;
           esac
+
+  clock:
+    needs: tick
+    if: always() && (github.event_name == 'schedule' || inputs.what == 'auto' || inputs.what == '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency: {group: timer-clock, cancel-in-progress: false}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Wait 25 minutes, then start the next tick
+        run: |
+          sleep 1500
+          for i in 1 2 3 4 5; do
+            gh workflow run timer.yml -R "${{ github.repository }}" --ref main -f what=auto && { echo "next tick started"; exit 0; }
+            sleep $((i * 20))
+          done
+          echo "::error::could not start the next tick - GitHub's schedule (spare wheel) restarts the clock"; exit 1
