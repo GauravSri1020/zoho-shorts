@@ -145,6 +145,10 @@ brain (#154), which writes the 22 Dec long video. See docs/HISTORY.md.
 
 **Claude 11:40:** this file made complete: all of Gaurav's messages + Claude's 20 Dec answers word for word (section 4); copy sent into the chat as a file too.
 
+**Gaurav 20 Dec 12:12:** मैं इसको गिट में रख दिया, गिट में रखना, गिट में अपडेट कर दे ये।
+
+**Claude 12:15:** this file is kept up to date in BOTH branches: long-videos (the calendar's home) and main (the repo's front
+branch, next to the older chats in docs/sessions); main's docs/HISTORY.md got the 19-20 Dec entry too.
 
 ## 2. What was built (branch long-videos unless noted)
 
