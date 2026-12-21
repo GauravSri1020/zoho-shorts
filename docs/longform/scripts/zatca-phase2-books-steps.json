@@ -1,0 +1,1004 @@
+{
+ "id": "zatca-phase2-books-steps",
+ "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zatca-phase2-books-steps.md",
+ "intro_chapter": "The result in 15 seconds",
+ "chapters": [
+  "Who must do this",
+  "Steps 1 and 2: OTP and CSID",
+  "Step 3: The mandatory fields",
+  "Step 4: Push to Fatoora",
+  "Permission, renewal, checklist"
+ ],
+ "caption_fix": [
+  [
+   "one hundred eighty seven thousand five hundred riyals",
+   "SAR 187,500"
+  ],
+  [
+   "twenty fourth of July 2026",
+   "24 July 2026"
+  ],
+  [
+   "twenty first of December 2026",
+   "21 December 2026"
+  ],
+  [
+   "first of February 2027",
+   "1 February 2027"
+  ],
+  [
+   "fourth of December 2021",
+   "4 December 2021"
+  ],
+  [
+   "first of January 2023",
+   "1 January 2023"
+  ],
+  [
+   "wave twenty five",
+   "wave 25"
+  ],
+  [
+   "Wave twenty five",
+   "Wave 25"
+  ],
+  [
+   "twenty four hours",
+   "24 hours"
+  ],
+  [
+   "twenty four hour",
+   "24 hour"
+  ],
+  [
+   "O T P",
+   "OTP"
+  ],
+  [
+   "C S I D",
+   "CSID"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "SAUDI · 1 FEB 2027",
+  "l1": "4 STEPS",
+  "l2": "ZATCA",
+  "l3": "ZOHO BOOKS",
+  "pill": "OTP + CSID",
+  "pose": "point_you",
+  "accent": "#3ddc84"
+ },
+ "tags": [
+  "ZATCA Phase 2 Zoho Books",
+  "Zoho Books ZATCA integration",
+  "ZATCA OTP CSID",
+  "Fatoora portal OTP",
+  "Push to Fatoora",
+  "ZATCA wave 25",
+  "Zoho Books Saudi Arabia",
+  "Saudi e-invoicing Zoho Books",
+  "Fatoora integration steps",
+  "Renew CSID Zoho Books",
+  "Zoho Books tutorial",
+  "KSA e-invoicing 2027",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "ZATCA - Wave 25 criteria and deadline",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx"
+  },
+  {
+   "name": "Zoho Books Saudi help - ZATCA Phase 2 e-invoicing",
+   "url": "https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html"
+  },
+  {
+   "name": "ZATCA Detailed Guidelines for E-Invoicing (clearance and reporting)",
+   "url": "https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf"
+  }
+ ],
+ "description": "How do you connect Zoho Books to ZATCA's Fatoora portal for Phase 2? This walkthrough covers the four steps: get the OTP in Fatoora (valid one hour), enter it in Zoho Books to generate the CSID, fill the mandatory address and Arabic fields, and Push to Fatoora, with the push statuses (Yet-to-be Pushed, Push Initiated, Pushed, Failed). It also covers the Push Transactions permission, recurring invoice and quote options, and how to renew the CSID. Honest note: Zoho's help page gives no menu path for entering the OTP, so this video does not invent one.\n\nWho must do this: wave 25 covers taxpayers whose revenue subject to VAT exceeded SAR 187,500 in 2022, 2023, 2024 or 2025. ZATCA says targeted taxpayers must connect by no later than 1 February 2027.\n\nChapters\n{chapters}\n\nSources (checked 21 Dec 2026)\n- ZATCA, wave 25 criteria and deadline: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n- Zoho Books Saudi help, ZATCA Phase 2: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n- ZATCA Detailed Guidelines for E-Invoicing: https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf\n\nOur Short on the same topic ends with 'Full video: ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)'. This is that video.\n\nThis is general information, not tax or legal advice. Rules and Zoho's pages can change: check the latest ZATCA notices and ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above. The Zoho Books screens shown are from a sample organisation.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich step is stuck for you: the OTP, the Arabic fields, or the push? Tell me in the comments.\n\n#ZATCA #Fatoora #ZohoBooks #SaudiEinvoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "headline",
+      "tag": "ZOHO BOOKS",
+      "source": "Zoho Books help",
+      "date": "21 Dec 2026",
+      "text": "Connect to ZATCA's Fatoora portal: invoice status Pushed",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "4",
+      "label": "steps: OTP, CSID, Arabic fields, Push",
+      "color": "teal",
+      "count": false
+     },
+     {
+      "t": "stat",
+      "value": "SAR 187,500",
+      "label": "wave 25: VAT revenue, 2022 to 2025",
+      "color": "coral"
+     },
+     {
+      "t": "title",
+      "title": "ZATCA Phase 2",
+      "sub": "in Zoho Books",
+      "chips": [
+       "OTP",
+       "CSID",
+       "Arabic fields",
+       "Push"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "By the end of this video, your Zoho Books can push a Saudi invoice to ZATCA, and the status says Pushed.",
+    "It takes four steps: a one time password, a CSID, a few Arabic fields, and one click.",
+    "You need this if your revenue subject to VAT went over one hundred eighty seven thousand five hundred riyals in 2022, 2023, 2024 or 2025. The deadline is the first of February 2027.",
+    "One step has a one hour clock. And for one step, Zoho's help page gives no menu path. I will show you both, honestly."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "flow2",
+    "title": "The four steps",
+    "steps": [
+     [
+      "1. OTP",
+      "from the Fatoora portal"
+     ],
+     [
+      "2. CSID",
+      "enter the OTP in Zoho Books"
+     ],
+     [
+      "3. Arabic fields",
+      "address, names, items"
+     ],
+     [
+      "4. Push",
+      "Push to Fatoora, see Pushed"
+     ]
+    ],
+    "footer": "Zoho Books help, checked 21 Dec 2026"
+   },
+   "lines": [
+    "Step one: get a one time password, an OTP, from the Fatoora portal.",
+    "Step two: enter it in Zoho Books, which generates your CSID.",
+    "Step three: fill in the mandatory address and Arabic fields.",
+    "Step four: push an invoice to Fatoora, and watch its status."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Who must do this"
+   },
+   "lines": [
+    "Chapter one. Who must do this, and by when?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "Wave 25 in three numbers",
+    "stats": [
+     {
+      "value": "SAR 187,500",
+      "label": "revenue subject to VAT"
+     },
+     {
+      "value": "2022-2025",
+      "label": "2022, 2023, 2024 or 2025",
+      "count": false
+     },
+     {
+      "value": "1 Feb 2027",
+      "label": "connect by no later than",
+      "count": false
+     }
+    ]
+   },
+   "lines": [
+    "Wave twenty five covers taxpayers whose revenue subject to VAT went over one hundred eighty seven thousand five hundred riyals.",
+    "That is in 2022, 2023, 2024 or 2025, as ZATCA's announcement says.",
+    "And ZATCA notifies the targeted taxpayers to connect by no later than the first of February 2027."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "dates",
+    "title": "How we got to wave 25",
+    "items": [
+     {
+      "date": "4 Dec 2021",
+      "label": "Phase 1: Generation Phase"
+     },
+     {
+      "date": "1 Jan 2023",
+      "label": "Phase 2 starts, in waves"
+     },
+     {
+      "date": "24 Jul 2026",
+      "label": "ZATCA announces wave 25"
+     },
+     {
+      "date": "1 Feb 2027",
+      "label": "Connect by no later than",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Here is the timeline. Phase 1, the generation phase, started on the fourth of December 2021.",
+    "Phase 2, the integration phase, started on the first of January 2023, in groups called waves.",
+    "ZATCA announced wave twenty five on the twenty fourth of July 2026.",
+    "So the date to protect is the first of February 2027. Not sure if you are in? Check your figures for those four years, and ask your tax adviser."
+   ]
+  },
+  {
+   "id": "s04b",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "carry",
+      "prop": "einvoice",
+      "text": "Standard invoice: ZATCA clears it first",
+      "stamp": "CLEARED",
+      "stamp_color": "green"
+     },
+     {
+      "pose": "point",
+      "prop": "clock",
+      "text": "Simplified: reported within 24 hours"
+     },
+     {
+      "pose": "present",
+      "prop": "lock",
+      "text": "A cryptographic stamp on the invoice"
+     },
+     {
+      "pose": "cheer",
+      "prop": {
+       "name": "phone",
+       "label": "QR"
+      },
+      "text": "Simplified: Phase 2 QR, 9 tags"
+     },
+     {
+      "pose": "shrug",
+      "prop": "stack",
+      "text": "A scanned paper invoice is not an e-invoice",
+      "stamp": "NOT VALID"
+     }
+    ]
+   },
+   "lines": [
+    "So what does Phase 2 change? A standard tax invoice must be cleared by ZATCA before you share it with the buyer.",
+    "A simplified tax invoice is reported to Fatoora within twenty four hours of issue.",
+    "Each invoice carries a cryptographic stamp, which verifies where it came from, and that it was not changed.",
+    "Simplified invoices also carry a Phase 2 QR code, with nine tags.",
+    "And a paper invoice that you scan or copy into a file is not an electronic invoice."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Steps 1 and 2: OTP and CSID"
+   },
+   "lines": [
+    "Chapter two. Steps one and two. The OTP and the CSID."
+   ]
+  },
+  {
+   "id": "s04c",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "title": "Before you start",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": {
+       "name": "server",
+       "label": "Fatoora"
+      },
+      "text": "1. Access to the Fatoora portal"
+     },
+     {
+      "pose": "type",
+      "prop": "laptop",
+      "text": "2. Zoho Books open in another tab"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "3. Organisation address filled in"
+     }
+    ]
+   },
+   "lines": [
+    "Before step one, have three things ready. Access to the Fatoora portal.",
+    "Zoho Books open in another tab, because of the one hour clock you are about to start.",
+    "And your organisation address filled in. I cover those fields in step three."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Step 1: get the OTP in Fatoora",
+    "steps": [
+     [
+      "Fatoora portal",
+      "open it"
+     ],
+     [
+      "Onboard",
+      "New Solution Unit/Device"
+     ],
+     [
+      "Devices",
+      "1, if Zoho Books is your only system"
+     ],
+     [
+      "OTP",
+      "copy or export it"
+     ]
+    ],
+    "footer": "valid for one hour"
+   },
+   "lines": [
+    "Step one happens outside Zoho Books. Open the Fatoora portal.",
+    "Choose Onboard New Solution Unit or Device.",
+    "Enter the number of devices. If Zoho Books is your only system, that number is one.",
+    "Then copy or export the OTP, the one time password."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "clock",
+      "text": "The OTP is valid for one hour"
+     },
+     {
+      "pose": "type",
+      "prop": {
+       "name": "server",
+       "label": "Zoho Books"
+      },
+      "text": "Enter it in Zoho Books within the hour"
+     },
+     {
+      "pose": "present",
+      "prop": "lock",
+      "text": "Result: Generate CSID",
+      "stamp": "CSID",
+      "stamp_color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "That OTP is valid for one hour. So have Zoho Books open in another tab before you generate it.",
+    "Enter it in Zoho Books within that hour, to generate the CSID.",
+    "The CSID is a unique identifier that links your e-invoice solution unit to ZATCA."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Step 2: the honest part",
+    "items": [
+     {
+      "source": "Zoho Books help",
+      "date": "Checked 21 Dec 2026",
+      "text": "Enter the OTP within one hour: Generate CSID",
+      "color": "teal"
+     },
+     {
+      "source": "Same help page",
+      "date": "Checked 21 Dec 2026",
+      "text": "No menu path given for the OTP entry",
+      "color": "amber"
+     },
+     {
+      "source": "If you are stuck",
+      "date": "Next step",
+      "text": "Ask Zoho support for the exact screen",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Now the honest part. Zoho's help page says to enter the OTP in Zoho Books within the hour, to generate the CSID.",
+    "But the page gives no menu path for that entry. I checked it on the twenty first of December 2026.",
+    "So I will not invent a menu, and I will not show you a screen I have not seen. If you cannot find it, ask Zoho support for the exact screen."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Step 3: The mandatory fields"
+   },
+   "lines": [
+    "Chapter three. Step three, the mandatory fields. And next I show you the Push button, and what Failed means."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Mandatory: organisation vs customer",
+    "left": {
+     "title": "Your organisation",
+     "items": [
+      "Organization Name",
+      "Address: building no., street, district...",
+      "Zip / Postal Code"
+     ]
+    },
+    "right": {
+     "title": "Your customer",
+     "items": [
+      "Display name",
+      "Billing address in Arabic",
+      "Zip Code"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1"
+     ],
+     [
+      3,
+      "R1"
+     ],
+     [
+      4,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Zoho lists these fields as mandatory for e-invoicing: some for your organisation, and some for your customer.",
+    "Names first. Your organisation needs its Organization Name, and your customer needs a Display name.",
+    "Your company address needs the building number, street, additional number, district, city, and state or province.",
+    "The customer's billing address must be in Arabic: country or region, address, additional number, district, city and state.",
+    "And both sides need a zip or postal code."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "screen": "books/item_new",
+      "target": "Name",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "On the invoice itself, two more things must be in Arabic. First, the customer name. This is the New Invoice form, with the Customer Name field.",
+    "Second, the item name. Items have their own form, and this is the Name field where it is typed."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Check before the first push",
+    "items": [
+     "Organisation address complete",
+     "Customer billing address in Arabic",
+     "Customer name in Arabic",
+     "Item names in Arabic"
+    ]
+   },
+   "lines": [
+    "Quick check before you push. Is your organisation address complete?",
+    "Is the customer's billing address in Arabic?",
+    "Is the customer name in Arabic?",
+    "And are the item names in Arabic?"
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Step 4: Push to Fatoora"
+   },
+   "lines": [
+    "Chapter four. Step four. Push to Fatoora."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "Push to Fatoora"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "All Invoices view",
+      "zoom": 1.5,
+      "at": 0.4
+     },
+     {
+      "cue": 2,
+      "status": [
+       "Yet-to-be Pushed",
+       "Push Initiated",
+       "Pushed"
+      ],
+      "title": "Invoice status",
+      "notes": {
+       "failed": "Failed: fix the error, then retry"
+      }
+     }
+    ]
+   },
+   "lines": [
+    "In Zoho Books, open Sales, then Invoices, and select the invoice you want to send to ZATCA.",
+    "Then click Push to Fatoora.",
+    "The status moves from Yet-to-be Pushed, to Push Initiated, to Pushed. If it says Failed, fix the error, then retry."
+   ]
+  },
+  {
+   "id": "s09b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "One standard invoice, start to finish",
+    "steps": [
+     [
+      "Create",
+      "Sales > Invoices"
+     ],
+     [
+      "Push",
+      "Push to Fatoora"
+     ],
+     [
+      "Check",
+      "status says Pushed"
+     ],
+     [
+      "Send",
+      "to your customer"
+     ]
+    ],
+    "footer": "Standard invoice: push first, then send"
+   },
+   "lines": [
+    "Let me put the whole flow together, for one standard invoice.",
+    "You create the invoice under Sales, Invoices, and then you click Push to Fatoora.",
+    "You check that the status says Pushed. If it says Failed, you fix the error first and push again.",
+    "Only then do you send the invoice to your customer."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "When do you push?",
+    "left": {
+     "title": "Standard invoice",
+     "items": [
+      "Push before you send",
+      "ZATCA clears it first",
+      "Then share with the buyer"
+     ]
+    },
+    "right": {
+     "title": "Simplified invoice",
+     "items": [
+      "Send it, then push",
+      "Within 24 hours",
+      "Reported to ZATCA"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "When you push depends on the invoice type.",
+    "A standard invoice is pushed before you send it to the customer. ZATCA must clear it before you share it with the buyer.",
+    "A simplified tax invoice is pushed within twenty four hours of sending it.",
+    "Simplified invoices are reported to ZATCA, so keep an eye on that twenty four hour clock."
+   ]
+  },
+  {
+   "id": "s10b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "A common mistake",
+    "items": [
+     {
+      "source": "The mistake",
+      "date": "Standard invoices",
+      "text": "Emailing the invoice before it is pushed",
+      "color": "coral"
+     },
+     {
+      "source": "The fix",
+      "date": "Zoho Books help",
+      "text": "Push first, then send it to the customer",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the mistake I would watch for. With a standard invoice, it is easy to click send out of habit, before you push.",
+    "Zoho's rule is the other way round. Push the standard invoice to Fatoora first, and only then send it to your customer."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Recurring Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/recurring_invoices",
+      "target": "Recurring Invoices (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Create New Recurring Invoice",
+      "zoom": 1.7
+     },
+     {
+      "cue": 2,
+      "target": "New",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Do you bill the same customers again and again? Open Sales, then Recurring Invoices.",
+    "The preferences of a recurring invoice include the option Create, Push, and Send Invoices, so the push is part of the schedule.",
+    "Quotes have a matching option: Create, Push and Send."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Permission, renewal, checklist"
+   },
+   "lines": [
+    "Chapter five. The permission, the renewal, and your checklist."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Settings",
+     "Users & Roles",
+     "Roles"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Settings gear",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "screen": "books/settings_home",
+      "target": "Users",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "panel": {
+       "title": "Role: e-Invoicing section",
+       "items": [
+        "Tick: Push Transactions",
+        "Save"
+       ]
+      }
+     }
+    ]
+   },
+   "lines": [
+    "Next, the permission. Click the gear icon to open Settings.",
+    "Open Users and Roles, then Roles, and click New Role, or edit an existing role.",
+    "In the e-Invoicing section, tick Push Transactions, and save."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Renew the CSID",
+    "steps": [
+     [
+      "Fatoora portal",
+      "Renew Existing Cryptographic Stamp Identifier"
+     ],
+     [
+      "Zoho Books",
+      "Settings > Taxes & Compliance"
+     ],
+     [
+      "e-Invoicing",
+      "click Renew CSID"
+     ]
+    ],
+    "footer": "this path is on Zoho's help page"
+   },
+   "lines": [
+    "You may need to renew the CSID later. Renewal has two halves.",
+    "First, in the Fatoora portal, choose Renew Existing Cryptographic Stamp Identifier.",
+    "Then, in Zoho Books, go to Settings, Taxes and Compliance, e-Invoicing, and click Renew CSID. Unlike the OTP entry, this path is on Zoho's page."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "Three things to watch",
+    "stats": [
+     {
+      "value": "1 hour",
+      "label": "the OTP window",
+      "count": false,
+      "color": "coral"
+     },
+     {
+      "value": "24 hours",
+      "label": "simplified invoices",
+      "count": false,
+      "color": "amber"
+     },
+     {
+      "value": "Failed",
+      "label": "fix the error, then retry",
+      "count": false,
+      "color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "Three things to watch. The OTP lasts one hour, so have Zoho Books ready.",
+    "Simplified invoices have twenty four hours.",
+    "And a Failed status is not the end. Fix the error, and retry."
+   ]
+  },
+  {
+   "id": "s12b",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What this video does not cover",
+    "items": [
+     {
+      "source": "Penalties",
+      "date": "Not verified",
+      "text": "No penalty amounts quoted",
+      "color": "amber"
+     },
+     {
+      "source": "Software approval",
+      "date": "Not verified",
+      "text": "No claim about approved software",
+      "color": "amber"
+     },
+     {
+      "source": "OTP screen",
+      "date": "Not on Zoho's page",
+      "text": "Ask Zoho support for the exact screen",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "A quick note on what this video does not cover. I did not verify any penalty amounts, so I will not quote any.",
+    "I also did not verify any wording about which software ZATCA approves, so I will not claim it.",
+    "And the exact screen for typing the OTP is not on Zoho's page, as we saw. For those, check ZATCA's notices and ask your accountant."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your ZATCA Phase 2 checklist",
+    "items": [
+     "Check VAT revenue 2022-2025",
+     "OTP from Fatoora (1 device)",
+     "Enter OTP within 1 hour: CSID",
+     "Address + Arabic fields, Push role",
+     "Push one invoice: Pushed"
+    ]
+   },
+   "lines": [
+    "One. Check your revenue subject to VAT for 2022 to 2025.",
+    "Two. Get the OTP from Fatoora, with the number of devices set to one.",
+    "Three. Enter it in Zoho Books within the hour, to generate the CSID.",
+    "Four. Fill the address and Arabic fields, and give the Push Transactions permission.",
+    "Five. Push one invoice, and check that it says Pushed."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "PUSHED",
+    "big": "✓",
+    "sub": "step four done"
+   },
+   "lines": [
+    "That is the goal: one invoice, one click, and the status says Pushed."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027",
+    "badge": "ZATCA",
+    "badge_sub": "Wave 25",
+    "note": "General info, not tax advice: check ZATCA notices"
+   },
+   "lines": [
+    "Which step is stuck for you: the OTP, the Arabic fields, or the push? Tell me in the comments.",
+    "Next, watch ZATCA Wave 25 Explained, to see exactly who must integrate by the first of February 2027.",
+    "Subscribe for more Zoho Books and ZATCA walkthroughs. This is general information, not tax or legal advice."
+   ]
+  }
+ ]
+}

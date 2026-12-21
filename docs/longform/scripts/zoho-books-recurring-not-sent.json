@@ -1,0 +1,797 @@
+{
+ "id": "zoho-books-recurring-not-sent",
+ "title": "Zoho Books Recurring Invoices Not Sending? Fix Email Communications and Preferences (2026)",
+ "structure": "before-after-demo",
+ "hook_type": "question",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-recurring-not-sent.md",
+ "intro_chapter": "The answer in 20 seconds",
+ "chapters": [
+  "The before: created, not sent",
+  "Fix 1: Email Communications",
+  "Fix 2: The send preference",
+  "The catch: old invoices",
+  "Still failing? The honest part",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty first of December",
+   "21 December"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "NOT",
+  "l2": "SENDING?",
+  "l3": "2 FIXES",
+  "pill": "RECURRING INVOICES",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books recurring invoices not sending",
+  "Zoho Books recurring invoice not sent",
+  "Zoho Books recurring invoice email",
+  "Zoho Books Email Communications",
+  "Zoho Books recurring invoice preferences",
+  "Create and Send Invoices Zoho Books",
+  "Zoho Books recurring invoice drafts",
+  "Zoho Books recurring invoice not emailed",
+  "Zoho Books automation",
+  "Zoho Books tutorial",
+  "Zoho Books 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books KB: Contact person details missing",
+   "url": "https://www.zoho.com/en-sg/books/kb/general/contact-person-details-missing.html"
+  },
+  {
+   "name": "Zoho Books help: Recurring invoice preferences",
+   "url": "https://www.zoho.com/us/books/help/recurring-invoice/preferences.html"
+  },
+  {
+   "name": "Zoho Books help: Recurring invoice other actions",
+   "url": "https://www.zoho.com/us/books/help/recurring-invoice/other-actions.html"
+  }
+ ],
+ "description": "Zoho Books recurring invoices created but not emailed to your customer? This video shows the two settings that decide it: the email address selected under Email Communications in the recurring profile, and the profile preference (drafts or a send option). It also covers where to find the preference, how the labels differ by edition, why the fix only applies to future invoices, how to send past invoices by hand, the card charge and retry options, and what I could not confirm.\n\nChapters\n{chapters}\n\nSources (checked 21 Dec 2026)\n- Zoho Books KB - Contact person details missing (recurring invoice email): https://www.zoho.com/en-sg/books/kb/general/contact-person-details-missing.html\n- Zoho Books help - Recurring invoice preferences: https://www.zoho.com/us/books/help/recurring-invoice/preferences.html\n- Zoho Books help - Recurring invoice other actions: https://www.zoho.com/us/books/help/recurring-invoice/other-actions.html\n\nZoho's pages and button labels differ by edition and country and change over time. Zoho Community posts about a profile staying Active after its Next Invoice Date, or an Unable to send invoice error, are user posts and are not confirmed here; if everything is right and it still fails, contact Zoho support.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWas your problem the missing email address or the drafts preference? Tell me in the comments.\n\n#ZohoBooks #RecurringInvoices #Invoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "envelope",
+      "text": "Invoice created. Never emailed?",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "2",
+      "label": "settings decide if it is emailed",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "Future",
+      "label": "only future invoices send by themselves",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Recurring Invoice Not Sent",
+      "sub": "Zoho Books 2026",
+      "chips": [
+       "Email Communications",
+       "Preference"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Your Zoho Books recurring invoice was created on time, but your customer never got the email. Why does that happen?",
+    "Two settings decide it. The email address chosen under Email Communications in the recurring profile, and the profile preference that says whether Zoho sends or only creates.",
+    "Get both right, and the next invoice goes out by itself. But there is one catch, and it makes people think the fix failed: it does not touch invoices that already exist.",
+    "I will show you where both settings are, how to rescue the old invoices, and what I could not confirm. Everything comes from Zoho's own help pages, which I checked on the twenty first of December, twenty twenty six."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "calendar",
+      "text": "Active profile, invoice created every month"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Customer: nothing in the inbox"
+     },
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Someone emails each invoice by hand",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the before. Picture a monthly retainer. The recurring profile is active, and every month a new invoice appears in your Zoho Books list.",
+    "But your customer says they never received anything. So the invoice exists, and nobody told the customer about it.",
+    "Now someone on your team opens every invoice and emails it by hand. That is only an example, not a number from Zoho, but it is exactly what a wrong setting looks like."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "The before: created, not sent"
+   },
+   "lines": [
+    "Chapter one. The before: created, but not sent."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Two places to look",
+    "left": {
+     "title": "The address",
+     "items": [
+      "Customer has an email",
+      "Same email picked in profile",
+      "Contact person: not required"
+     ]
+    },
+    "right": {
+     "title": "The preference",
+     "items": [
+      "Drafts: you send by hand",
+      "Send option: Zoho sends",
+      "Charge option: needs a card"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Zoho's help pages point to two places to look. On the left, the address. On the right, the preference. Let us take them one by one.",
+    "The customer needs at least one email address. And the preference matters just as much. With drafts, Zoho creates the invoice, and you send it by hand.",
+    "That same email must be selected in the recurring profile. With a send option, Zoho emails the invoice by itself, on the day it is created.",
+    "A contact person is not mandatory, so do not waste time hunting for one. And a third option charges a saved card first, which we will get to."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Fix 1: Email Communications"
+   },
+   "lines": [
+    "Chapter two. Fix one: Email Communications."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Sales",
+     "Recurring Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/recurring_invoices",
+      "target": "Recurring Invoices (sidebar)",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 1.8,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "In Zoho Books, open Sales, then Recurring Invoices. This is the list of your recurring profiles. On this sample organization it is empty, so you see the empty state.",
+    "On your side, you will see your profiles here. The New button, up here, creates a profile. For our fix, you open the one that is not sending.",
+    "One tip before you click. Note the customer name on that profile, because the address we need is the one that customer has, and we will compare the two in a moment."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Fix the address",
+    "steps": [
+     [
+      "Open the profile",
+      "Sales > Recurring Invoices"
+     ],
+     [
+      "Click the Edit icon",
+      "on the profile"
+     ],
+     [
+      "Scroll down",
+      "to Email Communications"
+     ],
+     [
+      "Pick the address",
+      "then Save"
+     ]
+    ],
+    "footer": "Zoho Books KB: contact person details missing"
+   },
+   "lines": [
+    "Here is fix number one, straight from Zoho's knowledge base. It takes four steps.",
+    "Open the profile from the Recurring Invoices list, and click the Edit icon.",
+    "Scroll down until you see Email Communications.",
+    "Pick the customer's email address there, and click Save. Zoho says this address has to be selected in the profile, and it has to be one the customer actually has.",
+    "That is the whole fix for the address. If the box was empty, or held an address that is no longer used, this alone can be your problem."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Three things to remember",
+    "stats": [
+     {
+      "value": "1+",
+      "label": "email address on the customer",
+      "note": "at least one",
+      "color": "teal"
+     },
+     {
+      "value": "0",
+      "label": "contact persons required",
+      "note": "Zoho: not mandatory",
+      "color": "amber"
+     },
+     {
+      "value": "1",
+      "label": "same email in the profile",
+      "note": "Email Communications",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho Books KB, checked 21 Dec 2026"
+   },
+   "lines": [
+    "Three things to remember about the address.",
+    "The customer needs at least one email address. Without it, there is nothing for Zoho to send to.",
+    "A contact person is not required. Zoho says it is not mandatory to associate one with each customer.",
+    "And the email you pick under Email Communications must be that same address.",
+    "If those three match, move on to the preference. If not, fix them first."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Fix 2: The send preference"
+   },
+   "lines": [
+    "Chapter three. Fix two: the send preference."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Settings",
+     "Sales",
+     "Recurring Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 1,
+      "screen": "books/invoices_list",
+      "target": "Settings gear",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "screen": "books/settings_home",
+      "target": "Search settings",
+      "zoom": 1.8,
+      "at": 0.6
+     },
+     {
+      "cue": 2,
+      "screen": "books/recurring_invoices",
+      "target": "Recurring Invoices (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Now the preference. You can set it as the default for your whole organization, or inside one profile.",
+    "For the default, open Settings with the gear icon. Zoho's path is Settings, Sales, Recurring Invoices. This is the Settings home, and it has a search box if you cannot spot the page.",
+    "Or go to the Recurring Invoices list, click More, and then Preferences. A choice you make inside a profile applies to that profile only, so check the profile that is failing."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "The three preferences",
+    "items": [
+     {
+      "source": "Zoho Books help (US)",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create Invoices as Drafts: you send by hand",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Books help (US)",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create and Send Invoices: sent automatically",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books help (US)",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create, Charge and Send: needs a saved card",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Zoho's US help page lists three preferences. The first is Create Invoices as Drafts. Zoho creates them, and you send them manually. You can ask for an email when drafts are generated.",
+    "The second is Create and Send Invoices. This is the one that is sent automatically, with no work from you.",
+    "The third is Create, Charge and Send Invoices. It needs a saved card on the customer, and it charges before it sends."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Labels differ by edition",
+    "items": [
+     {
+      "source": "US help page",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create and Send Invoices",
+      "color": "teal"
+     },
+     {
+      "source": "KB: KSA / e-invoicing orgs",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create, Push, and Send Invoices",
+      "color": "amber"
+     },
+     {
+      "source": "KB: KSA / e-invoicing orgs",
+      "date": "Checked 21 Dec 2026",
+      "text": "Create, Charge, Push, and Send Invoices",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "A warning before you go looking. The labels differ by edition, so your screen may not match mine word for word.",
+    "On the US page it is Create and Send Invoices. On e-invoicing organizations, Zoho's knowledge base says Create, Push, and Send Invoices.",
+    "And the card version becomes Create, Charge, Push, and Send Invoices. Same idea: you want the option that sends."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "Address picked. Preference set to send."
+     },
+     {
+      "pose": "shrug",
+      "prop": "clock",
+      "text": "So why is the old invoice still unsent?"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Next: what the fix does not touch"
+     }
+    ]
+   },
+   "lines": [
+    "So you picked the address, and you chose a send option. You wait, and the old unsent invoice is still sitting there.",
+    "Many people stop here and decide the setting did not work. They change it again, and again, and nothing moves.",
+    "Now the part nobody tells you. That is not a bug, and next I show you exactly what the fix covers and what it does not."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "The catch: old invoices"
+   },
+   "lines": [
+    "Chapter four. The catch: old invoices."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Invoices already created vs future ones",
+    "left": {
+     "title": "Past child invoices",
+     "items": [
+      "Not sent by the fix",
+      "Edit invoice, update Email Communications",
+      "Send them manually"
+     ]
+    },
+    "right": {
+     "title": "Future child invoices",
+     "items": [
+      "Sent automatically",
+      "Only with a send preference",
+      "Use the profile settings"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is the before and after of your fix, side by side.",
+    "Zoho says automatic sending applies only to future child invoices. A child invoice is one that the recurring profile generates. The fix does not go back and send the old ones.",
+    "For a past child invoice, edit that invoice, update Email Communications on it, and then send it manually.",
+    "The future ones go out by themselves, but only if the profile uses a send option. That is why checking the preference matters."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "All Invoices view",
+      "zoom": 1.6,
+      "at": 0.4
+     },
+     {
+      "cue": 2,
+      "target": "Search",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "To rescue an old invoice, go to Sales, then Invoices.",
+    "The All Invoices view lists everything, including the invoices your recurring profile created.",
+    "Use the search box to find the one your customer never received. Open it, update Email Communications as we did before, and send it by hand."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "If you charge a card",
+    "steps": [
+     [
+      "Charge",
+      "saved card"
+     ],
+     [
+      "On success",
+      "do nothing, or thank you note"
+     ],
+     [
+      "On failure",
+      "notify, retry, or both"
+     ],
+     [
+      "After retries",
+      "optionally suspend"
+     ]
+    ],
+    "footer": "Zoho Books help: Recurring invoice preferences"
+   },
+   "lines": [
+    "One more setting hides in the charge option. It only matters if you chose the version that charges a saved card.",
+    "On success, Zoho can do nothing, or send a thank you note along with the invoice.",
+    "On failure, it can send a failure notification and retry, or retry without a notification. Zoho allows up to three retries.",
+    "And there is an option to suspend the recurring invoice after all retries. So if a card profile stopped, check this setting before anything else."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Good to know before you edit",
+    "items": [
+     {
+      "source": "Zoho Books help: Other actions",
+      "date": "Checked 21 Dec 2026",
+      "text": "Profile edits apply to upcoming invoices only",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books help: Other actions",
+      "date": "Checked 21 Dec 2026",
+      "text": "Delete does not delete generated child invoices",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho Books help: Other actions",
+      "date": "Checked 21 Dec 2026",
+      "text": "Stop and Resume work in bulk",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Three more facts from Zoho's help page on other actions. When you edit a profile, the change applies to upcoming invoices only.",
+    "If you delete a profile, the child invoices it already generated are not deleted. They stay in your list.",
+    "And Stop and Resume are bulk actions under Sales, Recurring Invoices, so you can pause several profiles at once."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Still failing? The honest part"
+   },
+   "lines": [
+    "Chapter five. Still failing? The honest part."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Address right. Preference right. Still not sent."
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Community posts only: cause not confirmed",
+      "stamp": "NOT CONFIRMED",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Contact Zoho support"
+     }
+    ]
+   },
+   "lines": [
+    "Now the honest part. Say the address is selected, the preference is a send option, and it still does not send.",
+    "I found Zoho Community posts about a profile that stays Active after its Next Invoice Date, and about an Unable to send invoice error. Those are user posts, and I could not confirm a cause in Zoho's own help pages.",
+    "So I will not guess. If everything is right and it still fails, contact Zoho support, and send them the profile and the exact error message."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Chapter six. Your checklist."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Recurring invoice not sent",
+    "items": [
+     "Customer has an email address",
+     "Same email in Email Communications",
+     "Preference is a send option",
+     "Card profile? Check the charge options",
+     "Old invoices: edit, send by hand",
+     "Still failing: Zoho support"
+    ]
+   },
+   "lines": [
+    "Here is the checklist.",
+    "First, the customer has at least one email address.",
+    "Second, that same address is selected under Email Communications in the profile.",
+    "Third, the preference is a send option, not drafts. Remember the labels differ by edition.",
+    "If it charges a card, check the failure and suspend options. For old invoices, edit and send them by hand.",
+    "And if all that is right and it still fails, contact Zoho support."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "stat",
+    "title": "Before and after",
+    "stats": [
+     {
+      "value": "Before",
+      "label": "Created, never emailed",
+      "note": "no address, or drafts",
+      "color": "coral"
+     },
+     {
+      "value": "After",
+      "label": "Created and emailed",
+      "note": "future child invoices",
+      "color": "teal"
+     }
+    ],
+    "footer": "Zoho Books help, checked 21 Dec 2026"
+   },
+   "lines": [
+    "Here is the before and after in one board.",
+    "Before: invoices created, but never emailed, because of a missing address or a drafts preference.",
+    "After: with the address selected and a send option, every future invoice is created and emailed by itself.",
+    "And remember, that after state is for future invoices. The old ones you send by hand, once."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "2 SETTINGS",
+    "big": "SENT",
+    "sub": "address + preference"
+   },
+   "lines": [
+    "That is the fix. Two settings, the address and the preference, and your recurring invoices send themselves."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Automation: Recurring Invoices, Payment Reminders & Workflow Rules",
+    "badge": "BOOKS",
+    "badge_sub": "Recurring invoices",
+    "note": "Two settings decide if it sends"
+   },
+   "lines": [
+    "Quick question for the comments. Was your problem the missing address, or the drafts preference? Tell me which one it was.",
+    "Next, watch my Zoho Books automation video, where I build recurring invoices, payment reminders and workflow rules.",
+    "Subscribe for more Zoho Books fixes, and see you in the next one."
+   ]
+  }
+ ]
+}

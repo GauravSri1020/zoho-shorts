@@ -135,3 +135,11 @@ apps:
       - {q: "Recurring profile says 'Unable to send invoice' - what is wrong?", status: open, found: "Zoho Community thread 'Recurring profile - Unable to send invoice' (template placeholders can block sending)"}
       - {q: "Recurring invoice profile is Active but the Next Invoice Date passed and nothing was generated - why?", status: open, found: "Zoho Community 'Recurring Invoices not generating - Next Invoice Date has passed despite Active status'"}
       - {q: "Is Zoho WorkDrive like Google Drive - team storage vs per-user storage?", status: short, video: w1226a-workdrive-vs-google-drive, found: "zoho.com/workplace/transition/google-drive-to-zoho-workdrive.html (vendor framing), Capterra compare"}
+  added_2026_12_21:
+    found_in: [Zoho Books help + KB pages opened 21 Dec 2026 (recurring invoice preferences, contact person KB, KSA Phase 2 page) + Zoho Community; not confirmed PAA]
+    questions:
+      - {q: "Does a Zoho Books recurring invoice need a contact person to be emailed automatically?", status: long, video: zoho-books-recurring-not-sent, found: "Zoho Books KB 'contact person details missing' (no: customer email must be ticked under Email Communications)"}
+      - {q: "Recurring invoice preference 'Create Invoices as Drafts' vs 'Create and Send Invoices' - which one do I pick?", status: long, video: zoho-books-recurring-not-sent, found: "help.zoho.com recurring-invoice preferences"}
+      - {q: "Where do I type the Fatoora OTP in Zoho Books and what is the CSID?", status: long, video: zatca-phase2-books-steps, found: "Zoho Books KSA help says 'Generate CSID' but gives no menu path - users ask on Community"}
+      - {q: "Which role permission lets a Zoho Books user push invoices to ZATCA Fatoora?", status: short, video: w1225b-zatca-books-push-failed, found: "Zoho Books KSA help: Settings > Roles > e-Invoicing > Push Transactions"}
+      - {q: "If I edit a Zoho Books recurring profile, are invoices already generated changed?", status: open, found: "Zoho help: edits apply to upcoming invoices only; Delete keeps child invoices"}

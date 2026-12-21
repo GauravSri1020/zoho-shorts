@@ -1,5 +1,14 @@
 # Project history and current status
 
+## 21 Dec 2026 05:35 IST - daily brain run (backup branch backup-2026-12-21-daily-run, from main)
+- Fact-check: Zoho Books KSA Phase 2 help, ZATCA Wave 25 page, Zoho Analytics pricing + Books connector page re-opened; Shorts
+  w1223a, w1224a/b, w1225a/b and the 24 Dec long unchanged -> `checked: 2026-12-21`. 22 Dec items rely on the 20 Dec check.
+- Calendar long written: zatca-phase2-books-steps (25 Dec, step-by-step-tutorial, 7.2 min, 4 real-screen scenes, no GST screens;
+  plan status = script ready). Honest gap in the script: Zoho's help gives no menu path for typing the OTP.
+- Daily-lane long: zoho-books-recurring-not-sent (before-after-demo, 7.5 min) -> queue/long (with zoho-books-wrong-invoice-fix).
+  Full --plan-only render of this one stalled in the audio mix (killed); validator OK, timing from voice track.
+- doubts_bank +5. 26 Dec long (workdrive) is written on 22 Dec. Not dispatched by the brain (weekly-dispatch does it).
+
 ## 20 Dec 2026 19:05-19:50 IST (same chat) - robot Short #281 clips, health check, Flow credits
 - #281 (main robot's daily Short 20261220-0715-2, 3 Flow clips): made on Golu Sri (72 credits), checked, uploaded to main
   (732bcca) -> GSX #445 QA 95, xZN8L8bry74 scheduled 22 Dec 07:30 IST. #261 / #266 (skipped by the robot) closed.

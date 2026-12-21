@@ -47,3 +47,6 @@
 2026-12-20 | long (calendar) | zoho-crm-whatsapp-automation | Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026) | script ready for 22 Dec 18:30 IST (weekly-dispatch starts it)
 2026-12-20 | long | zoho-books-wrong-invoice-fix | Sent a Wrong Invoice in Zoho Books? How to Fix It: Edit, Void, Delete or Credit Note (2026) | evergreen, queue/long (all 7 days of the week have a calendar long; keeper uses it on a free day)
 2026-12-20 | fact-check | 21-23 Dec | Sign / ZATCA Wave 25 / CRM WhatsApp Shorts + longs checked; w1222a/b description link fixed to the 22 Dec long title, w1222b wording softened (Zoho: only the customer starts a chat; Meta charges -> rate card)
+2026-12-21 | long (calendar) | zatca-phase2-books-steps | ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID) | script ready for 25 Dec 18:30 IST (7.2 min, step-by-step-tutorial; weekly-dispatch starts it)
+2026-12-21 | long | zoho-books-recurring-not-sent | Zoho Books Recurring Invoices Not Sending? Fix Email Communications and Preferences (2026) | evergreen, queue/long (7.5 min, before-after-demo)
+2026-12-21 | fact-check | 23-25 Dec | w1223a, w1224a/b, w1225a/b + 24 Dec long (Analytics pricing/connector) re-opened on official pages: all unchanged, checked 2026-12-21

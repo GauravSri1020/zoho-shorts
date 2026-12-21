@@ -41,3 +41,5 @@ date | type | id | structure | hook_type | title
 2026-12-19 | long | zoho-analytics-beginners-faq | comparison-verdict | contrarian | What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)
 2026-12-20 | long | zoho-books-wrong-invoice-fix | mistakes-to-avoid | result-first | Sent a Wrong Invoice in Zoho Books? How to Fix It: Edit, Void, Delete or Credit Note (2026)
 2026-12-22 | long | zoho-crm-whatsapp-automation | rapid-faq | mistake | Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)
+2026-12-25 | long | zatca-phase2-books-steps | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)
+2026-12-21 | long | zoho-books-recurring-not-sent | before-after-demo | question | Zoho Books Recurring Invoices Not Sending? Fix Email Communications and Preferences (2026)
