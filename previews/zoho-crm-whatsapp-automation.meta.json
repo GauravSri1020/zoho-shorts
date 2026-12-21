@@ -1,0 +1,17 @@
+{
+ "title": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+ "description": "Zoho CRM WhatsApp automation (2026): a workflow rule can only send a WhatsApp template that Meta has approved. Six questions answered: why only templates, building the rule before approval, what to do when a template is rejected or locked, Utility or Marketing, the right module and recipient, and the bill. Also covers the 24-hour window, where approved templates can be used (Workflow Rules, Blueprint, Journey Builder) and a test checklist. Real Zoho CRM screens are used for Workflow Rules; the WhatsApp screens are shown as boards. No message prices are quoted.\n\nChapters\n0:00 Why your WhatsApp rule sends nothing\n1:09 Q1: Why only templates?\n1:41 Q2: Rule before approval?\n2:52 Q3: Template rejected or locked?\n3:49 Q4: Utility or Marketing?\n4:40 Q5: Which module and recipient?\n5:41 Q6: What will it cost?\n6:15 Build, test, checklist\n\nSources (checked 20 Dec 2026)\n- Zoho Help, WhatsApp integration in Zoho CRM: https://help.zoho.com/portal/en/kb/crm/connect-with-customers/whatsapp/articles/whatsapp-integration\n- Zoho Help, Configuring Workflow Rules: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules\n- Meta, WhatsApp Business Platform pricing: https://developers.facebook.com/docs/whatsapp/pricing\n- Meta, Message templates: https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates\n- Meta, Template review: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review\n- Meta, Template categorization: https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization\n\nZoho's help gives the workflow step for WhatsApp only as a screenshot and does not list WhatsApp in its workflow action lists, so I could not confirm the exact button label. Menus can differ by CRM version: confirm each path on your own account and ask your admin or Zoho partner before changing production settings.\nNeed help setting up Zoho CRM automation? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nHas a WhatsApp template been rejected for you, and what did Meta say? Tell me in the comments.\n\n#ZohoCRM #WhatsApp #ZohoWhatsApp #GSXAutomation",
+ "tags": [
+  "Zoho CRM WhatsApp automation",
+  "Zoho CRM WhatsApp workflow",
+  "Zoho CRM WhatsApp templates",
+  "WhatsApp template approval Zoho CRM",
+  "WhatsApp template rejected",
+  "WhatsApp 24 hour rule",
+  "Zoho CRM workflow rules WhatsApp",
+  "Zoho CRM WhatsApp message not sending",
+  "Zoho CRM WhatsApp Utility Marketing template",
+  "Zoho CRM Blueprint WhatsApp",
+  "Zoho CRM tutorial 2026"
+ ]
+}
