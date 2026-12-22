@@ -137,7 +137,7 @@
      "publish_at": "2026-12-23T14:00:00Z",
      "hook_clip": "flow/week/w1223a-zatca-wave25-who_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-21",
      "dispatched": "2026-12-22T03:23:58Z"
     },
@@ -148,7 +148,7 @@
      "publish_at": "2026-12-23T16:00:00Z",
      "hook_clip": "flow/week/w1223b-zatca-clearance-24h_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-20",
      "dispatched": "2026-12-22T03:23:58Z"
     }
