@@ -159,7 +159,7 @@
    "long": {
     "id": "zoho-analytics-beginners-faq",
     "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
-    "status": "in production",
+    "status": "failed",
     "note": "moved here from queue/long",
     "script": "docs/longform/scripts/zoho-analytics-beginners-faq.json",
     "publish_at": "2026-12-24T13:00:00Z",
@@ -174,7 +174,7 @@
      "publish_at": "2026-12-24T14:00:00Z",
      "hook_clip": "flow/week/w1224a-analytics-free-plan_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-21",
      "dispatched": "2026-12-23T03:22:15Z"
     },
@@ -185,7 +185,7 @@
      "publish_at": "2026-12-24T16:00:00Z",
      "hook_clip": "flow/week/w1224b-books-analytics-connect_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-21",
      "dispatched": "2026-12-23T03:22:15Z"
     }
