@@ -196,7 +196,7 @@
    "long": {
     "id": "zatca-phase2-books-steps",
     "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)",
-    "status": "in production",
+    "status": "uploaded",
     "note": "brain writes it by 23 Dec (research: docs/longform/research/zatca-phase2-zoho-books.md + zatca-wave25-explained.md). Must not repeat the 15 Nov video zatca-phase2-zoho-books: this one is the click-by-click walkthrough",
     "script": "docs/longform/scripts/zatca-phase2-books-steps.json",
     "publish_at": "2026-12-25T13:00:00Z",
@@ -211,7 +211,7 @@
      "publish_at": "2026-12-25T14:00:00Z",
      "hook_clip": "flow/week/w1225a-zatca-books-3-steps_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-24",
      "dispatched": "2026-12-24T03:20:18Z"
     },
@@ -222,7 +222,7 @@
      "publish_at": "2026-12-25T16:00:00Z",
      "hook_clip": "flow/week/w1225b-zatca-books-push-failed_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2026-12-24",
      "dispatched": "2026-12-24T03:20:18Z"
     }
