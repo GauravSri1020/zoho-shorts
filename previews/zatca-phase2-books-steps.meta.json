@@ -1,0 +1,19 @@
+{
+ "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)",
+ "description": "How do you connect Zoho Books to ZATCA's Fatoora portal for Phase 2? This walkthrough covers the four steps: get the OTP in Fatoora (valid one hour), enter it in Zoho Books to generate the CSID, fill the mandatory address and Arabic fields, and Push to Fatoora, with the push statuses (Yet-to-be Pushed, Push Initiated, Pushed, Failed). It also covers the Push Transactions permission, recurring invoice and quote options, and how to renew the CSID. Honest note: Zoho's help page gives no menu path for entering the OTP, so this video does not invent one.\n\nWho must do this: wave 25 covers taxpayers whose revenue subject to VAT exceeded SAR 187,500 in 2022, 2023, 2024 or 2025. ZATCA says targeted taxpayers must connect by no later than 1 February 2027.\n\nChapters\n0:00 The result in 15 seconds\n0:46 Who must do this\n2:02 Steps 1 and 2: OTP and CSID\n3:10 Step 3: The mandatory fields\n4:05 Step 4: Push to Fatoora\n5:23 Permission, renewal, checklist\n\nSources (checked 21 Dec 2026)\n- ZATCA, wave 25 criteria and deadline: https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\n- Zoho Books Saudi help, ZATCA Phase 2: https://www.zoho.com/sa/books/help/e-invoicing/phase-2.html\n- ZATCA Detailed Guidelines for E-Invoicing: https://zatca.gov.sa/en/e-invoicing/introduction/guidelines/documents/e-invoicing_detailed__guideline.pdf\n\nOur Short on the same topic ends with 'Full video: ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)'. This is that video.\n\nThis is general information, not tax or legal advice. Rules and Zoho's pages can change: check the latest ZATCA notices and ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above. The Zoho Books screens shown are from a sample organisation.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich step is stuck for you: the OTP, the Arabic fields, or the push? Tell me in the comments.\n\n#ZATCA #Fatoora #ZohoBooks #SaudiEinvoicing #GSXAutomation",
+ "tags": [
+  "ZATCA Phase 2 Zoho Books",
+  "Zoho Books ZATCA integration",
+  "ZATCA OTP CSID",
+  "Fatoora portal OTP",
+  "Push to Fatoora",
+  "ZATCA wave 25",
+  "Zoho Books Saudi Arabia",
+  "Saudi e-invoicing Zoho Books",
+  "Fatoora integration steps",
+  "Renew CSID Zoho Books",
+  "Zoho Books tutorial",
+  "KSA e-invoicing 2027",
+  "GSX Automation"
+ ]
+}
