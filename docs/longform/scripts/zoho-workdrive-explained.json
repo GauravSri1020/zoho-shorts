@@ -1,0 +1,1141 @@
+{
+ "id": "zoho-workdrive-explained",
+ "title": "What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration",
+ "structure": "myth-vs-fact",
+ "hook_type": "contrarian",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-workdrive-explained.md",
+ "intro_chapter": "Five myths about Zoho WorkDrive",
+ "chapters": [
+  "Myth 1: A Google Drive copy?",
+  "Myth 2: It is free",
+  "Myth 3: One simple price",
+  "Myth 4: Part of Zoho One",
+  "Myth 5: CRM copies your files",
+  "Which one is yours?"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty fourth of December",
+   "24 December"
+  ],
+  [
+   "two hundred and fifty gigabytes",
+   "250 GB"
+  ],
+  [
+   "two hundred and twenty",
+   "220"
+  ],
+  [
+   "three hundred on Team",
+   "300 GB on Team"
+  ],
+  [
+   "five hundred on Business",
+   "500 GB on Business"
+  ],
+  [
+   "one hundred gigabytes",
+   "100 GB"
+  ],
+  [
+   "one hundred on Business",
+   "100 TB on Business"
+  ],
+  [
+   "fifty gigabytes",
+   "50 GB"
+  ],
+  [
+   "ten gigabytes",
+   "10 GB"
+  ],
+  [
+   "five gigabytes",
+   "5 GB"
+  ],
+  [
+   "one gigabyte",
+   "1 GB"
+  ],
+  [
+   "one terabyte",
+   "1 TB"
+  ],
+  [
+   "three terabytes",
+   "3 TB"
+  ],
+  [
+   "five terabytes",
+   "5 TB"
+  ],
+  [
+   "twenty terabytes",
+   "20 TB"
+  ],
+  [
+   "sixty on Team",
+   "60 TB on Team"
+  ],
+  [
+   "three dollars",
+   "$3"
+  ],
+  [
+   "six dollars",
+   "$6"
+  ],
+  [
+   "eleven dollars",
+   "$11"
+  ],
+  [
+   "thirty dollars",
+   "$30"
+  ],
+  [
+   "fifteen day",
+   "15-day"
+  ],
+  [
+   "fifteen days",
+   "15 days"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO WORKDRIVE",
+  "l1": "GOOGLE DRIVE?",
+  "l2": "FREE? PRICE?",
+  "l3": "5 MYTHS",
+  "pill": "CRM LINK",
+  "pose": "open_hands",
+  "accent": "#2f80ed"
+ },
+ "tags": [
+  "What is Zoho WorkDrive",
+  "Zoho WorkDrive vs Google Drive",
+  "Zoho WorkDrive pricing",
+  "Zoho WorkDrive free plan",
+  "Zoho WorkDrive Zoho One",
+  "Zoho CRM WorkDrive integration",
+  "Zoho WorkDrive explained",
+  "Zoho WorkDrive tutorial 2026",
+  "Zoho WorkDrive Essentials plan",
+  "Zoho WorkDrive Team Folders",
+  "Zoho CRM attach file"
+ ],
+ "sources": [
+  {
+   "name": "Zoho WorkDrive: plans, pricing and storage guide",
+   "url": "https://www.zoho.com/workdrive/digest/workdrive-plans-pricing-storage-guide.html"
+  },
+  {
+   "name": "Zoho CRM Help: WorkDrive integration",
+   "url": "https://www.zoho.com/crm/help/miscellaneous/workdrive-integration.html"
+  },
+  {
+   "name": "Zoho WorkDrive: Zoho CRM and WorkDrive integration",
+   "url": "https://www.zoho.com/workdrive/zoho-crm-workdrive-integration.html"
+  },
+  {
+   "name": "Zoho WorkDrive",
+   "url": "https://www.zoho.com/workdrive/"
+  }
+ ],
+ "description": "What is Zoho WorkDrive? Five myths checked against Zoho's own pages on 24 December 2026: is it like Google Drive, is it free, what do the paid plans cost, is it part of Zoho One, and how does Zoho CRM connect to it. Prices are USD list prices from Zoho's page (billed monthly, excluding GST or VAT) and vary by region. Zoho's CRM help page and its WorkDrive page disagree on who gets the CRM link, so check your own Attach menu. No Google Drive prices or limits are quoted. WorkDrive is shown as boards; real Zoho CRM screens are used only for the CRM list.\n\nChapters\n{chapters}\n\nSources (checked 24 Dec 2026)\n- Zoho WorkDrive plans, pricing and storage guide: https://www.zoho.com/workdrive/digest/workdrive-plans-pricing-storage-guide.html\n- Zoho CRM Help, WorkDrive integration: https://www.zoho.com/crm/help/miscellaneous/workdrive-integration.html\n- Zoho CRM and WorkDrive integration page: https://www.zoho.com/workdrive/zoho-crm-workdrive-integration.html\n- Zoho WorkDrive: https://www.zoho.com/workdrive/\n\nMenus, plans and prices can differ by region and account: confirm on your own account and ask your admin or Zoho partner before changing production settings.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nDoes your Zoho CRM show WorkDrive in the Attach menu? Tell me in the comments.\n\n#ZohoWorkDrive #ZohoCRM #ZohoOne #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "doc",
+      "text": "What is Zoho WorkDrive?",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "5 GB",
+      "label": "free plan, per Zoho",
+      "color": "amber"
+     },
+     {
+      "t": "guy",
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "CRM link: not for everyone yet?",
+      "color": "coral"
+     },
+     {
+      "t": "title",
+      "title": "Zoho WorkDrive",
+      "sub": "Google Drive, price, CRM",
+      "chips": [
+       "Free?",
+       "Zoho One?",
+       "CRM",
+       "Price"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Short answer: Zoho WorkDrive is cloud file storage for teams, it has a free plan of five gigabytes, and it is included in Zoho One.",
+    "But the things people believe about it are often wrong, or only half right. I checked Zoho's own pricing guide and Zoho CRM help page on the twenty fourth of December, twenty twenty six.",
+    "One myth is about Zoho CRM. Zoho's own pages disagree about who gets the WorkDrive link, and I will show you how to check your account in under a minute.",
+    "So here are five myths about Zoho WorkDrive: is it like Google Drive, is it free, what does it cost, is it in Zoho One, and how does it connect to Zoho CRM."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where these facts come from",
+    "items": [
+     {
+      "source": "Zoho WorkDrive",
+      "date": "24 Dec 2026",
+      "text": "Plans, pricing and storage guide",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "24 Dec 2026",
+      "text": "WorkDrive integration in Zoho CRM",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho WorkDrive",
+      "date": "24 Dec 2026",
+      "text": "Zoho CRM and WorkDrive integration page",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact here comes from three Zoho pages. First, the WorkDrive plans and pricing guide.",
+    "Second, the Zoho CRM help article on the WorkDrive integration.",
+    "Third, Zoho's CRM and WorkDrive integration page. I use no Google Drive prices or limits, because I have not verified them. And I have no WorkDrive screenshots, so you will see boards, and real Zoho CRM screens only where they help."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "checklist",
+    "title": "Five myths",
+    "items": [
+     "It is just a Google Drive copy",
+     "It is free",
+     "One simple price for everyone",
+     "Zoho One always means you have it",
+     "CRM copies your files"
+    ]
+   },
+   "lines": [
+    "Myth one: it is just a Google Drive copy.",
+    "Myth two: it is free.",
+    "Myth three: there is one simple price for everyone.",
+    "Myth four: if you pay for Zoho, you already have it.",
+    "And myth five: the CRM link copies your files into CRM. That last one hides a catch."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Myth one. It is just a Google Drive copy"
+   },
+   "lines": [
+    "Chapter 1. Myth one. It is just a Google Drive copy"
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Files in the cloud"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Share and edit online"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Writer, Sheet, Show"
+     }
+    ]
+   },
+   "lines": [
+    "Is Zoho WorkDrive like Google Drive? The fair answer is yes and no. Yes, because the basic idea is the same. Your files live in the cloud.",
+    "You share them with people or with a link, and you can edit documents online.",
+    "Zoho's own editors are Writer for documents, Sheet for spreadsheets, and Show for presentations."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Same idea, built for teams",
+    "left": {
+     "title": "Like a cloud drive",
+     "items": [
+      "Cloud storage and sharing",
+      "Editors: Writer, Sheet, Show"
+     ]
+    },
+    "right": {
+     "title": "Team limits",
+     "items": [
+      "Paid: per user, 3 minimum",
+      "Free: no Team Folders",
+      "Free: no Admin Console"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0"
+     ],
+     [
+      2,
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "So what is the difference? Zoho sells the paid plans per user, with a minimum of three users, and the storage belongs to the team.",
+    "The free Individual plan has no Team Folders and no Admin Console.",
+    "Those are team features, and that tells you who Zoho built it for. Verdict on myth one: the same basic idea as Google Drive, but team first. I will not compare limits or prices with Google, because I have not verified those."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Myth two. It is free"
+   },
+   "lines": [
+    "Chapter 2. Myth two. It is free"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "The free plan, in numbers",
+    "stats": [
+     {
+      "value": "5 GB",
+      "label": "storage on the free plan",
+      "color": "teal"
+     },
+     {
+      "value": "1 GB",
+      "label": "largest single file",
+      "color": "amber"
+     },
+     {
+      "value": "15 days",
+      "label": "free trial of paid plans",
+      "note": "no credit card",
+      "color": "sky"
+     }
+    ],
+    "footer": "Source: Zoho WorkDrive pricing guide"
+   },
+   "lines": [
+    "Is Zoho WorkDrive free for personal use? Partly. Zoho has a free Individual plan with five gigabytes of storage.",
+    "Each file can be at most one gigabyte, and as we saw, there are no Team Folders and no Admin Console.",
+    "Separately, the paid plans have a fifteen day free trial, with no credit card needed. So free exists, but it is small, and it is not a team plan."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Two free plans",
+    "left": {
+     "title": "What you get",
+     "items": [
+      "Individual: 5 GB for one person",
+      "Essentials: 5 GB shared by a team",
+      "Free for good, per Zoho"
+     ]
+    },
+    "right": {
+     "title": "What you do not get",
+     "items": [
+      "Files over 1 GB",
+      "Team Folders on Individual",
+      "Admin Console on Individual"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0"
+     ],
+     [
+      1,
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "There is a second free plan called Essentials. Zoho describes it as permanently free, with five gigabytes of storage shared by the whole team.",
+    "Here is the part many people miss. Teams land on Essentials when the trial ends or a paid subscription lapses.",
+    "It is also limited to one gigabyte per file. X"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "dates",
+    "title": "The trial, step by step",
+    "items": [
+     {
+      "date": "Day 1",
+      "label": "Start the trial, no card"
+     },
+     {
+      "date": "Up to 10 users",
+      "label": "and 100 GB during the trial"
+     },
+     {
+      "date": "Day 15",
+      "label": "Trial ends, 15 more days to upgrade"
+     },
+     {
+      "date": "After that",
+      "label": "Team lands on free Essentials",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Here is how the trial runs. You start with no credit card.",
+    "During the trial you can add up to ten users and one hundred gigabytes.",
+    "After fifteen days the trial ends, and Zoho gives you another fifteen days to upgrade.",
+    "If you do nothing, the team lands on the free Essentials plan. Verdict on myth two: free exists, but it is a small free tier, not free team storage."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Myth three. One simple price for everyone"
+   },
+   "lines": [
+    "Chapter 3. Myth three. One simple price for everyone"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Paid plans, per user per month",
+    "stats": [
+     {
+      "value": "$3",
+      "label": "Starter",
+      "color": "sky"
+     },
+     {
+      "value": "$6",
+      "label": "Team",
+      "color": "teal"
+     },
+     {
+      "value": "$11",
+      "label": "Business",
+      "color": "amber"
+     }
+    ],
+    "footer": "USD list prices, billed monthly, excl. GST or VAT"
+   },
+   "lines": [
+    "Myth three says WorkDrive has one simple price. It has three paid plans. Starter is three dollars per user per month.",
+    "Team is six dollars per user per month.",
+    "And Business is eleven dollars per user per month. These are US dollar list prices from Zoho's page, billed monthly, and without GST or VAT.",
+    "Zoho itself says the price depends on your region, so check your own pricing page before you budget."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Team of 5 users"
+     },
+     {
+      "pose": "point",
+      "prop": "coins",
+      "text": "5 x $6 = $30 a month"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "3 TB shared storage"
+     }
+    ]
+   },
+   "lines": [
+    "Let me make it real. Say your team has five users and picks the Team plan.",
+    "Five users at six dollars is thirty dollars a month. Every paid plan needs at least three users, so the smallest Starter team pays nine dollars, Team eighteen, and Business thirty three.",
+    "For that thirty dollars, a team of three to ten users shares three terabytes of storage."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Team storage, 3 to 10 users",
+    "stats": [
+     {
+      "value": "1 TB",
+      "label": "Starter",
+      "color": "sky"
+     },
+     {
+      "value": "3 TB",
+      "label": "Team",
+      "color": "teal"
+     },
+     {
+      "value": "5 TB",
+      "label": "Business",
+      "color": "amber"
+     }
+    ],
+    "footer": "Storage belongs to the team, not each person"
+   },
+   "lines": [
+    "Storage works the same way for every plan. For a team of three to ten users, Starter gives one terabyte.",
+    "Team gives three terabytes.",
+    "And Business gives five terabytes, shared by the whole team."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "When your team grows",
+    "steps": [
+     [
+      "3 to 10 users",
+      "1 / 3 / 5 TB total"
+     ],
+     [
+      "Each user above 10",
+      "+100 / +300 / +500 GB"
+     ],
+     [
+      "At 200 users",
+      "20 / 60 / 100 TB"
+     ],
+     [
+      "Over 200 seats",
+      "Enterprise, negotiated"
+     ]
+    ],
+    "footer": "Starter / Team / Business"
+   },
+   "lines": [
+    "What happens when you grow? Above ten users, each extra user adds one hundred gigabytes on Starter, three hundred on Team, and five hundred on Business.",
+    "At two hundred users, the ceiling is twenty terabytes on Starter, sixty on Team, and one hundred on Business.",
+    "Beyond two hundred seats you are in Enterprise. Zoho states no price for it, so it is negotiated."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Biggest single file you can upload",
+    "stats": [
+     {
+      "value": "10 GB",
+      "label": "Starter",
+      "color": "sky"
+     },
+     {
+      "value": "50 GB",
+      "label": "Team",
+      "color": "teal"
+     },
+     {
+      "value": "250 GB",
+      "label": "Business",
+      "color": "amber"
+     }
+    ],
+    "footer": "Free plans: 1 GB per file"
+   },
+   "lines": [
+    "One more limit that matters for video and design files is the size of a single upload. Starter allows ten gigabytes per file.",
+    "Team allows fifty gigabytes.",
+    "Business allows two hundred and fifty gigabytes. Verdict on myth three: three prices, a three user minimum, and a region dependent bill."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Myth four. If you pay for Zoho, you have it"
+   },
+   "lines": [
+    "Chapter 4. Myth four. If you pay for Zoho, you have it"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Is WorkDrive included?",
+    "left": {
+     "title": "Included",
+     "items": [
+      "Zoho One",
+      "Workplace Standard",
+      "Workplace Professional",
+      "Workplace Enterprise"
+     ]
+    },
+    "right": {
+     "title": "Not included",
+     "items": [
+      "Workplace Mail Lite",
+      "Workplace Mail Premium"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0"
+     ],
+     [
+      1,
+      "L1",
+      "L2",
+      "L3"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Is Zoho WorkDrive part of Zoho One? Yes. Zoho's pricing guide says WorkDrive is included in Zoho One.",
+    "It is also included in Zoho Workplace Standard, Professional and Enterprise.",
+    "But it is not in Workplace Mail Lite or Mail Premium. So paying for a Zoho product is not the same as having WorkDrive."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "What the bundles give",
+    "stats": [
+     {
+      "value": "100 GB",
+      "label": "Workplace Standard, per user",
+      "color": "sky"
+     },
+     {
+      "value": "1 TB",
+      "label": "Workplace Professional, per user",
+      "color": "teal"
+     },
+     {
+      "value": "250 GB",
+      "label": "largest file in Zoho One",
+      "color": "amber"
+     }
+    ],
+    "footer": "Workplace storage per user for 3 to 10 users"
+   },
+   "lines": [
+    "The limits are different inside bundles. Workplace Standard gives one hundred gigabytes per user for teams of three to ten users.",
+    "Workplace Professional gives one terabyte per user.",
+    "And in Zoho One, the largest file you can upload is two hundred and fifty gigabytes."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Rules to remember",
+    "items": [
+     {
+      "source": "Zoho WorkDrive pricing guide",
+      "date": "24 Dec 2026",
+      "text": "A team holds a standalone plan or a bundle, not both",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho WorkDrive pricing guide",
+      "date": "24 Dec 2026",
+      "text": "Workplace: 10 GB per file, 250 GB with Business Feature Add-on",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Two rules to remember. A team holds either a standalone WorkDrive plan or a bundle, never both.",
+    "And in Workplace Standard and Professional, a file can be ten gigabytes, or two hundred and fifty with the Business Feature Add-on. Verdict on myth four: Zoho One has it, but check your exact plan."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Myth five. CRM copies your files"
+   },
+   "lines": [
+    "Chapter 5. Myth five. CRM copies your files"
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Attach a WorkDrive file in Zoho CRM",
+    "steps": [
+     [
+      "Open a record",
+      "then Attachments"
+     ],
+     [
+      "Attach",
+      "choose Zoho WorkDrive"
+     ],
+     [
+      "Pick the file",
+      "up to 10 at a time"
+     ],
+     [
+      "Share",
+      "choose a sharing option"
+     ]
+    ],
+    "footer": "Steps from Zoho CRM help"
+   },
+   "lines": [
+    "Now the Zoho CRM question. How is CRM integrated with WorkDrive? Open a record and go to Attachments. Use the plus or Attach dropdown, and choose Zoho WorkDrive.",
+    "Pick the file, and you can pick up to ten files at a time. Press Pick.",
+    "Then choose a sharing option and press Share. That is the whole flow."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Leads",
+     "Open a record"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Lead Name",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "panel": {
+       "title": "Inside a record (Zoho help)",
+       "items": [
+        "Attachments",
+        "+ or Attach dropdown",
+        "Zoho WorkDrive"
+       ]
+      }
+     },
+     {
+      "cue": 2,
+      "target": "Contacts",
+      "zoom": 1.6
+     }
+    ]
+   },
+   "lines": [
+    "Here is the real Zoho CRM Leads list. You start from any record, for example a lead, by clicking its name.",
+    "Inside the record, the Attach menu lists Zoho WorkDrive. I have no screenshot of that menu, so this panel shows it from Zoho's help article.",
+    "You can use this on a lead, or on any other record that supports attachments."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "The file stays in WorkDrive"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "CRM stores a link"
+     },
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Sharing: team or sharelink"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the myth buster. CRM does not copy your file. The original stays in WorkDrive, and CRM stores a link to it.",
+    "So if you change the file in WorkDrive, the link in CRM still points to that one file.",
+    "And sharing is limited to two choices: your team, or an external sharelink."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Modules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Contacts",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Deals",
+      "zoom": 1.6
+     },
+     {
+      "cue": 2,
+      "target": "Reports",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Which modules support it? Zoho says all modules except three. Contacts work, and so do Deals and Leads.",
+    "That covers the records your sales team lives in every day.",
+    "The three exceptions are Dashboards, Reports and Forecasts."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What Zoho says it adds",
+    "items": [
+     {
+      "source": "Zoho CRM + WorkDrive page",
+      "date": "24 Dec 2026",
+      "text": "One file can be linked to several records",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho CRM + WorkDrive page",
+      "date": "24 Dec 2026",
+      "text": "Two-way sync between CRM and WorkDrive",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM + WorkDrive page",
+      "date": "24 Dec 2026",
+      "text": "Preview of 220+ file formats",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Zoho's marketing page also makes three promises. One file can be linked to several records.",
+    "There is two way sync.",
+    "And you can preview more than two hundred and twenty formats. These are Zoho's claims, so test them with your own files."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "The catch: who gets this link?",
+    "items": [
+     {
+      "source": "Zoho CRM help page",
+      "date": "24 Dec 2026",
+      "text": "Says: only for Zoho One users",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho WorkDrive page",
+      "date": "24 Dec 2026",
+      "text": "Says: rolling out in stages, new CRM sign-ups in all data centers first, existing users soon",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Now the catch I promised. Zoho's two pages disagree. The CRM help page says the integration is only for Zoho One users.",
+    "The WorkDrive page says it is rolling out in stages, with new CRM sign-ups in all data centers first, and existing users soon.",
+    "I cannot tell you which page is right for your account, so do not rely on either one."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Any record",
+     "Attachments"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Lead Name",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "panel": {
+       "title": "Check your own account",
+       "items": [
+        "Open a record",
+        "Attachments > Attach",
+        "Is Zoho WorkDrive listed?"
+       ]
+      }
+     },
+     {
+      "cue": 2,
+      "target": "Lead Name",
+      "zoom": 1.6
+     }
+    ]
+   },
+   "lines": [
+    "Here is the one minute test. Open any record in your own Zoho CRM.",
+    "Go to Attachments, open the Attach menu, and look for Zoho WorkDrive in the list.",
+    "If it is there, the integration is on for you. If it is not, ask your admin or your Zoho partner before you plan around it."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Zoho One admin: switch it on",
+    "steps": [
+     [
+      "Zoho One",
+      "start here"
+     ],
+     [
+      "My Apps",
+      "then Add Applications"
+     ],
+     [
+      "WorkDrive",
+      "click Add"
+     ],
+     [
+      "Add users",
+      "to WorkDrive"
+     ]
+    ],
+    "footer": "Steps from Zoho CRM help"
+   },
+   "lines": [
+    "If you are the admin of a Zoho One account, Zoho's help gives the setup. Go to Zoho One, My Apps, and then Add Applications.",
+    "Choose WorkDrive and click Add.",
+    "Finally, add your users to WorkDrive. Verdict on myth five: CRM stores a link, not a copy, and your own Attach menu is the final answer."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Which one is yours?"
+   },
+   "lines": [
+    "Chapter 6. Which one is yours?"
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your WorkDrive checklist",
+    "items": [
+     "Just testing? Use the free 5 GB plan",
+     "A team? Start the 15 day trial",
+     "Using Zoho One? You already have it",
+     "Using CRM? Check your Attach menu",
+     "Budget? Check your own region price"
+    ]
+   },
+   "lines": [
+    "Here is your checklist. If you are only testing, the free five gigabyte plan is enough to try it.",
+    "If you are a team, start the fifteen day trial, and remember the three user minimum.",
+    "If you use Zoho One, you already have WorkDrive, so add it from My Apps.",
+    "If you want the CRM link, check your own Attach menu first.",
+    "And for the budget, use your own region's price, because the dollar prices I gave are Zoho's list prices."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "ANSWERED",
+    "big": "✓",
+    "sub": "4 questions, 5 myths"
+   },
+   "lines": [
+    "So, four doubts answered. Like Google Drive: the same idea, team first. Free: a small plan only. Zoho One: yes, it is included. CRM: a link to the file, available depending on your account."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
+    "badge": "Zoho",
+    "badge_sub": "WorkDrive",
+    "note": "Prices and CRM access vary: check your account"
+   },
+   "lines": [
+    "Here is my question for you. Does your Zoho CRM show WorkDrive in the Attach menu? Tell me in the comments, with your region.",
+    "Next, watch my video on what Zoho Analytics is, and whether the free plan is enough.",
+    "Subscribe for more Zoho explainers, and see you in the next one."
+   ]
+  }
+ ]
+}

@@ -143,3 +143,11 @@ apps:
       - {q: "Where do I type the Fatoora OTP in Zoho Books and what is the CSID?", status: long, video: zatca-phase2-books-steps, found: "Zoho Books KSA help says 'Generate CSID' but gives no menu path - users ask on Community"}
       - {q: "Which role permission lets a Zoho Books user push invoices to ZATCA Fatoora?", status: short, video: w1225b-zatca-books-push-failed, found: "Zoho Books KSA help: Settings > Roles > e-Invoicing > Push Transactions"}
       - {q: "If I edit a Zoho Books recurring profile, are invoices already generated changed?", status: open, found: "Zoho help: edits apply to upcoming invoices only; Delete keeps child invoices"}
+  added_2026_12_24:
+    found_in: [Zoho WorkDrive plans guide + Zoho CRM help "WorkDrive Integration" + zoho.com/workdrive CRM page, opened 24 Dec 2026; questions derived from what those pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "Does attaching a WorkDrive file in Zoho CRM copy the file or just link it?", status: long, video: zoho-workdrive-explained, found: "Zoho CRM help: CRM stores a link, original stays in WorkDrive"}
+      - {q: "Why is there no Zoho WorkDrive option in my Zoho CRM Attach menu?", status: long, video: zoho-workdrive-explained, found: "CRM help says 'Only for Zoho One users'; WorkDrive page says rolled out in stages to new CRM sign-ups - the two pages differ"}
+      - {q: "What happens to my WorkDrive team when the free trial ends (Essentials plan)?", status: long, video: zoho-workdrive-explained, found: "Zoho WorkDrive plans guide: Essentials = permanently free, 5 GB shared"}
+      - {q: "What is the largest file I can upload to Zoho WorkDrive on each plan?", status: long, video: zoho-workdrive-explained, found: "Zoho WorkDrive plans guide: 1 GB free, 10 / 50 / 250 GB paid"}
+      - {q: "Can I buy standalone WorkDrive on top of Zoho One or Workplace?", status: open, found: "Zoho guide: a team holds either a standalone subscription or a bundle, not both - needs a dedicated answer"}

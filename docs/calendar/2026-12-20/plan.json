@@ -159,11 +159,11 @@
    "long": {
     "id": "zoho-analytics-beginners-faq",
     "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
-    "status": "failed",
-    "note": "moved here from queue/long",
+    "status": "script ready",
+    "note": "run 51236952959 was cancelled mid-render (23 Dec); brain re-dispatched longform-daily run 51468954593 on 24 Dec 00:01Z",
     "script": "docs/longform/scripts/zoho-analytics-beginners-faq.json",
     "publish_at": "2026-12-24T13:00:00Z",
-    "checked": "2026-12-21",
+    "checked": "2026-12-24",
     "dispatched": "2026-12-23T03:22:15Z"
    },
    "shorts": [
@@ -175,7 +175,7 @@
      "hook_clip": "flow/week/w1224a-analytics-free-plan_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "uploaded",
-     "checked": "2026-12-21",
+     "checked": "2026-12-24",
      "dispatched": "2026-12-23T03:22:15Z"
     },
     {
@@ -186,7 +186,7 @@
      "hook_clip": "flow/week/w1224b-books-analytics-connect_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "uploaded",
-     "checked": "2026-12-21",
+     "checked": "2026-12-24",
      "dispatched": "2026-12-23T03:22:15Z"
     }
    ]
@@ -200,7 +200,7 @@
     "note": "brain writes it by 23 Dec (research: docs/longform/research/zatca-phase2-zoho-books.md + zatca-wave25-explained.md). Must not repeat the 15 Nov video zatca-phase2-zoho-books: this one is the click-by-click walkthrough",
     "script": "docs/longform/scripts/zatca-phase2-books-steps.json",
     "publish_at": "2026-12-25T13:00:00Z",
-    "checked": "2026-12-21"
+    "checked": "2026-12-24"
    },
    "shorts": [
     {
@@ -211,7 +211,7 @@
      "hook_clip": "flow/week/w1225a-zatca-books-3-steps_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
      "status": "needs clips",
-     "checked": "2026-12-21"
+     "checked": "2026-12-24"
     },
     {
      "id": "w1225b-zatca-books-push-failed",
@@ -221,7 +221,7 @@
      "hook_clip": "flow/week/w1225b-zatca-books-push-failed_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "needs clips",
-     "checked": "2026-12-21"
+     "checked": "2026-12-24"
     }
    ]
   },
@@ -230,10 +230,11 @@
    "long": {
     "id": "zoho-workdrive-explained",
     "title": "What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration",
-    "status": "to write",
-    "note": "brain writes it by 24 Dec (research start: docs/longform/research/flow-20261226-workdrive-google-drive.md)",
+    "status": "script ready",
+    "note": "written 24 Dec by script-writer (myth-vs-fact, 8.5 min, boards + 3 CRM podcast scenes); weekly-dispatch starts it",
     "script": "docs/longform/scripts/zoho-workdrive-explained.json",
-    "publish_at": "2026-12-26T13:00:00Z"
+    "publish_at": "2026-12-26T13:00:00Z",
+    "checked": "2026-12-24"
    },
    "shorts": [
     {
@@ -243,7 +244,8 @@
      "publish_at": "2026-12-26T14:00:00Z",
      "hook_clip": "flow/week/w1226a-workdrive-vs-google-drive_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-24"
     },
     {
      "id": "w1226b-workdrive-already-included",
@@ -252,7 +254,8 @@
      "publish_at": "2026-12-26T16:00:00Z",
      "hook_clip": "flow/week/w1226b-workdrive-already-included_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips"
+     "status": "needs clips",
+     "checked": "2026-12-24"
     }
    ]
   }

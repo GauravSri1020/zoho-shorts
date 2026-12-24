@@ -19,3 +19,5 @@ Doubts (doubts_bank zoho_workdrive): Is it like Google Drive? How is CRM integra
 | Marketing claims | one file linked to several records, two-way sync, preview 220+ formats | same | vendor claim, say "Zoho says" |
 ## Not verified -> NOT used
 Anything about Google Drive limits/prices. India/UAE regional prices. Real WorkDrive screens (none in assets/screens) -> boards only, say so.
+## Script plan
+Structure myth-vs-fact (last 4 longs: step-by-step, before-after-demo, rapid-faq, mistakes-to-avoid). WHY: the four doubts are beliefs to test (Google Drive copy, free, one price, Zoho One, CRM copies files), each busted from Zoho pages. Hook type contrarian (last long was question / mistake). Doubts answered: like Google Drive (ch1, no Google limits claimed), free (ch2), Zoho One (ch4), CRM integration (ch5, incl. page conflict + own Attach menu test, 3 PODCAST scenes on real CRM Leads screen + panels, no WorkDrive screens). Prices stated as USD list, region varies.

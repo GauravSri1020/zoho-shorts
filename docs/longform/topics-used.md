@@ -50,3 +50,6 @@
 2026-12-21 | long (calendar) | zatca-phase2-books-steps | ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID) | script ready for 25 Dec 18:30 IST (7.2 min, step-by-step-tutorial; weekly-dispatch starts it)
 2026-12-21 | long | zoho-books-recurring-not-sent | Zoho Books Recurring Invoices Not Sending? Fix Email Communications and Preferences (2026) | evergreen, queue/long (7.5 min, before-after-demo)
 2026-12-21 | fact-check | 23-25 Dec | w1223a, w1224a/b, w1225a/b + 24 Dec long (Analytics pricing/connector) re-opened on official pages: all unchanged, checked 2026-12-21
+2026-12-24 | long (calendar) | zoho-workdrive-explained | What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration | script ready for 26 Dec 18:30 IST (myth-vs-fact, 8.5 min; weekly-dispatch starts it)
+2026-12-24 | retry | zoho-analytics-beginners-faq | (24 Dec calendar long) | run 51236952959 cancelled mid-render on 23 Dec; re-dispatched run 51468954593, publish 24 Dec 18:30 IST
+2026-12-24 | fact-check | 24-26 Dec | Analytics Free plan, ZATCA Books steps/OTP/permission, WorkDrive plans re-opened on official pages: unchanged, checked 2026-12-24
