@@ -159,7 +159,7 @@
    "long": {
     "id": "zoho-analytics-beginners-faq",
     "title": "What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)",
-    "status": "script ready",
+    "status": "uploaded",
     "note": "run 51236952959 was cancelled mid-render (23 Dec); brain re-dispatched longform-daily run 51468954593 on 24 Dec 00:01Z",
     "script": "docs/longform/scripts/zoho-analytics-beginners-faq.json",
     "publish_at": "2026-12-24T13:00:00Z",
@@ -196,11 +196,12 @@
    "long": {
     "id": "zatca-phase2-books-steps",
     "title": "ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)",
-    "status": "script ready",
+    "status": "in production",
     "note": "brain writes it by 23 Dec (research: docs/longform/research/zatca-phase2-zoho-books.md + zatca-wave25-explained.md). Must not repeat the 15 Nov video zatca-phase2-zoho-books: this one is the click-by-click walkthrough",
     "script": "docs/longform/scripts/zatca-phase2-books-steps.json",
     "publish_at": "2026-12-25T13:00:00Z",
-    "checked": "2026-12-24"
+    "checked": "2026-12-24",
+    "dispatched": "2026-12-24T03:20:18Z"
    },
    "shorts": [
     {
@@ -210,8 +211,9 @@
      "publish_at": "2026-12-25T14:00:00Z",
      "hook_clip": "flow/week/w1225a-zatca-books-3-steps_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips",
-     "checked": "2026-12-24"
+     "status": "in production",
+     "checked": "2026-12-24",
+     "dispatched": "2026-12-24T03:20:18Z"
     },
     {
      "id": "w1225b-zatca-books-push-failed",
@@ -220,8 +222,9 @@
      "publish_at": "2026-12-25T16:00:00Z",
      "hook_clip": "flow/week/w1225b-zatca-books-push-failed_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
-     "status": "needs clips",
-     "checked": "2026-12-24"
+     "status": "in production",
+     "checked": "2026-12-24",
+     "dispatched": "2026-12-24T03:20:18Z"
     }
    ]
   },
