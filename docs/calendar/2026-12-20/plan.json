@@ -233,11 +233,12 @@
    "long": {
     "id": "zoho-workdrive-explained",
     "title": "What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration",
-    "status": "script ready",
+    "status": "in production",
     "note": "written 24 Dec by script-writer (myth-vs-fact, 8.5 min, boards + 3 CRM podcast scenes); weekly-dispatch starts it",
     "script": "docs/longform/scripts/zoho-workdrive-explained.json",
     "publish_at": "2026-12-26T13:00:00Z",
-    "checked": "2026-12-25"
+    "checked": "2026-12-25",
+    "dispatched": "2026-12-25T03:18:07Z"
    },
    "shorts": [
     {
@@ -247,8 +248,9 @@
      "publish_at": "2026-12-26T14:00:00Z",
      "hook_clip": "flow/week/w1226a-workdrive-vs-google-drive_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "needs clips",
-     "checked": "2026-12-25"
+     "status": "in production",
+     "checked": "2026-12-25",
+     "dispatched": "2026-12-25T03:18:07Z"
     },
     {
      "id": "w1226b-workdrive-already-included",
@@ -257,8 +259,9 @@
      "publish_at": "2026-12-26T16:00:00Z",
      "hook_clip": "flow/week/w1226b-workdrive-already-included_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips",
-     "checked": "2026-12-25"
+     "status": "in production",
+     "checked": "2026-12-25",
+     "dispatched": "2026-12-25T03:18:07Z"
     }
    ]
   }
