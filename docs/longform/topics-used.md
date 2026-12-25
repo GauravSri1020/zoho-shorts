@@ -53,3 +53,5 @@
 2026-12-24 | long (calendar) | zoho-workdrive-explained | What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration | script ready for 26 Dec 18:30 IST (myth-vs-fact, 8.5 min; weekly-dispatch starts it)
 2026-12-24 | retry | zoho-analytics-beginners-faq | (24 Dec calendar long) | run 51236952959 cancelled mid-render on 23 Dec; re-dispatched run 51468954593, publish 24 Dec 18:30 IST
 2026-12-24 | fact-check | 24-26 Dec | Analytics Free plan, ZATCA Books steps/OTP/permission, WorkDrive plans re-opened on official pages: unchanged, checked 2026-12-24
+2026-12-25 | long | bigin-vs-zoho-crm | Bigin or Zoho CRM? Which One You Need (Free Plans, Pricing, Upgrade Steps 2026) | evergreen, queue/long (7.7 min, comparison-verdict; calendar has a long every day, keeper uses it on a free day)
+2026-12-25 | fact-check | 26 Dec | WorkDrive plans/limits + CRM attach steps re-opened on official pages: unchanged, checked 2026-12-25. Dec 27+ has no plan yet: Saturday planner makes next week

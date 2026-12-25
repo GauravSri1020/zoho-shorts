@@ -706,3 +706,9 @@ Backup: backup-2026-12-13-daily-run (from origin/main; no local main in the runn
 
 ## 2026-12-24 daily run (brain)
 Backup: backup-2026-12-24-daily-run (from origin/main; an earlier hung backup of 23 Dec may exist too). Found the 24 Dec calendar long (zoho-analytics-beginners-faq) failed: run 51236952959 was CANCELLED at the 3 "render 1440p" step after 44 min (cause not visible in the log; no timeout). Re-dispatched run 51468954593 at 00:01Z (publish 13:00Z). Wrote 26 Dec long zoho-workdrive-explained (myth-vs-fact, 8.5 min, boards + 3 CRM podcast scenes; no WorkDrive screens exist). Fact-checked 24-26 Dec on official pages: unchanged. Doubts bank +5. Open: CRM-WorkDrive availability differs between two Zoho pages (script tells viewers to check their Attach menu). No own daily-lane long today (queue/long still has 2). 
+
+## 2026-12-25 daily run (brain)
+- Fact-check 26 Dec (WorkDrive long + 2 Shorts): unchanged; plan.json checked 2026-12-25. 25 Dec items already uploaded.
+- New evergreen long in queue/long: bigin-vs-zoho-crm (research file, script validated, 7.7 min plan, stills + thumbnail looked at). Queue now 3 long.
+- doubts_bank: 2 open Bigin doubts marked long, 5 new added (2 still open).
+- Not done: no backup branch (daily run, no request from Gaurav); no flow-queue file (replaced by weekly calendar); next week plan (27 Dec-2 Jan) is the Saturday planner's job - nothing planned past 26 Dec yet.

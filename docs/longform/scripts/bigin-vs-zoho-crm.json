@@ -1,0 +1,984 @@
+{
+ "id": "bigin-vs-zoho-crm",
+ "title": "Bigin or Zoho CRM? Which One You Need (Free Plans, Pricing, Upgrade Steps 2026)",
+ "structure": "comparison-verdict",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/bigin-vs-zoho-crm.md",
+ "intro_chapter": "Bigin or Zoho CRM: the 4-question verdict",
+ "chapters": [
+  "Who each one is for",
+  "The free plans compared",
+  "Prices in US dollars",
+  "The verdict: which one are you?",
+  "How to upgrade from Bigin to Zoho CRM",
+  "What moves and what does not"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty fifth of December",
+   "25 December"
+  ],
+  [
+   "fifty thousand",
+   "50,000"
+  ],
+  [
+   "one hundred thousand",
+   "100,000"
+  ],
+  [
+   "one million",
+   "1 million"
+  ],
+  [
+   "three sixty",
+   "360"
+  ],
+  [
+   "five hundred",
+   "500"
+  ],
+  [
+   "twenty eight dollars",
+   "$28"
+  ],
+  [
+   "fifty six dollars",
+   "$56"
+  ],
+  [
+   "fourteen dollars",
+   "$14"
+  ],
+  [
+   "seven dollars",
+   "$7"
+  ],
+  [
+   "nine dollars",
+   "$9"
+  ],
+  [
+   "twelve dollars",
+   "$12"
+  ],
+  [
+   "fifteen dollars",
+   "$15"
+  ],
+  [
+   "eighteen dollars",
+   "$18"
+  ],
+  [
+   "twenty one",
+   "$21"
+  ],
+  [
+   "fifteen day",
+   "15-day"
+  ],
+  [
+   "thirty automations",
+   "30 automations"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "BIGIN VS CRM",
+  "l1": "WHICH ONE?",
+  "l2": "FREE: 1 vs 3",
+  "l3": "UPGRADE LATER",
+  "pill": "2026",
+  "pose": "open_hands",
+  "accent": "#2f80ed"
+ },
+ "tags": [
+  "Bigin vs Zoho CRM",
+  "Bigin or Zoho CRM",
+  "Bigin free plan",
+  "Zoho CRM free edition",
+  "Zoho CRM free 3 users",
+  "Bigin pricing",
+  "Upgrade Bigin to Zoho CRM",
+  "Migrate Bigin to Zoho CRM",
+  "Zoho CRM for small business",
+  "Zoho CRM for solo business",
+  "Bigin Express",
+  "Zoho CRM 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho: Zoho CRM or Bigin",
+   "url": "https://www.zoho.com/crm/lp/crm-or-bigin.html"
+  },
+  {
+   "name": "Bigin pricing",
+   "url": "https://www.bigin.com/pricing.html"
+  },
+  {
+   "name": "Zoho CRM pricing",
+   "url": "https://www.zoho.com/crm/zohocrm-pricing.html"
+  },
+  {
+   "name": "Zoho Help: Upgrade to Zoho CRM from Bigin",
+   "url": "https://help.zoho.com/portal/en/kb/bigin/data-administration/articles/upgrade-to-zoho-crm-from-bigin"
+  }
+ ],
+ "description": "Bigin or Zoho CRM? Which one a solo business or small team needs, what the free plans allow (Zoho CRM free: 3 users, Bigin free: 1 user), Bigin prices in USD, and the official steps to upgrade from Bigin to Zoho CRM later, with what migrates and what does not. All facts checked against Zoho's own pages on 25 December 2026. Prices are USD list prices and vary by country and edition: check your country's pricing page. Zoho CRM edition prices are not quoted. Bigin is shown as boards (no Bigin screens); real Zoho CRM screens are used only for the CRM side.\n\nChapters\n{chapters}\n\nSources (checked 2026-12-25)\n- Zoho: Zoho CRM or Bigin: https://www.zoho.com/crm/lp/crm-or-bigin.html\n- Bigin pricing: https://www.bigin.com/pricing.html\n- Zoho CRM pricing: https://www.zoho.com/crm/zohocrm-pricing.html\n- Zoho Help: Upgrade to Zoho CRM from Bigin: https://help.zoho.com/portal/en/kb/bigin/data-administration/articles/upgrade-to-zoho-crm-from-bigin\n\nPlans, limits and prices can change and differ by region: confirm on your own account and ask your admin or Zoho partner before migrating live data.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho and Bigin are trademarks of Zoho Corporation.\n\nHow many users does your team have today, Bigin or Zoho CRM? Tell me in the comments.\n\n#Bigin #ZohoCRM #ZohoCRMPricing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "1 vs 3",
+      "label": "free users: Bigin vs Zoho CRM",
+      "color": "amber"
+     },
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Solo or small team? Bigin",
+      "color": "teal"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "warning",
+      "text": "The upgrade has 1 catch",
+      "color": "coral"
+     },
+     {
+      "t": "title",
+      "title": "Bigin or Zoho CRM?",
+      "sub": "Free, price, upgrade",
+      "chips": [
+       "Free",
+       "Price",
+       "Upgrade",
+       "Verdict"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Zoho CRM's free edition is for three users. Bigin's free plan is for one. That one number changes which one you should pick.",
+    "Short answer: a solo business or a small team under about ten people starts with Bigin, and you can move up to Zoho CRM later. I checked Zoho's own pages on the twenty fifth of December, twenty twenty six.",
+    "But the upgrade has a catch. Some things do not come with you, and on one edition only a single pipeline moves. I will show you exactly where.",
+    "So in this video: who each one is for, the free plans, the prices, a simple verdict, and the upgrade steps."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where these facts come from",
+    "items": [
+     {
+      "source": "Zoho CRM or Bigin page",
+      "date": "25 Dec 2026",
+      "text": "Official comparison: who each is for",
+      "color": "teal"
+     },
+     {
+      "source": "Bigin pricing page",
+      "date": "25 Dec 2026",
+      "text": "Plans, limits and USD prices",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM and Bigin help",
+      "date": "25 Dec 2026",
+      "text": "Upgrade and migration article",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact comes from Zoho's own pages. The CRM or Bigin comparison page, the Bigin pricing page, the Zoho CRM pricing page, and Zoho's help article on upgrading from Bigin to CRM.",
+    "I do not use any third party numbers. And I have no Bigin screenshots, so you will see boards for Bigin, and real Zoho CRM screens only for the CRM side."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Who each one is for"
+   },
+   "lines": [
+    "Chapter 1. Who each one is for"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Zoho's own description",
+    "left": {
+     "title": "Bigin",
+     "items": [
+      "Simple, pipeline-centric CRM",
+      "For small businesses",
+      "Ideally fewer than 10 users"
+     ]
+    },
+    "right": {
+     "title": "Zoho CRM",
+     "items": [
+      "Comprehensive CRM",
+      "For mid to large businesses",
+      "Ideally more than 10 users"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Start with how Zoho describes them. Bigin is a simple, pipeline centric CRM for small businesses, ideally with fewer than ten users.",
+    "Zoho CRM is a comprehensive CRM for mid to large businesses, ideally with more than ten users.",
+    "Notice the word ideally. These are guidelines from Zoho, not hard limits, and the free plans are where the real limits show up."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "What Zoho CRM adds on top",
+    "items": [
+     "Process management",
+     "Sales forecasting",
+     "Advanced automation",
+     "Team collaboration",
+     "Inventory management",
+     "Conversational AI, Zia"
+    ]
+   },
+   "lines": [
+    "So what do you get by going to the bigger one? Zoho lists six things that Zoho CRM adds. Process management.",
+    "Sales forecasting.",
+    "Advanced automation.",
+    "Team collaboration.",
+    "Inventory management.",
+    "And conversational AI, called Zia. If you do not need these yet, that is your first sign you can stay small."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Setup",
+     "Automation",
+     "Workflow Rules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/workflow_rules",
+      "target": "Workflow Rules",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Create Rule",
+      "zoom": 1.7
+     },
+     {
+      "cue": 2,
+      "target": "Actions",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Here is a real Zoho CRM screen. Automation lives under Setup, Automation, Workflow Rules. This is the advanced automation side that Zoho lists for CRM.",
+    "You click Create Rule to build one, and the list shows each rule, when it runs, and its actions.",
+    "Bigin has automations too, but the free plan allows only three. We will come to that in a minute."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "The free plans compared"
+   },
+   "lines": [
+    "Chapter 2. The free plans compared"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Bigin Free, in numbers",
+    "stats": [
+     {
+      "value": "1",
+      "label": "user",
+      "color": "amber"
+     },
+     {
+      "value": "500",
+      "label": "records",
+      "color": "teal"
+     },
+     {
+      "value": "3",
+      "label": "automations",
+      "color": "sky"
+     }
+    ],
+    "footer": "Plus a single pipeline. Free indefinitely. Source: Bigin pricing page"
+   },
+   "lines": [
+    "Now the doubt people ask most. What does Bigin free allow? One user. A single pipeline.",
+    "Five hundred records.",
+    "And three automations. Zoho says the free plan is free indefinitely, so it does not expire."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Two free plans",
+    "left": {
+     "title": "Bigin Free",
+     "items": [
+      "1 user",
+      "Single pipeline",
+      "500 records",
+      "3 automations"
+     ]
+    },
+    "right": {
+     "title": "Zoho CRM Free",
+     "items": [
+      "Forever free",
+      "For 3 users"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "R0",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "L3"
+     ]
+    ]
+   },
+   "lines": [
+    "Is the Zoho CRM free edition really three users? Yes. Zoho's CRM pricing page says, forever free, for three users.",
+    "So the free CRM gives you room for three people, while free Bigin is one person.",
+    "I will not quote other limits for the free CRM, because the page I checked does not give me numbers I can verify. Bigin's free limits are the tight ones: five hundred records and three automations."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Free Bigin: just you"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "2nd person = paid plan"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Free CRM: up to 3 users"
+     }
+    ]
+   },
+   "lines": [
+    "Here is what that means in real life. Free Bigin is built for one person, so you can run your own pipeline at no cost.",
+    "The moment a second person needs to log in, free Bigin is not enough, and you need a paid plan.",
+    "Free Zoho CRM is the one that fits a tiny team of up to three. That surprises people, because the bigger product has the bigger free team."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Prices in US dollars"
+   },
+   "lines": [
+    "Chapter 3. Prices in US dollars"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Bigin paid plans, per user per month",
+    "stats": [
+     {
+      "value": "$7",
+      "label": "Express",
+      "note": "monthly billing: $9",
+      "color": "sky"
+     },
+     {
+      "value": "$12",
+      "label": "Premier",
+      "note": "monthly billing: $15",
+      "color": "teal"
+     },
+     {
+      "value": "$18",
+      "label": "360",
+      "note": "monthly billing: $21",
+      "color": "amber"
+     }
+    ],
+    "footer": "USD, billed yearly. Check your country's pricing page"
+   },
+   "lines": [
+    "Now prices. Bigin has three paid plans. Express is seven dollars per user per month when billed yearly, or nine dollars billed monthly.",
+    "Premier is twelve dollars yearly, or fifteen monthly.",
+    "And Bigin three sixty is eighteen dollars yearly, or twenty one monthly. These are US dollar prices from Bigin's page, so check your own country's pricing page."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "What each Bigin step gives you",
+    "steps": [
+     [
+      "Free",
+      "1 pipeline, 500 records"
+     ],
+     [
+      "Express",
+      "3 pipelines, 50,000 records"
+     ],
+     [
+      "Premier",
+      "5 pipelines, 100,000 records"
+     ],
+     [
+      "360",
+      "15 pipelines, 1 million records"
+     ]
+    ],
+    "footer": "Team pipelines and records, per Bigin pricing page"
+   },
+   "lines": [
+    "Here is the ladder. Free gives you one pipeline and five hundred records.",
+    "Express gives three team pipelines and fifty thousand records, plus thirty automations.",
+    "Premier gives five team pipelines and one hundred thousand records.",
+    "And three sixty gives fifteen team pipelines and one million records."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Team of 4 users"
+     },
+     {
+      "pose": "point",
+      "prop": "coins",
+      "text": "Bigin Express: 4 x $7 = $28"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "CRM: from $14 per user"
+     }
+    ]
+   },
+   "lines": [
+    "Let me make it concrete. Say your team has four users.",
+    "On Bigin Express, billed yearly, that is four times seven dollars, so twenty eight dollars a month.",
+    "Zoho's comparison page says Zoho CRM starts from fourteen dollars per user per month, billed annually. That would be fifty six dollars for four users, as a starting point only."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Read before you budget",
+    "items": [
+     {
+      "source": "Bigin pricing page",
+      "date": "25 Dec 2026",
+      "text": "Taxes such as VAT or GST are extra",
+      "color": "coral"
+     },
+     {
+      "source": "Bigin pricing page",
+      "date": "25 Dec 2026",
+      "text": "15 day free trial, no credit card",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho CRM or Bigin page",
+      "date": "25 Dec 2026",
+      "text": "CRM prices: check your region's pricing page",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Three warnings before you budget. First, local taxes like VAT or GST are extra.",
+    "Second, Bigin has a fifteen day trial with no credit card, so you can test it before paying.",
+    "Third, I am not giving you a table of CRM prices by edition. The CRM pricing page I checked showed no amounts, so use your own region's page. The fourteen dollars is only what the comparison page says."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "The verdict: which one are you?"
+   },
+   "lines": [
+    "Chapter 4. The verdict: which one are you?"
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Ask yourself 4 questions",
+    "items": [
+     "Fewer than 10 users?",
+     "Just you for now?",
+     "Need forecasting or inventory?",
+     "Want AI and process management?"
+    ]
+   },
+   "lines": [
+    "Now the part nobody tells you in one place: a simple way to decide. Ask four questions. One: will you have fewer than ten users?",
+    "Two: is it just you for now? Then free Bigin fits.",
+    "Three: do you need sales forecasting or inventory management? Those are Zoho CRM features.",
+    "Four: do you want conversational AI or process management? Also CRM. If you said no to three and four, start with Bigin."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Solo: Bigin Free"
+     },
+     {
+      "pose": "point",
+      "prop": "coins",
+      "text": "Small team: Bigin Express"
+     },
+     {
+      "pose": "cheer",
+      "prop": "doc",
+      "text": "Growing needs: Zoho CRM"
+     }
+    ]
+   },
+   "lines": [
+    "My verdict, as a reading of Zoho's own guidance. Working alone? Start on free Bigin and keep one simple pipeline.",
+    "A small team under ten that wants a simple pipeline? Bigin Express, or a higher Bigin plan if you need more pipelines or records.",
+    "Need forecasting, inventory, or you are heading past ten users? Go to Zoho CRM. And if this saved you a wrong purchase, subscribe, because the next part matters most: can you switch later?"
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "How to upgrade from Bigin to Zoho CRM"
+   },
+   "lines": [
+    "Chapter 5. How to upgrade from Bigin to Zoho CRM"
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Upgrade from inside Bigin",
+    "steps": [
+     [
+      "Bigin admin",
+      "you must be the admin"
+     ],
+     [
+      "Profile icon",
+      "then Subscription"
+     ],
+     [
+      "Upgrade",
+      "to Zoho CRM"
+     ],
+     [
+      "Pick edition",
+      "then pay"
+     ]
+    ],
+    "footer": "Steps from Zoho's help article"
+   },
+   "lines": [
+    "Yes, you can migrate later, and Zoho has an official path. You must be the Bigin admin.",
+    "In Bigin, click your profile icon, then Subscription.",
+    "Choose Upgrade to Zoho CRM.",
+    "Pick the CRM edition you want and pay. Then the data moves across."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Data migration"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Contacts",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "panel": {
+       "title": "Already have a CRM account",
+       "items": [
+        "Data Migration page",
+        "Bigin",
+        "Pick the organization",
+        "Migrate Now"
+       ]
+      }
+     },
+     {
+      "cue": 2,
+      "panel": {
+       "title": "No CRM account yet",
+       "items": [
+        "Finish onboarding",
+        "Setup > Data Administration",
+        "Import > Bigin"
+       ]
+      }
+     }
+    ]
+   },
+   "lines": [
+    "This is the real Zoho CRM you land in. I have no screenshot of the migration page, so the next two panels come from Zoho's help article.",
+    "If you already have a CRM account, open the Data Migration page, choose Bigin, pick your organization, and click Migrate Now.",
+    "If you have no CRM account yet, finish the onboarding first. Then go to Setup, Data Administration, Import, and choose Bigin."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "What moves and what does not"
+   },
+   "lines": [
+    "Chapter 6. What moves and what does not"
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "compare",
+    "title": "Migration, per Zoho's help",
+    "left": {
+     "title": "Moves to CRM",
+     "items": [
+      "Users, companies, contacts",
+      "Pipelines and stages",
+      "Tasks, events, notes",
+      "Attachments, photos, custom fields"
+     ]
+    },
+    "right": {
+     "title": "Needs your attention",
+     "items": [
+      "Add-ons, e.g. Bigin phone numbers",
+      "Extra Bigin users: inactive",
+      "Items over edition limits"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1"
+     ],
+     [
+      1,
+      "L2",
+      "L3"
+     ],
+     [
+      2,
+      "R0"
+     ],
+     [
+      3,
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the catch I promised. Zoho says these move: users, companies, contacts, pipelines and stages, tasks, events, notes, attachments, photos, and custom fields.",
+    "Associated products move too.",
+    "What does not move are add-ons. That includes phone numbers you bought in Bigin, so you buy them again in CRM.",
+    "Extra Bigin users land in an Inactive users tab, and you need CRM licences to activate them. Items above your edition's limits are also left behind."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Edition limits that can cut your data",
+    "items": [
+     {
+      "source": "Zoho help article",
+      "date": "25 Dec 2026",
+      "text": "Professional: only 1 team pipeline (1 layout) migrates",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho help article",
+      "date": "25 Dec 2026",
+      "text": "Standard: 5 pipelines, 10 custom fields, 20 tags per module",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help article",
+      "date": "25 Dec 2026",
+      "text": "Standard has no sub forms: associated products subform not migrated",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the loop I opened at the start. On the Professional edition, only one team pipeline, which is one layout, migrates.",
+    "On Standard, you can keep five pipelines, ten custom fields, and twenty tags per module. Extra items do not migrate.",
+    "And Standard has no sub forms, so the associated products subform is not migrated. If you run several Bigin pipelines, pick your CRM edition with these limits in mind."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Deals"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Deals",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "panel": {
+       "title": "How pipelines map",
+       "items": [
+        "Team pipelines > Layouts in Deals",
+        "Sub-pipelines > Pipelines"
+       ]
+      }
+     },
+     {
+      "cue": 2,
+      "target": "Contacts",
+      "zoom": 1.6
+     }
+    ]
+   },
+   "lines": [
+    "After migration, your sales pipeline lives in the Deals module of Zoho CRM. Here it is on the real CRM screen.",
+    "Zoho says your Bigin team pipelines become Layouts in Deals, and your sub pipelines become pipelines.",
+    "Your contacts come across too, in the Contacts module."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Bigin is NOT cancelled"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Bigin data is NOT deleted"
+     },
+     {
+      "pose": "shrug",
+      "prop": "lock",
+      "text": "Undo? Not verified"
+     }
+    ]
+   },
+   "lines": [
+    "Two last things. Migration does not cancel your Bigin subscription. You cancel it yourself, or you keep paying for both.",
+    "And it does not delete your Bigin data.",
+    "Whether a migration can be reversed, I could not verify, so do not assume it can. Ask your Zoho partner before you migrate a live team."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "ANSWERED",
+    "big": "✓",
+    "sub": "2 doubts, 1 verdict"
+   },
+   "lines": [
+    "So, both doubts answered. Solo or small team: start with Bigin, and you can upgrade to Zoho CRM later. Free plans: Zoho CRM is free for three users, Bigin is free for one."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+    "badge": "Bigin",
+    "badge_sub": "vs Zoho CRM",
+    "note": "Prices vary by country: check Zoho's page"
+   },
+   "lines": [
+    "Here is my question for you. How many users does your team have today, and which one are you picking? Tell me in the comments.",
+    "Next, watch my video on Zoho CRM WhatsApp automation, to see what workflow rules can do once you are on CRM.",
+    "See you in the next one."
+   ]
+  }
+ ]
+}

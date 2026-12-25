@@ -125,8 +125,8 @@ apps:
     questions:
       - {q: "I sent a wrong invoice to the customer - how do I fix it? (Zoho Books: invoice can't be edited once Sent / e-invoice pushed; credit note / debit note)", status: long, video: zoho-books-wrong-invoice-fix, found: "Zoho Community 'how to reissue new invoice to replace a wrong invoice'"}
       - {q: "Credit note for a Fatoora-pushed (shipped) invoice asks for a Sales Return first - why?", status: long, video: zoho-books-wrong-invoice-fix, found: "Zoho Community 'Credit Note for Shipped and Fatoora pushed invoices'"}
-      - {q: "Bigin or Zoho CRM - which one do I need for a solo business / small team? Can I migrate later?", status: open, found: "Zoho Community 'Bigin or CRM for Solo Business' + zoho.com/crm/lp/crm-or-bigin.html"}
-      - {q: "Is Zoho CRM free edition really 3 users? What does Bigin free allow? (verify on pricing page)", status: open, found: "third-party comparison sites, unverified"}
+      - {q: "Bigin or Zoho CRM - which one do I need for a solo business / small team? Can I migrate later?", status: long, video: bigin-vs-zoho-crm, found: "Zoho Community 'Bigin or CRM for Solo Business' + zoho.com/crm/lp/crm-or-bigin.html"}
+      - {q: "Is Zoho CRM free edition really 3 users? What does Bigin free allow? (verify on pricing page)", status: long, video: bigin-vs-zoho-crm, found: "third-party comparison sites; verified 25 Dec on zoho.com/crm/zohocrm-pricing.html (3 users) and bigin.com/pricing.html (1 user)"}
       - {q: "UAE e-invoicing for small businesses: when must a business under AED 50M act?", status: long, video: uae-einvoicing-small-business}
   added_2026_12_20:
     found_in: [Zoho Community threads + Zoho Books KB "contact person details missing", searched 20 Dec 2026; not confirmed PAA]
@@ -151,3 +151,11 @@ apps:
       - {q: "What happens to my WorkDrive team when the free trial ends (Essentials plan)?", status: long, video: zoho-workdrive-explained, found: "Zoho WorkDrive plans guide: Essentials = permanently free, 5 GB shared"}
       - {q: "What is the largest file I can upload to Zoho WorkDrive on each plan?", status: long, video: zoho-workdrive-explained, found: "Zoho WorkDrive plans guide: 1 GB free, 10 / 50 / 250 GB paid"}
       - {q: "Can I buy standalone WorkDrive on top of Zoho One or Workplace?", status: open, found: "Zoho guide: a team holds either a standalone subscription or a bundle, not both - needs a dedicated answer"}
+  added_2026_12_25:
+    found_in: [Bigin upgrade help article + bigin.com/pricing + zoho.com/crm/lp/crm-or-bigin, opened 25 Dec 2026; questions derived from what those pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "When I upgrade from Bigin to Zoho CRM, do my pipelines, contacts and extra users move over?", status: long, video: bigin-vs-zoho-crm, found: "Bigin help 'Upgrade to Zoho CRM': team pipelines become Layouts, extra users go to Inactive users"}
+      - {q: "Does upgrading from Bigin cancel my Bigin subscription / delete Bigin data?", status: long, video: bigin-vs-zoho-crm, found: "Bigin help: no, cancel separately, data stays"}
+      - {q: "Which Zoho CRM edition keeps all my Bigin pipelines (Standard vs Professional)?", status: long, video: bigin-vs-zoho-crm, found: "Bigin help: Professional migrates 1 team pipeline, Standard 5 pipelines / 10 custom fields"}
+      - {q: "I bought a phone number in Bigin - do I keep it after moving to Zoho CRM?", status: open, found: "Bigin help: add-ons and phone numbers not carried forward"}
+      - {q: "Is a Bigin to Zoho CRM migration reversible?", status: open, found: "no official statement found 25 Dec"}
