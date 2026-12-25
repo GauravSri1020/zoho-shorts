@@ -1,0 +1,275 @@
+{
+ "id": "20261225-1033-1",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-12-25T10:37:10",
+ "title": "Pay Zoho Books Bills with Zil Money (ACH/Wire) #Shorts",
+ "description": "Streamline your vendor payments by connecting Zil Money to Zoho Books. Pay via ACH, wire, or virtual card without leaving your accounting software.\n\n1. Open Zoho Books and go to your Purchases or Bills section\n2. Select the Zil Money integration or payment gateway settings\n3. Authorize the connection to process payments via ACH, wire, or virtual card\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2p5cHdrQWxXRjFUYzFFZ3Y1NE9tYklKQzFPcC1qSjVZb0l4RHJSRGszRVRKOWNoWW9VVjJnb0hiT3FsbFMzZko0Z3BNbEJ2YzViZXNDZWg5WGpBWlpjNkp6MXBIWnNZTTlZVVVaNHhSRE5neFBBSGlCZ1hqNlVfaXUwbU1weGJJclh0Rk5DLVhQY3VyRXg1V2FjTTlUaUxQM1N6T0hqaElXNzA?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 6,
+  "pillar": "trending",
+  "region": "global",
+  "product": "Zoho Books",
+  "app": "books",
+  "problem": "Paying vendor bills via ACH, wire, or virtual card requires logging into external banking portals separately from accounting",
+  "fix_type": "native",
+  "solution": "Connect Zil Money to Zoho Books to pay bills directly through ACH, wire, or virtual card from your books account",
+  "steps": [
+   "Open Zoho Books and go to your Purchases or Bills section",
+   "Select the Zil Money integration or payment gateway settings",
+   "Authorize the connection to process payments via ACH, wire, or virtual card"
+  ],
+  "api": null,
+  "result": "Streamline vendor payments without leaving your accounting software",
+  "wow": "You can now execute virtual card and ACH payments straight from your bills dashboard.",
+  "hook": "Zoho Books now lets you pay bills via Zil Money!"
+ },
+ "story": {
+  "title": "Pay Zoho Books Bills in Zil Money by ACH, Wire or Virtual Card",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2p5cHdrQWxXRjFUYzFFZ3Y1NE9tYklKQzFPcC1qSjVZb0l4RHJSRGszRVRKOWNoWW9VVjJnb0hiT3FsbFMzZko0Z3BNbEJ2YzViZXNDZWg5WGpBWlpjNkp6MXBIWnNZTTlZVVVaNHhSRE5neFBBSGlCZ1hqNlVfaXUwbU1weGJJclh0Rk5DLVhQY3VyRXg1V2FjTTlUaUxQM1N6T0hqaElXNzA?oc=5",
+  "summary": "Pay Zoho Books Bills in Zil Money by ACH, Wire or Virtual Card Big News Network.com",
+  "source": "Big News Network.com",
+  "ts": 1797872460,
+  "type": "news",
+  "publishers": 1,
+  "trend": 5,
+  "age_hours": 89,
+  "score": 6,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Pay Zoho Books Bills with Zil Money (ACH/Wire)",
+  "hook_text": "Stop Manual Bank Transfers for Bills",
+  "thumb_text": "Pay *Zoho Bills* via *Zil Money*",
+  "app_label": "Zoho Books + Zil Money",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH, wire, or virtual card directly from your dashboard.",
+    "tts": "Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH, wire, or virtual card directly from your dashboard.",
+    "card": "Stop Manual Bank Portals",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "You open Zoho Books, check the invoice, log into your bank separately, manually enter payment details for ACH or wire, and then return to update status.",
+    "tts": "You open Zoho Books, check the invoice, log into your bank separately, manually enter payment details for ACH or wire, and then return to update status.",
+    "card": "Manual Vendor Payouts",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "You can eliminate this hassle by connecting Zil Money to Zoho Books to handle ACH, wire, and virtual card payouts right from your dashboard.",
+    "tts": "You can eliminate this hassle by connecting Zil Money to Zoho Books to handle ACH, wire, and virtual card payouts right from your dashboard.",
+    "card": "Connect Zil Money",
+    "screen": {
+     "app": "books",
+     "view": "settings_home",
+     "real": "books/settings_home",
+     "click": "Integrations",
+     "tip": "Open Settings and select Integrations"
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "First, log into Zoho Books, open Settings from the top right gear icon, and select Online Payments under Integrations.",
+    "tts": "First, log into Zoho Books, open Settings from the top right gear icon, and select Online Payments under Integrations.",
+    "card": "Settings > Online Payments",
+    "screen": {
+     "app": "books",
+     "view": "settings_home",
+     "real": "books/settings_home",
+     "click": "Online Payments",
+     "tip": "Select Online Payments under Integrations"
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Second, locate Zil Money under the available payment gateways or marketplace integrations and click the Connect button.",
+    "tts": "Second, locate Zil Money under the available payment gateways or marketplace integrations and click the Connect button.",
+    "card": "Locate Zil Money",
+    "screen": {
+     "app": "books",
+     "view": "integrations",
+     "real": "books/integrations",
+     "click": "Connect",
+     "tip": "Click Connect beside Zil Money"
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Third, sign in to authorize your Zil Money account, link your bank or card details, and enable direct vendor payouts.",
+    "tts": "Third, sign in to authorize your Zil Money account, link your bank or card details, and enable direct vendor payouts.",
+    "card": "Authorize Account",
+    "screen": {
+     "app": "books",
+     "view": "integrations",
+     "real": "books/integrations",
+     "click": "Authorize",
+     "tip": "Grant connection permissions"
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "You can now open any vendor bill inside Zoho Books and process instant ACH or virtual card payments without leaving your accounting screen.",
+    "tts": "You can now open any vendor bill inside Zoho Books and process instant ACH or virtual card payments without leaving your accounting screen.",
+    "card": "Instant Bill Payments",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Ensure you have an active Zil Money account",
+   "Verify your Zoho Books organization has admin access"
+  ],
+  "description": "Streamline your vendor payments by connecting Zil Money to Zoho Books. Pay via ACH, wire, or virtual card without leaving your accounting software.",
+  "tags": [
+   "ZohoBooks",
+   "ZilMoney",
+   "FinTech",
+   "Accounting",
+   "BusinessAutomation",
+   "VendorPayments",
+   "ACH",
+   "WireTransfer",
+   "SmallBusiness",
+   "Zoho"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH, wire, or virtual card directly from your dashboard.",
+   "tts": "Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH, wire, or virtual card directly from your dashboard.",
+   "card": "Stop Manual Bank Portals",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "You open Zoho Books, check the invoice, log into your bank separately, manually enter payment details for ACH or wire, and then return to update status.",
+   "tts": "You open Zoho Books, check the invoice, log into your bank separately, manually enter payment details for ACH or wire, and then return to update status.",
+   "card": "Manual Vendor Payouts",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "You can eliminate this hassle by connecting Zil Money to Zoho Books to handle ACH, wire, and virtual card payouts right from your dashboard.",
+   "tts": "You can eliminate this hassle by connecting Zil Money to Zoho Books to handle ACH, wire, and virtual card payouts right from your dashboard.",
+   "card": "Connect Zil Money",
+   "screen": {
+    "app": "books",
+    "view": "settings_home",
+    "real": "books/settings_home",
+    "click": "Integrations",
+    "tip": "Open Settings and select Integrations"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "First, log into Zoho Books, open Settings from the top right gear icon, and select Online Payments under Integrations.",
+   "tts": "First, log into Zoho Books, open Settings from the top right gear icon, and select Online Payments under Integrations.",
+   "card": "Settings > Online Payments",
+   "screen": {
+    "app": "books",
+    "view": "settings_home",
+    "real": "books/settings_home",
+    "click": "Online Payments",
+    "tip": "Select Online Payments under Integrations"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Second, locate Zil Money under the available payment gateways or marketplace integrations and click the Connect button.",
+   "tts": "Second, locate Zil Money under the available payment gateways or marketplace integrations and click the Connect button.",
+   "card": "Locate Zil Money",
+   "screen": {
+    "app": "books",
+    "view": "integrations",
+    "real": "books/integrations",
+    "click": "Connect",
+    "tip": "Click Connect beside Zil Money"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Third, sign in to authorize your Zil Money account, link your bank or card details, and enable direct vendor payouts.",
+   "tts": "Third, sign in to authorize your Zil Money account, link your bank or card details, and enable direct vendor payouts.",
+   "card": "Authorize Account",
+   "screen": {
+    "app": "books",
+    "view": "integrations",
+    "real": "books/integrations",
+    "click": "Authorize",
+    "tip": "Grant connection permissions"
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "You can now open any vendor bill inside Zoho Books and process instant ACH or virtual card payments without leaving your accounting screen.",
+   "tts": "You can now open any vendor bill inside Zoho Books and process instant ACH or virtual card payments without leaving your accounting screen.",
+   "card": "Instant Bill Payments",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH,",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he turns from looking to the side to face the camera, leans in slightly and raises his eyebrows. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Zoho Books now integrates with Zil Money, allowing you to pay vendor bills via ACH,\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "wire, or virtual card directly from your dashboard.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he turns from looking to the side to face the camera, leans in slightly and raises his eyebrows. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"wire, or virtual card directly from your dashboard.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "You open Zoho Books, check the invoice, log into your bank separately,",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he frowns slightly, sighs and spreads both hands palms up as if asking why this is still so hard. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"You open Zoho Books, check the invoice, log into your bank separately,\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "manually enter payment details for ACH or wire, and then return to update status.",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he rubs his forehead briefly, then drops his hand and talks with a tired, relatable expression. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"manually enter payment details for ACH or wire, and then return to update status.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "You can now open any vendor bill inside Zoho Books and process",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he smiles and opens both arms wide. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"You can now open any vendor bill inside Zoho Books and process\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "instant ACH or virtual card payments without leaving your accounting screen.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he relaxes his shoulders, smiles and gives a small satisfied nod with an open-hand gesture. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"instant ACH or virtual card payments without leaving your accounting screen.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing sky blue oxford shirt with the sleeves neatly rolled up, in a cozy home office with bookshelves, a desk lamp and a monitor showing dashboards; in this whole video he has a full well-groomed beard, thick short slicked-back dark hair, no glasses - exactly the same in every shot of this video",
+ "issue": 294
+}
