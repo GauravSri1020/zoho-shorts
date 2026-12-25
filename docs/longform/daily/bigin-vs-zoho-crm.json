@@ -956,7 +956,7 @@
    "visual": {
     "kind": "celebrate2",
     "top": "ANSWERED",
-    "big": "✓",
+    "big": "\u2713",
     "sub": "2 doubts, 1 verdict"
    },
    "lines": [
@@ -980,5 +980,6 @@
     "See you in the next one."
    ]
   }
- ]
+ ],
+ "publish_at": "2026-12-27T13:00:00Z"
 }
