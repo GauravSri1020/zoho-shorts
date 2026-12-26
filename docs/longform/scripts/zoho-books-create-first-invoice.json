@@ -1,0 +1,1001 @@
+{
+ "id": "zoho-books-create-first-invoice",
+ "title": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "mistake",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-create-first-invoice.md",
+ "intro_chapter": "The result in 15 seconds",
+ "chapters": [
+  "Before you start",
+  "Step 1 and 2: Customer and item",
+  "Step 3: The invoice",
+  "Step 4: Save, send, test",
+  "Template and payment",
+  "First-invoice mistakes"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty fifth of December",
+   "25 December"
+  ],
+  [
+   "five percent",
+   "5%"
+  ],
+  [
+   "zero percent",
+   "0%"
+  ],
+  [
+   "B to B",
+   "B2B"
+  ],
+  [
+   "B to C",
+   "B2C"
+  ],
+  [
+   "F T A",
+   "FTA"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "step one",
+   "step 1"
+  ],
+  [
+   "step two",
+   "step 2"
+  ],
+  [
+   "step three",
+   "step 3"
+  ],
+  [
+   "step four",
+   "step 4"
+  ],
+  [
+   "step five",
+   "step 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "FIRST",
+  "l2": "INVOICE",
+  "l3": "5 STEPS",
+  "pill": "DRAFT = NOT SENT",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "how to create an invoice in Zoho Books",
+  "Zoho Books invoice tutorial",
+  "Zoho Books create invoice",
+  "Zoho Books first invoice",
+  "Zoho Books save as draft",
+  "Zoho Books save and send",
+  "Zoho Books add customer",
+  "Zoho Books add item",
+  "Zoho Books record payment",
+  "Zoho Books invoice template",
+  "Zoho Books VAT invoice UAE",
+  "Zoho Books for beginners 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Invoices",
+   "url": "https://www.zoho.com/us/books/help/invoice/"
+  },
+  {
+   "name": "Zoho Books help: Other actions in invoices",
+   "url": "https://www.zoho.com/us/books/help/invoice/other-actions.html"
+  },
+  {
+   "name": "Zoho Books help: Record payment for invoice",
+   "url": "https://www.zoho.com/us/books/help/invoice/record-payment-for-invoice.html"
+  },
+  {
+   "name": "Zoho Books help: Items",
+   "url": "https://www.zoho.com/us/books/help/items/"
+  },
+  {
+   "name": "Zoho Books help: Customers and vendors",
+   "url": "https://www.zoho.com/us/books/help/contacts/"
+  },
+  {
+   "name": "Zoho Books help: PDF templates",
+   "url": "https://www.zoho.com/us/books/help/settings/templates.html"
+  },
+  {
+   "name": "Zoho Books UAE help: VAT on items",
+   "url": "https://www.zoho.com/ae/books/help/vat-uae/items.html"
+  },
+  {
+   "name": "Zoho Books UAE help: VAT in transactions",
+   "url": "https://www.zoho.com/ae/books/help/vat-uae/vat-in-transactions.html"
+  }
+ ],
+ "description": "How to create an invoice in Zoho Books, step by step: add your first customer, create an item, build the invoice (customer, invoice number, dates, terms, item table, tax), choose Save as Draft or Save and Send, send a test to yourself, customise the invoice template, record a payment, and avoid six first-invoice mistakes. Shown on real Zoho Books screens with sample data. UAE users: where VAT comes from, per Zoho's UAE help page.\n\nChapters\n{chapters}\n\nSources (checked 25 Dec 2026)\n- Help, Invoices: https://www.zoho.com/us/books/help/invoice/\n- Help, Other actions in invoices: https://www.zoho.com/us/books/help/invoice/other-actions.html\n- Help, Record payment for invoice: https://www.zoho.com/us/books/help/invoice/record-payment-for-invoice.html\n- Help, Items: https://www.zoho.com/us/books/help/items/\n- Help, Customers and vendors: https://www.zoho.com/us/books/help/contacts/\n- Help, PDF templates: https://www.zoho.com/us/books/help/settings/templates.html\n- UAE help, VAT on items: https://www.zoho.com/ae/books/help/vat-uae/items.html\n- UAE help, VAT in transactions: https://www.zoho.com/ae/books/help/vat-uae/vat-in-transactions.html\n- Zoho Community, Your first invoice: https://help.zoho.com/portal/de/community/topic/post8-your-first-invoice-for-real-this-time\n- Zoho Community, Setting up your client: https://help.zoho.com/portal/en/community/topic/post4-setting-up-your-clients-the-right-way\n\nScreens are from a sample India organization; menu labels can differ by region and plan. The Gulf VAT parts come from Zoho's UAE help pages, not from a screen. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nDid you save your first Zoho Books invoice as a draft or send it straight away? Tell me in the comments.\n\n#ZohoBooks #ZohoBooksTutorial #Invoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "doc",
+      "text": "Your first Zoho Books invoice",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "5 steps",
+      "label": "customer, item, invoice, send, paid",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "Draft",
+      "label": "saved, but not sent",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Create an Invoice in Zoho Books",
+      "sub": "Real screens, sample data",
+      "chips": [
+       "Customer",
+       "Item",
+       "Send",
+       "Paid"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "By the end of this video you will have a customer, an item and a real invoice in Zoho Books, and you will have recorded the payment.",
+    "I do it in five steps, on real Zoho Books screens, with sample data only.",
+    "And watch one click. Save as Draft saves your invoice, but Zoho's help page says it does not send it.",
+    "Where people send a first invoice to the wrong place is step four, so stay for that one."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own help pages, checked 25 Dec 2026"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Screens: a sample India organization"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Gulf? VAT comes from the UAE help page",
+      "stamp": "NO GST",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I checked on the twenty fifth of December, twenty twenty six.",
+    "My screens come from a sample organization set up for India, so a label may read a little differently in your country. I will say so when it matters.",
+    "If you work in the UAE, I will show where VAT comes in, using Zoho's UAE help page, because I cannot show a UAE screen. And if you have not opened your account yet, my Zoho Books for beginners video covers the free plan first."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Before you start"
+   },
+   "lines": [
+    "Chapter 1. Before you start."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Have ready before you click",
+    "items": [
+     "A Zoho Books organization",
+     "Customer name + email",
+     "One item + its price",
+     "Its tax (VAT in the Gulf)"
+    ]
+   },
+   "lines": [
+    "Before step one, have four things ready. First, a Zoho Books organization, with sample data if you are practising.",
+    "Second, your customer's name and email address.",
+    "Third, one thing you sell, and its price.",
+    "And fourth, the tax that applies to it. In Zoho Books, tax can come from the item, and I will show you that in a minute."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Your first invoice in five steps",
+    "steps": [
+     [
+      "1. Customer",
+      "Sales > Customers"
+     ],
+     [
+      "2. Item",
+      "Items > Items"
+     ],
+     [
+      "3. Invoice",
+      "Sales > Invoices"
+     ],
+     [
+      "4. Send + test",
+      "Draft or send"
+     ],
+     [
+      "5. Get paid",
+      "Record payment"
+     ]
+    ],
+    "footer": "Order is my choice, not a Zoho rule."
+   },
+   "lines": [
+    "Here is the plan. One, a customer. Two, an item. Three, the invoice.",
+    "Four, send it and test it. Five, record the payment.",
+    "Zoho's own first-invoice guide says you can add a new customer while you build the invoice, so this order is a choice, not a rule. I start with the customer because it is easier to follow."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Step 1 and 2: Customer and item"
+   },
+   "lines": [
+    "Chapter 2. Step one and two, the customer and the item."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Sales",
+     "Customers"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/customers_list",
+      "target": "Customers (sidebar)",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 1.9,
+      "at": 0.4
+     },
+     {
+      "cue": 2,
+      "target": "Import File",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Step one. In the left sidebar, open Sales, then Customers. A new account shows this empty list, with the line, every sale starts with a customer.",
+    "Click New, top right. Zoho's help page then asks you to choose a customer type, Business for B2B customers, or Individual for B2C customers.",
+    "If your customers already sit in a spreadsheet, Import File is right here. The help page also lists More, then Import Customers, and a sample file to copy."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "The customer form: what to fill now",
+    "left": {
+     "title": "Fill today",
+     "items": [
+      "Customer type",
+      "Name + email",
+      "Currency, if not default"
+     ]
+    },
+    "right": {
+     "title": "Optional, later",
+     "items": [
+      "Payment Terms",
+      "Billing + shipping address",
+      "Credit Limit"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "On the form, start with the customer type, then the name and the email address.",
+    "Pick the currency this customer uses. Zoho says a currency other than your default is available only on certain plans.",
+    "Payment terms, addresses and a credit limit are optional, and the help page lists no required fields. So type what you need today, and click Save."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Items",
+     "Items",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/item_new",
+      "target": "Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Goods",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Unit",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Selling Price",
+      "zoom": 1.9
+     },
+     {
+      "cue": 4,
+      "target": "Save",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Step two, your first item. Go to Items, then Items, then New, and type the name of what you sell.",
+    "Choose Goods or Service. A consultant sells a service. A shop sells goods.",
+    "Unit is the measure you sell it in.",
+    "Then the price. Zoho's help page calls this field Rate in the Sales Information section, and says it shows up on your invoices and sales orders. On my screen it says Selling Price.",
+    "Click Save. The help page adds that fields in red are mandatory, and everything else is optional."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "UAE help page: tax is chosen on the item",
+    "stats": [
+     {
+      "value": "5%",
+      "label": "Standard Rate",
+      "note": "Most UAE transactions",
+      "color": "teal"
+     },
+     {
+      "value": "0%",
+      "label": "Zero Rate",
+      "note": "Exempt, out of scope: other options",
+      "color": "amber"
+     }
+    ],
+    "footer": "General information, not tax advice. Ask your accountant."
+   },
+   "lines": [
+    "Now the Gulf part. My sample organization is an India one, so I cannot show you the UAE item screen. This comes from Zoho's UAE help page.",
+    "It says that when you create an item, you select the tax that applies to it, and Zoho Books fills that tax in on future transactions. Standard rate is five percent, and zero rate is zero percent.",
+    "Exempt and out of scope are the other two treatments. Which one fits your product is a question for your accountant, not for this video."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Step 3: The invoice"
+   },
+   "lines": [
+    "Chapter 3. Step three, the invoice."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "All Invoices view",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Step three. Open Sales, then Invoices. Every invoice you create will be listed here, under All Invoices.",
+    "Click New in the top right corner. In an empty list you also get a big New Invoice button in the middle."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Invoice#",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Invoice Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Terms",
+      "zoom": 2.0
+     },
+     {
+      "cue": 4,
+      "target": "Due Date",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "This is the New Invoice form. First, Customer Name. Type at least three characters and Zoho Books lists the matching customers.",
+    "Next, Invoice number. Zoho Books uses your default transaction series. The settings icon next to this field turns automatic invoice numbers on or off.",
+    "Check the invoice date.",
+    "Then pick the payment terms. The help page says the terms determine the due date.",
+    "So look at the due date after you choose the terms, and make sure it is the one you promised the customer."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Below the top of the form",
+    "items": [
+     "Pick the item: its rate fills in",
+     "Quantity, rate, tax, discount",
+     "Shipping, adjustment, notes, terms",
+     "UAE: item tax applies + tax summary"
+    ]
+   },
+   "lines": [
+    "Scroll down to the item table, and add the item you created. Zoho Books brings in the rate you saved on the item.",
+    "For each row you can set the quantity, the rate, the tax, and a discount, as a percentage or an amount.",
+    "Below the table are shipping charges, an adjustment, where a minus sign reduces the total, customer notes, terms and conditions, and an upload button for files.",
+    "In the UAE help page, the default tax you set on the item is applied when you select it, and a tax summary is shown at the end, which that page calls a requirement by the FTA."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Step 4: Save, send, test"
+   },
+   "lines": [
+    "Chapter 4. Step four, save, send and test."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "warning",
+      "text": "Two buttons, two very different jobs"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Save as Draft: kept, not sent",
+      "stamp": "NOT SENT",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "cheer",
+      "prop": "envelope",
+      "text": "Save and Send: emailed"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part that matters most, and it is only two buttons at the bottom of the form.",
+    "Save as Draft keeps the invoice for later. Zoho's help page says that saving it as a draft does not send it.",
+    "Save and Send emails it to your customer."
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Save and Send",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Save and Send",
+      "zoom": 1.8,
+      "at": 0.5
+     },
+     {
+      "cue": 3,
+      "target": "Make Recurring",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Here they are, Save as Draft, and Save and Send. For a practice invoice, or one a colleague must check first, choose Draft.",
+    "For a real invoice, Save and Send is the one that reaches the customer.",
+    "The small dropdown next to it has Save and Send Later. Pick a date under, when would you like to send the email, and click Schedule.",
+    "Make Recurring is on this same footer, for invoices you repeat every month. That is the video I suggest watching next."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Draft vs Save and Send",
+    "left": {
+     "title": "Save as Draft",
+     "items": [
+      "Status: Draft",
+      "Customer sees nothing",
+      "Send later: Mail / SMS > Send"
+     ]
+    },
+    "right": {
+     "title": "Save and Send",
+     "items": [
+      "Emailed to the customer",
+      "Or schedule: Save and Send Later",
+      "Test it first (next)"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "So a draft sits in your invoice list with the status Draft, and the customer sees nothing.",
+    "To send it later, open it under Sales, Invoices, click the Mail / SMS dropdown, choose how you want to send it, check the template, and click Send.",
+    "A draft also has a Mark as Sent button. The help page says that is what lets you record payments against the invoice."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "envelope",
+      "text": "Step four: test it on yourself"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "See what your client sees",
+      "stamp": "PAY NOW",
+      "stamp_color": "green"
+     },
+     {
+      "pose": "type",
+      "prop": "magnifier",
+      "text": "Check email, total, due date"
+     }
+    ]
+   },
+   "lines": [
+    "And here is step four, the one I promised. Before you send a real invoice, send one to yourself.",
+    "Zoho's own first-invoice guide says it plainly: send a test invoice to yourself first, to see what your client sees, including the Pay Now button.",
+    "Then check three things, the client's email address, the total, and the due date. The same guide says fixing a mistake before you send is easier than correcting it later."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Template and payment"
+   },
+   "lines": [
+    "Chapter 5. Make it yours, then get paid."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Customise the invoice template",
+    "steps": [
+     [
+      "Settings",
+      "Top right"
+     ],
+     [
+      "PDF Templates",
+      "Under Customization"
+     ],
+     [
+      "Invoices",
+      "In the Templates pane"
+     ],
+     [
+      "Edit",
+      "Hover the template"
+     ],
+     [
+      "Save",
+      "Then Set as Default"
+     ]
+    ],
+    "footer": "I do not have a real screen of this page, so this is a board."
+   },
+   "lines": [
+    "Want the invoice to look like your brand? Click Settings, top right, then PDF Templates under Customization.",
+    "Choose Invoices in the Templates pane, hover over a template, and click Edit.",
+    "You can change the paper size, A4 or Letter, the colors, the header and footer, and the totals section. Under Other Details are notes, bank details, terms and conditions, and an invoice QR code.",
+    "Click Save. To make it your standard, hover over the template, click the gear icon, and choose Set as Default. Preview it first.",
+    "I do not have a real screen of this page, so I am showing it as a board, from Zoho's help page."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Step 5: Record a payment",
+    "steps": [
+     [
+      "Sales > Invoices",
+      "Open the invoice"
+     ],
+     [
+      "Record Payment",
+      "Dropdown, top right"
+     ],
+     [
+      "Amount Received",
+      "Less = partial"
+     ],
+     [
+      "Payment Date",
+      "+ Deposit To"
+     ],
+     [
+      "Record Payment",
+      "Button"
+     ]
+    ],
+    "footer": "Help page: partial status not stated."
+   },
+   "lines": [
+    "Step five, getting paid. Zoho Books marks an invoice as Paid when the customer pays, or when you record the payment yourself.",
+    "For cash or any other non online payment, open the invoice under Sales, Invoices.",
+    "In the top right, open the Record Payment dropdown and choose Record Payment.",
+    "Enter the amount received, the payment date, and the Deposit To account.",
+    "Click Record Payment. If the customer paid less, enter the smaller amount and it is saved as a partial payment. The help page does not say which status then shows, so check your own screen."
+   ]
+  },
+  {
+   "id": "p6",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Sales",
+     "Payments Received"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Payments Received (sidebar)",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Invoices (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Once recorded, the payment is saved in the Payments Received tab on that invoice, and you can also find it under Sales, Payments Received, in this sidebar.",
+    "There is a shortcut too. When you create an invoice, you can tick, I have received the payment, pick a payment method and deposit account, and the invoice is saved as Paid. Zoho says that needs Sales Approval to be disabled."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "First-invoice mistakes"
+   },
+   "lines": [
+    "Chapter 6. Six first-invoice mistakes, and your checklist."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Mistakes 1-3",
+    "items": [
+     {
+      "source": "Zoho Books help",
+      "date": "25 Dec 2026",
+      "text": "1. Draft is not sent: Save as Draft does not email it",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho first-invoice guide",
+      "date": "Community post",
+      "text": "2. No test send: email yourself first",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho customer guide",
+      "date": "Community post",
+      "text": "3. One contact only: add approvers and payers",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake one, treating Save as Draft as sent. Draft keeps it, and per Zoho's help page, does not send it.",
+    "Mistake two, skipping the test. Send a test invoice to yourself, and check the email, the total and the due date.",
+    "Mistake three, one contact on the customer. Zoho's customer setup guide suggests adding both approvers and payers as contact persons, so the invoice reaches the right people."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Mistakes 4-6",
+    "items": [
+     {
+      "source": "Zoho first-invoice guide",
+      "date": "Community post",
+      "text": "4. Online payments off: clients may need to ask you how to pay",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho customer guide",
+      "date": "Community post",
+      "text": "5. A new address does not update old invoices",
+      "color": "amber"
+     },
+     {
+      "source": "This channel",
+      "date": "Separate topic",
+      "text": "6. Already sent a wrong one: edit, void or credit note",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake four, forgetting online payments. Zoho's first-invoice guide says if they are not enabled, clients may have to contact you for payment instructions, which can slow things down.",
+    "Mistake five, expecting old invoices to follow a customer edit. Zoho's customer guide says changing a customer's address does not update existing transactions, so you edit each one.",
+    "Mistake six, you already sent an invoice and it is wrong. That has its own fix, edit, void or credit note, so I keep it for a separate video."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your first invoice checklist",
+    "items": [
+     "Add one customer (Sales > Customers)",
+     "Add one item with its tax",
+     "New invoice: customer, terms, due date",
+     "Draft, or Save and Send",
+     "Send a test to yourself",
+     "Record the payment"
+    ]
+   },
+   "lines": [
+    "One, add one customer under Sales, Customers.",
+    "Two, add one item, with its tax if you work in the Gulf.",
+    "Three, create the invoice, and check the customer, the terms and the due date.",
+    "Four, choose Draft or Save and Send on purpose.",
+    "Five, send a test to yourself.",
+    "Six, when the money arrives, record the payment. Screenshot this checklist and tick it off with sample data first."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "First invoice",
+    "big": "Done",
+    "sub": "Customer, item, invoice, payment"
+   },
+   "lines": [
+    "That is a full first invoice in Zoho Books, from empty account to recorded payment.",
+    "If this saved you time, subscribe, and comment the step where you got stuck. The most common one becomes my next video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Automation: Recurring Invoices, Payment Reminders & Workflow Rules",
+    "badge": "BOOKS",
+    "badge_sub": "Automation",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Did you save your first invoice as a draft, or send it straight away?",
+    "Next, watch my Zoho Books automation video, where I set up recurring invoices and payment reminders, so you never create the same invoice twice.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "w1227b-books-customer-no-reminder",
+ "format": "funnel-short",
+ "title": "Why Did My Customer Not Get the Zoho Books Reminder?",
+ "hook_text": "REMINDER NOT SENT?",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-payment-reminders",
+  "title": "Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)"
+ },
+ "publish_at": "2026-12-27T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Your customer never got the overdue reminder from Zoho Books? Check these three settings first.",
+   "gesture": "He shrugs with open palms, then holds up three fingers"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "One: the automated reminder is off. Open Settings, Reminders, Invoices tab, and check that the toggle is on.",
+   "card": "1. Is it switched on?",
+   "tip": "Settings > Reminders > Toggle on",
+   "real": "books/payment_reminders",
+   "click": "Reminder - 1 toggle"
+  },
+  {
+   "say": "Two: the recipients. Zoho says a reminder can go to just you, the customer, or both. Make sure the customer is included.",
+   "card": "2. Who gets it?",
+   "tip": "You > Customer > Both"
+  },
+  {
+   "say": "Three: a stop or a pause. Stop Reminders on an invoice, Stop All Reminders on a customer, or an expected payment date pause.",
+   "card": "3. Stopped or paused?",
+   "tip": "Invoice > Reminders > Stop Reminders"
+  },
+  {
+   "say": "Manual reminders do not send themselves. You send them from the overdue invoice. Zoho's pages do not say why a bounce happens.",
+   "card": "Manual = by hand",
+   "tip": "Sales > Invoices > Reminders > Send Now"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help (UAE): Reminders",
+   "url": "https://www.zoho.com/ae/books/help/settings/reminders.html"
+  },
+  {
+   "name": "Zoho Books KB: Stop all reminders for a customer",
+   "url": "https://www.zoho.com/books/kb/reminders/stop-rem.html"
+  },
+  {
+   "name": "Zoho Books KB: Stop reminders for one invoice",
+   "url": "https://www.zoho.com/books/kb/reminders/disable-rem-sp-invoice.html"
+  }
+ ],
+ "tags": [
+  "zoho books reminder not sent",
+  "zoho books customer not receiving reminder",
+  "zoho books payment reminder not working",
+  "zoho books stop all reminders",
+  "zoho books manual reminder",
+  "zoho books overdue invoice reminder",
+  "zoho books reminders 2026"
+ ],
+ "description": "Why did your customer not get the Zoho Books payment reminder? Check three things first: 1) the automated reminder is switched on (Settings > Reminders > Invoices tab), 2) the customer is a recipient (Zoho says a reminder can go to you, the customer, or both), 3) no Stop Reminders on the invoice, Stop All Reminders on the customer, or expected payment date pause. Manual reminders are sent by hand from the overdue invoice. Zoho's help pages do not say why a reminder might bounce, so if all three are right, test one by hand and contact Zoho support. Labels can differ by region.\n\nFull video: Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho Books help (UAE): Reminders: https://www.zoho.com/ae/books/help/settings/reminders.html\n- Zoho Books KB: Stop all reminders for a customer: https://www.zoho.com/books/kb/reminders/stop-rem.html\n- Zoho Books KB: Stop reminders for one invoice: https://www.zoho.com/books/kb/reminders/disable-rem-sp-invoice.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWas it the toggle, the recipient or a stop? Tell us in the comments.\n\n#ZohoBooks #PaymentReminders #OverdueInvoices #Zoho #Shorts"
+}

@@ -1,0 +1,71 @@
+{
+ "id": "w1228b-webform-auto-reply",
+ "format": "funnel-short",
+ "title": "Zoho CRM Web Form Auto-Reply: Email Every Visitor Automatically",
+ "hook_text": "AUTO-REPLY TO LEADS",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-web-forms-lead-capture",
+  "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)"
+ },
+ "publish_at": "2026-12-28T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can Zoho CRM email a visitor automatically the moment they fill in your website form?",
+   "gesture": "He raises one finger and smiles, then taps an imaginary send button in the air"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Yes. In the form's settings, the Acknowledge Visitor option sends an email to the person who submitted it.",
+   "card": "Acknowledge Visitor",
+   "tip": "Setup > Channels > Webforms > Acknowledge Visitor",
+   "real": "crm/webforms",
+   "click": "Webforms"
+  },
+  {
+   "say": "Send one default template to everyone, or pick an auto-response rule to send different emails by criteria.",
+   "card": "Default or rule",
+   "tip": "Default template > Auto-response rule"
+  },
+  {
+   "say": "Rules live in the Auto-Response Rules tab. Click Create Rule, set criteria, pick a template and a From address, then Save.",
+   "card": "Create the rule",
+   "tip": "Auto-Response Rules > Create Rule > Select Template > Save",
+   "real": "crm/webforms",
+   "click": "Auto-Response Rules"
+  },
+  {
+   "say": "If a visitor matches no rule, Zoho sends the template chosen on the form. Free allows one rule, Standard five.",
+   "card": "Fallback and limits",
+   "tip": "No match > form template > Free 1, Standard 5"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help - Setting up Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms"
+  },
+  {
+   "name": "Zoho CRM help - Auto-response rules for webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/connect-with-customers/webforms/articles/nextgen-web-form-auto-response-rule"
+  },
+  {
+   "name": "Zoho CRM help - FAQs: Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms"
+  }
+ ],
+ "tags": [
+  "zoho crm webform auto response",
+  "zoho crm auto response rules",
+  "zoho crm acknowledge visitor",
+  "zoho crm web form email",
+  "zoho crm webform autoreply",
+  "zoho crm web forms 2026",
+  "zoho crm auto reply new lead"
+ ],
+ "description": "Can Zoho CRM email someone automatically when they fill your web form? Yes. In the form settings, Acknowledge Visitor sends an email to the submitter: one default template for everyone, or an auto-response rule that picks a template by criteria (Setup > Channels > Webforms > Auto-Response Rules > Create Rule). If nobody matches a rule, the template chosen on the form is sent. Zoho lists 1 rule on Free, 5 on Standard, 10 on Professional, 20 on Enterprise and 25 on Ultimate.\n\nFull video: Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)\n\nSources (checked 25 Dec 2026):\n- Zoho CRM help - Setting up Webforms: https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms\n- Zoho CRM help - Auto-response rules for webforms: https://help.zoho.com/portal/en/kb/crm-nextgen/connect-with-customers/webforms/articles/nextgen-web-form-auto-response-rule\n- Zoho CRM help - FAQs: Webforms: https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nMenus and labels differ by CRM version and edition: check your own account.\n\nWhat would your auto-reply say? Tell us in the comments.\n\n#ZohoCRM #WebForms #Automation #Zoho #LeadGeneration #Shorts"
+}

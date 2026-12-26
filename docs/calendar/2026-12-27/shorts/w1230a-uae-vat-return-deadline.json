@@ -1,0 +1,66 @@
+{
+ "id": "w1230a-uae-vat-return-deadline",
+ "format": "funnel-short",
+ "title": "UAE VAT Return Due Date: 28 Days After Your Period Ends (VAT 201)",
+ "hook_text": "VAT RETURN DEADLINE",
+ "app_label": "Zoho Books UAE",
+ "links_to": {
+  "id": "uae-vat-return-zoho-books",
+  "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)"
+ },
+ "publish_at": "2026-12-30T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "When is my UAE VAT return actually due? Most owners count from the wrong date.",
+   "gesture": "He raises one finger and looks at an imaginary calendar beside him"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "The UAE government portal says a VAT return is usually due within twenty-eight days of the end of the tax period.",
+   "card": "28 days after period",
+   "tip": "Period ends > 28 days > Return due"
+  },
+  {
+   "say": "Count from the period end, not from the invoice date. Example: a quarter ending 31 December is due by 28 January.",
+   "card": "Quarter ends 31 Dec",
+   "tip": "31 Dec > 28 Jan"
+  },
+  {
+   "say": "Businesses with turnover under 150 million dirhams file quarterly. At 150 million or more, monthly. The tax authority can assign another period.",
+   "card": "Quarterly or monthly",
+   "tip": "Under AED 150M > Quarterly > AED 150M+ > Monthly"
+  },
+  {
+   "say": "Returns are filed online on EmaraTax. Your account shows your own period, so check it there.",
+   "card": "File on EmaraTax",
+   "tip": "EmaraTax > Your period > Due date"
+  }
+ ],
+ "sources": [
+  {
+   "name": "UAE Government portal: filing a tax return for VAT",
+   "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat"
+  },
+  {
+   "name": "Zoho Books UAE VAT FAQ: when and how should VAT returns be filed",
+   "url": "https://www.zoho.com/ae/books/vat/faq/general/vat-returns-filing.html"
+  },
+  {
+   "name": "Zoho Books UAE guide: how to file a VAT return",
+   "url": "https://www.zoho.com/ae/books/vat/guides/vat-return.html"
+  }
+ ],
+ "tags": [
+  "uae vat return deadline",
+  "vat 201 due date",
+  "uae vat filing deadline",
+  "emaratax vat return",
+  "uae vat quarterly or monthly",
+  "zoho books uae vat"
+ ],
+ "description": "When is the UAE VAT return due? The UAE government portal says usually within 28 days of the end of the tax period. A quarter ending 31 December is due by 28 January. Quarterly filing applies under AED 150 million turnover, monthly at AED 150 million or more, and the FTA can assign a different period. Returns are filed on EmaraTax; check your account for your own period. Late filing can lead to fines under Cabinet Resolution No. 40 of 2017 (amounts are not covered here).\n\nFull video: UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)\n\nSources (checked 25 Dec 2026):\n- UAE Government portal: https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat\n- Zoho Books UAE VAT FAQ: https://www.zoho.com/ae/books/vat/faq/general/vat-returns-filing.html\n- Zoho Books UAE guide: https://www.zoho.com/ae/books/vat/guides/vat-return.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nGeneral information, not tax or legal advice. Check your own EmaraTax account.\n\nDo you file monthly or quarterly? Tell us in the comments.\n\n#UAEVAT #VAT201 #EmaraTax #ZohoBooks #Dubai #Shorts"
+}

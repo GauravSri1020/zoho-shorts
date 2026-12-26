@@ -1,0 +1,69 @@
+{
+ "id": "w1229a-books-draft-vs-send",
+ "format": "funnel-short",
+ "title": "Zoho Books: Save as Draft vs Save and Send (Does Draft Email the Customer?)",
+ "hook_text": "DRAFT OR SEND?",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-create-first-invoice",
+  "title": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)"
+ },
+ "publish_at": "2026-12-29T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Save as Draft or Save and Send in Zoho Books: which one actually emails your customer?",
+   "gesture": "He holds up two fingers, then points at the camera"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Open Sales, Invoices, New. At the bottom of the form you get two buttons: Save as Draft and Save and Send.",
+   "card": "Two buttons",
+   "tip": "Sales > Invoices > New",
+   "real": "books/invoice_new",
+   "click": "Save as Draft"
+  },
+  {
+   "say": "Save as Draft keeps the invoice for later. Zoho's help says saving it as a draft does not send it.",
+   "card": "Draft: not sent",
+   "tip": "Save as Draft > Status: Draft"
+  },
+  {
+   "say": "Save and Send emails it to your customer. The dropdown beside it has Save and Send Later, to schedule a date.",
+   "card": "Send now or later",
+   "tip": "Save and Send > Save and Send Later",
+   "real": "books/invoice_new",
+   "click": "Save and Send"
+  },
+  {
+   "say": "Forgot to send a draft? Open it, choose Mail / SMS, and click Send.",
+   "card": "Send a draft later",
+   "tip": "Invoices > Mail / SMS > Send",
+   "real": "books/invoices_list",
+   "click": "Invoices (sidebar)"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Invoices",
+   "url": "https://www.zoho.com/us/books/help/invoice/"
+  },
+  {
+   "name": "Zoho Books help: Other actions in invoices",
+   "url": "https://www.zoho.com/us/books/help/invoice/other-actions.html"
+  }
+ ],
+ "tags": [
+  "zoho books save as draft",
+  "zoho books save and send",
+  "zoho books draft invoice",
+  "how to create invoice in zoho books",
+  "zoho books send invoice later",
+  "zoho books invoice tutorial",
+  "zoho books for beginners"
+ ],
+ "description": "Does Save as Draft email the customer in Zoho Books? No: Zoho's help says saving an invoice as a draft does not send it. Save and Send emails it, and Save and Send Later schedules it. A draft can be sent later from Sales > Invoices with the Mail / SMS dropdown.\n\nFull video: How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho Books help: Invoices: https://www.zoho.com/us/books/help/invoice/\n- Zoho Books help: Other actions in invoices: https://www.zoho.com/us/books/help/invoice/other-actions.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you save your first invoices as drafts or send them straight away? Tell us in the comments.\n\n#ZohoBooks #Invoicing #ZohoBooksTutorial #Zoho #Shorts"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "w0102a-crm-workflow-rule-vs-blueprint",
+ "format": "funnel-short",
+ "title": "Zoho CRM Workflow Rule vs Blueprint: What Is the Difference?",
+ "hook_text": "RULE VS BLUEPRINT",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-workflow-rules-vs-blueprint",
+  "title": "Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)"
+ },
+ "publish_at": "2027-01-02T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Zoho CRM workflow rule or Blueprint: what is the difference, and which one should you use?",
+   "gesture": "He holds up two fingers, then points to one hand and then the other"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "A workflow rule reacts to an event: a record is created, edited, or a date arrives.",
+   "card": "Rule = reacts to events",
+   "tip": "Created > Edited > Date"
+  },
+  {
+   "say": "Its actions: email, task, field update, webhook or custom function. You build it with Create Rule.",
+   "card": "Rule actions",
+   "tip": "Setup > Automation > Workflow Rules",
+   "real": "crm/workflow_rules",
+   "click": "Create Rule"
+  },
+  {
+   "say": "Blueprint is different. It maps your process as states and transitions, so users must follow each step.",
+   "card": "Blueprint = enforced steps",
+   "tip": "Setup > Process Management > Blueprint"
+  },
+  {
+   "say": "Zoho's FAQ says the status field is locked while a record is in a Blueprint.",
+   "card": "Blueprint locks the stage",
+   "tip": "Status locked > Rules can override"
+  },
+  {
+   "say": "So a rule reacts and a Blueprint guides. Many teams use both.",
+   "card": "React vs guide",
+   "tip": "Rule > Blueprint > Both"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Configuring Workflow Rules (Zoho CRM Help)",
+   "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules"
+  },
+  {
+   "name": "Design a Blueprint (Zoho CRM Help)",
+   "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/blueprint/articles/design-a-blueprint"
+  },
+  {
+   "name": "FAQs: Blueprint (Zoho CRM Help)",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint"
+  }
+ ],
+ "tags": [
+  "zoho crm workflow vs blueprint",
+  "zoho crm blueprint",
+  "zoho crm workflow rules",
+  "zoho crm automation",
+  "blueprint vs workflow zoho",
+  "zoho crm process management"
+ ],
+ "description": "Zoho CRM workflow rule vs Blueprint. A workflow rule reacts to events (record created or edited, a date) and runs actions: email notification, task, field update, webhook, custom function (Setup > Automation > Workflow Rules). A Blueprint maps your process as states and transitions so users follow the steps (Setup > Process Management > Blueprint). Zoho's FAQ says the status field is not editable while a record is in a Blueprint.\n\nFull video: Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)\n\nSources (checked 25 Dec 2026):\n- Configuring Workflow Rules (Zoho CRM Help): https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules\n- Design a Blueprint (Zoho CRM Help): https://help.zoho.com/portal/en/kb/crm/automate-business-processes/blueprint/articles/design-a-blueprint\n- FAQs: Blueprint (Zoho CRM Help): https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you use workflow rules, Blueprint or both? Tell us in the comments.\n\n#ZohoCRM #Blueprint #WorkflowRules #Zoho #CRMAutomation #Shorts"
+}

@@ -1,0 +1,73 @@
+{
+ "id": "w0102b-crm-which-edition-blueprint",
+ "format": "funnel-short",
+ "title": "Which Zoho CRM Edition Has Blueprint? Free, Standard or Professional",
+ "hook_text": "BLUEPRINT: WHICH EDITION?",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-workflow-rules-vs-blueprint",
+  "title": "Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)"
+ },
+ "publish_at": "2027-01-02T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Is Blueprint in the free Zoho CRM? Here is which edition you need.",
+   "gesture": "He shakes his head slightly, then raises three fingers"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Blueprint starts at Professional. Zoho's comparison page shows none in Free or Standard.",
+   "card": "Blueprint: Professional+",
+   "tip": "Free > Standard > Professional"
+  },
+  {
+   "say": "Professional allows three Blueprints. Enterprise allows fifty, and Ultimate allows one hundred.",
+   "card": "3 > 50 > 100 Blueprints",
+   "tip": "Professional 3 > Enterprise 50 > Ultimate 100"
+  },
+  {
+   "say": "Workflow rules are in every edition. Free allows ten rules per module, five active.",
+   "card": "Workflow rules: all editions",
+   "tip": "Free 10 > Standard 30",
+   "real": "crm/workflow_rules",
+   "click": "Workflow Rules"
+  },
+  {
+   "say": "Zoho says Actions by Zoho Flow, for other apps, need Enterprise or above.",
+   "card": "Flow actions: Enterprise+",
+   "tip": "Rules > Flow actions > Enterprise"
+  },
+  {
+   "say": "Limits change, so check Zoho's comparison page for your region.",
+   "card": "Check before you buy",
+   "tip": "Zoho CRM > Comparison page"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM edition comparison",
+   "url": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "name": "FAQs: Blueprint (Zoho CRM Help)",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint"
+  },
+  {
+   "name": "Easy automation across apps from within your CRM (Zoho Community)",
+   "url": "https://help.zoho.com/portal/en/community/topic/easy-automation-across-apps-from-within-your-crm-30-10-2023"
+  }
+ ],
+ "tags": [
+  "which zoho crm edition has blueprint",
+  "zoho crm blueprint edition",
+  "zoho crm free plan features",
+  "zoho crm workflow rules limit",
+  "zoho crm professional vs enterprise",
+  "zoho crm blueprint limit"
+ ],
+ "description": "Which Zoho CRM edition has Blueprint? Zoho's comparison page shows Blueprint from Professional (3 Blueprints, 10 transitions each), Enterprise (50) and Ultimate (100); Free and Standard show none. Workflow rules are in all editions (Free: 10 per module, 5 active; Standard: 30, 15 active). Zoho's announcement says Actions by Zoho Flow need Enterprise or above. Limits can differ by region and change over time.\n\nFull video: Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho CRM edition comparison: https://www.zoho.com/crm/comparison.html\n- FAQs: Blueprint (Zoho CRM Help): https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint\n- Easy automation across apps from within your CRM (Zoho Community): https://help.zoho.com/portal/en/community/topic/easy-automation-across-apps-from-within-your-crm-30-10-2023\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich CRM edition are you on? Tell us in the comments.\n\n#ZohoCRM #Blueprint #ZohoCRMPricing #Zoho #CRMAutomation #Shorts"
+}

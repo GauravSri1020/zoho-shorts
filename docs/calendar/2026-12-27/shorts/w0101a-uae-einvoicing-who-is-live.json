@@ -1,0 +1,75 @@
+{
+ "id": "w0101a-uae-einvoicing-who-is-live",
+ "format": "funnel-short",
+ "title": "UAE E-Invoicing 1 January 2027: Who Must Be Live Now?",
+ "hook_text": "LIVE TODAY: WHO?",
+ "app_label": "Zoho Books UAE",
+ "links_to": {
+  "id": "uae-einvoicing-go-live-1-january",
+  "title": "UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)"
+ },
+ "publish_at": "2027-01-01T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Does UAE e-invoicing start for every business on the first of January twenty twenty-seven?",
+   "gesture": "He holds up one finger, then shakes his head slowly and spreads both hands"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "No. Today, first of January twenty twenty-seven, only businesses with revenue of fifty million dirhams or more must be live.",
+   "card": "AED 50M+ live today",
+   "tip": "AED 50M+ > Live 1 Jan 2027"
+  },
+  {
+   "say": "Revenue means gross income in your most recent accounting period, taken from your financial statements.",
+   "card": "What counts as revenue",
+   "tip": "Gross income > Last accounting period > Financial statements"
+  },
+  {
+   "say": "Below fifty million: appoint a provider by thirty-first March twenty twenty-seven, go live first July. Government entities go live first October.",
+   "card": "Everyone else: later",
+   "tip": "Under 50M > ASP 31 Mar 2027 > Live 1 Jul 2027"
+  },
+  {
+   "say": "Sales to consumers are outside it for now. Sales inside the same tax group are excluded for twenty-four months from today.",
+   "card": "Some sales excluded",
+   "tip": "B2C > Same tax group > 24 months"
+  }
+ ],
+ "sources": [
+  {
+   "name": "UAE Ministry of Finance e-invoicing page",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "MoF Ministerial Decision 244 of 2025 (phases, revenue definition)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf"
+  },
+  {
+   "name": "MoF Ministerial Decision 66 of 2026 (30 Oct 2026 ASP date)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf"
+  },
+  {
+   "name": "MoF Ministerial Decision 269 of 2026 (exclusions)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf"
+  },
+  {
+   "name": "MoF UAE Electronic Invoicing Guidelines v2.1",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
+  }
+ ],
+ "tags": [
+  "uae e-invoicing 1 january 2027",
+  "uae e-invoicing who must comply",
+  "uae e-invoicing aed 50 million",
+  "uae e-invoicing deadline",
+  "uae e-invoicing phases",
+  "uae e-invoicing small business",
+  "zoho books uae e-invoicing"
+ ],
+ "description": "Does UAE e-invoicing start for everyone on 1 January 2027? No. Only businesses with revenue of AED 50 million or more must be live. Revenue means gross income in the most recent accounting period, based on financial statements. Businesses below AED 50 million appoint an accredited service provider (ASP) by 31 March 2027 and go live on 1 July 2027; government entities go live on 1 October 2027. B2C sales are outside the system for now, and transactions between members of the same tax group are excluded for 24 months from 1 January 2027.\n\nFull video: UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)\n\nSources (checked 25 Dec 2026):\n- UAE Ministry of Finance e-invoicing page: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- MoF Ministerial Decision 244 of 2025 (phases, revenue definition): https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf\n- MoF Ministerial Decision 66 of 2026 (30 Oct 2026 ASP date): https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf\n- MoF Ministerial Decision 269 of 2026 (exclusions): https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf\n- MoF UAE Electronic Invoicing Guidelines v2.1: https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nGeneral information only, not tax or legal advice. Check your own situation with the FTA or an adviser.\n\nAre you above or below AED 50 million? Tell us in the comments.\n\n#UAEeInvoicing #ZohoBooks #UAEVAT #eInvoicing #Zoho #Shorts"
+}

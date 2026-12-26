@@ -1,0 +1,1046 @@
+{
+ "id": "zoho-crm-web-forms-lead-capture",
+ "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+ "structure": "before-after-demo",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-crm-web-forms-lead-capture.md",
+ "intro_chapter": "The before and after",
+ "chapters": [
+  "Build the form",
+  "Owner, location and notifications",
+  "Publish and embed it",
+  "Auto-response rules",
+  "Spam protection",
+  "Form not creating leads?",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty fifth of December",
+   "25 December"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Chapter seven",
+   "Chapter 7"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO CRM",
+  "l1": "WEB FORM",
+  "l2": "AUTO LEADS",
+  "l3": "NO COPY-PASTE",
+  "pill": "WEBFORMS",
+  "pose": "point_up",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho CRM web forms",
+  "Zoho CRM webform",
+  "Zoho CRM web to lead form",
+  "Zoho CRM lead capture",
+  "Zoho CRM web form not working",
+  "Zoho CRM embed web form",
+  "Zoho CRM auto response rules",
+  "Zoho CRM assignment rules round robin",
+  "Zoho CRM captcha web form",
+  "Zoho CRM Awaiting Leads",
+  "Zoho CRM tutorial 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: Setting up Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms"
+  },
+  {
+   "name": "Zoho CRM help: FAQs on Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms"
+  },
+  {
+   "name": "Zoho CRM help: Auto-response rules for webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/connect-with-customers/webforms/articles/nextgen-web-form-auto-response-rule"
+  },
+  {
+   "name": "Zoho CRM help: Awaiting Records (approve records)",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/manage-crm-data/record-management/articles/nextgen-approve-records"
+  },
+  {
+   "name": "Zoho CRM help: Setting up Assignment Rules",
+   "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/assignment-rules/articles/set-assignment-rules"
+  },
+  {
+   "name": "Zoho Community: Web to lead form not working",
+   "url": "https://help.zoho.com/portal/en/community/topic/web-to-lead-form-not-working"
+  }
+ ],
+ "description": "A Zoho CRM web form turns a website enquiry into a lead in Zoho CRM, with an owner and an automatic reply, and no copy and paste. This video builds one step by step from Zoho's help pages: Setup > Channels > Webforms > New Form, the Form Location URL, Assign Owner and assignment rules, publishing and embedding (including the iFrame trap), auto-response rules, captcha and the spam score, Awaiting Leads, and a checklist for a form that does not create leads. It also covers what Zoho's pages do not say.\n\nChapters\n{chapters}\n\nSources (checked 25 Dec 2026)\n- Zoho CRM help - Setting up Webforms: https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms\n- Zoho CRM help - FAQs on Webforms: https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms\n- Zoho CRM help - Auto-response rules for webforms: https://help.zoho.com/portal/en/kb/crm-nextgen/connect-with-customers/webforms/articles/nextgen-web-form-auto-response-rule\n- Zoho CRM help - Awaiting Records: https://help.zoho.com/portal/en/kb/crm-nextgen/manage-crm-data/record-management/articles/nextgen-approve-records\n- Zoho CRM help - Setting up Assignment Rules: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/assignment-rules/articles/set-assignment-rules\n- Zoho Community - Web to lead form not working: https://help.zoho.com/portal/en/community/topic/web-to-lead-form-not-working\n\nMenus, labels and edition limits differ by CRM version and country and change over time: confirm each path on your own account and ask your admin or Zoho partner before changing production settings. Zoho does not describe a default Lead Source, a reject button for held records, or limits on forms and fields on the pages I opened.\nNeed help setting up Zoho CRM web forms? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWas your form problem the domain, the iFrame, or a lead waiting in approval? Tell me in the comments.\n\n#ZohoCRM #WebForms #LeadGeneration #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Form filled. Lead created.",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "0",
+      "label": "copy and paste steps",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "3",
+      "label": "things that happen by themselves",
+      "color": "sky"
+     },
+     {
+      "t": "title",
+      "title": "Zoho CRM Web Forms",
+      "sub": "Capture website leads automatically",
+      "chips": [
+       "Lead",
+       "Owner",
+       "Reply"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Someone fills in the form on your website. A lead appears in Zoho CRM, with the right salesperson as owner.",
+    "The visitor already has your reply in their inbox, and nobody copied or pasted anything. That is what a Zoho CRM web form does.",
+    "I read Zoho's help pages on the twenty fifth of December, twenty twenty six, and I will build it with you, step by step.",
+    "And I will show you the one mistake in the embed step that makes a form say submitted, while creating no lead at all."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Website form: new enquiry"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Email in a shared inbox",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Someone types it into CRM, if they remember"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the before. A visitor fills in your contact form, and the details arrive as an email in a shared inbox.",
+    "Someone has to open it, copy the name, the phone and the email, and type them into the CRM.",
+    "Busy day, no time, and the lead waits, or is never entered."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Build the form"
+   },
+   "lines": [
+    "Chapter one. Build the form."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Before and after",
+    "left": {
+     "title": "Before",
+     "items": [
+      "Enquiry arrives as an email",
+      "You copy it into the CRM",
+      "Owner chosen by hand",
+      "Customer waits for a reply"
+     ]
+    },
+    "right": {
+     "title": "After: web form",
+     "items": [
+      "Visitor submits the form",
+      "Lead lands in Zoho CRM",
+      "Owner set by a rule",
+      "Auto reply goes out"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ],
+     [
+      4,
+      "L3",
+      "R3"
+     ]
+    ]
+   },
+   "lines": [
+    "Let us put the two side by side.",
+    "On the left, the old way. An email comes in, you copy it into the CRM, you pick an owner yourself, and the customer waits for an answer.",
+    "On the right, the web form. The visitor submits, and the lead lands in Zoho CRM by itself.",
+    "The owner is set by a rule, and the auto reply goes out. Zoho calls these pieces assignment and acknowledgement, and we will set both up.",
+    "Now, the build."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Setup",
+     "Channels",
+     "Webforms"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/webforms",
+      "target": "Webforms",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Webforms tab",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "New Form",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "In Zoho CRM, open Setup, then Channels, then Webforms. Zoho says you need the Manage Webform permission, so ask your admin if you do not see it.",
+    "This is the Webforms page. On this sample account it is empty, so you see the empty state, and the message about turning website visitors into customers.",
+    "Click New Form. Zoho asks for a form name and the module. You can build forms for Leads, Contacts, Cases and custom modules. For lead capture, choose Leads."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "Hidden fields and Lead Source",
+    "stats": [
+     {
+      "value": "1",
+      "label": "hidden Lead Source per form",
+      "note": "e.g. Website or blog",
+      "color": "teal"
+     },
+     {
+      "value": "0",
+      "label": "extra clicks for the visitor",
+      "note": "value is submitted unseen",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho CRM FAQ: Webforms"
+   },
+   "lines": [
+    "One tip I like, straight from Zoho's FAQ. To track where leads come from, drag in the Lead Source field.",
+    "Open its settings, mark it as a hidden field, and type a different value for each form. Zoho's example is Website, or blog. The visitor never sees it, but it is saved on every lead.",
+    "Zoho does not say what Lead Source a webform lead gets by default, so the hidden field is the safe way."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Owner, location and notifications"
+   },
+   "lines": [
+    "Chapter two. Owner, location and notifications."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Form Location URL",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Starts with http:// or https://",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Only that domain can submit; * allows any",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM FAQ",
+      "date": "Checked 25 Dec 2026",
+      "text": "Wrong domain: nothing is captured",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "The Form Location URL first, because it causes most of the trouble later.",
+    "Enter the page where the form will live, starting with http or https. Zoho accepts submissions only from that domain, and an asterisk means any location.",
+    "Zoho's FAQ is blunt. If the domain does not match, nothing is captured."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Assignment rule for round robin",
+    "steps": [
+     [
+      "Setup > Automation",
+      "> Assignment"
+     ],
+     [
+      "Create Assignment Rule",
+      "module, name"
+     ],
+     [
+      "Pick users",
+      "roles or groups"
+     ],
+     [
+      "Default user",
+      "if nobody fits"
+     ]
+    ],
+    "footer": "Zoho CRM help: Assignment Rules"
+   },
+   "lines": [
+    "Now Assign Owner. You can pick one user, and every lead from this form goes to him or her.",
+    "Or pick an assignment rule. You build it in Setup, Automation, Assignment, with Create Assignment Rule.",
+    "Select several users, a role or a group, and Zoho assigns the records in round robin order, one after another.",
+    "Zoho says assignment rules work for records from import, webforms and the API, not for records you create by hand. And if you pick no rule, Zoho's FAQ says the records go to the admin."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Notify and acknowledge",
+    "items": [
+     "Notify Owner: email to the record owner",
+     "Sent from notifications@zohocrm.com",
+     "Acknowledge Visitor: email to the submitter",
+     "Choose the From and Reply to address"
+    ]
+   },
+   "lines": [
+    "Two emails you can switch on.",
+    "Notify the owner. Zoho sends the owner an email with the template you choose, and says these internal notifications come from notifications at zohocrm dot com.",
+    "And Acknowledge Visitor, which emails the person who submitted the form.",
+    "For that one, you choose the From and Reply to address, and then a template. More on that in chapter four."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Publish and embed it"
+   },
+   "lines": [
+    "Chapter three. Publish and embed it."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "Five ways to publish",
+    "items": [
+     "Source code: HTML for your page",
+     "Embed: embed code",
+     "iFrame: also add the head script",
+     "Link: a URL to share",
+     "QR code: Enterprise and above"
+    ]
+   },
+   "lines": [
+    "Zoho offers five ways to publish. Source code, which is HTML for your page.",
+    "Embed, which gives an embed code.",
+    "iFrame. For this one Zoho says to also add the required script to the head tag of the page, so analytics and cookies work.",
+    "A link, to share in an email or a post.",
+    "And a QR code for print, for Enterprise editions and above. Zoho says script and iFrame codes are for paid editions."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Before you paste the code",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Publish on a live web server, not a desktop file",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Never remove the 3 hidden inputs in the code",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho CRM FAQ",
+      "date": "Checked 25 Dec 2026",
+      "text": "WordPress: paste in the HTML editor",
+      "color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Three rules before you paste.",
+    "Publish on an active web server. Zoho says the form will not work if you submit it from a file on your desktop.",
+    "Do not remove the three hidden inputs in the generated code. They are named xnQsjsdp, xmIwtLD, and actionType. Remove them, and the form breaks.",
+    "On WordPress, Zoho's FAQ says to choose the WordPress tab, copy the code, paste it into the WordPress HTML editor, then preview and publish."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Same form, two hosting styles",
+    "left": {
+     "title": "Code on your page",
+     "items": [
+      "Source or embed code",
+      "Location URL = your page",
+      "Keep the hidden fields"
+     ]
+    },
+    "right": {
+     "title": "Inside an iFrame",
+     "items": [
+      "WordPress, Google Sites",
+      "Location URL = iFrame source",
+      "Or use an asterisk"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the trap I promised you. It depends on how your site hosts the form.",
+    "If you paste the code straight into your page, the location URL is your page address.",
+    "But on some site builders, such as WordPress or Google Sites, a Zoho Community reply says the form sits inside an iFrame, and the iFrame has its own source URL.",
+    "Enter the page address instead, and the submissions are not fetched. The fix in that reply is to enter the iFrame source URL, or an asterisk. Keep that in mind for chapter six."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Auto-response rules"
+   },
+   "lines": [
+    "Chapter four. Auto-response rules."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Setup",
+     "Channels",
+     "Webforms"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/webforms",
+      "target": "Auto-Response Rules",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Webforms tab",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "Auto-Response Rules",
+      "zoom": 1.7,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Go back to Setup, Channels, Webforms, and look at the tabs at the top. This one is Auto-Response Rules.",
+    "Next to it is the Webforms tab, where your forms live.",
+    "Open Auto-Response Rules and click Create Rule. Enter a rule name, choose the module, and click Next. Then on the Rule Entry page, define the criteria, and click Select Template, or Create Template to write a new one."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Create an auto-response rule",
+    "steps": [
+     [
+      "Create Rule",
+      "name + module"
+     ],
+     [
+      "Criteria",
+      "who gets this reply"
+     ],
+     [
+      "Template + From",
+      "Select Template"
+     ],
+     [
+      "Save",
+      "activates the rule"
+     ]
+    ],
+    "footer": "Zoho CRM help: Auto-response rules"
+   },
+   "lines": [
+    "Here are the four steps in order.",
+    "Create the rule with a name and the module.",
+    "Set the criteria, which decide which visitors get this reply, for example by a field value.",
+    "Choose the template, enter the From address, add a reply to address if you want, and click Done. Zoho lets you send from your own email, the organization email, the record owner's email or another user's.",
+    "Then click Save, and the rule is active. Zoho caps rules by edition: one on Free, five on Standard, up to twenty five on Ultimate."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Good to know",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "No rule matches: the form's template is sent",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Disabled rule: it stops working for that form",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Delete a rule: Acknowledge Visitor turns off",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Three things to know.",
+    "If a visitor matches none of the criteria, Zoho sends the acknowledgement template you chose when you built the form. So nobody is left without a reply.",
+    "A disabled rule does not work for its form until you switch it on again with the toggle.",
+    "And if you delete a rule that is tied to a form, the Acknowledge Visitor option on that form is switched off, so visitors stop getting the email."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Spam protection"
+   },
+   "lines": [
+    "Chapter five. Spam protection."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "HOOK",
+   "chapter": 5,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Public form means spam",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "2",
+      "label": "captcha types, paid editions",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "90-100%",
+      "label": "default spam tolerance",
+      "color": "teal"
+     },
+     {
+      "t": "title",
+      "title": "Stop spam leads",
+      "sub": "Captcha + spam score",
+      "chips": [
+       "Captcha",
+       "reCAPTCHA",
+       "Awaiting"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Now the part nobody tells you before launch. The moment a form is public, bots find it.",
+    "Zoho gives you two kinds of captcha, and both are for paid editions only.",
+    "And there is a spam score that holds suspicious records back before they reach your leads.",
+    "Next I show you all three, and the place where held leads wait."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Two captcha options",
+    "left": {
+     "title": "Standard Captcha",
+     "items": [
+      "Advanced Fields",
+      "Paid editions",
+      "Blocks automated spam"
+     ]
+    },
+    "right": {
+     "title": "reCAPTCHA v2",
+     "items": [
+      "I am not a robot box",
+      "Paid editions",
+      "Needs Google site + secret keys"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Both options are in the Advanced Fields section of the builder.",
+    "Standard Captcha helps block automated spam programs. Zoho says it is for paid editions.",
+    "reCAPTCHA is also paid only, and only version two is supported, the I am not a robot checkbox.",
+    "For reCAPTCHA, register your site with Google first. Then enter the label, the site key and the secret key, and save."
+   ]
+  },
+  {
+   "id": "s25",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "The spam score net",
+    "steps": [
+     [
+      "Spam Possibility",
+      "slider in Form Details"
+     ],
+     [
+      "Score above limit",
+      "default 90-100%"
+     ],
+     [
+      "Held for review",
+      "Awaiting Leads"
+     ],
+     [
+      "You decide",
+      "approve or block IP"
+     ]
+    ],
+    "footer": "Zoho CRM help: Awaiting Records"
+   },
+   "lines": [
+    "The second layer is the Spam Possibility slider in Form Details.",
+    "You set the score above which records are held. Zoho says the default tolerance is ninety to one hundred percent.",
+    "Held records do not go to Leads. They wait in the Awaiting Leads area.",
+    "There you decide. Zoho says you can review the values, merge duplicates, edit records that failed, and block IP addresses."
+   ]
+  },
+  {
+   "id": "s26",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Where held leads wait",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Leads tab > ... > Awaiting Leads > Awaiting Approval",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Approve, Edit and Approve, Change Owner and Approve",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Block IP: blocked records deleted after 90 days",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the path. In the Leads tab, click the three dots, choose Awaiting Leads, then Awaiting Approval.",
+    "Open a record and click Approve to send it to Leads. Or Edit and Approve to fix it first, or Change Owner and Approve.",
+    "Zoho's page describes no reject button. The closest options are Delete, which is permanent, and Block IP for records with a spam score. Blocked records are deleted after ninety days."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Form not creating leads?"
+   },
+   "lines": [
+    "Chapter six. Form not creating leads?."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Create Lead",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Lead Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Filter",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "The form says submitted, and the Leads list is empty. A real Zoho Community user described exactly that. First, look in the right place. This is the Leads module list.",
+    "Leads from a form show in the Lead Name column like any other. Submit a test entry yourself, with an email you own.",
+    "If it is not here, use Filter, and check the other places on the next board, because the lead may be held or owned by someone whose records you cannot see."
+   ]
+  },
+  {
+   "id": "s29",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "The hosted form checklist, part 1",
+    "steps": [
+     [
+      "HTTPS",
+      "switch any HTTP links"
+     ],
+     [
+      "Hidden fields",
+      "keep all 3"
+     ],
+     [
+      "Special characters",
+      "site builders alter them"
+     ],
+     [
+      "Approval",
+      "are records waiting?"
+     ]
+    ],
+    "footer": "Zoho CRM FAQ: Why isn't my hosted form working?"
+   },
+   "lines": [
+    "Here are the first four checks from Zoho's FAQ.",
+    "Switch any HTTP references to HTTPS.",
+    "Keep the three hidden fields in the code.",
+    "Remember that third party sites may change special characters in the form code.",
+    "And check whether the records are waiting for approval. If Request for Approval is on, or the spam score held them, they will not appear in Leads until someone approves them."
+   ]
+  },
+  {
+   "id": "s30",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "The hosted form checklist, part 2",
+    "steps": [
+     [
+      "Permission",
+      "can you view that owner's records?"
+     ],
+     [
+      "Domain",
+      "matches the hosting page?"
+     ],
+     [
+      "iFrame",
+      "use its source URL or *"
+     ],
+     [
+      "Active",
+      "status icon on the form"
+     ]
+    ],
+    "footer": "Zoho CRM FAQ + Zoho Community"
+   },
+   "lines": [
+    "And the last four.",
+    "Do you have permission to view the records of the user they were assigned to? The lead can exist, and you still cannot see it.",
+    "Does the domain match? On WordPress or Google Sites, use the iFrame source URL, or an asterisk, as in the Zoho Community reply.",
+    "Finally, is the form active? Zoho says to click the status icon on the Webforms page. To deactivate, you click it again and confirm."
+   ]
+  },
+  {
+   "id": "s31",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "What Zoho does not say",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "No default Lead Source for webform leads",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "No limit stated for forms or fields per form",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 25 Dec 2026",
+      "text": "No Reject button described for held records",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Now the honest part. Here is what I looked for and Zoho's pages do not say.",
+    "No default Lead Source, no limit on how many forms or fields you can have, and no reject button for held records.",
+    "If you hit one of those, test on your own account, and ask Zoho support or your Zoho partner. I will not guess."
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "CHAPTER",
+   "chapter": 7,
+   "visual": {
+    "num": 7,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Chapter seven. Your checklist."
+   ]
+  },
+  {
+   "id": "s32",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "checklist",
+    "title": "Web form launch checklist",
+    "items": [
+     "Form built for the Leads module",
+     "Location URL matches page or iFrame",
+     "Owner or assignment rule chosen",
+     "Acknowledge Visitor on, rule saved",
+     "Captcha added, spam score set",
+     "Test lead seen in Leads or Awaiting"
+    ]
+   },
+   "lines": [
+    "Here is your checklist.",
+    "Build the form for the Leads module, and create custom fields first.",
+    "Set the location URL to match the page, or the iFrame source, or an asterisk.",
+    "Choose an owner or an assignment rule. Without a rule, Zoho says records go to the admin.",
+    "Turn on Acknowledge Visitor, and save your auto response rule.",
+    "Add a captcha and set the spam score. Then submit a test, and check Leads and Awaiting Leads."
+   ]
+  },
+  {
+   "id": "s34",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "WEB FORM",
+    "big": "LIVE",
+    "sub": "lead + owner + reply"
+   },
+   "lines": [
+    "That is a Zoho CRM web form. A lead, an owner and a reply, with nobody copying anything."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+    "badge": "CRM",
+    "badge_sub": "Workflow rules",
+    "note": "Menus differ by version: check your account"
+   },
+   "lines": [
+    "Quick question for the comments. Was your problem the domain, the iFrame, or a lead waiting in approval? Tell me which one.",
+    "Next, watch my Zoho CRM WhatsApp automation video, where a workflow rule messages your leads with approved templates.",
+    "Subscribe for more Zoho how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

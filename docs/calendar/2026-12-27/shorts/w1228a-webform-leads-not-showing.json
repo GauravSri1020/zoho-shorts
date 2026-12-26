@@ -1,0 +1,74 @@
+{
+ "id": "w1228a-webform-leads-not-showing",
+ "format": "funnel-short",
+ "title": "Zoho CRM Web Form Leads Not Showing? 4 Things to Check",
+ "hook_text": "FORM SENT, NO LEAD?",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-web-forms-lead-capture",
+  "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)"
+ },
+ "publish_at": "2026-12-28T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "My Zoho CRM web form says submitted, so where are the leads?",
+   "gesture": "He spreads both hands and looks puzzled, then points down at the screen"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho's FAQ says nothing is captured if the form's location URL does not match the page that hosts the form.",
+   "card": "Match the domain",
+   "tip": "Webforms > Form Location URL > Same page",
+   "real": "crm/webforms",
+   "click": "Webforms tab"
+  },
+  {
+   "say": "On WordPress or Google Sites, a Zoho Community reply says to enter the iFrame source URL, or an asterisk.",
+   "card": "iFrame source URL",
+   "tip": "WordPress > iFrame > Source URL or *"
+  },
+  {
+   "say": "Then check Awaiting Leads. Forms set to approval, and records with a high spam score, wait there until someone approves them.",
+   "card": "Check Awaiting Leads",
+   "tip": "Leads > More (...) > Awaiting Leads > Awaiting Approval"
+  },
+  {
+   "say": "Last, keep the three hidden fields in the code, and keep the form active. Delete those fields and the form breaks.",
+   "card": "Keep hidden fields",
+   "tip": "xnQsjsdp > xmIwtLD > actionType"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help - Setting up Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms"
+  },
+  {
+   "name": "Zoho CRM help - FAQs: Webforms",
+   "url": "https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms"
+  },
+  {
+   "name": "Zoho CRM help - Awaiting Records",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/manage-crm-data/record-management/articles/nextgen-approve-records"
+  },
+  {
+   "name": "Zoho Community - Web to lead form not working",
+   "url": "https://help.zoho.com/portal/en/community/topic/web-to-lead-form-not-working"
+  }
+ ],
+ "tags": [
+  "zoho crm web form not working",
+  "zoho crm webform not creating leads",
+  "web to lead form not working zoho",
+  "zoho crm awaiting leads",
+  "zoho crm webform iframe",
+  "zoho crm form location url",
+  "zoho crm web forms 2026",
+  "zoho crm leads not showing"
+ ],
+ "description": "Zoho CRM web form says submitted but no leads appear? Four checks from Zoho's help: the Form Location URL must match the page that hosts the form (on WordPress or Google Sites, a Zoho Community reply says to use the iFrame source URL or an asterisk); look in Awaiting Leads for records held by approval or a high spam score; keep the hidden fields xnQsjsdp, xmIwtLD and actionType; and keep the form active.\n\nFull video: Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)\n\nSources (checked 25 Dec 2026):\n- Zoho CRM help - Setting up Webforms: https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms\n- Zoho CRM help - FAQs: Webforms: https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms\n- Zoho CRM help - Awaiting Records: https://help.zoho.com/portal/en/kb/crm-nextgen/manage-crm-data/record-management/articles/nextgen-approve-records\n- Zoho Community - Web to lead form not working: https://help.zoho.com/portal/en/community/topic/web-to-lead-form-not-working\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nMenus and labels differ by CRM version and edition: check your own account.\n\nWhich of the four was your problem? Tell us in the comments.\n\n#ZohoCRM #WebForms #LeadGeneration #Zoho #CRM #Shorts"
+}

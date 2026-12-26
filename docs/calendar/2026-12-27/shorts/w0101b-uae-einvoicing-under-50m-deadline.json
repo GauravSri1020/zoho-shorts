@@ -1,0 +1,75 @@
+{
+ "id": "w0101b-uae-einvoicing-under-50m-deadline",
+ "format": "funnel-short",
+ "title": "Under AED 50M? Your UAE E-Invoicing Deadline (Zoho Books)",
+ "hook_text": "UNDER AED 50M?",
+ "app_label": "Zoho Books UAE",
+ "links_to": {
+  "id": "uae-einvoicing-go-live-1-january",
+  "title": "UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)"
+ },
+ "publish_at": "2027-01-01T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "My company earns under fifty million dirhams, so when exactly must I switch to e-invoicing?",
+   "gesture": "He points down at the screen, then taps an imaginary calendar in the air"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "If your revenue is under fifty million dirhams, today is not your date. Your provider deadline is thirty-first March twenty twenty-seven.",
+   "card": "Your ASP date: 31 Mar",
+   "tip": "Under AED 50M > ASP by 31 Mar 2027"
+  },
+  {
+   "say": "Your go-live date is first July twenty twenty-seven. Fines apply only from the date you must start.",
+   "card": "Go live: 1 Jul 2027",
+   "tip": "1 Jul 2027 > Fines start from your date"
+  },
+  {
+   "say": "You can start early, voluntarily. The guidelines call it testing without the risk of penalties.",
+   "card": "Start early, no penalty",
+   "tip": "Voluntary > Since 1 Jul 2026 > Test first"
+  },
+  {
+   "say": "In Zoho Books UAE, select Zoho Software Trading LLC as your provider in EmaraTax. The first hundred transactions are free on Professional and higher.",
+   "card": "Zoho Books setup",
+   "tip": "Settings > E-Invoicing > Setup Now > EmaraTax"
+  }
+ ],
+ "sources": [
+  {
+   "name": "UAE Ministry of Finance e-invoicing page",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  },
+  {
+   "name": "MoF Ministerial Decision 244 of 2025 (phases)",
+   "url": "https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf"
+  },
+  {
+   "name": "MoF UAE Electronic Invoicing Guidelines v2.1",
+   "url": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
+  },
+  {
+   "name": "Zoho Books UAE e-invoicing",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "Zoho Books help: e-invoicing setup",
+   "url": "https://www.zoho.com/ae/books/help/e-invoicing/"
+  }
+ ],
+ "tags": [
+  "uae e-invoicing small business deadline",
+  "uae e-invoicing 31 march 2027",
+  "uae e-invoicing 1 july 2027",
+  "uae e-invoicing under 50 million",
+  "appoint asp uae",
+  "zoho books uae e-invoicing setup",
+  "zoho software trading llc asp"
+ ],
+ "description": "Under AED 50 million revenue? Your deadlines: appoint an accredited service provider (ASP) by 31 March 2027, go live on 1 July 2027. The MoF guidelines say penalties apply only from the date you must mandatorily implement, and you can start voluntarily earlier. In Zoho Books UAE you select Zoho Software Trading LLC as your ASP in EmaraTax (Settings > E-Invoicing > Setup Now). Zoho's page says the first 100 e-invoicing transactions are free on Professional and higher plans; check Zoho's page for current terms.\n\nFull video: UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)\n\nSources (checked 25 Dec 2026):\n- UAE Ministry of Finance e-invoicing page: https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n- MoF Ministerial Decision 244 of 2025 (phases): https://mof.gov.ae/wp-content/uploads/2025/10/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf\n- MoF UAE Electronic Invoicing Guidelines v2.1: https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf\n- Zoho Books UAE e-invoicing: https://www.zoho.com/ae/books/e-invoicing/\n- Zoho Books help: e-invoicing setup: https://www.zoho.com/ae/books/help/e-invoicing/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nGeneral information only, not tax or legal advice. Check your own situation with the FTA or an adviser.\n\nWill you start early or wait until 2027? Tell us in the comments.\n\n#UAEeInvoicing #ZohoBooks #UAEVAT #SmallBusiness #Zoho #Shorts"
+}

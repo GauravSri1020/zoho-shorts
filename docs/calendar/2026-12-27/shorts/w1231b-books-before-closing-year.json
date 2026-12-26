@@ -1,0 +1,71 @@
+{
+ "id": "w1231b-books-before-closing-year",
+ "format": "funnel-short",
+ "title": "Zoho Books Year-End: What to Check Before You Close the Year",
+ "hook_text": "BEFORE YOU CLOSE",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-year-end-checklist",
+  "title": "Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)"
+ },
+ "publish_at": "2026-12-31T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Year end is tonight. What must you check in Zoho Books before you close it?",
+   "gesture": "He looks up at an imaginary calendar, then counts one finger up and nods"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "First, reconcile your bank accounts. Zoho says it helps catch banking errors. The difference must be zero before you click Reconcile.",
+   "card": "Reconcile the bank",
+   "tip": "Banking > Account > Gear > Reconcile Account"
+  },
+  {
+   "say": "Second, check who still owes you. Zoho's guide points to the Customer Balances report and AR Aging Details.",
+   "card": "Who still owes you",
+   "tip": "Reports > Receivables > AR Aging Details"
+  },
+  {
+   "say": "Third, open Profit and Loss. Customize the report and compare This Year with Previous Year.",
+   "card": "Compare profit and loss",
+   "tip": "Reports > Business Overview > Profit and Loss"
+  },
+  {
+   "say": "Last, lock the closed period in Transaction Locking, so nothing is created, edited or deleted behind your back.",
+   "card": "Then lock it",
+   "tip": "Accountant > Transaction Locking"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books guide: Year-end accounting",
+   "url": "https://www.zoho.com/books/guides/year-end-accounting.html"
+  },
+  {
+   "name": "Zoho Books help: Bank reconciliation",
+   "url": "https://www.zoho.com/books/help/banking/reconciliation.html"
+  },
+  {
+   "name": "Zoho Books FAQ: Yearly income and expenditure",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/income-and-expenditure.html"
+  },
+  {
+   "name": "Zoho Books FAQ: Invoices unlikely to be paid",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/unpaid-invoices.html"
+  }
+ ],
+ "tags": [
+  "zoho books year end checklist",
+  "zoho books year end closing",
+  "zoho books bank reconciliation",
+  "zoho books profit and loss report",
+  "zoho books ar aging details",
+  "zoho books overdue invoices",
+  "year end accounting checklist small business"
+ ],
+ "description": "What should you check in Zoho Books before closing the year? Following Zoho's year-end guide: 1) reconcile bank accounts (Banking > account > gear > Reconcile Account; difference must be zero), 2) review who still owes you with the Customer Balances report and AR Aging Details, 3) open Profit and Loss and compare This Year with Previous Year, 4) lock the closed period under Accountant > Transaction Locking. Zoho's guide covers customer invoices; it does not give a separate step for unpaid vendor bills. Menus can differ slightly by edition.\n\nFull video: Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)\n\nSources (checked 25 Dec 2026):\n- Year-end accounting guide: https://www.zoho.com/books/guides/year-end-accounting.html\n- Bank reconciliation: https://www.zoho.com/books/help/banking/reconciliation.html\n- Profit and Loss FAQ: https://www.zoho.com/au/books/kb/year-end-accounting/income-and-expenditure.html\n- Unpaid invoices FAQ: https://www.zoho.com/au/books/kb/year-end-accounting/unpaid-invoices.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nGeneral information, not accounting or tax advice. Check with your accountant.\n\nWhat is the first thing you check at year end? Tell us in the comments.\n\n#ZohoBooks #YearEnd #BankReconciliation #Zoho #Accounting #Shorts"
+}

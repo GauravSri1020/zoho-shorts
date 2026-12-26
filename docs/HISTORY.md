@@ -1,5 +1,15 @@
 # Project history and current status
 
+## 26 Dec 2026 - manual planner run (backup branch backup-2026-12-25-planner-run, from main)
+- Planned week 27 Dec - 2 Jan in docs/calendar/2026-12-27/: plan.json, PLAN.md, FLOW-CLIPS.md (14 hook clips = 336 Flow credits; the
+  3 universal CTA clips already exist), 14 funnel Shorts in shorts/ (checked: keys, real-screen targets against index.yaml, word counts).
+- Topics: 27 Books payment reminders, 28 CRM web forms, 29 Books first invoice (3 long scripts written, validator OK, 7.6 / 9.3 / 9.0 min),
+  30 UAE VAT return, 31 Books year-end, 1 Jan UAE e-invoicing go-live, 2 Jan CRM workflow rules vs Blueprint (research files ready, scripts to write).
+- structures-used.md now sorted by date (the validator counts the last 4 LINES, not dates). Plan-only test renders of the 3 longs stalled
+  (voice/plan build >8 min) - validator + voice timing used; thumbnails looked at.
+- UAE finding for the 1 Jan long: earlier videos' "revenue definition not verified" is now verified (MD 244/2025); MD 269/2026 adds exclusions.
+- Gaurav: Flow day needed (issue "Flow day: 14 clips for week 2026-12-27"). Daily lane of 25 Dec was done earlier (issue 293).
+
 ## 21 Dec 2026 05:35 IST - daily brain run (backup branch backup-2026-12-21-daily-run, from main)
 - Fact-check: Zoho Books KSA Phase 2 help, ZATCA Wave 25 page, Zoho Analytics pricing + Books connector page re-opened; Shorts
   w1223a, w1224a/b, w1225a/b and the 24 Dec long unchanged -> `checked: 2026-12-21`. 22 Dec items rely on the 20 Dec check.

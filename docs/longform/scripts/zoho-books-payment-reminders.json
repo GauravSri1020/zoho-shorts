@@ -1,0 +1,827 @@
+{
+ "id": "zoho-books-payment-reminders",
+ "title": "Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)",
+ "structure": "mistakes-to-avoid",
+ "hook_type": "mistake",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-payment-reminders.md",
+ "intro_chapter": "The answer in 20 seconds",
+ "chapters": [
+  "Mistake 1: Automated reminders are off",
+  "Mistake 2: It only reminds you",
+  "Mistake 3: Waiting for a manual reminder",
+  "Mistake 4: Paused or stopped",
+  "Mistake 5: The Bills tab",
+  "What I could not confirm, and your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty fifth of December",
+   "25 December"
+  ],
+  [
+   "four thousand five hundred dirhams",
+   "AED 4,500"
+  ],
+  [
+   "twelve thousand riyal",
+   "SAR 12,000"
+  ],
+  [
+   "fifteenth of January",
+   "15 January"
+  ],
+  [
+   "thirty automatic",
+   "30 automatic"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "REMINDERS",
+  "l2": "NOT SENT?",
+  "l3": "5 MISTAKES",
+  "pill": "OVERDUE INVOICES",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books payment reminders",
+  "Zoho Books overdue invoice reminder",
+  "Zoho Books automated reminders",
+  "Zoho Books reminder not sent",
+  "Zoho Books manual reminder",
+  "Zoho Books reminders settings",
+  "Zoho Books stop reminders",
+  "Zoho Books bills reminders",
+  "Zoho Books invoice follow up",
+  "Zoho Books tutorial",
+  "Zoho Books 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help (UAE): Reminders",
+   "url": "https://www.zoho.com/ae/books/help/settings/reminders.html"
+  },
+  {
+   "name": "Zoho Books help (US): Reminders",
+   "url": "https://www.zoho.com/books/help/settings/reminders.html"
+  },
+  {
+   "name": "Zoho Books KB: Invoice reminders",
+   "url": "https://www.zoho.com/books/kb/payments/invoice-reminders.html"
+  },
+  {
+   "name": "Zoho Books KB: Add a new reminder",
+   "url": "https://www.zoho.com/en-fr/books/kb/reminders/rem-addnew.html"
+  },
+  {
+   "name": "Zoho Books KB: Stop all reminders for a customer",
+   "url": "https://www.zoho.com/books/kb/reminders/stop-rem.html"
+  },
+  {
+   "name": "Zoho Books KB: Stop reminders for one invoice",
+   "url": "https://www.zoho.com/books/kb/reminders/disable-rem-sp-invoice.html"
+  },
+  {
+   "name": "Zoho Books KB: Automated reminders for bills",
+   "url": "https://www.zoho.com/us/books/kb/reminders/auto-rem-for-bills.html"
+  }
+ ],
+ "description": "Zoho Books payment reminders not reaching your customer? This video walks through five mistakes: automated reminders left off, reminders that only go to you, waiting for a manual reminder to send itself, a stop or an expected payment date pause, and setting up the Bills tab instead of Invoices. You see the Settings > Reminders screen, the manual and automated blocks, and what Zoho's pages do not say.\n\nChapters\n{chapters}\n\nSources (checked 25 Dec 2026)\n- Zoho Books help (UAE) - Reminders: https://www.zoho.com/ae/books/help/settings/reminders.html\n- Zoho Books help (US) - Reminders: https://www.zoho.com/books/help/settings/reminders.html\n- Zoho Books KB - Invoice reminders: https://www.zoho.com/books/kb/payments/invoice-reminders.html\n- Zoho Books KB - Add a new reminder: https://www.zoho.com/en-fr/books/kb/reminders/rem-addnew.html\n- Zoho Books KB - Stop all reminders for a customer: https://www.zoho.com/books/kb/reminders/stop-rem.html\n- Zoho Books KB - Stop reminders for one invoice: https://www.zoho.com/books/kb/reminders/disable-rem-sp-invoice.html\n- Zoho Books KB - Automated reminders for bills: https://www.zoho.com/us/books/kb/reminders/auto-rem-for-bills.html\n\nAmounts in the examples (AED 4,500, SAR 12,000) and the reminder dates are examples, not Zoho numbers. Zoho's pages and button labels differ by region and change over time. A Zoho Community post about reminders bouncing with a contact-details message is a user report and is not confirmed here; if everything is right and it still fails, contact Zoho support.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich mistake was yours: the toggle, the recipient or the pause? Tell me in the comments.\n\n#ZohoBooks #PaymentReminders #Invoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "envelope",
+      "text": "Overdue. No reminder sent?",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "5",
+      "label": "mistakes stop payment reminders",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "#4",
+      "label": "silences it with no error",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Payment Reminders",
+      "sub": "Checked 25 Dec 2026",
+      "chips": [
+       "Settings > Reminders",
+       "Invoices tab"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Your invoice is overdue, and your customer never got a reminder from Zoho Books. Here are five mistakes that stop payment reminders from going out.",
+    "Mistake one is a switch that is off in our sample organization. Mistake two aims the reminder at the wrong person.",
+    "Mistake four is the sneaky one. It can silence a reminder, and I will show you the button behind it in the middle of this video.",
+    "Everything here comes from Zoho's own help pages, checked on the twenty fifth of December, twenty twenty six. And where those pages say nothing, I will tell you."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "AED 4,500 invoice, overdue",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "Customer: no email ever came"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Find the break, one mistake at a time"
+     }
+    ]
+   },
+   "lines": [
+    "Picture a design studio in Dubai with an invoice of four thousand five hundred dirhams, now overdue. This is only an example, not a number from Zoho.",
+    "The owner thinks Zoho Books is chasing the customer. The customer says no email ever came.",
+    "Zoho Books sends reminders only when they are set up, switched on, and aimed at someone. So let us find the break, one mistake at a time."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Mistake one: automated reminders are off"
+   },
+   "lines": [
+    "Chapter one. Mistake one: automated reminders are off."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Settings",
+     "Reminders"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/payment_reminders",
+      "target": "Reminders (sidebar)",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Invoices tab",
+      "zoom": 1.8,
+      "at": 0.3
+     },
+     {
+      "cue": 2,
+      "target": "Reminder - 1 toggle",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Open Settings in Zoho Books, then Reminders. Zoho's help puts it under Reminder and Notifications. In the newer layout, you see it under Setup and Configurations.",
+    "On the Invoices tab you get two blocks. Manual Reminders on top, and Automated Reminders below. Look at the Status column on the right.",
+    "In our sample organization, the Payment Expected toggle and the Reminder one toggle are both off. Zoho's steps say to slide the toggle on, so a reminder that stays off will not be set up."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Two kinds of reminders",
+    "left": {
+     "title": "Manual",
+     "items": [
+      "A template you write once",
+      "You send it from the invoice",
+      "On by default for all customers"
+     ]
+    },
+    "right": {
+     "title": "Automated",
+     "items": [
+      "Sends on its own",
+      "Due date or expected date",
+      "Toggle on, Enable ticked"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Before the fix, get one thing straight. Zoho has two kinds of customer reminders, and mixing them up is a mistake of its own.",
+    "Manual reminders are templates. You write the message once, and you send it yourself from an overdue invoice. Automated reminders send on their own, on a schedule.",
+    "That schedule can follow the invoice due date, or an expected payment date.",
+    "Zoho says manual reminders are enabled by default for all customers. The automated ones are the ones you have to set up and switch on."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Turn a reminder on",
+    "steps": [
+     [
+      "Settings",
+      "then Reminders"
+     ],
+     [
+      "Invoices tab",
+      "Automated Reminders"
+     ],
+     [
+      "Slide the toggle",
+      "next to the reminder"
+     ],
+     [
+      "Name, who, timing",
+      "edit the content"
+     ],
+     [
+      "Enable + Save",
+      "tick Enable this reminder"
+     ]
+    ],
+    "footer": "Zoho Books help + KB, checked 25 Dec 2026"
+   },
+   "lines": [
+    "Here is the fix in five moves. Settings, then Reminders, and stay on the Invoices tab.",
+    "Under Automated Reminders, slide the toggle next to the reminder you want. Give it a name, choose who gets it, and set the timing.",
+    "Then tick Enable this reminder, and click Save. Zoho's FAQ adds that you can enable up to thirty automatic reminders."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Mistake two: it only reminds you"
+   },
+   "lines": [
+    "Chapter two. Mistake two: it only reminds you."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Settings",
+     "Reminders",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/payment_reminders",
+      "target": "Reminder - 1",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Payment Expected",
+      "zoom": 2.0,
+      "at": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "Look at the schedule text of Reminder one on our screen. It says, Remind me, zero days after due date.",
+    "Zoho's help says each invoice reminder can go to just you, to the customer, or to both. So Remind me, as the default wording, is your sign to check the recipients.",
+    "This is a sample setup, so yours may differ. The habit is the same. Open each reminder, and look at who it is for."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Who gets the reminder?",
+    "items": [
+     {
+      "source": "Zoho Books help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Invoice reminders: you, the customer, or both",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Payment Expected: notifies users in your organization",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Books KB",
+      "date": "Checked 25 Dec 2026",
+      "text": "Each reminder can notify the customer, you, or both",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Here is what Zoho writes. Invoice reminders can go to just you, to the customer, or to both.",
+    "The expected payment date reminder is different. Zoho says it notifies users in your own organization, not the customer.",
+    "So if your customer stays silent, open every automated reminder, and make sure the customer is a recipient. Choose the customer, or both."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Mistake three: waiting for a manual reminder"
+   },
+   "lines": [
+    "Chapter three. Mistake three: waiting for a manual reminder."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Settings",
+     "Reminders",
+     "Manual Reminders"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/payment_reminders",
+      "target": "Reminder For Overdue Invoices",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Edit overdue reminder",
+      "zoom": 2.2,
+      "at": 0.3
+     },
+     {
+      "cue": 2,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Mistake three is waiting for a manual reminder to send itself. Here are the two manual rows: Reminder For Overdue Invoices, and Reminder For Sent Invoices.",
+    "The screen says you send them manually, from the invoice's details page. The pencil edits the message. Zoho says you can add placeholders, and then you click Save.",
+    "To send one, go to Sales, then Invoices, open the overdue invoice, click Reminders, and choose Send Now. Another Zoho page says More Actions, then Send Reminder. Labels differ, so check your own menu."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "dates",
+    "title": "Example schedule (not Zoho numbers)",
+    "items": [
+     {
+      "date": "12 Jan",
+      "label": "Reminder 1: three days before"
+     },
+     {
+      "date": "15 Jan",
+      "label": "Due date: SAR 12,000 invoice"
+     },
+     {
+      "date": "22 Jan",
+      "label": "Reminder 3: seven days after",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Now the automated side. Zoho suggests three reminders by default. One a few days before the due date, one on the due date, and a final one after the customer misses it.",
+    "Here is an example, with my numbers, not Zoho's. A twelve thousand riyal invoice is due on the fifteenth of January.",
+    "Reminder one goes three days before. Reminder two goes on the day. Reminder three goes seven days after, when the invoice is already overdue.",
+    "Each one can go before or after the due date, at the interval you choose. So chasing does not depend on anyone's memory."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Toggles on. Customer is a recipient."
+     },
+     {
+      "pose": "shrug",
+      "prop": "envelope",
+      "text": "One invoice is still silent"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "A button was clicked by someone"
+     }
+    ]
+   },
+   "lines": [
+    "So far, the reminders were off, or aimed at you. Now the part nobody tells you.",
+    "Say the toggles are on, the customer is a recipient, and still, one invoice stays quiet.",
+    "Then the cause may be a button somebody clicked in Zoho Books. That is mistake four."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Mistake four: paused or stopped"
+   },
+   "lines": [
+    "Chapter four. Mistake four: paused or stopped."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Three ways to hold reminders back",
+    "stats": [
+     {
+      "value": "1",
+      "label": "invoice",
+      "note": "Reminders > Stop Reminders",
+      "color": "coral"
+     },
+     {
+      "value": "1",
+      "label": "customer",
+      "note": "More > Stop All Reminders",
+      "color": "amber"
+     },
+     {
+      "value": "1",
+      "label": "date",
+      "note": "Don't remind until then",
+      "color": "sky"
+     }
+    ],
+    "footer": "Zoho Books help + KB, checked 25 Dec 2026"
+   },
+   "lines": [
+    "Zoho gives you three ways to hold reminders back, and each one is easy to click by accident.",
+    "One, on a single invoice. Open it, click Reminders, then Stop Reminders, and confirm with OK. Zoho's FAQ says this is for an invoice you have already been paid on.",
+    "Two, on a customer. Open the customer, click the More icon, then Stop All Reminders. Zoho says all reminders associated with that customer are disabled.",
+    "Three, on an invoice. Set an Expected Payment Date, and tick Don't remind about payment until then. That pauses the regular reminders you send the customer."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "screen": "books/customers_list",
+      "target": "Customers (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "To check an invoice, go to Sales, then Invoices. Open the one that stayed silent, and look at its Reminders menu and its expected payment date.",
+    "To check a customer, go to Sales, then Customers, and open that customer. Zoho puts Stop All Reminders under the More icon.",
+    "Our sample organization is empty, so I cannot show you those menus on screen. I am reading Zoho's steps as written."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Pause vs stop",
+    "left": {
+     "title": "Pause",
+     "items": [
+      "Tied to a date you pick",
+      "Holds back customer reminders",
+      "After the date: not stated"
+     ]
+    },
+    "right": {
+     "title": "Stop",
+     "items": [
+      "Not tied to a date",
+      "One invoice or one customer",
+      "Turn back on: not stated"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is the difference between a pause and a stop.",
+    "A pause is tied to a date you pick. A stop is not tied to anything. It simply turns reminders off.",
+    "The pause holds back the regular customer reminders. Stop Reminders works on one invoice, and Stop All Reminders works on one customer.",
+    "On the pages I opened, Zoho does not say what happens after the pause date, or how to turn a customer back on. Test it on one invoice before you rely on it."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Mistake five: the Bills tab"
+   },
+   "lines": [
+    "Chapter five. Mistake five: the Bills tab."
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Settings",
+     "Reminders",
+     "Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/payment_reminders",
+      "target": "Invoices tab",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Bills tab",
+      "zoom": 2.0,
+      "at": 0.3
+     }
+    ]
+   },
+   "lines": [
+    "Mistake five. You set up reminders on the Bills tab, and expect your customers to be chased. Look at the two tabs at the top: Invoices, and Bills.",
+    "Invoices is for the money customers owe you. Bills is for the money you owe. Zoho says bill reminders are emails to users in your own account, on or before the due date.",
+    "So the Bills tab does not chase your customers. For overdue invoices, stay on the Invoices tab."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "The Bills tab in three lines",
+    "items": [
+     {
+      "source": "Zoho Books help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Bill reminders go to users in your account",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books KB",
+      "date": "Checked 25 Dec 2026",
+      "text": "Settings > Reminders > Bills tab > + New Reminder",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Books help",
+      "date": "Checked 25 Dec 2026",
+      "text": "Based on bill due date or expected payment date",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the Bills tab in three lines.",
+    "The path is Settings, Reminders, the Bills tab, then Automated Reminders and New Reminder. You name it, pick who to remind, and set the days before or after the due date.",
+    "Then tick Enable this reminder, and Save. Zoho says it can follow the bill's due date or its expected payment date. It is useful for your payables, not your receivables."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "What I could not confirm, and your checklist"
+   },
+   "lines": [
+    "Chapter six. What I could not confirm, and your checklist."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "What Zoho's pages do not say",
+    "items": [
+     {
+      "source": "Zoho Books help pages",
+      "date": "Checked 25 Dec 2026",
+      "text": "No time of day for sending is stated",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Books help pages",
+      "date": "Checked 25 Dec 2026",
+      "text": "No rule about the customer email is stated",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho Community post",
+      "date": "User report",
+      "text": "Bounce: contact details not available",
+      "stamp": "NOT CONFIRMED",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Now the honest part. Here is what I could not confirm on Zoho's pages.",
+    "The pages I opened do not say what time of day reminders are sent, and they do not state a rule about the customer's email address.",
+    "A Zoho Community poster reports reminders bouncing with the message, contact details are not available for this customer, even though an email is listed. That thread shows no Zoho answer, so I cannot give you a fix.",
+    "If your toggles, recipients and pauses are all right and it still fails, send one reminder by hand as a test, then contact Zoho support."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Reminders not going out",
+    "items": [
+     "Toggle on, Enable ticked",
+     "Customer is a recipient",
+     "Manual: send by hand",
+     "No stop or pause",
+     "Invoices tab, not Bills",
+     "Still silent: test, support"
+    ]
+   },
+   "lines": [
+    "Here is your checklist. One: the automated reminder toggle is on, and Enable this reminder is ticked.",
+    "Two: the customer is one of the recipients, not only you.",
+    "Three: manual reminders are templates, so you send them by hand from the invoice.",
+    "Four: there is no Stop Reminders, Stop All Reminders or expected payment date pause on that invoice or customer.",
+    "Five: you are on the Invoices tab, not the Bills tab.",
+    "Six: still silent? Send one by hand, then contact Zoho support."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "5 CHECKS",
+    "big": "ON",
+    "sub": "toggle, recipient, pause"
+   },
+   "lines": [
+    "Five checks, and you know exactly where a silent reminder breaks."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Automation: Recurring Invoices, Payment Reminders & Workflow Rules",
+    "badge": "BOOKS",
+    "badge_sub": "Payment reminders",
+    "note": "Toggle, recipient, pause"
+   },
+   "lines": [
+    "Quick question for the comments. Which mistake was yours: the toggle, the recipient, or the pause? Tell me which one.",
+    "Next, watch my Zoho Books automation video, where I build recurring invoices, payment reminders and workflow rules.",
+    "Subscribe for more Zoho Books fixes, and see you in the next one."
+   ]
+  }
+ ]
+}

@@ -20,28 +20,31 @@ date | type | id | structure | hook_type | title
 2026-11-29 | short | flow-20261129-books-bill-approval | step-by-step-tutorial | number | Zoho Books Bill Approval: Up to 10 Levels, Set Up in 4 Steps
 2026-12-05 | long | uae-einvoicing-countdown | deadline-countdown | number | UAE E-Invoicing Before 1 January 2027: 4-Week Checklist (Zoho Books)
 2026-12-10 | short | flow-20261210-zoho-crm-whatsapp-free | myth-vs-fact | contrarian | Is Zoho CRM WhatsApp Integration Free?
+2026-12-10 | long | zoho-books-beginners-faq | step-by-step-tutorial | question | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits
+2026-12-10 | long | uae-einvoicing-penalties | teardown-explained | result-first | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)
+2026-12-10 | long | uae-pdf-not-einvoice | myth-vs-fact | contrarian | A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)
 2026-12-12 | short | flow-20261212-pdf-invoice-uae | news-impact-action | result-first | A PDF Invoice Won't Count in the UAE From 1 January
+2026-12-12 | long | zoho-crm-whatsapp-setup | before-after-demo | result-first | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)
+2026-12-12 | long | uae-einvoicing-faq | rapid-faq | question | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027
+2026-12-13 | long | zoho-sign-legal-secure | news-impact-action | news | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset
+2026-12-13 | short | flow-20261213-zoho-sign-links | step-by-step-tutorial | question | Zoho Sign Link Says Expired? Why and What to Do
 2026-12-14 | short | flow-20261214-einvoicing-fine-asp | teardown-explained | number | UAE E-Invoicing Fine: AED 5,000 a Month Without an ASP
 2026-12-15 | short | flow-20261215-einvoicing-17-days | deadline-countdown | question | UAE E-Invoicing: 17 Days Left. Are You Ready?
 2026-12-17 | short | flow-20261217-uae-vat-credits-14-days | timeline-update | news | UAE VAT: 14 Days Left to Claim Old VAT Credits (BLOCKED, no official source)
 2026-12-19 | short | flow-20261219-einvoicing-under-50m-july-2027 | comparison-verdict | mistake | Under AED 50M Revenue? Your UAE E-Invoicing Deadline Is 1 July 2027
-2026-12-10 | long | zoho-books-beginners-faq | step-by-step-tutorial | question | Zoho Books for Beginners 2026: Is It Free? Where to Start & Limits
-2026-12-10 | long | uae-einvoicing-penalties | teardown-explained | result-first | UAE E-Invoicing Penalties 2027: Every Fine Explained (Cabinet Decision 173)
-2026-12-10 | long | uae-pdf-not-einvoice | myth-vs-fact | contrarian | A PDF Is Not an E-Invoice: UAE E-Invoicing Rules Explained (Peppol, PINT AE)
-2026-12-12 | long | zoho-crm-whatsapp-setup | before-after-demo | result-first | Zoho CRM WhatsApp Integration: Setup, Templates and Automation (Step by Step 2026)
-2026-12-21 | short | flow-20261221-zatca-wave25 | rapid-faq | number | Saudi ZATCA Wave 25: Does SAR 187,500 Include You?
-2026-12-12 | long | uae-einvoicing-faq | rapid-faq | question | UAE E-Invoicing FAQ: 15 Questions Before 1 January 2027
-2026-12-13 | long | zoho-sign-legal-secure | news-impact-action | news | Is Zoho Sign Legally Binding and Secure? UAE, India, Free Plan, Link Reset
-2026-12-13 | short | flow-20261213-zoho-sign-links | step-by-step-tutorial | question | Zoho Sign Link Says Expired? Why and What to Do
-2026-12-24 | short | flow-20261224-zatca-phase2-books | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: 3 Steps
-2026-12-26 | short | flow-20261226-workdrive-google-drive | comparison-verdict | question | Is Zoho WorkDrive Like Google Drive?
-2026-12-28 | short | flow-20261228-uae-einvoicing-4-days | deadline-countdown | number | UAE E-Invoicing Starts in 4 Days: Final Checklist
-2026-12-23 | long | zatca-wave25-explained | deadline-countdown | number | ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027
-2026-12-20 | long | uae-einvoicing-small-business | timeline-update | number | UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)
 2026-12-19 | long | zoho-analytics-beginners-faq | comparison-verdict | contrarian | What Is Zoho Analytics? Free Plan, vs Power BI, CRM + Books Dashboard (2026)
+2026-12-20 | long | uae-einvoicing-small-business | timeline-update | number | UAE E-Invoicing for Small Businesses: Your 2027 Plan (ASP by 31 March)
 2026-12-20 | long | zoho-books-wrong-invoice-fix | mistakes-to-avoid | result-first | Sent a Wrong Invoice in Zoho Books? How to Fix It: Edit, Void, Delete or Credit Note (2026)
-2026-12-22 | long | zoho-crm-whatsapp-automation | rapid-faq | mistake | Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)
-2026-12-25 | long | zatca-phase2-books-steps | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)
+2026-12-21 | short | flow-20261221-zatca-wave25 | rapid-faq | number | Saudi ZATCA Wave 25: Does SAR 187,500 Include You?
 2026-12-21 | long | zoho-books-recurring-not-sent | before-after-demo | question | Zoho Books Recurring Invoices Not Sending? Fix Email Communications and Preferences (2026)
-2026-12-26 | long | zoho-workdrive-explained | myth-vs-fact | contrarian | What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration
+2026-12-22 | long | zoho-crm-whatsapp-automation | rapid-faq | mistake | Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)
+2026-12-23 | long | zatca-wave25-explained | deadline-countdown | number | ZATCA Wave 25 Explained: Who Must Integrate by 1 February 2027
+2026-12-24 | short | flow-20261224-zatca-phase2-books | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: 3 Steps
+2026-12-25 | long | zatca-phase2-books-steps | step-by-step-tutorial | result-first | ZATCA Phase 2 in Zoho Books: Step-by-Step Integration (OTP, CSID)
 2026-12-25 | long | bigin-vs-zoho-crm | comparison-verdict | number | Bigin or Zoho CRM? Which One You Need (Free Plans, Pricing, Upgrade Steps 2026)
+2026-12-26 | short | flow-20261226-workdrive-google-drive | comparison-verdict | question | Is Zoho WorkDrive Like Google Drive?
+2026-12-26 | long | zoho-workdrive-explained | myth-vs-fact | contrarian | What Is Zoho WorkDrive? vs Google Drive, Pricing and Zoho CRM Integration
+2026-12-27 | long | zoho-books-payment-reminders | mistakes-to-avoid | mistake | Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)
+2026-12-28 | short | flow-20261228-uae-einvoicing-4-days | deadline-countdown | number | UAE E-Invoicing Starts in 4 Days: Final Checklist
+2026-12-28 | long | zoho-crm-web-forms-lead-capture | before-after-demo | result-first | Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)
+2026-12-29 | long | zoho-books-create-first-invoice | step-by-step-tutorial | mistake | How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)

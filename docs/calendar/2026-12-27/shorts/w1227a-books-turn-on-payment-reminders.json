@@ -1,0 +1,71 @@
+{
+ "id": "w1227a-books-turn-on-payment-reminders",
+ "format": "funnel-short",
+ "title": "Where Do You Turn On Payment Reminders in Zoho Books?",
+ "hook_text": "TURN ON REMINDERS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-payment-reminders",
+  "title": "Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)"
+ },
+ "publish_at": "2026-12-27T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Where do you turn on automatic payment reminders in Zoho Books? It comes down to one toggle.",
+   "gesture": "He raises one finger, then taps the air as if flipping a switch"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "In Zoho Books, open Settings, then Reminders. Stay on the Invoices tab, because the Bills tab is for your own bills.",
+   "card": "Settings > Reminders",
+   "tip": "Settings > Reminders > Invoices tab",
+   "real": "books/payment_reminders",
+   "click": "Invoices tab"
+  },
+  {
+   "say": "Under Automated Reminders, slide the toggle next to a reminder. In our sample organization, they all start switched off.",
+   "card": "Slide the toggle on",
+   "tip": "Automated Reminders > Reminder - 1 > Toggle",
+   "real": "books/payment_reminders",
+   "click": "Reminder - 1 toggle"
+  },
+  {
+   "say": "Name it, choose who gets it, and set the timing, before or after the due date. Zoho suggests one before, one on, one after.",
+   "card": "Name, who, timing",
+   "tip": "Name > Recipients > Days before or after"
+  },
+  {
+   "say": "Then tick Enable this reminder and click Save. Check the recipients, because a reminder can go to just you.",
+   "card": "Enable + Save",
+   "tip": "Enable this reminder > Save"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help (UAE): Reminders",
+   "url": "https://www.zoho.com/ae/books/help/settings/reminders.html"
+  },
+  {
+   "name": "Zoho Books KB: Invoice reminders",
+   "url": "https://www.zoho.com/books/kb/payments/invoice-reminders.html"
+  },
+  {
+   "name": "Zoho Books KB: Add a new reminder",
+   "url": "https://www.zoho.com/en-fr/books/kb/reminders/rem-addnew.html"
+  }
+ ],
+ "tags": [
+  "zoho books payment reminders",
+  "zoho books automated reminders",
+  "zoho books overdue invoice reminder",
+  "zoho books reminders settings",
+  "how to turn on reminders zoho books",
+  "zoho books invoice follow up",
+  "zoho books tutorial 2026"
+ ],
+ "description": "Where do you turn on automatic payment reminders in Zoho Books? Go to Settings > Reminders, stay on the Invoices tab, and under Automated Reminders slide the toggle next to a reminder. Name it, choose recipients and timing (before or after the due date), tick Enable this reminder and Save. In our sample organization the automated reminders start switched off. Check the recipients: Zoho says a reminder can go to you, the customer, or both. Labels can differ by region.\n\nFull video: Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho Books help (UAE): Reminders: https://www.zoho.com/ae/books/help/settings/reminders.html\n- Zoho Books KB: Invoice reminders: https://www.zoho.com/books/kb/payments/invoice-reminders.html\n- Zoho Books KB: Add a new reminder: https://www.zoho.com/en-fr/books/kb/reminders/rem-addnew.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo your automated reminders go to you or to your customer? Tell us in the comments.\n\n#ZohoBooks #PaymentReminders #Invoicing #Zoho #Shorts"
+}

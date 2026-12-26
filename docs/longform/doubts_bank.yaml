@@ -159,3 +159,31 @@ apps:
       - {q: "Which Zoho CRM edition keeps all my Bigin pipelines (Standard vs Professional)?", status: long, video: bigin-vs-zoho-crm, found: "Bigin help: Professional migrates 1 team pipeline, Standard 5 pipelines / 10 custom fields"}
       - {q: "I bought a phone number in Bigin - do I keep it after moving to Zoho CRM?", status: open, found: "Bigin help: add-ons and phone numbers not carried forward"}
       - {q: "Is a Bigin to Zoho CRM migration reversible?", status: open, found: "no official statement found 25 Dec"}
+  added_2026_12_26:
+    found_in: [official Zoho help / KB pages, Zoho Community threads and UAE MoF decisions opened 25-26 Dec 2026 by the weekly planner run; not confirmed PAA]
+    questions:
+      - {q: "Where do I turn on automatic payment reminders in Zoho Books?", status: "short", video: "w1227a-books-turn-on-payment-reminders", found: "Zoho Books help Reminders page"}
+      - {q: "Why did my customer not get the Zoho Books payment reminder?", status: "long", video: "zoho-books-payment-reminders", found: "Zoho Community 'Payment Reminder - No contacts for the customer'"}
+      - {q: "How do I stop reminders for one invoice or one customer in Zoho Books?", status: "long", video: "zoho-books-payment-reminders", found: "Zoho Books KB stop-rem / disable-rem-sp-invoice"}
+      - {q: "Are Zoho Books Bills reminders the same as invoice reminders?", status: "long", video: "zoho-books-payment-reminders", found: "Zoho Books help Reminders page, Bills tab"}
+      - {q: "Why is my Zoho CRM web form not creating leads?", status: "long", video: "zoho-crm-web-forms-lead-capture", found: "Zoho Community 'Web to lead form not working' + Webforms FAQ"}
+      - {q: "Why does my web form say submitted but no lead appears (WordPress / Google Sites iFrame)?", status: "short", video: "w1228a-webform-leads-not-showing", found: "Zoho Community reply: use the iFrame source URL"}
+      - {q: "How do I send an automatic reply when someone fills my Zoho CRM web form?", status: "short", video: "w1228b-webform-auto-reply", found: "Zoho help: Acknowledge Visitor + Auto-Response Rules"}
+      - {q: "How do I stop spam on a Zoho CRM web form (captcha, spam score)?", status: "long", video: "zoho-crm-web-forms-lead-capture", found: "Zoho help: Captcha, reCAPTCHA v2, Awaiting Leads"}
+      - {q: "Can I reject or bulk-approve held web form leads in Awaiting Leads?", status: "open", found: "Zoho Awaiting Records page lists Approve, Delete, Block IP only"}
+      - {q: "Does Save as Draft email the customer in Zoho Books? Draft vs Save and Send?", status: "short", video: "w1229a-books-draft-vs-send", found: "Zoho Books help Invoices + Zoho Community first-invoice post"}
+      - {q: "Can I import customers and items from a spreadsheet into Zoho Books instead of typing them?", status: "short", video: "w1229b-books-import-customers-items", found: "Zoho Books help Customers & Vendors + Items (1 MB limit)"}
+      - {q: "How do I record a payment or a part payment against a Zoho Books invoice?", status: "long", video: "zoho-books-create-first-invoice", found: "Zoho Books help Record Payment for Invoice"}
+      - {q: "When is the UAE VAT return due, and is it quarterly or monthly?", status: "short", video: "w1230a-uae-vat-return-deadline", found: "Zoho UAE VAT FAQ + u.ae"}
+      - {q: "Can Zoho Books file the UAE VAT return directly on EmaraTax, and on which plan?", status: "short", video: "w1230b-zoho-books-file-vat-emaratax", found: "Zoho UAE pricing page + help vat-return-filing"}
+      - {q: "Zoho Books VAT return does not match EmaraTax: under or over AED 10,000?", status: "long", video: "uae-vat-return-zoho-books", found: "Zoho help + FAQ"}
+      - {q: "Can I unlock a VAT return after Lock Filing in Zoho Books?", status: "long", video: "uae-vat-return-zoho-books", found: "Zoho help vat-return-filing"}
+      - {q: "How do I lock transactions in Zoho Books so nobody edits last year?", status: "short", video: "w1231a-books-lock-transactions", found: "Zoho KB year-end-accounting"}
+      - {q: "What should I check in Zoho Books before closing the year?", status: "short", video: "w1231b-books-before-closing-year", found: "Zoho year-end accounting guide"}
+      - {q: "Do customer balances and opening balances carry forward to the new fiscal year automatically?", status: "long", video: "zoho-books-year-end-checklist", found: "Zoho KB year-end-accounting"}
+      - {q: "Does UAE e-invoicing start for every business on 1 January 2027?", status: "short", video: "w0101a-uae-einvoicing-who-is-live", found: "MoF Ministerial Decisions 244/2025, 66/2026 (opened 25 Dec 2026)"}
+      - {q: "I earn under AED 50M - when must I switch to UAE e-invoicing?", status: "short", video: "w0101b-uae-einvoicing-under-50m-deadline", found: "MD 244/2025 + Zoho FAQ"}
+      - {q: "Do I need UAE e-invoicing if I am not VAT-registered?", status: "open", found: "MoF Guidelines v2.1 s.2 / s.6.1"}
+      - {q: "What is the difference between workflow rules and Blueprint in Zoho CRM?", status: "short", video: "w0102a-crm-workflow-rule-vs-blueprint", found: "Zoho Community thread title + Blueprint FAQ"}
+      - {q: "Which Zoho CRM edition has Blueprint? Is it in the Free plan?", status: "short", video: "w0102b-crm-which-edition-blueprint", found: "Zoho CRM comparison page"}
+      - {q: "Can a Zoho CRM workflow rule talk to other apps, or do I need Zoho Flow?", status: "long", video: "zoho-crm-workflow-rules-vs-blueprint", found: "Zoho Community announcement on Actions by Zoho Flow"}

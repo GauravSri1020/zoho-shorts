@@ -1,0 +1,66 @@
+{
+ "id": "w1230b-zoho-books-file-vat-emaratax",
+ "format": "funnel-short",
+ "title": "Can Zoho Books File Your UAE VAT Return on EmaraTax? Steps and Plan",
+ "hook_text": "FILE VAT IN ZOHO?",
+ "app_label": "Zoho Books UAE",
+ "links_to": {
+  "id": "uae-vat-return-zoho-books",
+  "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)"
+ },
+ "publish_at": "2026-12-30T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can Zoho Books submit my UAE VAT return straight to the tax authority, or must I retype it?",
+   "gesture": "He spreads both hands apart, then brings them together as if sending something across"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Yes, Zoho Books UAE has direct filing with EmaraTax. Zoho's pricing page lists it under Standard; the Free plan lists no VAT features.",
+   "card": "Direct filing: Standard+",
+   "tip": "Free > No VAT > Standard > Direct filing"
+  },
+  {
+   "say": "First connect. Go to Settings, Taxes, the EmaraTax pane, click Connect, and sign in with your tax authority credentials.",
+   "card": "Connect EmaraTax",
+   "tip": "Settings > Taxes > EmaraTax > Connect"
+  },
+  {
+   "say": "Open your return under VAT, VAT Returns, To-be Filed. Check the boxes, then click Lock Filing and confirm Lock.",
+   "card": "Review, then Lock",
+   "tip": "VAT > VAT Returns > To-be Filed > Lock Filing"
+  },
+  {
+   "say": "Careful: Zoho says a locked return cannot be unlocked. Then click Submit to EmaraTax, tick the agreement and Submit.",
+   "card": "Locked = no undo",
+   "tip": "Lock Filing > Submit to EmaraTax > Submit"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books UAE: VAT return filing (help)",
+   "url": "https://www.zoho.com/ae/books/help/vat-uae/vat-return-filing.html"
+  },
+  {
+   "name": "Zoho Books UAE pricing",
+   "url": "https://www.zoho.com/ae/books/pricing/"
+  },
+  {
+   "name": "Zoho Books UAE VAT returns FAQ",
+   "url": "https://www.zoho.com/ae/books/vat/faq/vat-returns/index.html"
+  }
+ ],
+ "tags": [
+  "zoho books uae vat return",
+  "zoho books emaratax",
+  "file vat return zoho books",
+  "zoho books direct vat filing",
+  "zoho books lock filing",
+  "uae vat 201 zoho"
+ ],
+ "description": "Can Zoho Books file your UAE VAT return directly on EmaraTax? Zoho's UAE pricing page lists direct VAT filing under the Standard plan (the Free plan lists no VAT features); Zoho's VAT help page does not say which plans include it, so check your own plan. Steps from Zoho's help: Settings > Taxes > EmaraTax > Connect; VAT > VAT Returns > To-be Filed > Lock Filing > Lock; then Submit to EmaraTax. Zoho says a locked return cannot be unlocked.\n\nFull video: UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho Books UAE VAT return filing: https://www.zoho.com/ae/books/help/vat-uae/vat-return-filing.html\n- Zoho Books UAE pricing: https://www.zoho.com/ae/books/pricing/\n- Zoho Books UAE VAT returns FAQ: https://www.zoho.com/ae/books/vat/faq/vat-returns/index.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nGeneral information, not tax or legal advice. Check your own EmaraTax account.\n\nDid you ever lock a return too early? Tell us in the comments.\n\n#ZohoBooks #UAEVAT #EmaraTax #VAT201 #Dubai #Shorts"
+}

@@ -1,0 +1,229 @@
+{
+ "week": "2026-12-27",
+ "name": "Week 27 Dec 2026 - 2 Jan 2027",
+ "made": "26 Dec 2026 (manual planner run 25/26 Dec, daily brain)",
+ "slots_ist": {
+  "long": "18:30",
+  "short_a": "19:30",
+  "short_b": "21:30"
+ },
+ "rule": "1 long + 2 Shorts a day; both Shorts of a day link to that day's long (funnel). Dispatcher (longform/weekly.py) makes each video the day before. Brain fact-checks the next 3 days every morning.",
+ "days": [
+  {
+   "date": "2026-12-27",
+   "long": {
+    "id": "zoho-books-payment-reminders",
+    "title": "Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)",
+    "status": "script ready",
+    "note": "mistakes-to-avoid, 7.6 min, 5 real-screen scenes",
+    "publish_at": "2026-12-27T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-payment-reminders.json",
+    "checked": "2026-12-25"
+   },
+   "shorts": [
+    {
+     "id": "w1227a-books-turn-on-payment-reminders",
+     "title": "Where Do You Turn On Payment Reminders in Zoho Books?",
+     "spec": "docs/calendar/2026-12-27/shorts/w1227a-books-turn-on-payment-reminders.json",
+     "publish_at": "2026-12-27T14:00:00Z",
+     "hook_clip": "flow/week/w1227a-books-turn-on-payment-reminders_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1227b-books-customer-no-reminder",
+     "title": "Why Did My Customer Not Get the Zoho Books Reminder?",
+     "spec": "docs/calendar/2026-12-27/shorts/w1227b-books-customer-no-reminder.json",
+     "publish_at": "2026-12-27T16:00:00Z",
+     "hook_clip": "flow/week/w1227b-books-customer-no-reminder_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "long": {
+    "id": "zoho-crm-web-forms-lead-capture",
+    "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+    "status": "script ready",
+    "note": "before-after-demo, 9.3 min, 3 real-screen scenes",
+    "publish_at": "2026-12-28T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-crm-web-forms-lead-capture.json",
+    "checked": "2026-12-25"
+   },
+   "shorts": [
+    {
+     "id": "w1228a-webform-leads-not-showing",
+     "title": "Zoho CRM Web Form Leads Not Showing? 4 Things to Check",
+     "spec": "docs/calendar/2026-12-27/shorts/w1228a-webform-leads-not-showing.json",
+     "publish_at": "2026-12-28T14:00:00Z",
+     "hook_clip": "flow/week/w1228a-webform-leads-not-showing_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1228b-webform-auto-reply",
+     "title": "Zoho CRM Web Form Auto-Reply: Email Every Visitor Automatically",
+     "spec": "docs/calendar/2026-12-27/shorts/w1228b-webform-auto-reply.json",
+     "publish_at": "2026-12-28T16:00:00Z",
+     "hook_clip": "flow/week/w1228b-webform-auto-reply_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "long": {
+    "id": "zoho-books-create-first-invoice",
+    "title": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)",
+    "status": "script ready",
+    "note": "step-by-step-tutorial, 9.0 min, 6 real-screen scenes",
+    "publish_at": "2026-12-29T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-create-first-invoice.json",
+    "checked": "2026-12-25"
+   },
+   "shorts": [
+    {
+     "id": "w1229a-books-draft-vs-send",
+     "title": "Zoho Books: Save as Draft vs Save and Send (Does Draft Email the Customer?)",
+     "spec": "docs/calendar/2026-12-27/shorts/w1229a-books-draft-vs-send.json",
+     "publish_at": "2026-12-29T14:00:00Z",
+     "hook_clip": "flow/week/w1229a-books-draft-vs-send_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1229b-books-import-customers-items",
+     "title": "Zoho Books: Import Customers and Items From a Spreadsheet (Not One by One)",
+     "spec": "docs/calendar/2026-12-27/shorts/w1229b-books-import-customers-items.json",
+     "publish_at": "2026-12-29T16:00:00Z",
+     "hook_clip": "flow/week/w1229b-books-import-customers-items_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "long": {
+    "id": "uae-vat-return-zoho-books",
+    "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)",
+    "status": "to write",
+    "note": "planned rapid-faq (check rotation); research file ready",
+    "publish_at": "2026-12-30T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w1230a-uae-vat-return-deadline",
+     "title": "UAE VAT Return Due Date: 28 Days After Your Period Ends (VAT 201)",
+     "spec": "docs/calendar/2026-12-27/shorts/w1230a-uae-vat-return-deadline.json",
+     "publish_at": "2026-12-30T14:00:00Z",
+     "hook_clip": "flow/week/w1230a-uae-vat-return-deadline_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1230b-zoho-books-file-vat-emaratax",
+     "title": "Can Zoho Books File Your UAE VAT Return on EmaraTax? Steps and Plan",
+     "spec": "docs/calendar/2026-12-27/shorts/w1230b-zoho-books-file-vat-emaratax.json",
+     "publish_at": "2026-12-30T16:00:00Z",
+     "hook_clip": "flow/week/w1230b-zoho-books-file-vat-emaratax_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "long": {
+    "id": "zoho-books-year-end-checklist",
+    "title": "Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)",
+    "status": "to write",
+    "note": "planned deadline-countdown; research ready; needs real screens Gaurav can capture (transaction_locking, bank_reconcile, reports_pl)",
+    "publish_at": "2026-12-31T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w1231a-books-lock-transactions",
+     "title": "Zoho Books: How to Lock Transactions So Nobody Edits Last Year",
+     "spec": "docs/calendar/2026-12-27/shorts/w1231a-books-lock-transactions.json",
+     "publish_at": "2026-12-31T14:00:00Z",
+     "hook_clip": "flow/week/w1231a-books-lock-transactions_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1231b-books-before-closing-year",
+     "title": "Zoho Books Year-End: What to Check Before You Close the Year",
+     "spec": "docs/calendar/2026-12-27/shorts/w1231b-books-before-closing-year.json",
+     "publish_at": "2026-12-31T16:00:00Z",
+     "hook_clip": "flow/week/w1231b-books-before-closing-year_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "long": {
+    "id": "uae-einvoicing-go-live-1-january",
+    "title": "UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)",
+    "status": "to write",
+    "note": "planned timeline-update; research ready (MD 244/2025, MD 66/2026, MD 269/2026)",
+    "publish_at": "2027-01-01T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w0101a-uae-einvoicing-who-is-live",
+     "title": "UAE E-Invoicing 1 January 2027: Who Must Be Live Now?",
+     "spec": "docs/calendar/2026-12-27/shorts/w0101a-uae-einvoicing-who-is-live.json",
+     "publish_at": "2027-01-01T14:00:00Z",
+     "hook_clip": "flow/week/w0101a-uae-einvoicing-who-is-live_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w0101b-uae-einvoicing-under-50m-deadline",
+     "title": "Under AED 50M? Your UAE E-Invoicing Deadline (Zoho Books)",
+     "spec": "docs/calendar/2026-12-27/shorts/w0101b-uae-einvoicing-under-50m-deadline.json",
+     "publish_at": "2027-01-01T16:00:00Z",
+     "hook_clip": "flow/week/w0101b-uae-einvoicing-under-50m-deadline_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "long": {
+    "id": "zoho-crm-workflow-rules-vs-blueprint",
+    "title": "Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)",
+    "status": "to write",
+    "note": "planned myth-vs-fact or rapid-faq (comparison-verdict used 25 Dec); research ready",
+    "publish_at": "2027-01-02T13:00:00Z"
+   },
+   "shorts": [
+    {
+     "id": "w0102a-crm-workflow-rule-vs-blueprint",
+     "title": "Zoho CRM Workflow Rule vs Blueprint: What Is the Difference?",
+     "spec": "docs/calendar/2026-12-27/shorts/w0102a-crm-workflow-rule-vs-blueprint.json",
+     "publish_at": "2027-01-02T14:00:00Z",
+     "hook_clip": "flow/week/w0102a-crm-workflow-rule-vs-blueprint_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w0102b-crm-which-edition-blueprint",
+     "title": "Which Zoho CRM Edition Has Blueprint? Free, Standard or Professional",
+     "spec": "docs/calendar/2026-12-27/shorts/w0102b-crm-which-edition-blueprint.json",
+     "publish_at": "2027-01-02T16:00:00Z",
+     "hook_clip": "flow/week/w0102b-crm-which-edition-blueprint_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
+    }
+   ]
+  }
+ ]
+}

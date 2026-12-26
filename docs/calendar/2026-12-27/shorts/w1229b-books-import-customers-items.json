@@ -1,0 +1,67 @@
+{
+ "id": "w1229b-books-import-customers-items",
+ "format": "funnel-short",
+ "title": "Zoho Books: Import Customers and Items From a Spreadsheet (Not One by One)",
+ "hook_text": "IMPORT CUSTOMERS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-create-first-invoice",
+  "title": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)"
+ },
+ "publish_at": "2026-12-29T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can you import customers from a spreadsheet into Zoho Books, or must you type each one?",
+   "gesture": "He shrugs with open palms, then mimes typing in the air"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Customers live under Sales, Customers. Click New to add one, then pick Business or Individual.",
+   "card": "Add one customer",
+   "tip": "Sales > Customers > New",
+   "real": "books/customers_list",
+   "click": "New"
+  },
+  {
+   "say": "For many at once, a new account shows Import File here. Zoho's help also lists More, then Import Customers.",
+   "card": "Import customers",
+   "tip": "Customers > More > Import Customers",
+   "real": "books/customers_list",
+   "click": "Import File"
+  },
+  {
+   "say": "Choose your file, check the field mapping, click Next, then Import.",
+   "card": "Map fields, import",
+   "tip": "Choose File > Next > Map > Import"
+  },
+  {
+   "say": "Items work the same way: Items, More, Import Items. Files can be CSV, TSV or XLS, up to one megabyte.",
+   "card": "Import items too",
+   "tip": "Items > More > Import Items"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Customers and vendors",
+   "url": "https://www.zoho.com/us/books/help/contacts/"
+  },
+  {
+   "name": "Zoho Books help: Items",
+   "url": "https://www.zoho.com/us/books/help/items/"
+  }
+ ],
+ "tags": [
+  "zoho books import customers",
+  "zoho books import items",
+  "how to add customer in zoho books",
+  "zoho books add item",
+  "zoho books import file",
+  "zoho books csv import",
+  "zoho books for beginners"
+ ],
+ "description": "You do not have to type every customer. In Zoho Books, open Sales > Customers > More > Import Customers, choose your file (a sample file is offered), check the field mapping, then Import. Items work the same way under Items > More > Import Items: CSV, TSV or XLS, file size limit 1 MB. Menu labels can differ by region.\n\nFull video: How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)\n\nSources (checked 25 Dec 2026):\n- Zoho Books help: Customers and vendors: https://www.zoho.com/us/books/help/contacts/\n- Zoho Books help: Items: https://www.zoho.com/us/books/help/items/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHow many customers did you have to add when you started? Tell us in the comments.\n\n#ZohoBooks #ZohoBooksImport #Invoicing #Zoho #Shorts"
+}

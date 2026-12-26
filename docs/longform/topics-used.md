@@ -55,3 +55,8 @@
 2026-12-24 | fact-check | 24-26 Dec | Analytics Free plan, ZATCA Books steps/OTP/permission, WorkDrive plans re-opened on official pages: unchanged, checked 2026-12-24
 2026-12-25 | long | bigin-vs-zoho-crm | Bigin or Zoho CRM? Which One You Need (Free Plans, Pricing, Upgrade Steps 2026) | evergreen, queue/long (7.7 min, comparison-verdict; calendar has a long every day, keeper uses it on a free day)
 2026-12-25 | fact-check | 26 Dec | WorkDrive plans/limits + CRM attach steps re-opened on official pages: unchanged, checked 2026-12-25. Dec 27+ has no plan yet: Saturday planner makes next week
+2026-12-26 | planner | week 27 Dec - 2 Jan | docs/calendar/2026-12-27: 7 longs + 14 funnel Shorts planned (manual planner run), 14 hook clips = 336 Flow credits
+2026-12-26 | long (calendar) | zoho-books-payment-reminders | Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026) | script ready for 27 Dec 18:30 IST (mistakes-to-avoid, 7.6 min)
+2026-12-26 | long (calendar) | zoho-crm-web-forms-lead-capture | Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026) | script ready for 28 Dec (before-after-demo, 9.3 min)
+2026-12-26 | long (calendar) | zoho-books-create-first-invoice | How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026) | script ready for 29 Dec (step-by-step-tutorial, 9.0 min)
+2026-12-26 | research (calendar) | uae-vat-return-zoho-books, zoho-books-year-end-checklist, uae-einvoicing-go-live-1-january, zoho-crm-workflow-rules-vs-blueprint | 30 Dec - 2 Jan longs to write; research files + Shorts ready
