@@ -14,11 +14,12 @@
    "long": {
     "id": "zoho-books-payment-reminders",
     "title": "Zoho Books Payment Reminders: 5 Mistakes That Stop Overdue Invoice Emails (2026)",
-    "status": "script ready",
+    "status": "in production",
     "note": "mistakes-to-avoid, 7.6 min, 5 real-screen scenes",
     "publish_at": "2026-12-27T13:00:00Z",
     "script": "docs/longform/scripts/zoho-books-payment-reminders.json",
-    "checked": "2026-12-25"
+    "checked": "2026-12-25",
+    "dispatched": "2026-12-26T03:11:38Z"
    },
    "shorts": [
     {
