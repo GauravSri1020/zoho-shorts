@@ -47,11 +47,12 @@
    "long": {
     "id": "zoho-crm-web-forms-lead-capture",
     "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
-    "status": "script ready",
+    "status": "in production",
     "note": "before-after-demo, 9.3 min, 3 real-screen scenes",
     "publish_at": "2026-12-28T13:00:00Z",
     "script": "docs/longform/scripts/zoho-crm-web-forms-lead-capture.json",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "dispatched": "2026-12-27T03:09:19Z"
    },
    "shorts": [
     {
