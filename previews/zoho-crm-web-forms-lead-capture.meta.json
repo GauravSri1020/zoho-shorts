@@ -1,0 +1,17 @@
+{
+ "title": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+ "description": "A Zoho CRM web form turns a website enquiry into a lead in Zoho CRM, with an owner and an automatic reply, and no copy and paste. This video builds one step by step from Zoho's help pages: Setup › Channels › Webforms › New Form, the Form Location URL, Assign Owner and assignment rules, publishing and embedding (including the iFrame trap), auto-response rules, captcha and the spam score, Awaiting Leads, and a checklist for a form that does not create leads. It also covers what Zoho's pages do not say.\n\nChapters\n0:00 The before and after\n0:41 Build the form\n1:54 Owner, location and notifications\n3:05 Publish and embed it\n4:25 Auto-response rules\n5:38 Spam protection\n7:02 Form not creating leads?\n8:29 Your checklist\n\nSources (checked 25 Dec 2026)\n- Zoho CRM help - Setting up Webforms: https://help.zoho.com/portal/en/kb/crm/generate-leads/web-forms/articles/set-up-web-forms\n- Zoho CRM help - FAQs on Webforms: https://help.zoho.com/portal/en/kb/crm/faqs/channels/articles/faqs-webforms\n- Zoho CRM help - Auto-response rules for webforms: https://help.zoho.com/portal/en/kb/crm-nextgen/connect-with-customers/webforms/articles/nextgen-web-form-auto-response-rule\n- Zoho CRM help - Awaiting Records: https://help.zoho.com/portal/en/kb/crm-nextgen/manage-crm-data/record-management/articles/nextgen-approve-records\n- Zoho CRM help - Setting up Assignment Rules: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/assignment-rules/articles/set-assignment-rules\n- Zoho Community - Web to lead form not working: https://help.zoho.com/portal/en/community/topic/web-to-lead-form-not-working\n\nMenus, labels and edition limits differ by CRM version and country and change over time: confirm each path on your own account and ask your admin or Zoho partner before changing production settings. Zoho does not describe a default Lead Source, a reject button for held records, or limits on forms and fields on the pages I opened.\nNeed help setting up Zoho CRM web forms? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWas your form problem the domain, the iFrame, or a lead waiting in approval? Tell me in the comments.\n\n#ZohoCRM #WebForms #LeadGeneration #GSXAutomation",
+ "tags": [
+  "Zoho CRM web forms",
+  "Zoho CRM webform",
+  "Zoho CRM web to lead form",
+  "Zoho CRM lead capture",
+  "Zoho CRM web form not working",
+  "Zoho CRM embed web form",
+  "Zoho CRM auto response rules",
+  "Zoho CRM assignment rules round robin",
+  "Zoho CRM captcha web form",
+  "Zoho CRM Awaiting Leads",
+  "Zoho CRM tutorial 2026"
+ ]
+}
