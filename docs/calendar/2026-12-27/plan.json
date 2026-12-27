@@ -51,7 +51,7 @@
     "note": "before-after-demo, 9.3 min, 3 real-screen scenes",
     "publish_at": "2026-12-28T13:00:00Z",
     "script": "docs/longform/scripts/zoho-crm-web-forms-lead-capture.json",
-    "checked": "2026-12-25"
+    "checked": "2026-12-26"
    },
    "shorts": [
     {
@@ -83,7 +83,7 @@
     "note": "step-by-step-tutorial, 9.0 min, 6 real-screen scenes",
     "publish_at": "2026-12-29T13:00:00Z",
     "script": "docs/longform/scripts/zoho-books-create-first-invoice.json",
-    "checked": "2026-12-25"
+    "checked": "2026-12-26"
    },
    "shorts": [
     {
@@ -111,9 +111,11 @@
    "long": {
     "id": "uae-vat-return-zoho-books",
     "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)",
-    "status": "to write",
+    "status": "script ready",
     "note": "planned rapid-faq (check rotation); research file ready",
-    "publish_at": "2026-12-30T13:00:00Z"
+    "publish_at": "2026-12-30T13:00:00Z",
+    "script": "docs/longform/scripts/uae-vat-return-zoho-books.json",
+    "checked": "2026-12-26"
    },
    "shorts": [
     {

@@ -187,3 +187,9 @@ apps:
       - {q: "What is the difference between workflow rules and Blueprint in Zoho CRM?", status: "short", video: "w0102a-crm-workflow-rule-vs-blueprint", found: "Zoho Community thread title + Blueprint FAQ"}
       - {q: "Which Zoho CRM edition has Blueprint? Is it in the Free plan?", status: "short", video: "w0102b-crm-which-edition-blueprint", found: "Zoho CRM comparison page"}
       - {q: "Can a Zoho CRM workflow rule talk to other apps, or do I need Zoho Flow?", status: "long", video: "zoho-crm-workflow-rules-vs-blueprint", found: "Zoho Community announcement on Actions by Zoho Flow"}
+  added_2026_12_26b:
+    found_in: [Zoho Books help (Items, Other actions) + KB (Track inventory, Reorder point) opened 26 Dec 2026; questions derived from what those pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "Can I turn on Track Inventory for a Zoho Books item that already has sales?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books KB track-inventory: only new items and existing items with no transactions; page silent otherwise"}
+      - {q: "Why does my Zoho Books reorder point alert not email me / which email is used?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books KB reorder-point-notification: Notify to lists only Sender Email Preferences addresses"}
+      - {q: "Can I delete a Zoho Books item that was already used on invoices, or should I mark it inactive?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books help Other actions for items: delete needs all transactions removed first; inactive is suggested"}

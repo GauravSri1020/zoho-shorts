@@ -48,3 +48,5 @@ date | type | id | structure | hook_type | title
 2026-12-28 | short | flow-20261228-uae-einvoicing-4-days | deadline-countdown | number | UAE E-Invoicing Starts in 4 Days: Final Checklist
 2026-12-28 | long | zoho-crm-web-forms-lead-capture | before-after-demo | result-first | Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)
 2026-12-29 | long | zoho-books-create-first-invoice | step-by-step-tutorial | mistake | How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)
+2026-12-30 | long | uae-vat-return-zoho-books | rapid-faq | result-first | UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)
+2026-12-26 | long | zoho-books-items-setup | myth-vs-fact | contrarian | Zoho Books Items: Goods vs Service, Tax, Selling Price and Inventory Tracking (2026)

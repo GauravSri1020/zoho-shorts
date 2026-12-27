@@ -1,0 +1,816 @@
+{
+ "id": "zoho-books-items-setup",
+ "title": "Zoho Books Items: Goods vs Service, Tax, Selling Price and Inventory Tracking (2026)",
+ "structure": "myth-vs-fact",
+ "hook_type": "contrarian",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-items-setup.md",
+ "intro_chapter": "The answers in 15 seconds",
+ "chapters": [
+  "Goods or service, price, tax",
+  "Inventory tracking: two switches",
+  "Import and clean up",
+  "The hard question",
+  "Your items checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty sixth of December",
+   "26 December"
+  ],
+  [
+   "five percent",
+   "5%"
+  ],
+  [
+   "zero percent",
+   "0%"
+  ],
+  [
+   "one megabyte",
+   "1 MB"
+  ],
+  [
+   "one hundred thirty",
+   "130"
+  ],
+  [
+   "seventy units",
+   "70 units"
+  ],
+  [
+   "one hundred units",
+   "100 units"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "GOODS OR",
+  "l2": "SERVICE?",
+  "l3": "+ STOCK",
+  "pill": "2 SWITCHES",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "Zoho Books items",
+  "Zoho Books goods vs service",
+  "Zoho Books add item",
+  "Zoho Books inventory tracking",
+  "Zoho Books track inventory",
+  "Zoho Books reorder point",
+  "Zoho Books selling price",
+  "Zoho Books item tax",
+  "Zoho Books import items",
+  "Zoho Books mark item inactive",
+  "Zoho Books inventory adjustment",
+  "Zoho Books tutorial 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help (India): Items",
+   "url": "https://www.zoho.com/in/books/help/items/"
+  },
+  {
+   "name": "Zoho Books help (US): Items",
+   "url": "https://www.zoho.com/us/books/help/items/"
+  },
+  {
+   "name": "Zoho Books help: Item preferences",
+   "url": "https://www.zoho.com/in/books/help/items/item-preferences.html"
+  },
+  {
+   "name": "Zoho Books help: Other actions for items",
+   "url": "https://www.zoho.com/in/books/help/items/other-actions.html"
+  },
+  {
+   "name": "Zoho Books help: Inventory adjustments",
+   "url": "https://www.zoho.com/in/books/help/items/item-adjustments.html"
+  },
+  {
+   "name": "Zoho Books KB: Track inventory",
+   "url": "https://www.zoho.com/in/books/kb/items/track-inventory.html"
+  },
+  {
+   "name": "Zoho Books KB: Reorder point notification",
+   "url": "https://www.zoho.com/en-ng/books/kb/items/reorder-point-notification.html"
+  },
+  {
+   "name": "Zoho Books UAE help: VAT on items",
+   "url": "https://www.zoho.com/ae/books/help/vat-uae/items.html"
+  }
+ ],
+ "description": "Zoho Books items explained in eight myths, checked against Zoho's help pages: Goods vs Service, which price shows on the invoice (Selling Price or Rate), where the tax is set (India GST and UAE VAT help pages), how to track inventory with the two switches, a low-stock reorder alert, importing items from a file, clone vs mark inactive vs delete, and what to do when tracking was switched on late or the stock count is wrong (Inventory Adjustments). Shown on real Zoho Books screens with sample data.\n\nChapters\n{chapters}\n\nSources (checked 26 Dec 2026)\n- Zoho Books help (India): Items: https://www.zoho.com/in/books/help/items/\n- Zoho Books help (US): Items: https://www.zoho.com/us/books/help/items/\n- Zoho Books help: Item preferences: https://www.zoho.com/in/books/help/items/item-preferences.html\n- Zoho Books help: Other actions for items: https://www.zoho.com/in/books/help/items/other-actions.html\n- Zoho Books help: Inventory adjustments: https://www.zoho.com/in/books/help/items/item-adjustments.html\n- Zoho Books KB: Track inventory: https://www.zoho.com/in/books/kb/items/track-inventory.html\n- Zoho Books KB: Reorder point notification: https://www.zoho.com/en-ng/books/kb/items/reorder-point-notification.html\n- Zoho Books UAE help: VAT on items: https://www.zoho.com/ae/books/help/vat-uae/items.html\n\nScreens are from a sample India organization; menu labels differ by region, version and plan (for example the field called Selling Price on my screen is called Rate in Zoho's help page). The Inventory Adjustments page is shown as a board because my sample sidebar has no Inventory menu. The UAE tax part comes from Zoho's UAE help page, not a screen. The Goods / Service rule of thumb is mine, not Zoho's. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich Zoho Books item myth did you believe: goods or service, tax, or stock tracking? Tell me in the comments.\n\n#ZohoBooks #ZohoBooksInventory #ZohoBooksItems #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "stack",
+      "text": "Zoho Books items: goods or service?",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "8 myths",
+      "label": "goods, price, tax, stock, import, clean-up",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "2 switches",
+      "label": "to track stock: settings + item",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Items Explained",
+      "sub": "Real screens, sample data",
+      "chips": [
+       "Goods / Service",
+       "Tax",
+       "Stock",
+       "Import"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Goods or service? Pick goods for things you hold and ship, and service for your time or work. Then set the price once on the item, and every Zoho Books invoice fills it in.",
+    "Eight things people believe about Zoho Books items, and what Zoho's own help pages actually say, checked on the twenty sixth of December, twenty twenty six.",
+    "The one that trips people up is stock. To track it you need two switches, not one, and I show you both.",
+    "The hardest question is last, so stay for that one."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own help pages, checked 26 Dec 2026"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Screens: a sample India organization"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "UAE tax: from the UAE help page",
+      "stamp": "NOT A SCREEN",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I checked on the twenty sixth of December, twenty twenty six.",
+    "My screens come from a sample India organization, so a field my screen calls Selling Price is called Rate in Zoho's help page. Same field, different word.",
+    "For the UAE, I read tax from Zoho's UAE help page, because I have no UAE screen. And if you have not opened Zoho Books yet, my beginners video comes first."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Goods or service, price, tax"
+   },
+   "lines": [
+    "Chapter 1. Goods or service, price and tax."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Items",
+     "Items",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/item_new",
+      "target": "Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Goods",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Service",
+      "zoom": 2.0
+     },
+     {
+      "cue": 3,
+      "target": "Unit",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Myth one: Zoho's help tells you what goods and services are. Fact: it does not. Go to Items, then Items, then New, and type the name of what you sell.",
+    "Type has two options, Goods and Service, and Goods is already selected when the form opens.",
+    "Service is the other. Zoho's help page only says, enter the Type, and does not define the two. So this is my rule of thumb, not Zoho's.",
+    "Unit is the next field. Zoho's help page does not describe it, so I only point at it."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Goods vs Service: my rule of thumb",
+    "left": {
+     "title": "Goods",
+     "items": [
+      "Something you hold",
+      "Something you ship",
+      "Example: a laptop"
+     ]
+    },
+    "right": {
+     "title": "Service",
+     "items": [
+      "Your time or work",
+      "Nothing to ship",
+      "Example: consulting"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Goods are things you hold and ship, like a laptop.",
+    "A service is your time or your work, like consulting.",
+    "Can a service item track stock? Zoho's help page does not say, so check your own screen. I show stock on a goods item."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Items",
+     "Items",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/item_new",
+      "target": "Selling Price",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Selling Price",
+      "zoom": 2.0,
+      "at": 0.6
+     },
+     {
+      "cue": 2,
+      "target": "Save",
+      "zoom": 2.0
+     },
+     {
+      "cue": 3,
+      "target": "Name",
+      "zoom": 1.6,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Myth two: the invoice decides the price. Fact: it comes from the item. The one you type here. On my screen it is Selling Price, and Zoho's help page calls it Rate, in Sales Information.",
+    "The help page says this rate appears on sales transactions, such as invoices and sales orders. So you type it once, and the item's saved details fill in on every transaction that uses it.",
+    "Then click Save. On my screen Name, Selling Price and Account are in red, which means mandatory. Everything else is optional.",
+    "One more point from the help page. If you edit an item later, the change does not affect previous transactions. So old invoices keep the old price."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Myth 3: tax is the same everywhere",
+    "left": {
+     "title": "India help page",
+     "items": [
+      "Edit default tax rates",
+      "Intra State Tax Rate",
+      "Inter State Tax Rate"
+     ]
+    },
+    "right": {
+     "title": "UAE help page",
+     "items": [
+      "Pick the tax on the item",
+      "Standard 5%, Zero 0%",
+      "Exempt, Out of Scope: later"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Myth three: tax works the same everywhere. Fact: it lives on the item, and the tax depends on your country. Here are two help pages side by side.",
+    "India first. Zoho's India help page says, click the Edit icon next to the default tax rates, and enter the default GST. There is an Intra State rate and an Inter State rate, and you can change it on a single transaction.",
+    "The UAE, from Zoho's UAE help page, not a screen. You select the tax that applies when you create the item, and Zoho Books fills it in on future transactions. Standard rate is five percent. Zero rate is zero percent.",
+    "Exempt and out of scope are chosen when you create the transaction. Which one fits your product is a question for your accountant."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Inventory tracking: two switches"
+   },
+   "lines": [
+    "Chapter 2. Inventory tracking, and the two switches."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Myth 4: one tick tracks stock",
+    "steps": [
+     [
+      "1. Turn it on",
+      "Settings > Preferences > Items"
+     ],
+     [
+      "2. Start date",
+      "Inventory Start Date"
+     ],
+     [
+      "3. Per item",
+      "Track Inventory for this item"
+     ],
+     [
+      "4. Save",
+      "Stock is then tracked"
+     ]
+    ],
+    "footer": "Check your plan on Zoho's pricing page."
+   },
+   "lines": [
+    "Myth four: one tick tracks your stock. Fact: there are two switches. One for the whole organization, and one for each item.",
+    "Switch one. Click Settings, and under Preferences select Items. In the General section, tick Enable Inventory Tracking, enter the Inventory Start Date, and click Save.",
+    "Switch two. On the item itself, tick Track Inventory for this item. Zoho's page says you can do that for new items, and for existing items that have no transactions.",
+    "Zoho's pages I opened do not say which plan includes it, so if you cannot see the option, check your plan on Zoho's pricing page."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Settings",
+     "Preferences",
+     "Items"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/settings_home",
+      "target": "Search settings",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "screen": "books/item_new",
+      "target": "Name",
+      "zoom": 1.15
+     }
+    ]
+   },
+   "lines": [
+    "This is the All Settings page of my sample organization. Zoho's help page says, under Preferences, select Items. I use the search box to find it.",
+    "And when the organization switch is off, the New Item form tells you. On my screen it says, Enable Inventory, go to Settings, Preferences, Items, and enable inventory."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Tracking on: the item fields",
+    "items": [
+     "Account: Inventory Asset by default",
+     "Opening Stock: quantity in hand",
+     "Opening Stock rate per unit",
+     "Reorder Point: your alert level",
+     "Preferred Vendor",
+     "Save: now tracked"
+    ]
+   },
+   "lines": [
+    "Tick the box and a few fields appear. Account tracks the item's inventory, and it defaults to Inventory Asset.",
+    "Opening Stock is the quantity you have in hand on the opening balance date.",
+    "Opening stock rate per unit is the cost at which you bought that opening stock.",
+    "Reorder Point is the level at which you want a notification.",
+    "Preferred Vendor is the vendor you wish to buy the item from.",
+    "Click Save. Zoho's page says the item's inventory is then tracked in your organization."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Zoho's example: stock moves by itself",
+    "stats": [
+     {
+      "value": "100",
+      "label": "Opening stock",
+      "note": "Units in hand",
+      "color": "teal"
+     },
+     {
+      "value": "30",
+      "label": "After an invoice for 70",
+      "note": "100 minus 70",
+      "color": "amber"
+     },
+     {
+      "value": "130",
+      "label": "After a bill for 100",
+      "note": "30 plus 100",
+      "color": "green"
+     }
+    ],
+    "footer": "Sales take stock down, purchases bring it up"
+   },
+   "lines": [
+    "Here is Zoho's own example of how stock moves. Opening stock is one hundred units.",
+    "You make an invoice for seventy units, and stock drops to thirty.",
+    "Then you record a bill for one hundred units, and stock goes up to one hundred thirty. It updates automatically with sales and purchases."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Myth 5: low-stock alerts are automatic",
+    "steps": [
+     [
+      "Reorder Point",
+      "Enter it on the item"
+     ],
+     [
+      "Settings",
+      "Preferences > Items"
+     ],
+     [
+      "Tick the alert",
+      "Notify me if quantity reaches it"
+     ],
+     [
+      "Notify to",
+      "Pick the email"
+     ],
+     [
+      "Save",
+      "In-app + email alert"
+     ]
+    ],
+    "footer": "Also: out of stock warning below zero"
+   },
+   "lines": [
+    "Myth five: Zoho Books warns you about low stock on its own. Fact: you set it up. First the item needs a Reorder Point, which you enter when you create it.",
+    "Then go to Settings, Preferences, Items. With inventory tracking on, tick, Notify me if an item's quantity reaches the reorder point.",
+    "Pick the person in the Notify to dropdown. It lists only email addresses added under Sender Email Preferences, so add yours there first.",
+    "Click Save. Zoho says you then get an in-app notification and an email to restock. Item Preferences also has an out of stock warning for stock below zero."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Import and clean up"
+   },
+   "lines": [
+    "Chapter 3. Import items, then clean up."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Myth 6: type every item by hand",
+    "steps": [
+     [
+      "Items > Items",
+      "More icon, top right"
+     ],
+     [
+      "Import Items",
+      "Choose File"
+     ],
+     [
+      "Skip or Overwrite",
+      "Match: Name, ID or SKU"
+     ],
+     [
+      "Map Fields",
+      "Check the mapping"
+     ],
+     [
+      "Import",
+      "In the preview"
+     ]
+    ],
+    "footer": "CSV, TSV or XLS, max 1 MB"
+   },
+   "lines": [
+    "Myth six: you must type every item by hand. Fact: you can import them. Go to Items, Items, click the More icon at the top right, and choose Import Items.",
+    "Choose your file. CSV, TSV and XLS work, and the file cannot be bigger than one megabyte. Zoho offers a sample file to copy.",
+    "If an item already exists, choose Skip or Overwrite. To overwrite, pick a unique field to match, Item Name, Item ID or SKU, and matching is case sensitive.",
+    "Then check the Map Fields page, click Next, and click Import in the preview. Export Items is in the same More menu."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Myth 7: delete is the only way",
+    "items": [
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 26 Dec 2026",
+      "text": "Clone Item: More > Clone Item, adjust, Save",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 26 Dec 2026",
+      "text": "Mark as Inactive: hidden from transactions, More > Mark as Active undoes it",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 26 Dec 2026",
+      "text": "Delete: first delete every sales and purchase transaction of the item",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Myth seven: delete is how you remove an item. Fact: there are three actions. Select the item under Items, Items, click More, and choose Clone Item to copy it. Adjust the details and save.",
+    "Mark as Inactive hides it. Zoho's page says inactive items stop appearing in transactions, More, Mark as Active brings it back, and it is the better option than deleting.",
+    "Delete is the strict one. You must first delete every sales and purchase transaction of the item. Reports, Sales by Item, and Purchases by Item, show you which ones."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "The hard question"
+   },
+   "lines": [
+    "Chapter 4. The hard question, wrong stock."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Tracking switched on late",
+      "stamp": "HARD ONE",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Existing items: no transactions only"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Decide before the first sale"
+     }
+    ]
+   },
+   "lines": [
+    "Myth eight, the hard one: you can switch tracking on whenever you like. I switched it on late, and my item already has sales. Or my stock count is simply wrong. What now?",
+    "First, the late switch. Zoho's page says you can track new items, and existing items for which there are no transactions. It does not say what to do when sales already exist, so I will not guess.",
+    "So the safe habit is to decide before the first sale. If you are past that point, ask Zoho support or your Zoho partner before you change anything."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Wrong count: Inventory Adjustments",
+    "left": {
+     "title": "Quantity Adjustment",
+     "items": [
+      "Changes stock quantity",
+      "Quantity Adjusted or New Quantity",
+      "Cost Price for stock you add"
+     ]
+    },
+    "right": {
+     "title": "Value Adjustment",
+     "items": [
+      "Changes value of stock",
+      "Adjusted Value or Changed Value",
+      "Price rises or falls"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the wrong count. Inventory Adjustments is for stock that changes outside a sale or a purchase. Zoho's help page says, open Inventory in the sidebar, choose Inventory Adjustments, and click New.",
+    "My sample sidebar does not show that menu, so this is a board, not a screen. Pick Quantity Adjustment to change the stock quantity.",
+    "Or pick Value Adjustment to change the value of existing stock, for example when an item's price rises or falls.",
+    "Fill in the reference number, the date and a reason. Save as Draft stores it without changing stock. Convert to Adjusted applies it."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your items checklist"
+   },
+   "lines": [
+    "Chapter 5. Your items checklist."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho Books items checklist",
+    "items": [
+     "Goods or Service, on purpose",
+     "Selling price + tax, once",
+     "Tracking on before first sale",
+     "Reorder point + Notify to",
+     "Import a few rows first",
+     "Inactive, not deleted"
+    ]
+   },
+   "lines": [
+    "One, choose Goods or Service on purpose.",
+    "Two, set the selling price and the tax on the item, once.",
+    "Three, if you need stock, switch tracking on before the first sale.",
+    "Four, set a reorder point, and pick who gets notified.",
+    "Five, import a few rows first, using Zoho's sample file.",
+    "Six, mark old items inactive instead of deleting them. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Books items",
+    "big": "Set once",
+    "sub": "Price, tax, stock"
+   },
+   "lines": [
+    "That is Zoho Books items, from the New Item form to stock alerts and clean up.",
+    "If this cleared your doubt, subscribe, so you do not miss the next Zoho Books video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Automation: Recurring Invoices, Payment Reminders & Workflow Rules",
+    "badge": "BOOKS",
+    "badge_sub": "Automation",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Which myth did you believe, goods or service, tax, or stock? Tell me, and I will answer it.",
+    "Next, watch my Zoho Books automation video, where invoices repeat and reminders go out by themselves, so you never type the same thing twice.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

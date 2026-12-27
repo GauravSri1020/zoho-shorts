@@ -722,3 +722,6 @@ Backup: backup-2026-12-24-daily-run (from origin/main; an earlier hung backup of
 - New evergreen long in queue/long: bigin-vs-zoho-crm (research file, script validated, 7.7 min plan, stills + thumbnail looked at). Queue now 3 long.
 - doubts_bank: 2 open Bigin doubts marked long, 5 new added (2 still open).
 - Not done: no backup branch (daily run, no request from Gaurav); no flow-queue file (replaced by weekly calendar); next week plan (27 Dec-2 Jan) is the Saturday planner's job - nothing planned past 26 Dec yet.
+
+## 2026-12-26/27 daily run
+Planner had already made week 27 Dec-2 Jan. Brain wrote 30 Dec long (uae-vat-return-zoho-books, rapid-faq, 8.8 min) and an evergreen queue long (zoho-books-items-setup, myth-vs-fact, 7.9 min); 3 doubts added. Open: Books help pages 403 for WebFetch (draft-vs-send not re-checked); UAE long uses sample India settings screen for 3 podcast scenes (validator rule) - consider relaxing for UAE; 31 Dec and 1-2 Jan longs still to write.
