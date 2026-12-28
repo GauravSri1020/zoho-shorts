@@ -50,3 +50,6 @@ date | type | id | structure | hook_type | title
 2026-12-29 | long | zoho-books-create-first-invoice | step-by-step-tutorial | mistake | How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)
 2026-12-30 | long | uae-vat-return-zoho-books | rapid-faq | result-first | UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)
 2026-12-26 | long | zoho-books-items-setup | myth-vs-fact | contrarian | Zoho Books Items: Goods vs Service, Tax, Selling Price and Inventory Tracking (2026)
+2026-12-31 | long | zoho-books-year-end-checklist | deadline-countdown | number | Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)
+2027-01-01 | long | uae-einvoicing-go-live-1-january | timeline-update | news | UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)
+2026-12-27 | long | zoho-books-bills-record-and-pay | case-story | result-first | How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026

@@ -63,3 +63,9 @@ Where found: Zoho FAQ / Khaleej Times FAQ-type search results (25 Dec 2026 searc
 - Any claim that "MoF said no more extensions" (one search result only).
 - Zoho Books menu labels for e-credit notes, invoice e-invoice status values (SAIF guide only), price in other currencies. The Zoho "Professional and higher" free-100 offer is as stated on Zoho's AE page today; Zoho does not say on that page whether it is time-limited.
 - Prices of Zoho Books plans (not needed; not checked).
+
+## Script plan (written 28 Dec 2026)
+- Structure: timeline-update (last used 20 Dec small-business, 12 long videos ago; differs from the Books year-end checklist written the same day). Why: same deadline, new facts; the video walks "what we said -> what changed -> timeline -> who acts now".
+- Hook type: news (1 Jan 2027 is today). Script: docs/longform/scripts/uae-einvoicing-go-live-1-january.json
+- Doubts answered on screen: the 5 questions listed above (checklist scene s18).
+- Visuals: hook2, flow2 x3, compare x3, headline x5, stat x3, story x2, timeline, celebrate2, checklist, outro + 4 PODCAST on generic Books screens (sample org, disclosed; no India screen used).

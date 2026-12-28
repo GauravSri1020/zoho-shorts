@@ -193,3 +193,11 @@ apps:
       - {q: "Can I turn on Track Inventory for a Zoho Books item that already has sales?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books KB track-inventory: only new items and existing items with no transactions; page silent otherwise"}
       - {q: "Why does my Zoho Books reorder point alert not email me / which email is used?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books KB reorder-point-notification: Notify to lists only Sender Email Preferences addresses"}
       - {q: "Can I delete a Zoho Books item that was already used on invoices, or should I mark it inactive?", status: "long", video: "zoho-books-items-setup", found: "Zoho Books help Other actions for items: delete needs all transactions removed first; inactive is suggested"}
+  added_2026_12_27:
+    found_in: [Zoho Books help (Bills: basic-functions, manage-bills, other-actions) opened 27 Dec 2026; questions derived from what those pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "How do I enter a vendor bill in Zoho Books and what is the difference between Save as Draft and Save as Open?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Bills > Create Bill"}
+      - {q: "Can I pay only part of a bill in Zoho Books?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Record Payment: Payments Made can be a part"}
+      - {q: "Can I delete or void a Zoho Books bill that already has a payment?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Other actions: delete applied credits / payments first"}
+      - {q: "How do I import many vendor bills into Zoho Books from a spreadsheet?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Import Bills (CSV/TSV/XLS, 1 MB)"}
+      - {q: "Does Zoho Books show a bill as Overdue automatically, and is Unpaid different from Open?", status: "open", found: "Zoho Books help status table defines both but does not explain the relation"}

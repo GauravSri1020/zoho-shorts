@@ -1,0 +1,968 @@
+{
+ "id": "zoho-books-year-end-checklist",
+ "title": "Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)",
+ "structure": "deadline-countdown",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-year-end-checklist.md",
+ "intro_chapter": "The answer: 5 steps in order",
+ "chapters": [
+  "Step 1 and 2: reconcile the bank, clean up invoices and bills",
+  "Step 3: the reports to read before you lock",
+  "Step 4: lock the year and the 1 January trap",
+  "Step 5: what carries over and what does not"
+ ],
+ "caption_fix": [
+  [
+   "Z O H O",
+   "Zoho"
+  ],
+  [
+   "G S X",
+   "GSX"
+  ],
+  [
+   "A R Aging Details",
+   "AR Aging Details"
+  ],
+  [
+   "C O G S",
+   "COGS"
+  ],
+  [
+   "O K",
+   "OK"
+  ],
+  [
+   "thirty first of December",
+   "31 December"
+  ],
+  [
+   "first of January",
+   "1 January"
+  ],
+  [
+   "twenty fifth of December, twenty twenty six",
+   "25 December 2026"
+  ],
+  [
+   "thirty first of March",
+   "31 March"
+  ],
+  [
+   "first of April",
+   "1 April"
+  ],
+  [
+   "six months",
+   "6 months"
+  ]
+ ],
+ "thumb": {
+  "chip": "YEAR-END CLOSE",
+  "l1": "LOCK",
+  "l2": "THE YEAR",
+  "l3": "1 JAN TRAP",
+  "pill": "ZOHO BOOKS",
+  "pose": "point_you",
+  "accent": "#f5a524"
+ },
+ "tags": [
+  "Zoho Books year end closing",
+  "Zoho Books transaction locking",
+  "Zoho Books lock date",
+  "Zoho Books bank reconciliation",
+  "year end checklist Zoho Books",
+  "Zoho Books write off invoice",
+  "Zoho Books retained earnings",
+  "Zoho Books opening balance new fiscal year",
+  "Zoho Books year end 2026",
+  "close books at year end",
+  "Zoho Books accountant",
+  "GSX Automation"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Transaction Locking",
+   "url": "https://www.zoho.com/books/help/accountant/transaction-lock.html"
+  },
+  {
+   "name": "Zoho Books KB: Prevent changes to last year (lock steps)",
+   "url": "https://www.zoho.com/en-ng/books/kb/year-end-accounting/prevent-changes.html"
+  },
+  {
+   "name": "Zoho Books KB: Lock date",
+   "url": "https://www.zoho.com/books/kb/accountant/lock-date.html"
+  },
+  {
+   "name": "Zoho Books help: Bank reconciliation",
+   "url": "https://www.zoho.com/books/help/banking/reconciliation.html"
+  },
+  {
+   "name": "Zoho Books guide: Year-end accounting",
+   "url": "https://www.zoho.com/books/guides/year-end-accounting.html"
+  },
+  {
+   "name": "Zoho Books KB: Unpaid invoices at year end (write off)",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/unpaid-invoices.html"
+  },
+  {
+   "name": "Zoho Books help: Payables reports",
+   "url": "https://www.zoho.com/books/help/reports/payables.html"
+  },
+  {
+   "name": "Zoho Books KB: Profit and Loss at year end",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/income-and-expenditure.html"
+  },
+  {
+   "name": "Zoho Books KB: Closing and opening balance",
+   "url": "https://www.zoho.com/au/books/kb/general/closing-opening-balance.html"
+  },
+  {
+   "name": "Zoho Books KB: Customer balance carry forward",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/customer-balance-carry-forward.html"
+  },
+  {
+   "name": "Zoho Books KB: Equity accounts and Retained Earnings",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/equity-acc-automatic-transfer.html"
+  },
+  {
+   "name": "Zoho Books KB: Share reports with your accountant",
+   "url": "https://www.zoho.com/au/books/kb/year-end-accounting/share-reports-accountant.html"
+  }
+ ],
+ "description": "How to close the year in Zoho Books in five steps, in Zoho's own order: reconcile the bank, clean up unpaid invoices and bills, read the reports, lock transactions, then check what carries over. Includes the lock date trap (a lock date of 31 December leaves 31 December open), how to write off an invoice, what Zoho Books does not move automatically (invoice numbering and Retained Earnings), and how to share reports with your accountant. Help pages are the global and regional editions, so menu names can differ slightly on your edition; this video uses real sample screens only for Sales, Purchases and Customers, and boards for Accountant, Banking and Reports.\n\nChapters\n{chapters}\n\nSources (checked 25 Dec 2026)\n- Zoho Books help: Transaction Locking: https://www.zoho.com/books/help/accountant/transaction-lock.html\n- Zoho Books KB: Prevent changes to last year (lock steps): https://www.zoho.com/en-ng/books/kb/year-end-accounting/prevent-changes.html\n- Zoho Books KB: Lock date: https://www.zoho.com/books/kb/accountant/lock-date.html\n- Zoho Books help: Bank reconciliation: https://www.zoho.com/books/help/banking/reconciliation.html\n- Zoho Books guide: Year-end accounting: https://www.zoho.com/books/guides/year-end-accounting.html\n- Zoho Books KB: Unpaid invoices at year end (write off): https://www.zoho.com/au/books/kb/year-end-accounting/unpaid-invoices.html\n- Zoho Books help: Payables reports: https://www.zoho.com/books/help/reports/payables.html\n- Zoho Books KB: Profit and Loss at year end: https://www.zoho.com/au/books/kb/year-end-accounting/income-and-expenditure.html\n- Zoho Books KB: Closing and opening balance: https://www.zoho.com/au/books/kb/general/closing-opening-balance.html\n- Zoho Books KB: Customer balance carry forward: https://www.zoho.com/au/books/kb/year-end-accounting/customer-balance-carry-forward.html\n- Zoho Books KB: Equity accounts and Retained Earnings: https://www.zoho.com/au/books/kb/year-end-accounting/equity-acc-automatic-transfer.html\n- Zoho Books KB: Share reports with your accountant: https://www.zoho.com/au/books/kb/year-end-accounting/share-reports-accountant.html\n\nGeneral information, not tax, accounting or legal advice. Menus can differ slightly by edition and can change; always follow the labels on your own screen and ask your accountant about your own year-end rules.\nThis video was made with an AI-generated voice and visuals; facts were checked against the sources above (checked 25 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\nNeed help with Zoho Books year-end or setup? Contact GSX Automation.\n\nWhich year-end step do you always leave to the last day: the bank reconciliation, the unpaid invoices, or the lock? Tell us in the comments.",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "stat",
+      "value": "5 STEPS",
+      "label": "reconcile, clean up, lock",
+      "color": "teal"
+     },
+     {
+      "t": "headline",
+      "source": "Zoho Books year-end guide",
+      "date": "checked 25 Dec 2026",
+      "text": "Reconcile, review receivables, run reports, then use Transaction Locking to prevent transactions from being created, edited, or deleted",
+      "tag": "OFFICIAL",
+      "color": "coral"
+     },
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "warning",
+      "text": "One wrong lock date leaves 31 December open",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Year-End Closing",
+      "sub": "5 steps, in this order",
+      "chips": [
+       "Reconcile",
+       "Clean up",
+       "Reports",
+       "Lock",
+       "Carry over"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Here is the answer. You close your Zoho Books year in five steps, in this order: reconcile the bank, clean up invoices and bills, read your reports, lock the year, and check what carries over.",
+    "That order comes from Zoho's own year-end guide. It puts Transaction Locking last, so nothing can be created, edited or deleted after you have checked.",
+    "Stay for step four, because one wrong lock date leaves the thirty first of December open, and it is an easy date to pick.",
+    "I checked every step against Zoho's help pages on the twenty fifth of December, twenty twenty six."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "flow2",
+    "title": "Year-end close: the order",
+    "steps": [
+     [
+      "1 Reconcile",
+      "bank accounts"
+     ],
+     [
+      "2 Clean up",
+      "invoices and bills"
+     ],
+     [
+      "3 Reports",
+      "read before you lock"
+     ],
+     [
+      "4 Lock",
+      "Transaction Locking"
+     ],
+     [
+      "5 Carry over",
+      "check the new year"
+     ]
+    ],
+    "footer": "Source: Zoho Books year-end guide"
+   },
+   "lines": [
+    "Here is the map before the details.",
+    "Step one: reconcile your bank accounts.",
+    "Step two: clean up unpaid invoices and bills.",
+    "Step three: read your reports, before you lock.",
+    "Step four: lock the year with Transaction Locking.",
+    "Step five: check what carries into the new year, and what does not.",
+    "One honest note. Zoho's help pages are regional editions, so menu names can differ slightly on yours. Follow the labels on your own screen."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Step 1 and 2: reconcile the bank, clean up invoices and bills"
+   },
+   "lines": [
+    "Steps one and two. Reconcile the bank, then clean up invoices and bills."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Step 1: Reconcile a bank account",
+    "steps": [
+     [
+      "Banking",
+      "select the account"
+     ],
+     [
+      "Gear icon",
+      "Reconcile Account"
+     ],
+     [
+      "Initiate Reconciliation",
+      "start the process"
+     ],
+     [
+      "Enter the details",
+      "Start Date, End date, Closing Balance"
+     ],
+     [
+      "Match, then Reconcile",
+      "until the difference is zero"
+     ]
+    ],
+    "footer": "Source: Zoho Books bank reconciliation help"
+   },
+   "lines": [
+    "Step one. Reconcile each bank account for the year. Go to Banking and select the account.",
+    "Click the gear icon, then Reconcile Account.",
+    "Click Initiate Reconciliation.",
+    "Enter the Start Date, the End date, and the Closing Balance from your bank statement, then click Start Reconciliation.",
+    "Keep matching until the closing balance and the cleared amount are the same. Then click Reconcile, and the status becomes Reconciled."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "What the reconcile screen wants",
+    "stats": [
+     {
+      "value": "ZERO",
+      "label": "difference to reach",
+      "note": "closing balance vs cleared amount",
+      "color": "teal"
+     },
+     {
+      "value": "3 types",
+      "label": "of transactions listed",
+      "note": "matched, categorized, manually added",
+      "color": "sky"
+     },
+     {
+      "value": "Save",
+      "label": "and Reconcile Later",
+      "note": "if you cannot finish today",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Zoho Books bank reconciliation help"
+   },
+   "lines": [
+    "Three things to know on that screen.",
+    "The goal is a difference of zero between the closing balance and the cleared amount.",
+    "The screen only lists matched, categorized and manually added transactions, so categorize everything in your bank feed first.",
+    "And if you run out of time, there is Save and Reconcile Later."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Why bother, and two warnings",
+    "items": [
+     {
+      "source": "Zoho Books KB",
+      "date": "checked 25 Dec 2026",
+      "text": "Reconciling helps identify banking errors, possible fraud and uncashed checks",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Books help",
+      "date": "checked 25 Dec 2026",
+      "text": "An opening balance cannot be edited once transactions have been reconciled",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Why bother? Zoho says reconciling helps you find banking errors, possible fraud and uncashed checks.",
+    "Warning one: the opening balance cannot be edited once transactions have been reconciled, so check it before you start.",
+    "Warning two: you can undo a reconciliation, but if it is not the latest one, Zoho says delete the later reconciliations first."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Step two starts with customers who owe you money. Open Sales, then Invoices. This is our empty sample organisation, so use it only to find the place.",
+    "Zoho's year-end guide covers invoices. Your job here is to review every unpaid one before the year ends."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Unpaid invoice: chase it or write it off?",
+    "left": {
+     "title": "Send a final reminder",
+     "items": [
+      "Reminders dropdown",
+      "Click Send Now"
+     ]
+    },
+    "right": {
+     "title": "Write it off",
+     "items": [
+      "Record Payment dropdown, Write Off",
+      "Goes to the bad debts account"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "R0"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the doubt: what do I do with invoices that will probably never be paid?",
+    "First, send a final reminder. On the invoice, open the Reminders dropdown and click Send Now.",
+    "If it is a lost cause, open the invoice, use the Record Payment dropdown, choose Write Off, add a reason, and click Write Off. Zoho records it under the bad debts account.",
+    "When? Zoho's guide says usually after six months past the due date. That is Zoho's suggestion, not a rule, so ask your accountant."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Now the other side, what you owe. Zoho's guide covers invoices only, so for bills open Purchases, then Bills, and look through the list yourself.",
+    "Check that every bill for the year is entered and that the paid ones are marked as paid. Same sample screen, so follow your own labels."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Halfway: reports next"
+     },
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Then the lock date trap"
+     },
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "And what NOT to expect to carry over"
+     }
+    ]
+   },
+   "lines": [
+    "Halfway there. Now the part nobody tells you, and it decides whether your year is really closed.",
+    "Next I show you the lock date that leaves the last day of the year open.",
+    "And two things Zoho Books does not carry over for you: your invoice numbering and your Retained Earnings."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Step 3: the reports to read before you lock"
+   },
+   "lines": [
+    "Step three. The reports to read before you lock."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Who owes whom: two reports",
+    "left": {
+     "title": "Customers owe you",
+     "items": [
+      "Customer Balances report",
+      "AR Aging Details"
+     ]
+    },
+    "right": {
+     "title": "You owe vendors",
+     "items": [
+      "Payables reports",
+      "Vendor Balance Summary"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0",
+      "R1"
+     ],
+     [
+      3,
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Start with who owes whom.",
+    "For customers, Zoho's guide points to the Customer Balances report, and the aging report is AR Aging Details under Receivables.",
+    "For vendors, go to Reports, then Payables, then Vendor Balance Summary.",
+    "It shows each vendor's Billed Amount, Amount Paid and Closing Balance, so you see what you owe."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Profit and Loss: this year vs last year",
+    "steps": [
+     [
+      "Reports",
+      "Business Overview"
+     ],
+     [
+      "Profit and Loss",
+      "open the report"
+     ],
+     [
+      "Customize report",
+      "top left"
+     ],
+     [
+      "Date Range",
+      "This Year"
+     ],
+     [
+      "Compare With",
+      "Previous Year"
+     ]
+    ],
+    "footer": "Source: Zoho Books KB, year-end accounting"
+   },
+   "lines": [
+    "Next, your Profit and Loss, side by side with last year.",
+    "Go to Reports, then Business Overview.",
+    "Open Profit and Loss.",
+    "Click Customize report, top left, and set the Date Range to This Year.",
+    "Then set Compare With to Previous Year. Big jumps are the lines worth asking questions about."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Send your accountant the numbers",
+    "items": [
+     {
+      "source": "Zoho Books KB",
+      "date": "checked 25 Dec 2026",
+      "text": "Invite your accountant as a user, or export reports: Reports, the report, date range, Export As",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho Books year-end guide",
+      "date": "checked 25 Dec 2026",
+      "text": "The Cashflow report is for planning your budget; the Balance Sheet is listed among statements to send",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Then get the numbers to your accountant. Zoho gives two ways.",
+    "Invite your accountant as a user: Settings, Users and Roles, the Users tab, Invite Accountant. Or export the reports yourself, with Export As.",
+    "Zoho's guide also lists the Cashflow report for budget planning, and the Balance Sheet among the statements to send. It gives no review steps for the Balance Sheet, so I will not invent any."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Step 4: lock the year and the 1 January trap"
+   },
+   "lines": [
+    "Step four. Lock the year, and the trap."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Lock transactions in Zoho Books",
+    "steps": [
+     [
+      "Accountant",
+      "left sidebar"
+     ],
+     [
+      "Transaction Locking",
+      "open the page"
+     ],
+     [
+      "Lock icon",
+      "next to the module"
+     ],
+     [
+      "Lock date and reason",
+      "both required"
+     ],
+     [
+      "Click Lock",
+      "done"
+     ]
+    ],
+    "footer": "Source: Zoho Books help and KB"
+   },
+   "lines": [
+    "How do I lock transactions so nobody can change last year? Open Accountant in the left sidebar, then Transaction Locking.",
+    "Click the Lock icon next to a module.",
+    "Select the Lock date and enter a reason. A reason is required.",
+    "Click Lock. Zoho says locked transactions cannot be modified or deleted.",
+    "Now the trap. Which date do you pick?"
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "dates",
+    "title": "The lock date trap",
+    "items": [
+     {
+      "date": "31 Dec",
+      "label": "last day of the year: if you lock ON this date, it stays open"
+     },
+     {
+      "date": "1 Jan",
+      "label": "the lock date to set for a 31 December close",
+      "big": true
+     },
+     {
+      "date": "1 April",
+      "label": "Zoho's own example for a 31 March close"
+     }
+    ]
+   },
+   "lines": [
+    "Zoho's lock date page says you can still create transactions on the date you specify as the lock date, and modify them.",
+    "So if you lock on the thirty first of December, that last day stays open.",
+    "Zoho's example is a thirty first of March close, and it sets the lock date to the first of April.",
+    "Apply the same idea to a December year end: set the lock date to the first of January. Check it with your accountant."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "What you can lock",
+    "stats": [
+     {
+      "value": "4 modules",
+      "label": "Sales, Purchases, Banking, Accounts",
+      "note": "lock each one separately",
+      "color": "teal"
+     },
+     {
+      "value": "1 switch",
+      "label": "All Transactions",
+      "note": "no changes or deletions across any module",
+      "color": "coral"
+     },
+     {
+      "value": "1 reason",
+      "label": "to lock, edit or unlock",
+      "note": "Zoho requires it each time",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Zoho Books help, Transaction Locking"
+   },
+   "lines": [
+    "What can you lock?",
+    "Four modules: Sales, Purchases, Banking and Accounts. You lock each one on its own.",
+    "Or use the All Transactions option, which locks across every module at once.",
+    "And Zoho asks for a reason every time you lock, edit a lock, or unlock."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "checklist",
+    "title": "When Zoho Books refuses to lock",
+    "items": [
+     "Negative stock in the period",
+     "A sale depends on a later purchase",
+     "Sales locked: related purchases stay locked",
+     "Partial unlock: not with inventory items"
+    ]
+   },
+   "lines": [
+    "Sometimes Zoho Books refuses the lock. First: negative stock in the period, if that setting is on.",
+    "Second: a sale in the period depends on a purchase dated after the lock date.",
+    "Third: if sales are locked, you cannot unlock the related purchase transactions, which are the cost of goods sold.",
+    "And fourth: Unlock Partially for a date range is not allowed if your organisation has inventory tracking items."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Locked by mistake? How to unlock",
+    "items": [
+     {
+      "source": "Zoho Books help, Transaction Locking",
+      "date": "checked 25 Dec 2026",
+      "text": "Transaction Locking, click Unlock next to the module or All Transactions, enter a reason, confirm. Unlock Partially opens a date range.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Locked too early? You can unlock. Go to Transaction Locking, click Unlock next to the module or All Transactions, enter a reason and confirm.",
+    "For a date range only, use Unlock Partially.",
+    "I could not confirm which user roles are allowed to lock or unlock, because the page does not say. Check that with your Zoho admin."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Step 5: what carries over and what does not"
+   },
+   "lines": [
+    "Step five. What carries over, and what does not."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "New year: automatic vs your job",
+    "left": {
+     "title": "Carries over by itself",
+     "items": [
+      "Closing = opening balance",
+      "Customer balances"
+     ]
+    },
+    "right": {
+     "title": "Not by itself",
+     "items": [
+      "Invoice number series",
+      "Profit to equity"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1"
+     ],
+     [
+      2,
+      "R0"
+     ],
+     [
+      3,
+      "R1"
+     ]
+    ]
+   },
+   "lines": [
+    "Does Zoho Books carry balances into the new fiscal year? Yes, automatically.",
+    "Zoho says the closing balance of the last day of the previous fiscal year becomes the opening balance of the new one. Customer balances carry forward too.",
+    "But invoice numbering does not restart. It continues the same series.",
+    "And your profit is not moved to another equity account for you. More on both in a moment."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Customers"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/customers_list",
+      "target": "Customers (sidebar)",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "To check customer balances, open Sales, then Customers. Pick a customer and open the Statement tab, where Zoho shows the Opening Balances field.",
+    "Our sample list is empty, so look at one of your own customers and compare it with last year's closing figure."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Invoice#",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Now invoice numbering. On a new invoice, look at the Invoice number field. Zoho says it continues the same series into the new year.",
+    "To restart, click the Settings icon next to the invoice number, edit the prefix, and save. Zoho does not do this for you."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Does profit move to equity by itself?",
+    "stats": [
+     {
+      "value": "NO",
+      "label": "no automatic move",
+      "note": "Zoho Books does not move earnings to another equity account",
+      "color": "coral"
+     },
+     {
+      "value": "Retained Earnings",
+      "label": "where it all sits",
+      "note": "an Equity account, by default",
+      "color": "teal"
+     },
+     {
+      "value": "Manual Journal",
+      "label": "if you want to move it",
+      "note": "Accountant, Manual Journals, + New Journal",
+      "color": "amber"
+     }
+    ],
+    "footer": "Source: Zoho Books KB, equity accounts"
+   },
+   "lines": [
+    "Does Zoho Books move my profit to equity at year end? No.",
+    "By default all earnings are tracked under Retained Earnings, which is an Equity account.",
+    "If your accountant wants them moved to another equity account, do it with a manual journal: Accountant, Manual Journals, then New Journal.",
+    "Zoho's guide also says to record depreciation with a manual journal under Accountant."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your Zoho Books year-end checklist",
+    "items": [
+     "Reconcile every bank account to zero",
+     "Final reminder or write off old invoices",
+     "Check bills and Vendor Balance Summary",
+     "Run Profit and Loss: This Year vs Previous Year",
+     "Lock with a lock date of 1 January",
+     "Check opening balances, invoice prefix, equity"
+    ]
+   },
+   "lines": [
+    "Your checklist. One: reconcile every bank account until the difference is zero.",
+    "Two: send a final reminder, or write off invoices that will not be paid.",
+    "Three: check your bills, and the Vendor Balance Summary.",
+    "Four: run Profit and Loss, This Year against Previous Year.",
+    "Five: lock with a lock date of the first of January, so the thirty first stays locked.",
+    "Six: check opening balances, the invoice prefix, and Retained Earnings."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "YEAR-END",
+    "big": "CLOSED",
+    "sub": "5 steps"
+   },
+   "lines": [
+    "That is the whole year-end close. If this saved you a day of reading help pages, subscribe to G S X Automation. I cover Zoho and Gulf tax every week.",
+    "And if you are an accountant or a Zoho partner, share it with your clients before their year end."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Check it yourself",
+    "items": [
+     {
+      "source": "Zoho Books help pages",
+      "date": "checked 25 Dec 2026",
+      "text": "All links are in the description. Menus can differ slightly by edition.",
+      "color": "sky"
+     }
+    ]
+   },
+   "lines": [
+    "Do not trust me, trust the sources. Every link is in the description, checked on the twenty fifth of December, twenty twenty six.",
+    "This is general information, not tax or accounting advice. Menus can differ by edition, so follow the labels on your own screen."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "Sent a Wrong Invoice in Zoho Books? How to Fix It: Edit, Void, Delete or Credit Note (2026)",
+    "badge": "FIX IT",
+    "badge_sub": "wrong invoice",
+    "note": "Which year-end step do you leave to the last day? Comment below"
+   },
+   "lines": [
+    "Now tell me in the comments: which year-end step do you always leave to the last day, the bank reconciliation, the unpaid invoices, or the lock? I read every one.",
+    "Next video: what to do when you sent a wrong invoice in Zoho Books. Edit, void, delete or credit note.",
+    "Subscribe for more Zoho how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

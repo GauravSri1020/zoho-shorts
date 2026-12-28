@@ -63,3 +63,7 @@
 2026-12-26 | long (calendar) | uae-vat-return-zoho-books | UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026) | script ready for 30 Dec 18:30 IST (rapid-faq, 8.8 min, boards; 3 podcast scenes on sample settings screen)
 2026-12-26 | long | zoho-books-items-setup | Zoho Books Items: Goods vs Service, Tax, Selling Price and Inventory Tracking (2026) | evergreen, queue/long (7.9 min, myth-vs-fact)
 2026-12-26 | fact-check | 28-29 Dec | CRM web form auto-response rule limits/steps/fallback re-opened: unchanged. Books draft-vs-send help pages returned 403/404 this run: NOT re-confirmed (checked 25 Dec earlier)
+2026-12-27 | long (calendar) | zoho-books-year-end-checklist | Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026) | script ready for 31 Dec 18:30 IST (deadline-countdown, 8.0 min)
+2026-12-27 | long (calendar) | uae-einvoicing-go-live-1-january | UAE E-Invoicing Goes Live 1 January 2027 (Zoho Books) | script ready for 1 Jan 18:30 IST (timeline-update, 9.2 min)
+2026-12-27 | long | zoho-books-bills-record-and-pay | How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026 | evergreen, queue/long (case-story, 7.6 min)
+2026-12-27 | fact-check | 29-30 Dec | Books invoice draft vs send, UAE VAT EmaraTax connect/mismatch/lock, Standard plan lists Direct VAT filing (AED 60/90): re-opened on official pages, unchanged, checked 2026-12-27

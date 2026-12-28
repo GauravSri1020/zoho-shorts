@@ -725,3 +725,6 @@ Backup: backup-2026-12-24-daily-run (from origin/main; an earlier hung backup of
 
 ## 2026-12-26/27 daily run
 Planner had already made week 27 Dec-2 Jan. Brain wrote 30 Dec long (uae-vat-return-zoho-books, rapid-faq, 8.8 min) and an evergreen queue long (zoho-books-items-setup, myth-vs-fact, 7.9 min); 3 doubts added. Open: Books help pages 403 for WebFetch (draft-vs-send not re-checked); UAE long uses sample India settings screen for 3 podcast scenes (validator rule) - consider relaxing for UAE; 31 Dec and 1-2 Jan longs still to write.
+
+## 2026-12-27/28 daily run
+Backup branch backup-2026-12-27-daily-run (from main, created via API). Wrote via script-writer: 31 Dec long (year-end checklist, deadline-countdown 8.0 min), 1 Jan long (UAE e-invoicing go-live, timeline-update 9.2 min), evergreen queue long zoho-books-bills-record-and-pay (7.6 min); queue/long now 3. Fixed overlapping compare columns in the stills (short items). Plan-only render (audio mix) hangs/slow when 3 run in parallel on the 4-core runner -> run one at a time, or use render.plan() + longform.preview for stills. Fact-check 29-30 Dec unchanged. Open: 2 Jan long (workflow rules vs Blueprint) to write next run; MD 269/2026 gazette date unconfirmed (1 Jan script says so); Flow hook clips for the week still Gaurav's Flow day.

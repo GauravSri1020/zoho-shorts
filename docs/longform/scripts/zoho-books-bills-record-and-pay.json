@@ -1,0 +1,933 @@
+{
+ "id": "zoho-books-bills-record-and-pay",
+ "title": "How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026",
+ "structure": "case-story",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-bills-record-and-pay.md",
+ "intro_chapter": "The answer in 15 seconds",
+ "chapters": [
+  "Record the bill",
+  "Pay in full or in parts",
+  "Import many bills",
+  "Clone, void, delete",
+  "Your bills checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty seventh of December",
+   "27 December"
+  ],
+  [
+   "one megabyte",
+   "1 MB"
+  ],
+  [
+   "five MB",
+   "5 MB"
+  ],
+  [
+   "ten thousand",
+   "10,000"
+  ],
+  [
+   "twenty five thousand",
+   "25,000"
+  ],
+  [
+   "one hundred thousand",
+   "100,000"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "RECORD +",
+  "l2": "PAY A BILL",
+  "l3": "PART PAY",
+  "pill": "DRAFT / OPEN",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "Zoho Books bills",
+  "Zoho Books vendor bill",
+  "Zoho Books record payment",
+  "Zoho Books pay bill",
+  "Zoho Books partial payment bill",
+  "Zoho Books import bills",
+  "Zoho Books draft vs open bill",
+  "Zoho Books void bill",
+  "Zoho Books delete bill",
+  "Zoho Books accounts payable",
+  "Zoho Books tutorial 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Bills",
+   "url": "https://www.zoho.com/us/books/help/bills/"
+  },
+  {
+   "name": "Zoho Books help: Basic functions of bills",
+   "url": "https://www.zoho.com/us/books/help/bills/basic-functions.html"
+  },
+  {
+   "name": "Zoho Books help: Manage bills",
+   "url": "https://www.zoho.com/us/books/help/bills/manage-bills.html"
+  },
+  {
+   "name": "Zoho Books help: Other actions for bills",
+   "url": "https://www.zoho.com/us/books/help/bills/other-actions.html"
+  }
+ ],
+ "description": "How to record a vendor bill in Zoho Books and pay it, checked against Zoho's help pages: Purchases > Bills > New, Draft vs Open, Record Payment, paying a bill in parts, importing bills from a CSV, TSV or XLS file, clone and recurring bills, and what to do when you want to void or delete a bill that has a payment. Shown on real Zoho Books screens with sample data.\n\nChapters\n{chapters}\n\nSources (checked 27 Dec 2026)\n- Zoho Books help: Bills: https://www.zoho.com/us/books/help/bills/\n- Zoho Books help: Basic functions of bills: https://www.zoho.com/us/books/help/bills/basic-functions.html\n- Zoho Books help: Manage bills: https://www.zoho.com/us/books/help/bills/manage-bills.html\n- Zoho Books help: Other actions for bills: https://www.zoho.com/us/books/help/bills/other-actions.html\n\nScreens are from a sample India organization with no tax settings; menu labels differ by region, version and plan. Record Payment and the import steps are shown as boards, not screens. Tax on bills, vendor credits and approval are not covered (see my bill approval video). Plan limits are from Zoho's US help page and may differ in your region. 'Paid Through' reading, the bill-number habit and the sample-file habit are mine, not Zoho's. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nDo you pay your supplier bills in full or in parts? Tell me in the comments.\n\n#ZohoBooks #ZohoBooksBills #AccountsPayable #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "doc",
+      "text": "Record a vendor bill in Zoho Books",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "4 questions",
+      "label": "enter, part-pay, import, delete",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "CSV, TSV, XLS",
+      "label": "import bills, 1 MB max",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Record and Pay a Vendor Bill",
+      "sub": "Real screens, sample data",
+      "chips": [
+       "Draft / Open",
+       "Part payment",
+       "Import",
+       "Delete"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "To record a vendor bill in Zoho Books, go to Purchases, then Bills, click New, fill in the vendor, bill number and dates, and save. Then open the bill and click Record Payment.",
+    "That is the answer. Below are the four questions I settle, checked on Zoho's own help pages on the twenty seventh of December, twenty twenty six.",
+    "How to enter a bill. How to pay it in parts. How to import a whole file of bills. And whether you can delete a bill that already has a payment.",
+    "That last one has a catch, and it comes at the end."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "One supplier bill, one sample business"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Screens: a sample India organization"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Tax and approval: not covered here",
+      "stamp": "OTHER VIDEO",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Picture a small business, with sample data. A supplier sends you a bill for goods, and you owe them money. We follow that one bill from the first click to the last.",
+    "My screens come from a sample India organization with no tax settings, so I do not cover tax on bills here. Menu names can differ by region and plan.",
+    "Approval is a separate topic. If your organization uses it, my bill approval video comes right after this one."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Record the bill"
+   },
+   "lines": [
+    "Chapter 1. Record the bill."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.5
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "All Bills view",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Open Zoho Books, and under Purchases click Bills. This is the Bills list of my sample organization, and it is empty.",
+    "Click New at the top right. The keyboard shortcut is C, then B, and Shift plus B takes you to the Bills page.",
+    "The All Bills dropdown at the top is how you filter later. You can also build a custom view for other criteria."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_new",
+      "target": "Vendor Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Bill#",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Order Number",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Bill Date",
+      "zoom": 2.0,
+      "at": 0.55
+     },
+     {
+      "cue": 3,
+      "target": "Due Date",
+      "zoom": 2.0
+     },
+     {
+      "cue": 3,
+      "target": "Payment Terms",
+      "zoom": 2.0,
+      "at": 0.55
+     }
+    ]
+   },
+   "lines": [
+    "Here is the New Bill form, the top part. Vendor Name comes first, and you can search for your vendor with the magnifier next to it.",
+    "Bill number is required on my screen. I type the number printed on my supplier's bill, which is my habit, not a Zoho rule.",
+    "Order Number is optional, so skip it if you have no reference. Bill Date is required, and it is the date on the supplier's bill.",
+    "Then the Due Date. Or pick a Payment Term, and Zoho's help says the term adjusts the due date for you."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Then the lines of the bill",
+    "items": [
+     "Add the items you bought",
+     "Many rows: Add items in bulk",
+     "Billable: Edit icon, pick a Project",
+     "Open purchase orders: Add",
+     "Notes, files, template"
+    ]
+   },
+   "lines": [
+    "Now the lines. Add the items you bought.",
+    "For many rows, open the Add another line dropdown and choose Add items in bulk.",
+    "To bill a cost to a customer, click the Edit icon on the line, tick Billable, pick a Project, and click Update.",
+    "You can also add open purchase orders below Item Details, using Add.",
+    "Last, add notes, attach files, and choose a template."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_new",
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Save as Draft",
+      "zoom": 2.2
+     },
+     {
+      "cue": 2,
+      "target": "Save as Open",
+      "zoom": 2.2
+     },
+     {
+      "cue": 3,
+      "target": "Make Recurring",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Now the choice that matters, at the bottom of the form. Save as Draft, or Save as Open. Cancel is there too if you want to leave without saving.",
+    "Draft means the bill is created but not active yet. Use it while you are still checking the numbers.",
+    "Open means the bill is active. That is the status you want once it is correct.",
+    "Make Recurring is on this form too, for a bill that repeats. I come back to it in chapter four."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Draft vs Open",
+    "left": {
+     "title": "Draft",
+     "items": [
+      "Created, not active",
+      "Good while you check",
+      "Approval on: Pending Approval"
+     ]
+    },
+    "right": {
+     "title": "Open",
+     "items": [
+      "Active bill",
+      "No payment: Unpaid",
+      "Past due date: Overdue"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Side by side. Draft is created but not active, and if your organization uses transaction approval, you will see Pending Approval.",
+    "Open is active. Zoho shows Unpaid while no payment is recorded, and Overdue once the due date is crossed.",
+    "Now the part most people get wrong: paying only part of a bill. That is chapter two."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Pay in full or in parts"
+   },
+   "lines": [
+    "Chapter 2. Pay it, in full or in parts."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Record a payment on a bill",
+    "steps": [
+     [
+      "1. Open the bill",
+      "From Purchases > Bills"
+     ],
+     [
+      "2. Record Payment",
+      "Top right"
+     ],
+     [
+      "3. Amount",
+      "Payments Made: full by default"
+     ],
+     [
+      "4. Details",
+      "Date, Mode, Paid Through"
+     ],
+     [
+      "5. Save",
+      "Optional email notice"
+     ]
+    ],
+    "footer": "Same steps for a full or a part payment"
+   },
+   "lines": [
+    "Open the bill from the Bills list. You can find it fast with the All Bills dropdown. Then click Record Payment at the top right.",
+    "Payments Made already shows the full amount. Leave it if you are paying everything.",
+    "Fill in the Payment Date, the Payment Mode, and Paid Through, which I read as the account you pay from.",
+    "Tick Send a Payment Made email notification if you want one, then click Save."
+   ]
+  },
+  {
+   "id": "s05b",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Full payment vs part payment",
+    "left": {
+     "title": "Full payment",
+     "items": [
+      "Payments Made: full amount",
+      "Nothing to change",
+      "Save"
+     ]
+    },
+    "right": {
+     "title": "Part payment",
+     "items": [
+      "Type a smaller amount",
+      "Same date, mode, account",
+      "Check the status after"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Full payment is the easy case. Payments Made is already the full amount, so you change nothing and save.",
+    "A part payment uses the same form. Type a smaller amount, and fill in the same date, mode, and Paid Through.",
+    "After you save, look at the status on the bill, because that is how you confirm what Zoho recorded."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "coins",
+      "text": "Cannot pay it all today",
+      "stamp": "PART PAY",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Type a smaller amount"
+     },
+     {
+      "pose": "present",
+      "prop": "clock",
+      "text": "Status: Partially Paid"
+     }
+    ]
+   },
+   "lines": [
+    "Now the question many people search. You cannot pay the whole bill today. Can you pay a part?",
+    "Yes. Zoho's help says you can also choose to pay a part. Change the Payments Made amount to what you pay now, and save.",
+    "Zoho lists Partially Paid and Paid as statuses, so check the status on your own screen after each payment."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "What the statuses and journal tell you",
+    "items": [
+     {
+      "source": "Zoho help: Manage bills",
+      "date": "checked 27 Dec 2026",
+      "text": "Unpaid: no payment is recorded yet",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Manage bills",
+      "date": "checked 27 Dec 2026",
+      "text": "Partially Paid, then Paid",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Bills",
+      "date": "checked 27 Dec 2026",
+      "text": "Journal: Display Journal, or More > View Journal",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "Here are the payment statuses from Zoho's help page. Unpaid means no payment is recorded.",
+    "Partially Paid and Paid are the next two. Zoho also lists Void, for a bill that is no longer active, and I cover that in chapter four.",
+    "And to see the accounting, open the bill and click Display Journal, scrolling down, or use More, then View Journal."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Import many bills"
+   },
+   "lines": [
+    "Chapter 3. Import many bills at once."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "More",
+     "Import Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.4
+     },
+     {
+      "cue": 1,
+      "target": "More options",
+      "zoom": 2.2
+     },
+     {
+      "cue": 1,
+      "target": "Import Bills",
+      "zoom": 2.0,
+      "at": 0.6
+     },
+     {
+      "cue": 2,
+      "target": "Import Bills",
+      "zoom": 1.8
+     },
+     {
+      "cue": 3,
+      "target": "Create a Bill",
+      "zoom": 1.5
+     }
+    ]
+   },
+   "lines": [
+    "Back on the Bills list. When a supplier or an old system gives you a file, do not type every bill.",
+    "Click the More icon at the top, and choose Import Bills. On my empty list there is also an Import Bills link.",
+    "Choose your file. CSV, TSV and XLS work, up to one megabyte, and Zoho gives a sample file to copy.",
+    "Then click Next, Map Fields, Next, check the Preview, and click Import."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Import bills: the five steps",
+    "steps": [
+     [
+      "Bills > More icon",
+      "Import Bills"
+     ],
+     [
+      "Choose File",
+      "CSV, TSV, XLS, 1 MB"
+     ],
+     [
+      "Map Fields",
+      "Then Next"
+     ],
+     [
+      "Preview",
+      "Check the rows"
+     ],
+     [
+      "Import",
+      "Click it"
+     ]
+    ],
+    "footer": "Screenshot this board"
+   },
+   "lines": [
+    "Screenshot this board: More, Import Bills, Choose File, Map Fields, Preview, Import.",
+    "My habit is to try a few rows from Zoho's sample file first, before the real one."
+   ]
+  },
+  {
+   "id": "s08b",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "stack",
+      "text": "One bill: type it by hand"
+     },
+     {
+      "pose": "shrug",
+      "prop": "laptop",
+      "text": "A long list: import a file"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Test with a few rows first"
+     }
+    ]
+   },
+   "lines": [
+    "A quick rule of thumb, and it is mine, not Zoho's. One or two bills, type them on the New Bill form. A long list from a supplier or an old system, import it.",
+    "Importing saves you from typing the same fields again and again, and Map Fields lets you match your columns to Zoho's fields.",
+    "Whichever way you go, start with a few rows, check the Preview, and only then import the rest."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Bill limit per plan (Zoho US help page)",
+    "stats": [
+     {
+      "value": "10,000",
+      "label": "Professional",
+      "note": "Expenses + bills",
+      "color": "teal"
+     },
+     {
+      "value": "25,000",
+      "label": "Premium",
+      "note": "Expenses + bills",
+      "color": "amber"
+     },
+     {
+      "value": "100,000",
+      "label": "Elite and Ultimate",
+      "note": "Expenses + bills",
+      "color": "green"
+     }
+    ],
+    "footer": "Check your own region's page"
+   },
+   "lines": [
+    "One limit to know before a big import. Per Zoho's US help page, expenses and bills together are capped by plan.",
+    "Professional allows ten thousand, and Premium allows twenty five thousand.",
+    "Elite and Ultimate allow one hundred thousand. Your region's page may differ, so check yours."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Clone, void, delete"
+   },
+   "lines": [
+    "Chapter 4. Clone, void and delete."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Three time savers on a bill",
+    "items": [
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 27 Dec 2026",
+      "text": "Clone: More > Clone, review, save",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 27 Dec 2026",
+      "text": "Make Recurring: More > Make Recurring, review, save",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 27 Dec 2026",
+      "text": "Attach: 5 files, 5 MB each by drag and drop",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "First, a bill that looks like an old one. Open the Bills list, click More, then Clone. Review it and save.",
+    "A bill that comes every month? Choose More, then Make Recurring, review, and save.",
+    "To keep the paper with the bill, click the Attach icon on it. Pick a file from your computer, a cloud such as Google Drive, or the Documents folder. Drag and drop takes five files of five MB each."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Bill already has a payment",
+      "stamp": "HARD ONE",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Delete the payments first"
+     }
+    ]
+   },
+   "lines": [
+    "Now the hard one. Can you delete a bill that already has a payment? You recorded the wrong bill and paid it.",
+    "Zoho's help page says, for both Void and Delete, delete the applied credits and payments first. Then you can go on."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Void vs Delete",
+    "left": {
+     "title": "Void",
+     "items": [
+      "More > Void",
+      "Give a reason",
+      "Void it: no longer active"
+     ]
+    },
+    "right": {
+     "title": "Delete",
+     "items": [
+      "Open bill > More > Delete",
+      "Confirm",
+      "Credits, payments first"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Void first. Click More, then Void, give a reason, and click Void it. The bill is then no longer active.",
+    "Delete is the other way. Open the bill, click More, then Delete, and confirm.",
+    "Changed your mind about a void? Choose Convert to Draft and give a reason to reactivate it."
+   ]
+  },
+  {
+   "id": "s12b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Four slips to avoid (my list)",
+    "items": [
+     "My habits, not Zoho's rules",
+     "Saving as Draft, then forgetting it",
+     "A bill number that differs from the paper",
+     "Paying the wrong bill, then deleting at once",
+     "Skipping the status check after paying"
+    ]
+   },
+   "lines": [
+    "Before the checklist, four slips I would avoid. These come from my own habits, not from Zoho's pages.",
+    "One. Saving a bill as Draft and then forgetting it. A draft is not active, so open it when it is correct.",
+    "Two. A bill number that differs from the paper. Months later, nobody can match the two.",
+    "Three. Paying the wrong bill and trying to delete it at once. Remember, the payment goes first.",
+    "Four. Skipping the status check. After every payment, look at whether it says Partially Paid or Paid."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your bills checklist"
+   },
+   "lines": [
+    "Chapter 5. Your bills checklist."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho Books vendor bill checklist",
+    "items": [
+     "Purchases, Bills, New",
+     "Vendor, bill number, dates",
+     "Draft to check, Open to use",
+     "Record Payment: full or part",
+     "Import: CSV, TSV, XLS, 1 MB",
+     "Payments first, then void or delete"
+    ]
+   },
+   "lines": [
+    "One, go to Purchases, Bills, and click New.",
+    "Two, fill in the vendor, the bill number, and the dates or payment term.",
+    "Three, save as Draft while you check, and as Open when it is active.",
+    "Four, click Record Payment, and change the amount if you pay a part.",
+    "Five, import many bills from a CSV, TSV or XLS file, one megabyte at most.",
+    "Six, to void or delete a paid bill, remove the payments first. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Books bills",
+    "big": "Record. Pay.",
+    "sub": "Import. Clean up"
+   },
+   "lines": [
+    "That is a vendor bill in Zoho Books, from New to Paid.",
+    "If this cleared your doubt, subscribe, so you do not miss the next Zoho Books video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Bill Approval: Simple vs Multi-Level Setup",
+    "badge": "BOOKS",
+    "badge_sub": "Bill approval",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Do you pay your supplier bills in full, or in parts? Tell me, and I will answer.",
+    "Next, watch my Zoho Books bill approval video, where a bill needs a yes before it moves on.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}
