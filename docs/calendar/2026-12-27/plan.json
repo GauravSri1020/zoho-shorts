@@ -80,7 +80,7 @@
    "long": {
     "id": "zoho-books-create-first-invoice",
     "title": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)",
-    "status": "in production",
+    "status": "uploaded",
     "note": "step-by-step-tutorial, 9.0 min, 6 real-screen scenes",
     "publish_at": "2026-12-29T13:00:00Z",
     "script": "docs/longform/scripts/zoho-books-create-first-invoice.json",
