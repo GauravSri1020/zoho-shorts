@@ -1,5 +1,12 @@
 # Project history and current status
 
+## 29 Dec 2026 - daily brain run (backup branch backup-2026-12-29-daily-run, from main)
+- Fact-check 30 Dec / 31 Dec / 1 Jan (UAE e-invoicing dates, VAT return filing steps, Books UAE plans, transaction locking): unchanged -> checked 2026-12-29.
+  MoF e-invoicing page and help.zoho.com vat-return-filing path (old URL) returned 404; used Zoho AE e-invoicing page + Clyde & Co (Dec 2026) for the date.
+- Calendar long written: zoho-crm-workflow-rules-vs-blueprint (2 Jan, rapid-faq, 9.2 min) -> plan status script ready.
+- Daily-lane long: zoho-books-crm-integration-sync (mistakes-to-avoid, 8.5 min) -> queue/long. Validator only; no voice/plan render (stalls earlier).
+- doubts_bank +5. No new Flow specs: the weekly calendar Shorts replace them (week 3 Jan is planned by the Saturday planner, 2 Jan).
+
 ## 26 Dec 2026 - manual planner run (backup branch backup-2026-12-25-planner-run, from main)
 - Planned week 27 Dec - 2 Jan in docs/calendar/2026-12-27/: plan.json, PLAN.md, FLOW-CLIPS.md (14 hook clips = 336 Flow credits; the
   3 universal CTA clips already exist), 14 funnel Shorts in shorts/ (checked: keys, real-screen targets against index.yaml, word counts).

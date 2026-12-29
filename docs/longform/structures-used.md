@@ -53,3 +53,5 @@ date | type | id | structure | hook_type | title
 2026-12-31 | long | zoho-books-year-end-checklist | deadline-countdown | number | Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)
 2027-01-01 | long | uae-einvoicing-go-live-1-january | timeline-update | news | UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)
 2026-12-27 | long | zoho-books-bills-record-and-pay | case-story | result-first | How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026
+2026-12-29 | long | zoho-books-crm-integration-sync | mistakes-to-avoid | contrarian | Zoho Books + Zoho CRM Integration: What Syncs, Setup and 5 Mistakes (2026)
+2027-01-02 | long | zoho-crm-workflow-rules-vs-blueprint | rapid-faq | question | Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)

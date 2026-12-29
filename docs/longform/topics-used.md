@@ -67,3 +67,6 @@
 2026-12-27 | long (calendar) | uae-einvoicing-go-live-1-january | UAE E-Invoicing Goes Live 1 January 2027 (Zoho Books) | script ready for 1 Jan 18:30 IST (timeline-update, 9.2 min)
 2026-12-27 | long | zoho-books-bills-record-and-pay | How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026 | evergreen, queue/long (case-story, 7.6 min)
 2026-12-27 | fact-check | 29-30 Dec | Books invoice draft vs send, UAE VAT EmaraTax connect/mismatch/lock, Standard plan lists Direct VAT filing (AED 60/90): re-opened on official pages, unchanged, checked 2026-12-27
+2026-12-29 | long (calendar) | zoho-crm-workflow-rules-vs-blueprint | Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026) | script ready for 2 Jan 18:30 IST (rapid-faq, 9.2 min, 3 real-screen scenes; facts re-opened 29 Dec)
+2026-12-29 | long | zoho-books-crm-integration-sync | Zoho Books + Zoho CRM Integration: What Syncs, Setup and 5 Mistakes (2026) | evergreen, queue/long (mistakes-to-avoid, 8.5 min, 4 real-screen scenes)
+2026-12-29 | fact-check | 30 Dec - 1 Jan | UAE e-invoicing dates (Zoho AE page + Clyde & Co Dec 2026; MoF page 404 today), UAE VAT filing steps (lock = no unlock, mismatch AED 10,000), Books UAE plans (Direct VAT filing from Standard), transaction locking re-opened: unchanged, checked 2026-12-29

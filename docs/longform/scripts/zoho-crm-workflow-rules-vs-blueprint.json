@@ -1,0 +1,1065 @@
+{
+ "id": "zoho-crm-workflow-rules-vs-blueprint",
+ "title": "Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)",
+ "structure": "rapid-faq",
+ "hook_type": "question",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-crm-workflow-rules-vs-blueprint.md",
+ "intro_chapter": "Rule, Blueprint or Flow?",
+ "chapters": [
+  "Q1: Rule or Blueprint?",
+  "Q2: Which edition has Blueprint?",
+  "Q3: How many rules can I have?",
+  "Q4: Can a rule reach other apps?",
+  "Q5: Which one wins?",
+  "Verdict: what do you need?"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "twenty ninth of December",
+   "29 December"
+  ],
+  [
+   "twenty five hundred",
+   "2,500"
+  ],
+  [
+   "two thousand active",
+   "2,000 active"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "one hundred twenty five",
+   "125"
+  ],
+  [
+   "one hundred fifty",
+   "150"
+  ],
+  [
+   "seventy five",
+   "75"
+  ],
+  [
+   "Question one",
+   "Question 1"
+  ],
+  [
+   "Question two",
+   "Question 2"
+  ],
+  [
+   "Question three",
+   "Question 3"
+  ],
+  [
+   "Question four",
+   "Question 4"
+  ],
+  [
+   "Question five",
+   "Question 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO CRM",
+  "l1": "RULE vs",
+  "l2": "BLUEPRINT",
+  "l3": "PICK ONE?",
+  "pill": "+ FLOW",
+  "pose": "point_up",
+  "accent": "#e42527"
+ },
+ "tags": [
+  "Zoho CRM workflow rules vs Blueprint",
+  "Zoho CRM Blueprint",
+  "Zoho CRM Blueprint edition",
+  "Zoho CRM workflow rules",
+  "Zoho Flow Zoho CRM",
+  "Zoho CRM automation",
+  "Zoho CRM Blueprint vs workflow",
+  "Zoho CRM Professional Blueprint",
+  "Zoho CRM execution order",
+  "Zoho CRM tutorial 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM: edition comparison",
+   "url": "https://www.zoho.com/crm/comparison.html"
+  },
+  {
+   "name": "Zoho Help: Blueprint FAQ",
+   "url": "https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint"
+  },
+  {
+   "name": "Zoho Help: Design a Blueprint",
+   "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/blueprint/articles/design-a-blueprint"
+  },
+  {
+   "name": "Zoho Help: Configuring Workflow Rules",
+   "url": "https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules"
+  },
+  {
+   "name": "Zoho announcement: Actions by Zoho Flow",
+   "url": "https://help.zoho.com/portal/en/community/topic/easy-automation-across-apps-from-within-your-crm-30-10-2023"
+  },
+  {
+   "name": "Zoho Flow help: Zoho CRM",
+   "url": "https://help.zoho.com/portal/en/kb/flow/user-guide/app-specific-documentation/articles/zoho-crm-help"
+  }
+ ],
+ "description": "Zoho CRM workflow rules vs Blueprint vs Zoho Flow (2026): five real questions answered fast. What is the difference, which edition has Blueprint (Professional onwards), how many workflow rules you can have, how a rule reaches other apps, and the order Zoho runs them in, including the one rule that can override a Blueprint. Real Zoho CRM screens are used for Workflow Rules; the Blueprint and Flow parts are shown as boards, no screens. No prices are quoted.\n\nChapters\n{chapters}\n\nSources (checked 29 Dec 2026)\n- Zoho CRM edition comparison: https://www.zoho.com/crm/comparison.html\n- Zoho Help, Blueprint FAQ: https://help.zoho.com/portal/en/kb/crm-nextgen/faqs/blueprint/articles/nextgen-faqs-blueprint\n- Zoho Help, Design a Blueprint: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/blueprint/articles/design-a-blueprint\n- Zoho Help, Configuring Workflow Rules: https://help.zoho.com/portal/en/kb/crm/automate-business-processes/workflows/articles/configuring-workflow-rules\n- Zoho announcement, Actions by Zoho Flow in CRM workflow rules: https://help.zoho.com/portal/en/community/topic/easy-automation-across-apps-from-within-your-crm-30-10-2023\n- Zoho Flow help, Zoho CRM: https://help.zoho.com/portal/en/kb/flow/user-guide/app-specific-documentation/articles/zoho-crm-help\n\nNot verified, so not covered: which Zoho Flow plan you need, and Free-edition condition limits. Limits shown are from the global comparison page and can differ by region: confirm each on your own account and ask your admin or Zoho partner before changing production settings.\nNeed help setting up Zoho CRM automation? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich Zoho CRM edition are you on, and which automation do you use? Tell me in the comments.\n\n#ZohoCRM #ZohoCRMBlueprint #WorkflowRules #ZohoFlow #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "shrug",
+      "prop": "laptop",
+      "text": "Rule, Blueprint or Flow?",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "3",
+      "label": "tools that all say automation",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "Pro",
+      "label": "edition where Blueprint starts",
+      "color": "teal"
+     },
+     {
+      "t": "title",
+      "title": "Zoho CRM Automation",
+      "sub": "Workflow Rules vs Blueprint vs Flow",
+      "chips": [
+       "Editions",
+       "Limits",
+       "Order",
+       "Verdict"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Zoho CRM has workflow rules, Blueprint and Zoho Flow, and Blueprint is the one built to make your team follow your process step by step, but it is not in every edition.",
+    "I re-opened Zoho's official pages on the twenty ninth of December, twenty twenty six, to check the editions, the limits and the order these tools run in.",
+    "One of them can override the other. Most people guess wrong, and I will give you the answer in question five.",
+    "So here are five real questions, answered fast, so you can pick the right automation for your Zoho CRM."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where these facts come from",
+    "items": [
+     {
+      "source": "Zoho CRM: edition comparison",
+      "date": "29 Dec 2026",
+      "text": "Limits per edition",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Blueprint FAQ + design guide",
+      "date": "29 Dec 2026",
+      "text": "Editions, states, transitions",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho help: workflow rules + Zoho Flow",
+      "date": "29 Dec 2026",
+      "text": "Triggers, actions, order, Flow",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact comes from Zoho's own pages: the CRM edition comparison page, the Blueprint FAQ and design guide, and the help article on configuring workflow rules.",
+    "For Zoho Flow I used Zoho's help page for the CRM integration and Zoho's announcement of the Actions by Zoho Flow feature.",
+    "I quote no prices, because they change by region. Check your own pricing page.",
+    "One honest note. The only real Zoho screen I show is the Workflow Rules list. The Blueprint and Flow parts are boards, because I have no screens of them in this video."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Q1: Rule or Blueprint?"
+   },
+   "lines": [
+    "Chapter one. Question one. Q1: Rule or Blueprint?."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Workflow rule vs Blueprint",
+    "left": {
+     "title": "Workflow rule",
+     "items": [
+      "Reacts to an event",
+      "Created, edited, date, score, note",
+      "Email, task, field update"
+     ]
+    },
+    "right": {
+     "title": "Blueprint",
+     "items": [
+      "Maps your process",
+      "States and transitions",
+      "Users click each step"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Question one. What is the difference? A workflow rule reacts. Something happens to a record, it is created or edited, a date arrives, a score changes or a note is added, and the rule fires its actions.",
+    "Blueprint is different. It maps your business process as states and transitions, and your team moves a record forward by clicking each transition.",
+    "So a rule answers what should happen when something changes, and Blueprint answers which steps a record must go through."
+   ]
+  },
+  {
+   "id": "s03b",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "What a workflow rule can do",
+    "items": [
+     "Instant: email, task, field update",
+     "Also: meetings, calls, tags",
+     "Webhooks and custom functions",
+     "Create record: Professional and up",
+     "Scheduled actions: max 5 per rule"
+    ]
+   },
+   "lines": [
+    "Let me make the rule side concrete. When the trigger happens, a workflow rule can run instant actions: email notifications, tasks, field updates, webhooks and custom functions.",
+    "Zoho's article also lists meetings, calls, tags and Zia agents.",
+    "Creating a record from a rule is only for Professional and above.",
+    "You can also schedule actions for later, such as an email, a task or a field update, with a maximum of five scheduled actions per rule.",
+    "Remember this. Every one of these fires because an event or a date happened. Nothing here walks a person through the next step."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Setup",
+     "Automation",
+     "Workflow Rules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/workflow_rules",
+      "target": "Create Rule",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Status",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Execute On",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Actions",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Here is the real screen for workflow rules. Open Setup, then Automation, then Workflow Rules, and the Create Rule button starts a new one.",
+    "Each rule in the list has a Status switch, so you can see what is on and what is off.",
+    "The Execute On column is where you see when the rule runs.",
+    "And the Actions column shows what it does, such as an email notification, a task or a field update."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Designing a Blueprint",
+    "steps": [
+     [
+      "Setup > Process Management > Blueprint",
+      "Open it"
+     ],
+     [
+      "+ Create Blueprint",
+      "Module, layout, field"
+     ],
+     [
+      "Blueprint Editor",
+      "Add and connect states"
+     ],
+     [
+      "Transitions",
+      "Before, During, After"
+     ]
+    ],
+    "footer": "Board only, no Blueprint screen. Zoho help, checked 29 Dec 2026"
+   },
+   "lines": [
+    "No Blueprint screen here, so this is a board. You open Setup, Process Management, then Blueprint.",
+    "Click Create Blueprint and pick the module, the layout and the field the process follows. Each state is a value of that field.",
+    "In the editor you add the states and connect them. Every connection is a transition, and it shows up as a button on the record.",
+    "For each transition you set three things. Before, who can click it. During, what they must fill in. And After, what happens automatically."
+   ]
+  },
+  {
+   "id": "s04b",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Start state = None value of your field",
+      "stamp": "START",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Before: who can click, and when it shows"
+     },
+     {
+      "pose": "type",
+      "prop": "laptop",
+      "text": "During: fields, checklists, tags to complete",
+      "stamp": "MANDATORY",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "cheer",
+      "prop": "envelope",
+      "text": "After: email alert, task, field update, webhook"
+     }
+    ]
+   },
+   "lines": [
+    "Let me slow down on those three settings. The first state, Start, matches the None value of your picklist field.",
+    "Before decides who can execute the transition and what must be true for the button to appear. With no criteria, it appears straight away.",
+    "During is what the person must complete: fields with optional validation, checklists, messages, tags and more. Items are mandatory by default, but you can make them optional.",
+    "After is the automatic part: email alerts, tasks, field updates or webhooks that run once the transition is done."
+   ]
+  },
+  {
+   "id": "s04c",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Example: deal stages as a Blueprint",
+    "steps": [
+     [
+      "Qualification",
+      "Start"
+     ],
+     [
+      "Proposal",
+      "Transition 1"
+     ],
+     [
+      "Negotiation",
+      "Transition 2"
+     ],
+     [
+      "Won",
+      "Transition 3"
+     ],
+     [
+      "Lost",
+      "Common transition"
+     ]
+    ],
+    "footer": "My own example, not from Zoho"
+   },
+   "lines": [
+    "Here is an example I made up, not from Zoho, to picture it. A deal moves from Qualification to Proposal, then Negotiation, then Won.",
+    "Each arrow is a transition. At Proposal, the During step could ask for an amount or an attached quote before the button completes.",
+    "And Lost can be a common transition, available in every stage. That is a process, and a process is what Blueprint is built to hold."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Q2: Which edition has Blueprint?"
+   },
+   "lines": [
+    "Chapter two. Question two. Q2: Which edition has Blueprint?."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Blueprints per edition",
+    "stats": [
+     {
+      "value": "3",
+      "label": "Professional",
+      "note": "Comparison page, 29 Dec 2026",
+      "color": "teal"
+     },
+     {
+      "value": "50",
+      "label": "Enterprise",
+      "note": "Comparison page, 29 Dec 2026",
+      "color": "amber"
+     },
+     {
+      "value": "100",
+      "label": "Ultimate",
+      "note": "Comparison page, 29 Dec 2026",
+      "color": "coral"
+     }
+    ],
+    "footer": "Free and Standard: not available"
+   },
+   "lines": [
+    "Which edition has Blueprint? Zoho's FAQ says it is available from the Professional Edition onwards, so Free and Standard have none.",
+    "Professional allows three Blueprints, and Enterprise allows fifty.",
+    "Ultimate allows one hundred, per the comparison page I opened on the twenty ninth of December."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Professional: 10 transitions, 2 common",
+      "stamp": "10 / 2",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "stack",
+      "text": "Enterprise: 100 transitions, 10 common",
+      "stamp": "100 / 10",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "cheer",
+      "prop": "chart_up",
+      "text": "Ultimate: 300 transitions, 25 common",
+      "stamp": "300 / 25",
+      "stamp_color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Each Blueprint also has a transition cap. Professional gets ten, with two common transitions.",
+    "Enterprise gets one hundred, with ten common ones, and Ultimate gets three hundred, with twenty five.",
+    "A common transition shows in every state, so it suits something like a lost deal that can happen at any point. Limits can differ by region, so check your own comparison page."
+   ]
+  },
+  {
+   "id": "s06b",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "dates",
+    "title": "What unlocks where",
+    "items": [
+     {
+      "date": "Free",
+      "label": "Workflow rules, 5 tasks per action"
+     },
+     {
+      "date": "Standard",
+      "label": "Webhooks in a rule"
+     },
+     {
+      "date": "Professional",
+      "label": "Blueprint, create record",
+      "big": true
+     },
+     {
+      "date": "Enterprise",
+      "label": "Custom functions, Actions by Zoho Flow"
+     }
+    ]
+   },
+   "lines": [
+    "A quick map of what unlocks where. Free already has workflow rules, with up to five tasks per action.",
+    "Standard adds webhooks in a rule.",
+    "Professional adds Blueprint and the create record action.",
+    "Enterprise adds custom functions and, per Zoho's announcement, Actions by Zoho Flow. Ultimate raises the limits on all of it."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Q3: How many rules can I have?"
+   },
+   "lines": [
+    "Chapter three. Question three. Q3: How many rules can I have?."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "dates",
+    "title": "Workflow rules per module",
+    "items": [
+     {
+      "date": "Free",
+      "label": "10 rules, 5 active"
+     },
+     {
+      "date": "Standard",
+      "label": "30 rules, 15 active"
+     },
+     {
+      "date": "Professional",
+      "label": "80 rules, 40 active",
+      "big": true
+     },
+     {
+      "date": "Enterprise / Ultimate",
+      "label": "125 (75 active) / 150 (100 active)"
+     }
+    ]
+   },
+   "lines": [
+    "How many workflow rules can you have? Every edition has them, even Free. Free gets ten per module, with five active.",
+    "Standard gets thirty, with fifteen active.",
+    "Professional gets eighty, with forty active.",
+    "Enterprise gets one hundred twenty five with seventy five active, and Ultimate one hundred fifty with one hundred active."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Org-wide cap and conditions",
+    "stats": [
+     {
+      "value": "2,500",
+      "label": "rules per organisation, 2,000 active",
+      "note": "All editions",
+      "color": "teal"
+     },
+     {
+      "value": "5",
+      "label": "conditions per rule",
+      "note": "Standard and Professional",
+      "color": "amber"
+     },
+     {
+      "value": "10",
+      "label": "conditions per rule",
+      "note": "Enterprise and Ultimate",
+      "color": "coral"
+     }
+    ],
+    "footer": "Free: no number listed, so none quoted"
+   },
+   "lines": [
+    "Across your whole organisation the cap is twenty five hundred rules, with two thousand active, in every edition.",
+    "Each rule can check five conditions in Standard and Professional.",
+    "Enterprise and Ultimate raise that to ten. Free does not list a number, so I will not guess one."
+   ]
+  },
+  {
+   "id": "s08b",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Two more limits that catch people",
+    "stats": [
+     {
+      "value": "5",
+      "label": "tasks per action",
+      "note": "Comparison page",
+      "color": "teal"
+     },
+     {
+      "value": "5",
+      "label": "scheduled actions per rule",
+      "note": "Zoho help",
+      "color": "amber"
+     }
+    ],
+    "footer": "Limits from Zoho pages, 29 Dec 2026"
+   },
+   "lines": [
+    "Two more limits that catch people. Tasks are capped at five per action.",
+    "And scheduled actions are capped at five per rule.",
+    "If you need more, think about splitting the logic into two rules, but watch your active rule count. That one is my advice, not Zoho's."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Setup",
+     "Automation",
+     "Workflow Rules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/workflow_rules",
+      "target": "Workflow Rules",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Status",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Big Deal Rule",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Want to see where you stand? Open Setup, Automation, Workflow Rules and look at the list.",
+    "The Status switch shows which rules are active, and active is the number your edition limits per module.",
+    "Switch off a rule you no longer need, like this sample Big Deal Rule, before you build a new one."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Q4: Can a rule reach other apps?"
+   },
+   "lines": [
+    "Chapter four. Question four. Q4: Can a rule reach other apps?."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Rule talks to another app",
+    "steps": [
+     [
+      "Workflow rule",
+      "Condition met"
+     ],
+     [
+      "Action by Zoho Flow",
+      "One per condition"
+     ],
+     [
+      "Zoho Flow",
+      "Runs the other app"
+     ]
+    ],
+    "footer": "Zoho's announcement: Enterprise and above, not in sandbox"
+   },
+   "lines": [
+    "Question four, and here is the part most guides skip. Can a workflow rule talk to other apps?",
+    "Inside a rule, Zoho added Actions by Zoho Flow. Zoho's announcement says it is for Enterprise and above, with one action per condition, and not in sandbox.",
+    "That is how a rule can add actions in other apps without you building a custom integration."
+   ]
+  },
+  {
+   "id": "s09b",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "What Zoho Flow does with CRM",
+    "items": [
+     "Trigger: new or updated entry",
+     "Trigger: new lead, contact, deal update",
+     "Actions: create, update, fetch records",
+     "Add a note, send an email template",
+     "Convert a lead to a contact"
+    ]
+   },
+   "lines": [
+    "What can Zoho Flow actually do with CRM? Triggers first: a new or updated module entry.",
+    "Also a new lead, a new contact or an updated deal.",
+    "Actions: create, update or fetch records.",
+    "It can also add a note or send an email template.",
+    "And convert a lead to a contact. Zoho lists more, and I only use what its page shows."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "phone",
+      "text": "Flow starts from a CRM trigger",
+      "stamp": "NEW / UPDATED",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Imported records and custom function updates: no start",
+      "stamp": "CATCH",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "server",
+      "text": "Webhooks: Standard up. Custom functions: Enterprise, Ultimate"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Which Flow plan you need: not verified",
+      "stamp": "NOT VERIFIED",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Or you start in Zoho Flow itself. A CRM trigger, like a new lead or an updated deal, starts the flow, and it can create, update or fetch records.",
+    "One catch from Zoho's Flow page: a CRM trigger will not start your flow for imported records, or for updates made by CRM custom functions.",
+    "Without Flow, a rule can still call outside with webhooks from Standard upward, and custom functions in Enterprise and Ultimate only.",
+    "Which Zoho Flow plan you need, I could not verify, so check Flow's own page. And no Flow screen is shown here."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Q5: Which one wins?"
+   },
+   "lines": [
+    "Chapter five. Question five. Q5: Which one wins?."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Order Zoho runs automation",
+    "steps": [
+     [
+      "Assignment rule",
+      "1st"
+     ],
+     [
+      "Review, Scoring",
+      "2nd, 3rd"
+     ],
+     [
+      "Workflow rule",
+      "4th"
+     ],
+     [
+      "Approval process",
+      "5th"
+     ],
+     [
+      "Blueprint",
+      "6th, then scoring, CommandCenter"
+     ]
+    ],
+    "footer": "Zoho help: configuring workflow rules"
+   },
+   "lines": [
+    "Last question, the hard one. Can workflow rules and Blueprint run together, and which one wins?",
+    "They run together, in a set order. Assignment rules first, then the review process and scoring rules.",
+    "Then your workflow rules run, and then the approval process.",
+    "Blueprint comes after those, followed by scoring rules again, and then CommandCenter."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Only Workflow can override a Blueprint action",
+      "stamp": "RULE WINS",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "gov",
+      "text": "Approvals and assignment rules cannot"
+     },
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Status field locked while in Blueprint",
+      "stamp": "LOCKED",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "cheer",
+      "prop": "laptop",
+      "text": "Exit: Roll Back common transition"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the loop I opened. Zoho's Blueprint FAQ says, quote, other than Workflow, no other automation tool can override any action of Blueprint.",
+    "So approvals and assignment rules cannot undo a Blueprint, but a workflow rule can.",
+    "One more trap. The status field under a Blueprint is not editable while the record is in it.",
+    "Zoho's suggested exit is a Roll Back common transition, which takes the record out, so the field becomes editable."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Setup",
+     "Automation",
+     "Workflow Rules"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/workflow_rules",
+      "target": "Create Rule",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Execute On",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Status",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "To add a rule that works beside a Blueprint, start here and click Create Rule.",
+    "Choose when it executes, then add its actions.",
+    "My advice, not Zoho's rule: keep the Status off until you have tested it on a sample record."
+   ]
+  },
+  {
+   "id": "s12b",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Three example businesses",
+      "stamp": "MY EXAMPLES",
+      "stamp_color": "mute"
+     },
+     {
+      "pose": "stand",
+      "prop": "office",
+      "text": "Small firm on Standard: rules only",
+      "stamp": "RULES",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "chart_up",
+      "text": "Sales team on Professional: Blueprint + rules",
+      "stamp": "BOTH",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "present",
+      "prop": "server",
+      "text": "Enterprise needing another system: Flow action",
+      "stamp": "FLOW",
+      "stamp_color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Let me make that concrete with three example businesses. These are my examples, not Zoho's.",
+    "First, a small company on Standard. It has workflow rules, so it automates reminders and field updates. Blueprint is not there, so it plans its stages around rules.",
+    "Second, a sales team on Professional. It can add Blueprint for its deal stages, and keep rules for follow up emails and tasks.",
+    "Third, a company on Enterprise that must update another system when a deal changes. It can look at Actions by Zoho Flow inside a rule."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Verdict: what do you need?"
+   },
+   "lines": [
+    "Chapter six. The verdict. Verdict: what do you need?."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Which one do you need?",
+    "items": [
+     "Event happens, then act: workflow rule, all editions",
+     "Fixed stages, required details: Blueprint, Professional up",
+     "Other apps: Flow, Enterprise up inside a rule",
+     "Free or Standard: rules only",
+     "Together: rule first, then Blueprint"
+    ]
+   },
+   "lines": [
+    "Here is the verdict. If you want emails, tasks or field updates when a record changes, use a workflow rule. It is in every edition.",
+    "If you want your team to follow fixed sales stages and fill in required details, use Blueprint, from Professional.",
+    "If the action must happen in another app, look at Actions by Zoho Flow in Enterprise and above, or a flow with a CRM trigger.",
+    "On Free or Standard you build with rules only, so plan your stages around them.",
+    "And you can use both together, because Zoho runs the rule first and Blueprint after."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho CRM automation",
+    "big": "React. Guide. Connect.",
+    "sub": "Rule, Blueprint, Flow"
+   },
+   "lines": [
+    "Rules react, Blueprint guides, and Flow connects. That is the whole picture.",
+    "If this saved you some trial and error, subscribe for more Zoho CRM how tos."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM WhatsApp Automation: Send Approved Templates from Workflow Rules (2026)",
+    "badge": "CRM",
+    "badge_sub": "Workflow rules",
+    "note": "Check Zoho's pages for your edition and region"
+   },
+   "lines": [
+    "Here is my question for you. Which Zoho CRM edition are you on, and which of these three automations do you use today? Tell me in the comments.",
+    "Next, watch my video on sending approved WhatsApp templates from workflow rules.",
+    "Menus and limits can differ by edition and region, so confirm on your own account, and ask your Zoho partner before changing production. See you in the next one."
+   ]
+  }
+ ]
+}

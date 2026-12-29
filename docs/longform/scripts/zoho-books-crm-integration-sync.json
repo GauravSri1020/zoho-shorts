@@ -1,0 +1,1000 @@
+{
+ "id": "zoho-books-crm-integration-sync",
+ "title": "Zoho Books + Zoho CRM Integration: What Syncs, Setup and 5 Mistakes (2026)",
+ "structure": "mistakes-to-avoid",
+ "hook_type": "contrarian",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-crm-integration-sync.md",
+ "intro_chapter": "The answer in 15 seconds",
+ "chapters": [
+  "Connect in five clicks",
+  "What syncs and what does not",
+  "Mistakes one and two: invoices",
+  "Mistakes three and four: duplicates and timing",
+  "Deals to invoices, and mistake five"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "twenty ninth of December",
+   "29 December"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Mistake one",
+   "Mistake 1"
+  ],
+  [
+   "Mistake two",
+   "Mistake 2"
+  ],
+  [
+   "Mistake three",
+   "Mistake 3"
+  ],
+  [
+   "Mistake four",
+   "Mistake 4"
+  ],
+  [
+   "Mistake five",
+   "Mistake 5"
+  ],
+  [
+   "two hours",
+   "2 hours"
+  ]
+ ],
+ "thumb": {
+  "chip": "BOOKS + CRM",
+  "l1": "WHAT",
+  "l2": "SYNCS?",
+  "l3": "5 MISTAKES",
+  "pill": "SETUP 2026",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "Zoho Books Zoho CRM integration",
+  "Zoho Books CRM sync",
+  "Zoho CRM Zoho Books invoices",
+  "sync customers Zoho Books CRM",
+  "Zoho Finance module CRM",
+  "Zoho Books connect Zoho CRM",
+  "Zoho CRM invoice not syncing",
+  "Zoho Books duplicate customers CRM",
+  "Zoho integration tutorial 2026"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Zoho CRM integration",
+   "url": "https://www.zoho.com/books/help/integrations/crm-integration.html"
+  },
+  {
+   "name": "Zoho Books help: Zoho Books integration in Zoho CRM",
+   "url": "https://www.zoho.com/en-ng/books/help/integrations/crm-books-integration.html"
+  }
+ ],
+ "description": "Zoho Books and Zoho CRM integration, checked against Zoho's help pages: how to connect (Settings > Zoho Apps > Connect), what syncs (Customers, Vendors, Items), why invoices do not sync until you enable transaction modules, the Zoho Finance module, duplicate handling (Clone, Overwrite, Skip), sync timing (every two hours, transactions instantly), deal-stage automation, and what Disable and Delete integration remove. Books screens use sample data.\n\nChapters\n{chapters}\n\nSources (checked 29 Dec 2026)\n- Zoho Books help: Zoho CRM integration: https://www.zoho.com/books/help/integrations/crm-integration.html\n- Zoho Books help: Zoho Books integration in Zoho CRM: https://www.zoho.com/en-ng/books/help/integrations/crm-books-integration.html\n\nScreens are from a sample India organization that is not connected to a CRM; menu labels differ by region, version and plan. The CRM-side steps are shown as boards. Edition requirements are not covered because the help pages I opened do not state any: check your plans. The advice to start with Skip, and to let CRM be the source for synced customers, is mine, not Zoho's. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich mistake did you make first with Books and CRM: invoices that did not sync, or duplicate customers? Tell me in the comments.\n\n#ZohoBooks #ZohoCRM #ZohoIntegration #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Connect Zoho CRM to Zoho Books",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "3 modules",
+      "label": "customers, vendors, items",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "2 hours",
+      "label": "until new records sync",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books + Zoho CRM Sync",
+      "sub": "Real screens, sample data",
+      "chips": [
+       "Connect",
+       "What syncs",
+       "5 mistakes",
+       "Deals to invoices"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "To connect Zoho CRM to Zoho Books, open Settings in Books, click Zoho Apps, and click Connect next to Zoho CRM.",
+    "But connecting syncs only customers, vendors and items. Invoices do not sync until you switch on one more thing, and even then only invoices made in the right CRM module.",
+    "This is what Zoho's help pages say, checked on the twenty ninth of December, twenty twenty six.",
+    "I walk through five mistakes. The fifth one deletes data, so stay for it."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Sales lives in CRM, money in Books",
+      "stamp": "TWO APPS",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Same customer typed twice"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Screens: sample India org"
+     }
+    ]
+   },
+   "lines": [
+    "Picture a small business. The sales team works in Zoho CRM, and finance works in Zoho Books. So the same customer gets typed twice, once in each app.",
+    "The integration is Zoho's fix for that. One place to see customer and accounting data, and quotes and invoices without switching apps.",
+    "My Books screens come from a sample India organization, and menu names can differ by region and plan. The CRM side I show as boards, not screens."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Connect in five clicks"
+   },
+   "lines": [
+    "Chapter 1. Connect in five clicks."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Before you connect",
+    "items": [
+     "Same base currency if CRM is multi-currency",
+     "Setup shares org name, email, country",
+     "It also shares all Books users' details",
+     "Default setup is a two-way sync",
+     "Several Books orgs to one CRM org: one-way only"
+    ]
+   },
+   "lines": [
+    "First, five things to know before you click anything.",
+    "If multi-currency is on in Zoho CRM, the CRM base currency must match the Books base currency.",
+    "During setup, Zoho shares your organization name, email address and country, and the details of all your Books users.",
+    "The default setup is a two-way sync.",
+    "You can also connect several Books organizations to one CRM organization, but only as a one-way sync, from CRM to Books."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Settings",
+     "Integrations",
+     "Zoho Apps"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/integrations",
+      "target": "Zoho Apps (sidebar)",
+      "zoom": 1.5
+     },
+     {
+      "cue": 1,
+      "target": "Zoho CRM Connect",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Zoho CRM Connect",
+      "zoom": 1.7,
+      "at": 0.5
+     }
+    ]
+   },
+   "lines": [
+    "Here is the screen, in Zoho Books settings. Under Integrations, you pick Zoho Apps.",
+    "The list shows your Zoho apps, and each one has a blue Connect button. For us, it is the one next to Zoho CRM.",
+    "Click it, and the Connect to Zoho CRM page opens. Click Select Organization, pick your CRM organization in the pop-up, and click Save."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Connect Books to Zoho CRM",
+    "steps": [
+     [
+      "1. Settings",
+      "Top right in Books"
+     ],
+     [
+      "2. Zoho Apps",
+      "Under Integrations"
+     ],
+     [
+      "3. Connect",
+      "Next to Zoho CRM"
+     ],
+     [
+      "4. Select Organization",
+      "Pick it in the pop-up"
+     ],
+     [
+      "5. Save",
+      "Two-way sync by default"
+     ]
+    ],
+    "footer": "Screenshot this board"
+   },
+   "lines": [
+    "Screenshot this board. Settings, Zoho Apps, Connect next to Zoho CRM, Select Organization, and Save.",
+    "That is the whole connection. Nothing has moved yet, though. Now you choose what to sync."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "What syncs and what does not"
+   },
+   "lines": [
+    "Chapter 2. What syncs and what does not."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "compare",
+    "title": "Syncs at setup vs does not",
+    "left": {
+     "title": "Configure Module to be Synced",
+     "items": [
+      "Customers",
+      "Vendors",
+      "Items (CRM Products)"
+     ]
+    },
+    "right": {
+     "title": "Transaction modules",
+     "items": [
+      "Quotes, Invoices",
+      "Sales Orders, Purchase Orders",
+      "Off until you enable them"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Go to Settings, Zoho Apps, Show Details next to Zoho CRM, and choose Configure Module to be Synced. The modules you can sync are Customers, Vendors and Items. Items in Books match Products in CRM.",
+    "The transaction modules, quotes, invoices, sales orders and purchase orders, are not synced during the integration. That is the big surprise.",
+    "Keep that split in mind: people and products first, transactions second."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Sales",
+     "Customers"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/customers_list",
+      "target": "Customers (sidebar)",
+      "zoom": 1.5
+     },
+     {
+      "cue": 1,
+      "target": "Customers (sidebar)",
+      "zoom": 2.0,
+      "at": 0.5
+     },
+     {
+      "cue": 2,
+      "target": "Import File",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "After a sync, your CRM customers live here, under Sales, Customers.",
+    "Open the All Customers filter, and pick CRM Customers to see only the ones that came from Zoho CRM. My sample list is empty, so I show you where it lives.",
+    "You could also import a file here. My habit, not Zoho's rule, is to let CRM be the source for synced customers, so you do not create duplicates by hand."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Customer sync: five choices",
+    "steps": [
+     [
+      "Source module",
+      "Accounts, Contacts, or both"
+     ],
+     [
+      "Sync extent",
+      "Fetch from CRM or both ways"
+     ],
+     [
+      "Duplicates",
+      "Clone, Overwrite or Skip"
+     ],
+     [
+      "View",
+      "Sync one CRM view"
+     ],
+     [
+      "Field mapping",
+      "Then Save and Sync"
+     ]
+    ],
+    "footer": "Configure Now, under Customers"
+   },
+   "lines": [
+    "Under Configure Now for Customers, you make five choices. First, the source module. Accounts become Books customers of type Business. Contacts become Individual customers. Or take accounts together with their contacts.",
+    "Second, sync extent. Fetch from CRM brings records one way into Books. Sync both ways fetches first, then goes back and forth.",
+    "Third, duplicates. We come back to this one.",
+    "Fourth, you can sync one specific CRM view instead of everything.",
+    "Fifth, field mapping. Some fields map by themselves, and for the rest you map them yourself or create custom fields in Books. Then click Save and Sync, or Save and Sync Later."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Mistakes one and two: invoices"
+   },
+   "lines": [
+    "Chapter 3. Mistakes one and two: invoices."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Connected, but no invoices",
+      "stamp": "MISTAKE 1",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Sync Transaction Modules: Enable"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part most people skip. Mistake one: you connect, wait, and your invoices never show up.",
+    "Transactions have their own switch. Go to Settings, Zoho Apps, Show Details next to Zoho CRM, then Sync Transaction Modules, and click Enable."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "What Enable gives you",
+    "items": [
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Books quotes, invoices, sales orders, purchase orders open in CRM's Zoho Finance module",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Only transactions created in the Zoho Finance module sync to Books",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "CRM Record Owner becomes the Books Salesperson",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "After Enable, quotes, invoices, sales orders and purchase orders from Books become available in the Zoho Finance module inside CRM.",
+    "And here is the rule. Only transactions created in that Zoho Finance module sync to Books.",
+    "Also, the CRM Record Owner becomes the Books Salesperson, so the owner follows the deal."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Invoice made in CRM's own module",
+      "stamp": "MISTAKE 2",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "shrug",
+      "prop": "stack",
+      "text": "Two separate sets of invoices"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake two. Zoho CRM has its own Invoices, Quotes, Sales Orders and Purchase Orders modules. People create an invoice there, and nothing reaches Books.",
+    "Zoho's help warns that these native modules do not sync with the Zoho Finance module, so using both gives you two separate sets of transactions."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Where to create the invoice in CRM",
+    "left": {
+     "title": "Zoho Finance module",
+     "items": [
+      "Form comes from Zoho Books",
+      "Syncs to Books instantly",
+      "Use this one"
+     ]
+    },
+    "right": {
+     "title": "CRM's own Invoices",
+     "items": [
+      "Does not sync directly",
+      "Makes a second set",
+      "Custom function is the workaround"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Side by side. The Zoho Finance module takes its form from Zoho Books, and what you save there syncs to Books instantly.",
+    "The CRM native Invoices module does not sync directly. Zoho says a custom function can bridge it, and Zoho CRM support can help you set one up.",
+    "So pick the Finance module, and tell your sales team the same."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Create an invoice from CRM",
+    "steps": [
+     [
+      "Zoho Finance module",
+      "Top of the CRM page"
+     ],
+     [
+      "Pick Invoices",
+      "In the dropdown"
+     ],
+     [
+      "Create Invoice",
+      "Top right"
+     ],
+     [
+      "Fill in details",
+      "Customer, items"
+     ],
+     [
+      "Save and Send",
+      "Or Save for later"
+     ]
+    ],
+    "footer": "Or: open an Account > Overview > Invoices > New"
+   },
+   "lines": [
+    "Here is the route in CRM. Open the Zoho Finance module at the top of the page, and pick Invoices in the dropdown.",
+    "Click Create Invoice at the top right.",
+    "Fill in the details, then click Save and Send, or Save to send later.",
+    "There is a shortcut too. Open an Account, go to the Overview tab, find Invoices, and click New."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Customer Name",
+      "zoom": 2.2,
+      "at": 0.5
+     },
+     {
+      "cue": 2,
+      "target": "Save as Draft",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Now the Books side. On a New Invoice, the Customer Name field is where a CRM account may be missing, because it was not fetched yet.",
+    "Click the Advanced Customer Search icon in that field, and choose Zoho CRM at the top of the pop-up. Type the account name and click Search. Select it, and it is imported as a Books customer.",
+    "Then you finish the invoice as usual. My sample organization is not connected, so this is the form, with Zoho's steps read over it."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Invoices (sidebar)",
+      "zoom": 1.5
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 2.0
+     }
+    ]
+   },
+   "lines": [
+    "Finance then works from Sales, Invoices as usual, because transactions made in the Finance module sync to Books instantly. My sample list is empty.",
+    "You can also link a deal to a Books transaction. On an invoice, use the Associate Potential field, and the deal must already be linked to the right account in CRM."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Mistakes three and four: duplicates and timing"
+   },
+   "lines": [
+    "Chapter 4. Mistakes three and four: duplicates and timing."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "stack",
+      "text": "Same customer in both apps",
+      "stamp": "MISTAKE 3",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Account Name vs Display Name"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Overwrite replaces the Books record"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake three. You already have customers in Books, and now CRM brings the same ones. Zoho matches by comparing the CRM Account Name with the Books Customer Display Name.",
+    "So a different spelling of the same name may not count as a match, and that is my reading, not Zoho's words.",
+    "For a match, you choose. Clone keeps both. Overwrite replaces the Books record with the CRM one. Skip leaves the Books record alone. My advice: if you are unsure, start with Skip."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Sync timing, from Zoho's help",
+    "stats": [
+     {
+      "value": "2 hours",
+      "label": "New accounts, contacts, vendors, products",
+      "note": "After the first sync",
+      "color": "teal"
+     },
+     {
+      "value": "Instant",
+      "label": "Transaction modules",
+      "note": "Zoho Finance module only",
+      "color": "amber"
+     },
+     {
+      "value": "Not deleted",
+      "label": "A record deleted in CRM",
+      "note": "Stays in Books",
+      "color": "coral"
+     }
+    ],
+    "footer": "Checked 29 Dec 2026"
+   },
+   "lines": [
+    "Mistake four is about time. People create a customer in CRM and expect it in Books at once.",
+    "After the first sync, new accounts, contacts, vendors and products sync every two hours. Transaction modules sync instantly.",
+    "And one more fact. If you delete a record in CRM, the linked record in Books is not deleted."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Do not wait two hours",
+    "items": [
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Instant Sync pushes new records now; Show Sync History shows failures",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Pause Sync and Resume Sync stop and restart syncing",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "One customer: More > Re-sync Contact from Zoho CRM",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "You do not have to wait. Under Configure Module to be Synced, Instant Sync pushes new records now, and Show Sync History lists counts, timestamps and failure reasons.",
+    "Pause Sync and Resume Sync let you stop and restart syncing, and Edit changes preferences for the next sync.",
+    "To refresh just one customer, open its details page, click More, and choose Re-sync Contact from Zoho CRM."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Deals to invoices, and mistake five"
+   },
+   "lines": [
+    "Chapter 5. Deals to invoices, and mistake five."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Automate from the deal stage",
+    "steps": [
+     [
+      "Change Preference",
+      "Zoho Apps > Show Details > Automate"
+     ],
+     [
+      "Create Quote",
+      "Draft quote at your stage"
+     ],
+     [
+      "Approve Quote",
+      "Creates an invoice per preference"
+     ],
+     [
+      "Deal won",
+      "Invoice is created"
+     ],
+     [
+      "Deal lost",
+      "Quote declined, invoice voided"
+     ]
+    ],
+    "footer": "Deal must be linked to an account or contact"
+   },
+   "lines": [
+    "Here is the best part. You can let the deal stage create the paperwork. Open Settings, Zoho Apps, Show Details, and click Change Preference in the Automate section.",
+    "Create Quote makes a draft quote at the stage you choose.",
+    "Approve Quote approves it at the stage you choose, and creates an invoice based on your quote preference.",
+    "When a deal is won, an invoice is created.",
+    "When it is lost, the quote is marked Declined, and an invoice is voided. The deal must be linked to an account, or to a contact if you synced only contacts."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What the invoice copies, and one catch",
+    "items": [
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Customer from the Account or Contact; Salesperson from the Deal Owner",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Item name = Deal Name, item rate = Deal Amount",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: CRM integration",
+      "date": "checked 29 Dec 2026",
+      "text": "Once an invoice or quote is Sent in Books, later CRM changes trigger nothing",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "The invoice picks up the customer name and address from the CRM account or contact, and the salesperson from the Deal Owner.",
+    "The item name comes from the Deal Name, the description from the Deal Description, and the rate from the Deal Amount. So fix the amount in CRM before the deal closes.",
+    "The catch. Once a quote or invoice is marked Sent in Books, later CRM changes no longer trigger actions for it."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Disable to fix sync, lose data",
+      "stamp": "MISTAKE 5",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Delete cannot be undone"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake five, the one I promised. Sync acts up, and someone clicks Disable Integration or Delete Integration to start fresh.",
+    "Both have a price, so read this before you click."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "compare",
+    "title": "Disable vs Delete integration",
+    "left": {
+     "title": "Disable Integration",
+     "items": [
+      "Show Details > Disable > Confirm",
+      "Deletes reports, comments, files",
+      "Books transactions remain"
+     ]
+    },
+    "right": {
+     "title": "Delete Integration",
+     "items": [
+      "Disable it first",
+      "Convert all, or only with transactions",
+      "Mappings gone, cannot undo"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Disable first. If transaction modules were synced, disabling deletes custom reports, comments and attachments on transactions in the CRM Zoho Finance module. The Books transactions remain. You can turn it back on with Enable Integration.",
+    "Delete needs the integration disabled first. Then you choose to convert all synced CRM records into Books records, or only the ones with transactions and delete the rest. Record mappings are removed for good, and this cannot be undone.",
+    "So try Pause Sync, Show Sync History or Re-sync first."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Zoho Books + CRM checklist",
+    "items": [
+     "Books Settings > Zoho Apps > Connect",
+     "Customers, Vendors, Items: choose the sync",
+     "Duplicates: Skip when unsure",
+     "Sync Transaction Modules: Enable",
+     "Invoices from the Zoho Finance module only",
+     "Pause or re-sync before you disable"
+    ]
+   },
+   "lines": [
+    "One, in Books, go to Settings, Zoho Apps, and Connect next to Zoho CRM.",
+    "Two, choose what to sync for customers, vendors and items.",
+    "Three, pick Skip for duplicates when you are unsure.",
+    "Four, turn on Sync Transaction Modules.",
+    "Five, create invoices in the Zoho Finance module, never in CRM's own Invoices module.",
+    "Six, pause or re-sync before you disable or delete. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Books + CRM",
+    "big": "Connect. Sync.",
+    "sub": "Invoice from deals"
+   },
+   "lines": [
+    "That is how Zoho Books and Zoho CRM talk to each other, and what actually syncs.",
+    "If this cleared your doubt, subscribe, so you do not miss the next Zoho video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+    "badge": "CRM",
+    "badge_sub": "Web forms",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Which mistake did you make first: invoices that did not sync, or duplicates? Tell me, and I will answer.",
+    "Next, watch my Zoho CRM web forms video, to bring website leads into the CRM that feeds these invoices.",
+    "Subscribe for more Zoho Books and CRM how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

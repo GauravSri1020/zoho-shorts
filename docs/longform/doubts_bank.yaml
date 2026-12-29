@@ -201,3 +201,11 @@ apps:
       - {q: "Can I delete or void a Zoho Books bill that already has a payment?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Other actions: delete applied credits / payments first"}
       - {q: "How do I import many vendor bills into Zoho Books from a spreadsheet?", status: "long", video: "zoho-books-bills-record-and-pay", found: "Zoho Books help Import Bills (CSV/TSV/XLS, 1 MB)"}
       - {q: "Does Zoho Books show a bill as Overdue automatically, and is Unpaid different from Open?", status: "open", found: "Zoho Books help status table defines both but does not explain the relation"}
+  added_2026_12_29:
+    found_in: [Zoho Books help (Zoho CRM integration; Zoho Books integration in Zoho CRM) opened 29 Dec 2026; one Zoho Community thread title seen in search; derived, not confirmed PAA]
+    questions:
+      - {q: "Why do invoices not sync between Zoho Books and Zoho CRM after connecting?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help: transaction modules need Sync Transaction Modules > Enable + only Zoho Finance module invoices sync; Zoho Community thread title"}
+      - {q: "What happens to duplicate customers when I sync Zoho CRM accounts into Zoho Books (Clone, Overwrite, Skip)?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Customers sync: match Account Name vs Customer Display Name"}
+      - {q: "How often does Zoho CRM sync with Zoho Books, and can I force it?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Sync options: every 2 hours, Instant Sync, Re-sync Contact"}
+      - {q: "If I delete a record in Zoho CRM, is it deleted in Zoho Books?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Sync options note: not deleted in Books"}
+      - {q: "What is deleted when I disable or delete the Zoho Books - Zoho CRM integration?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Disabling / Deleting the integration"}
