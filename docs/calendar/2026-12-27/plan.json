@@ -113,7 +113,7 @@
    "long": {
     "id": "uae-vat-return-zoho-books",
     "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)",
-    "status": "in production",
+    "status": "failed",
     "note": "planned rapid-faq (check rotation); research file ready",
     "publish_at": "2026-12-30T13:00:00Z",
     "script": "docs/longform/scripts/uae-vat-return-zoho-books.json",
