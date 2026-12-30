@@ -21,26 +21,7 @@
     "checked": "2026-12-25",
     "dispatched": "2026-12-26T03:11:38Z"
    },
-   "shorts": [
-    {
-     "id": "w1227a-books-turn-on-payment-reminders",
-     "title": "Where Do You Turn On Payment Reminders in Zoho Books?",
-     "spec": "docs/calendar/2026-12-27/shorts/w1227a-books-turn-on-payment-reminders.json",
-     "publish_at": "2026-12-27T14:00:00Z",
-     "hook_clip": "flow/week/w1227a-books-turn-on-payment-reminders_hook.mp4",
-     "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "needs clips"
-    },
-    {
-     "id": "w1227b-books-customer-no-reminder",
-     "title": "Why Did My Customer Not Get the Zoho Books Reminder?",
-     "spec": "docs/calendar/2026-12-27/shorts/w1227b-books-customer-no-reminder.json",
-     "publish_at": "2026-12-27T16:00:00Z",
-     "hook_clip": "flow/week/w1227b-books-customer-no-reminder_hook.mp4",
-     "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "needs clips"
-    }
-   ]
+   "shorts": []
   },
   {
    "date": "2026-12-28",
@@ -59,7 +40,7 @@
      "id": "w1228a-webform-leads-not-showing",
      "title": "Zoho CRM Web Form Leads Not Showing? 4 Things to Check",
      "spec": "docs/calendar/2026-12-27/shorts/w1228a-webform-leads-not-showing.json",
-     "publish_at": "2026-12-28T14:00:00Z",
+     "publish_at": "2027-01-02T05:00:00Z",
      "hook_clip": "flow/week/w1228a-webform-leads-not-showing_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "needs clips"
@@ -68,7 +49,7 @@
      "id": "w1228b-webform-auto-reply",
      "title": "Zoho CRM Web Form Auto-Reply: Email Every Visitor Automatically",
      "spec": "docs/calendar/2026-12-27/shorts/w1228b-webform-auto-reply.json",
-     "publish_at": "2026-12-28T16:00:00Z",
+     "publish_at": "2027-01-02T08:00:00Z",
      "hook_clip": "flow/week/w1228b-webform-auto-reply_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "needs clips"
@@ -92,7 +73,7 @@
      "id": "w1229a-books-draft-vs-send",
      "title": "Zoho Books: Save as Draft vs Save and Send (Does Draft Email the Customer?)",
      "spec": "docs/calendar/2026-12-27/shorts/w1229a-books-draft-vs-send.json",
-     "publish_at": "2026-12-29T14:00:00Z",
+     "publish_at": "2027-01-01T05:00:00Z",
      "hook_clip": "flow/week/w1229a-books-draft-vs-send_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
      "status": "needs clips"
@@ -101,7 +82,7 @@
      "id": "w1229b-books-import-customers-items",
      "title": "Zoho Books: Import Customers and Items From a Spreadsheet (Not One by One)",
      "spec": "docs/calendar/2026-12-27/shorts/w1229b-books-import-customers-items.json",
-     "publish_at": "2026-12-29T16:00:00Z",
+     "publish_at": "2027-01-01T08:00:00Z",
      "hook_clip": "flow/week/w1229b-books-import-customers-items_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "needs clips"
@@ -125,7 +106,7 @@
      "id": "w1230a-uae-vat-return-deadline",
      "title": "UAE VAT Return Due Date: 28 Days After Your Period Ends (VAT 201)",
      "spec": "docs/calendar/2026-12-27/shorts/w1230a-uae-vat-return-deadline.json",
-     "publish_at": "2026-12-30T14:00:00Z",
+     "publish_at": "2026-12-31T05:00:00Z",
      "hook_clip": "flow/week/w1230a-uae-vat-return-deadline_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "needs clips",
@@ -135,7 +116,7 @@
      "id": "w1230b-zoho-books-file-vat-emaratax",
      "title": "Can Zoho Books File Your UAE VAT Return on EmaraTax? Steps and Plan",
      "spec": "docs/calendar/2026-12-27/shorts/w1230b-zoho-books-file-vat-emaratax.json",
-     "publish_at": "2026-12-30T16:00:00Z",
+     "publish_at": "2026-12-31T08:00:00Z",
      "hook_clip": "flow/week/w1230b-zoho-books-file-vat-emaratax_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
      "status": "needs clips",
@@ -151,6 +132,7 @@
     "status": "script ready",
     "note": "planned deadline-countdown; research ready; needs real screens Gaurav can capture (transaction_locking, bank_reconcile, reports_pl)",
     "publish_at": "2026-12-31T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-year-end-checklist.json",
     "checked": "2026-12-30"
    },
    "shorts": [
@@ -173,6 +155,24 @@
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "needs clips",
      "checked": "2026-12-30"
+    },
+    {
+     "id": "w1227a-books-turn-on-payment-reminders",
+     "title": "Where Do You Turn On Payment Reminders in Zoho Books?",
+     "spec": "docs/calendar/2026-12-27/shorts/w1227a-books-turn-on-payment-reminders.json",
+     "publish_at": "2027-01-03T05:00:00Z",
+     "hook_clip": "flow/week/w1227a-books-turn-on-payment-reminders_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips"
+    },
+    {
+     "id": "w1227b-books-customer-no-reminder",
+     "title": "Why Did My Customer Not Get the Zoho Books Reminder?",
+     "spec": "docs/calendar/2026-12-27/shorts/w1227b-books-customer-no-reminder.json",
+     "publish_at": "2027-01-03T08:00:00Z",
+     "hook_clip": "flow/week/w1227b-books-customer-no-reminder_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips"
     }
    ]
   },
@@ -184,6 +184,7 @@
     "status": "script ready",
     "note": "planned timeline-update; research ready (MD 244/2025, MD 66/2026, MD 269/2026)",
     "publish_at": "2027-01-01T13:00:00Z",
+    "script": "docs/longform/scripts/uae-einvoicing-go-live-1-january.json",
     "checked": "2026-12-30"
    },
    "shorts": [
