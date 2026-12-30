@@ -735,3 +735,8 @@ Planner had already made week 27 Dec-2 Jan. Brain wrote 30 Dec long (uae-vat-ret
 
 ## 2026-12-27/28 daily run
 Backup branch backup-2026-12-27-daily-run (from main, created via API). Wrote via script-writer: 31 Dec long (year-end checklist, deadline-countdown 8.0 min), 1 Jan long (UAE e-invoicing go-live, timeline-update 9.2 min), evergreen queue long zoho-books-bills-record-and-pay (7.6 min); queue/long now 3. Fixed overlapping compare columns in the stills (short items). Plan-only render (audio mix) hangs/slow when 3 run in parallel on the 4-core runner -> run one at a time, or use render.plan() + longform.preview for stills. Fact-check 29-30 Dec unchanged. Open: 2 Jan long (workflow rules vs Blueprint) to write next run; MD 269/2026 gazette date unconfirmed (1 Jan script says so); Flow hook clips for the week still Gaurav's Flow day.
+
+## 2026-12-30 daily run (brain)
+- 29 Dec longform-daily for the calendar long uae-vat-return-zoho-books FAILED at validate (structure rapid-faq in last 4 longs; the 2 Jan CRM video also rapid-faq). Script rewritten as before-after-demo (9.1 min), re-dispatched 30 Dec 00:38Z via docs/longform/daily/<id>.json (note: `request` must be that request file, not the script path). Publish 30 Dec 13:00Z.
+- Fact-check 31 Dec - 2 Jan: Zoho AE e-invoicing dates + Books Transaction Locking page unchanged. 4 new doubts added.
+- Queue/long: 4 evergreen videos waiting. No new daily-lane video today (calendar long day; queue full).
