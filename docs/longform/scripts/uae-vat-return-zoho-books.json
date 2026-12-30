@@ -1,7 +1,7 @@
 {
  "id": "uae-vat-return-zoho-books",
  "title": "UAE VAT Return in Zoho Books: How to File VAT 201 Step by Step (2026)",
- "structure": "rapid-faq",
+ "structure": "before-after-demo",
  "hook_type": "result-first",
  "voice": {
   "engine": "kokoro",
@@ -9,12 +9,12 @@
   "speed": 1.1
  },
  "research": "docs/longform/research/uae-vat-return-zoho-books.md",
- "intro_chapter": "The answer in 5 moves",
+ "intro_chapter": "The result: 5 moves, done",
  "chapters": [
-  "Questions 1 to 3: due date, plan, connect",
-  "Questions 4 and 5: fix the numbers, then lock",
-  "Questions 6 and 7: submit and pay",
-  "Question 8: the hard one"
+  "Before: where VAT filing goes wrong",
+  "After, part 1: plan and connect",
+  "After, part 2: check, lock, submit",
+  "After, part 3: pay, the hard case, checklist"
  ],
  "caption_fix": [
   [
@@ -171,7 +171,7 @@
    "url": "https://www.zoho.com/ae/books/pricing/"
   }
  ],
- "description": "How to file the UAE VAT return (VAT 201) in Zoho Books, step by step: the 28 day due date, quarterly or monthly periods, which plan lists direct VAT filing, connecting to EmaraTax, fixing mismatches, adjustments in Box 7, why Lock Filing cannot be undone, submitting, and recording the payment. Zoho Books shows menu paths on its help pages; this video uses boards, not real UAE screens.\n\nChapters\n{chapters}\n\nSources (checked 26 Dec 2026)\n- UAE government portal: filing a tax return for VAT: https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat\n- Zoho Books UAE: VAT return guide (VAT 201, boxes, due dates): https://www.zoho.com/ae/books/vat/guides/vat-return.html\n- Zoho Books UAE help: VAT return filing (EmaraTax connect, lock, submit, payment): https://www.zoho.com/ae/books/help/vat-uae/vat-return-filing.html\n- Zoho Books UAE FAQ: VAT returns: https://www.zoho.com/ae/books/vat/faq/vat-returns/index.html\n- Zoho Books UAE FAQ: VAT returns filing (28 days): https://www.zoho.com/ae/books/vat/faq/general/vat-returns-filing.html\n- Zoho Books UAE help: VAT setup: https://www.zoho.com/ae/books/help/vat-uae/index.html\n- Zoho Books UAE pricing: https://www.zoho.com/ae/books/pricing/\n\nGeneral information, not tax or legal advice. Rules, menus and prices can change; always check the latest notices from the Federal Tax Authority and Zoho's help pages.\nThis video was made with an AI-generated voice and visuals; facts were checked against the sources above (checked 26 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or the UAE government.\nNeed help with Zoho Books or UAE VAT setup? Contact GSX Automation.\n\nWhere did your VAT filing get stuck: the EmaraTax connection, a mismatch, or the Lock button? Tell us in the comments.",
+ "description": "How to file the UAE VAT return (VAT 201) in Zoho Books, step by step: the 28 day due date, quarterly or monthly periods, which plan lists direct VAT filing, connecting to EmaraTax, the before and after of fixing mismatches, adjustments in Box 7, why Lock Filing cannot be undone, submitting, and recording the payment. Zoho Books shows menu paths on its help pages; this video uses boards, not real UAE screens.\n\nChapters\n{chapters}\n\nSources (checked 26 Dec 2026)\n- UAE government portal: filing a tax return for VAT: https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/filing-a-tax-return-for-vat\n- Zoho Books UAE: VAT return guide (VAT 201, boxes, due dates): https://www.zoho.com/ae/books/vat/guides/vat-return.html\n- Zoho Books UAE help: VAT return filing (EmaraTax connect, lock, submit, payment): https://www.zoho.com/ae/books/help/vat-uae/vat-return-filing.html\n- Zoho Books UAE FAQ: VAT returns: https://www.zoho.com/ae/books/vat/faq/vat-returns/index.html\n- Zoho Books UAE FAQ: VAT returns filing (28 days): https://www.zoho.com/ae/books/vat/faq/general/vat-returns-filing.html\n- Zoho Books UAE help: VAT setup: https://www.zoho.com/ae/books/help/vat-uae/index.html\n- Zoho Books UAE pricing: https://www.zoho.com/ae/books/pricing/\n\nGeneral information, not tax or legal advice. Rules, menus and prices can change; always check the latest notices from the Federal Tax Authority and Zoho's help pages.\nThis video was made with an AI-generated voice and visuals; facts were checked against the sources above (checked 26 Dec 2026).\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation or the UAE government.\nNeed help with Zoho Books or UAE VAT setup? Contact GSX Automation.\n\nWhere did your VAT filing get stuck: the EmaraTax connection, a mismatch, or the Lock button? Tell us in the comments.",
  "scenes": [
   {
    "id": "s01",
@@ -216,9 +216,9 @@
     ]
    },
    "lines": [
-    "Here is the answer. You file a U A E V A T return in Zoho Books in five moves: connect Emara Tax, check the numbers, lock, submit, and record the payment.",
+    "Here is the finished result. You file a U A E V A T return in Zoho Books in five moves: connect Emara Tax, check the numbers, lock, submit, and record the payment.",
     "The return is due, usually, within twenty eight days of the end of your tax period. That comes from the official U A E government portal.",
-    "Stay for move three, because one button in it cannot be undone, and Zoho's own help page says so.",
+    "Before you start, know this. One button in move three cannot be undone, and Zoho's own help page says so.",
     "I checked every step against Zoho's help pages and the government portal on the twenty sixth of December, twenty twenty six."
    ]
   },
@@ -254,7 +254,7 @@
     "footer": "Source: Zoho Books UAE help pages"
    },
    "lines": [
-    "Here is the whole map before the details.",
+    "This is the after picture: the whole filing on one board.",
     "Move one: connect Zoho Books to Emara Tax.",
     "Move two: check the numbers, and fix any mismatch.",
     "Move three: lock the return. No undo.",
@@ -269,10 +269,48 @@
    "chapter": 1,
    "visual": {
     "num": 1,
-    "title": "Questions 1 to 3: due date, plan, connect"
+    "title": "Before: where VAT filing goes wrong"
    },
    "lines": [
-    "Questions one to three. The due date, the plan, and the connection."
+    "First the before. Where filing goes wrong."
+   ]
+  },
+  {
+   "id": "s00",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "stack",
+      "text": "Before: 3 traps"
+     },
+     {
+      "pose": "shrug",
+      "prop": "laptop",
+      "text": "The connection lasts 1 hour"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Zoho and EmaraTax numbers can differ"
+     },
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Lock Filing: no undo",
+      "stamp": "NO",
+      "stamp_color": "red"
+     }
+    ]
+   },
+   "lines": [
+    "First, the before. Three things trip people up when they file.",
+    "One: the Emara Tax connection stays active for only one hour, per Zoho's help page.",
+    "Two: the numbers in Zoho Books can differ from the numbers on Emara Tax.",
+    "Three: the Lock Filing button. Once you lock a return, you cannot unlock it. The rest of this video fixes all three."
    ]
   },
   {
@@ -281,7 +319,7 @@
    "chapter": 1,
    "visual": {
     "kind": "dates",
-    "title": "Q1: When is the VAT return due?",
+    "title": "Before: the clock is 28 days",
     "items": [
      {
       "date": "28 days",
@@ -299,8 +337,7 @@
     ]
    },
    "lines": [
-    "Question one. When is the return due, and is it quarterly or monthly?",
-    "The U A E government portal says usually within twenty eight days of the end of the tax period.",
+    "The first pressure is the deadline. The U A E government portal says usually within twenty eight days of the end of the tax period.",
     "Zoho's guide gives examples. A January to March quarter is due on the twenty eighth of April.",
     "And the last quarter of the year is due on the twenty eighth of January."
    ]
@@ -311,7 +348,7 @@
    "chapter": 1,
    "visual": {
     "kind": "compare",
-    "title": "Q1b: Quarterly or monthly?",
+    "title": "Before: quarterly or monthly?",
     "left": {
      "title": "Quarterly",
      "items": [
@@ -351,7 +388,7 @@
    "chapter": 1,
    "visual": {
     "kind": "stat",
-    "title": "What the VAT 201 return contains",
+    "title": "Before: what the VAT 201 contains",
     "stats": [
      {
       "value": "5",
@@ -411,12 +448,24 @@
    ]
   },
   {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "After, part 1: plan and connect"
+   },
+   "lines": [
+    "Now the after, part one. The plan and the connection."
+   ]
+  },
+  {
    "id": "s06",
    "type": "BOARD",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "kind": "stat",
-    "title": "Q2: Which Zoho Books plan files VAT?",
+    "title": "After step 1: which plan files VAT?",
     "stats": [
      {
       "value": "Standard",
@@ -440,7 +489,7 @@
     "footer": "Zoho Books UAE pricing page, Dec 2026"
    },
    "lines": [
-    "Question two. Can Zoho Books file the return directly with Emara Tax, and which plan has it?",
+    "Now the after, step one: the plan. Can Zoho Books file the return directly with Emara Tax?",
     "Yes, there is a direct V A T filing feature. Zoho's U A E pricing page lists it under the Standard plan, and the Free plan shows no V A T features.",
     "Zoho's help page does not say which plans include it, so I am quoting the pricing page, not guessing.",
     "Standard shows sixty dirhams per organisation per month billed annually, or sixty nine with monthly billing. Local taxes are extra, and there is a fourteen day free trial.",
@@ -450,10 +499,10 @@
   {
    "id": "s07",
    "type": "BOARD",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "kind": "checklist",
-    "title": "Before you connect: the setup",
+    "title": "After step 1: before you connect",
     "items": [
      "UAE (English) edition",
      "Location: UAE + emirate",
@@ -473,7 +522,7 @@
   {
    "id": "p1",
    "type": "PODCAST",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "path": [
      "Settings",
@@ -496,10 +545,10 @@
   {
    "id": "s08",
    "type": "BOARD",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "kind": "flow2",
-    "title": "Q3: Connect Zoho Books to EmaraTax",
+    "title": "After step 2: connect to EmaraTax",
     "steps": [
      [
       "Settings",
@@ -521,8 +570,7 @@
     "footer": "Connection active for one hour, per Zoho help"
    },
    "lines": [
-    "Question three. How do I connect Zoho Books to Emara Tax?",
-    "Open Settings, then Taxes, under Taxes and Compliance. Find the Emara Tax pane and click Connect.",
+    "Now the connection, trap number one fixed. Open Settings, then Taxes, under Taxes and Compliance. Find the Emara Tax pane and click Connect.",
     "Tick the box that says I agree to connect Zoho Books to Emara Tax, then click Connect.",
     "Log in with your F T A credentials.",
     "Zoho's help page says the connection stays active for one hour. After that, click Reconnect on the Emara Tax page, or Connect under V A T, V A T Returns. Data already fetched stays.",
@@ -532,7 +580,7 @@
   {
    "id": "s09",
    "type": "BOARD",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "kind": "headline",
     "title": "After connecting: what appears",
@@ -554,7 +602,7 @@
   {
    "id": "s10",
    "type": "CARTOON",
-   "chapter": 1,
+   "chapter": 2,
    "visual": {
     "kind": "story",
     "beats": [
@@ -576,30 +624,30 @@
     ]
    },
    "lines": [
-    "Halfway there. Now the part nobody tells you, and it decides which numbers get filed.",
-    "Next I show you the one button Zoho says you cannot reverse.",
-    "And what to do when your Zoho Books numbers do not match Emara Tax."
+    "Halfway. Setup is done, and now comes the part nobody tells you, because it decides which numbers get filed.",
+    "Next I show you how to close the gap between Zoho Books and Emara Tax.",
+    "And then the one button Zoho says you cannot reverse."
    ]
   },
   {
-   "id": "c2",
+   "id": "c3",
    "type": "CHAPTER",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
-    "num": 2,
-    "title": "Questions 4 and 5: fix the numbers, then lock"
+    "num": 3,
+    "title": "After, part 2: check, lock, submit"
    },
    "lines": [
-    "Questions four and five. Fix the numbers, then lock."
+    "The after, part two. Check, lock, and submit."
    ]
   },
   {
    "id": "s11",
    "type": "BOARD",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
     "kind": "compare",
-    "title": "Q4: Numbers differ from EmaraTax?",
+    "title": "After step 3: numbers differ from EmaraTax?",
     "left": {
      "title": "Under AED 10,000",
      "items": [
@@ -611,7 +659,7 @@
      "title": "Over AED 10,000",
      "items": [
       "Voluntary Disclosure",
-      "See question 8"
+      "See the hard case later"
      ]
     },
     "cues": [
@@ -631,16 +679,16 @@
     ]
    },
    "lines": [
-    "Question four. What if the numbers in Zoho Books differ from Emara Tax?",
+    "Trap number two. What if the numbers in Zoho Books differ from Emara Tax?",
     "Zoho's rule: if the difference on a previous return is under ten thousand dirhams, include it in your next return.",
     "You do that with the toggle Include previous period's unfiled transactions, then click O K.",
-    "If it is over ten thousand dirhams, that is a Voluntary Disclosure. I keep that for question eight, the hard one."
+    "If it is over ten thousand dirhams, that is a Voluntary Disclosure. I keep that for the end, the hard case."
    ]
   },
   {
    "id": "p2",
    "type": "PODCAST",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
     "path": [
      "Settings",
@@ -663,10 +711,10 @@
   {
    "id": "s12",
    "type": "BOARD",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
     "kind": "flow2",
-    "title": "Find the gap, then adjust",
+    "title": "After step 3: find the gap, then adjust",
     "steps": [
      [
       "Verify",
@@ -703,14 +751,14 @@
   {
    "id": "s13",
    "type": "CARTOON",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
     "kind": "story",
     "beats": [
      {
       "pose": "worried",
       "prop": "lock",
-      "text": "Q5: Can I undo Lock Filing?",
+      "text": "Trap three: undo Lock Filing?",
       "stamp": "NO",
       "stamp_color": "red"
      },
@@ -732,7 +780,7 @@
     ]
    },
    "lines": [
-    "Question five. Can I undo Lock Filing? No.",
+    "Trap number three. Can you undo Lock Filing? No.",
     "Go to V A T, V A T Returns, To-be Filed, click Lock Filing, then Lock.",
     "Zoho's help page says it plainly: once you lock a V A T return, you will not be able to unlock it.",
     "Locking freezes the transactions, and any user with filing permission can do it."
@@ -741,10 +789,10 @@
   {
    "id": "s14",
    "type": "BOARD",
-   "chapter": 2,
+   "chapter": 3,
    "visual": {
     "kind": "checklist",
-    "title": "Before you lock and submit",
+    "title": "After step 4: before you lock and submit",
     "items": [
      "Check every mismatch: Verify",
      "Adjust in Box 7 only",
@@ -758,24 +806,12 @@
    ]
   },
   {
-   "id": "c3",
-   "type": "CHAPTER",
-   "chapter": 3,
-   "visual": {
-    "num": 3,
-    "title": "Questions 6 and 7: submit and pay"
-   },
-   "lines": [
-    "Questions six and seven. Submit, and pay."
-   ]
-  },
-  {
    "id": "s15",
    "type": "BOARD",
    "chapter": 3,
    "visual": {
     "kind": "flow2",
-    "title": "Q6: Submit the return",
+    "title": "After step 5: submit the return",
     "steps": [
      [
       "Locked",
@@ -793,7 +829,7 @@
     "footer": "Source: Zoho Books VAT return filing help"
    },
    "lines": [
-    "Question six. How do I submit? The return must be locked first.",
+    "Now submit. The return must be locked first.",
     "Click Submit to Emara Tax, top right.",
     "Tick the agreement box, then click Submit.",
     "A Voluntary Disclosure also needs a reason before you can submit it."
@@ -836,12 +872,24 @@
    ]
   },
   {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "After, part 3: pay, the hard case, checklist"
+   },
+   "lines": [
+    "The after, part three. Pay, the hard case, and your checklist."
+   ]
+  },
+  {
    "id": "s17",
    "type": "BOARD",
-   "chapter": 3,
+   "chapter": 4,
    "visual": {
     "kind": "flow2",
-    "title": "Q7: Record the payment in Zoho Books",
+    "title": "After step 6: record the payment",
     "steps": [
      [
       "VAT, VAT Returns",
@@ -867,7 +915,7 @@
     "footer": "Source: Zoho Books VAT return filing help"
    },
    "lines": [
-    "Question seven. How do I record the payment after filing?",
+    "The last move: record the payment after filing.",
     "Go to V A T, V A T Returns, then the All Filings tab.",
     "Click the More icon on the return, then Record Payment.",
     "Fill in Paid Through, Amount Paid, Payment Date, Reference Number and Description.",
@@ -877,7 +925,7 @@
   {
    "id": "s18",
    "type": "BOARD",
-   "chapter": 3,
+   "chapter": 4,
    "visual": {
     "kind": "checklist",
     "title": "Paying the FTA: 3 ways (Zoho FAQ)",
@@ -896,7 +944,7 @@
   {
    "id": "s19",
    "type": "CARTOON",
-   "chapter": 3,
+   "chapter": 4,
    "visual": {
     "kind": "celebrate2",
     "top": "VAT 201",
@@ -904,20 +952,8 @@
     "sub": "5 moves"
    },
    "lines": [
-    "That is the full path. If this saved you a trip through the help pages, subscribe to G S X Automation. I cover Zoho and Gulf tax every week.",
+    "That is the full after. Five moves, and all three traps handled. If this saved you a trip through the help pages, subscribe to G S X Automation. I cover Zoho and Gulf tax every week.",
     "And if you are an accountant or a Zoho partner, share it with your clients. It saves you a lot of calls."
-   ]
-  },
-  {
-   "id": "c4",
-   "type": "CHAPTER",
-   "chapter": 4,
-   "visual": {
-    "num": 4,
-    "title": "Question 8: the hard one"
-   },
-   "lines": [
-    "Question eight. The hard one, and a stuck list."
    ]
   },
   {
@@ -926,7 +962,7 @@
    "chapter": 4,
    "visual": {
     "kind": "stat",
-    "title": "Q8: Difference over AED 10,000?",
+    "title": "The hard case: difference over AED 10,000",
     "stats": [
      {
       "value": "AED 10,000",
@@ -944,7 +980,7 @@
     "footer": "Source: Zoho Books help and FAQ"
    },
    "lines": [
-    "Question eight, the hard one. What if the difference on a previous return is over ten thousand dirhams?",
+    "Now the hard case I kept for last. What if the difference on a previous return is over ten thousand dirhams?",
     "Zoho's help and F A Q say that case is a Voluntary Disclosure, not a quiet fix in your next return.",
     "Zoho Books fetches Voluntary Disclosures recorded on Emara Tax, and when you submit one it needs a reason.",
     "I have to be honest about the limit. Zoho's pages give the rule and the submit step, but not how the tax authority treats a disclosure, so I will not guess. Ask your tax adviser."
@@ -1000,7 +1036,7 @@
    "chapter": 4,
    "visual": {
     "kind": "checklist",
-    "title": "VAT 201 in Zoho Books: your checklist",
+    "title": "The after: your VAT 201 checklist",
     "items": [
      "Due: usually within 28 days",
      "Plan: Standard lists VAT filing",
@@ -1011,7 +1047,7 @@
     ]
    },
    "lines": [
-    "Your checklist. One: due usually within twenty eight days of the period end.",
+    "Your after checklist. One: due usually within twenty eight days of the period end.",
     "Two: Zoho's pricing page lists direct V A T filing under Standard.",
     "Three: connect to Emara Tax, and remember it lasts one hour.",
     "Four: verify the numbers, and adjust only in Box seven.",
@@ -1052,7 +1088,7 @@
     "note": "Where did your VAT filing get stuck? Comment below"
    },
    "lines": [
-    "Now tell me in the comments: where did your V A T filing get stuck, or which of the eight questions was your biggest doubt? I read every one.",
+    "Now tell me in the comments: where did your V A T filing get stuck, the connection, a mismatch, or the Lock button? I read every one.",
     "Next video: the U A E e-invoicing F A Q, fifteen questions answered.",
     "Subscribe for more Zoho and Gulf tax how tos, and see you in the next one."
    ]

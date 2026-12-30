@@ -209,3 +209,10 @@ apps:
       - {q: "How often does Zoho CRM sync with Zoho Books, and can I force it?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Sync options: every 2 hours, Instant Sync, Re-sync Contact"}
       - {q: "If I delete a record in Zoho CRM, is it deleted in Zoho Books?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Sync options note: not deleted in Books"}
       - {q: "What is deleted when I disable or delete the Zoho Books - Zoho CRM integration?", status: "long", video: "zoho-books-crm-integration-sync", found: "Zoho help Disabling / Deleting the integration"}
+  added_2026_12_30:
+    found_in: [Zoho Books help (Transaction Locking) + Zoho AE e-invoicing page opened 30 Dec 2026; derived from what pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "Which Zoho Books users can lock or unlock transactions?", status: "open", found: "Zoho Books Transaction Locking help page does not say which roles"}
+      - {q: "Can I unlock only part of a locked period in Zoho Books if I track inventory?", status: "long", video: "zoho-books-year-end-checklist", found: "Transaction Locking help: partial unlock not allowed with inventory-tracked items"}
+      - {q: "If my UAE business is under AED 50M, by when must I appoint an e-invoicing provider (ASP)?", status: "short", video: "w0101b-uae-einvoicing-under-50m-deadline", found: "Zoho AE e-invoicing page: ASP by 31 March 2027, mandatory 1 July 2027"}
+      - {q: "Is a UAE government entity e-invoicing date different from private companies?", status: "open", found: "Zoho AE e-invoicing page: ASP by 31 Mar 2027, mandatory 1 Oct 2027"}
