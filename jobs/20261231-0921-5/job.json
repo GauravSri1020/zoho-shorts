@@ -1,0 +1,425 @@
+{
+ "id": "20261231-0921-5",
+ "niche": "zoho",
+ "status": "waiting_for_clips",
+ "upload": true,
+ "created": "2026-12-31T09:25:17",
+ "title": "Secure Zoho Flow: Stop Social Engineering Data Injections #Shorts",
+ "description": "Following Zoho's security advisory on social engineering, learn how to add validation filters in Zoho Flow to protect your core apps from malicious data injection.\n\n1. Open Zoho Flow and edit your active integration flow\n2. Insert a Custom Function or validation check step before record creation\n3. Test the flow to drop unverified or suspicious payloads automatically\n\nAI + Zoho automations every day - follow @GSXAutomation\n\nWhat inspired this: https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHp1RXFtUGNlSzdnXy1NbUdGSnJMNlBqVzA2emFLTjV2THJuQUVPT3EtbzJWZ1ZNQ2oxRFBBbi0tWGFYcU1GWFFsQjdjRXdQVjBldzJHOERuS01BemU1QzB1OHlrV0c5OTVzY3RGU1E1WDZZVjhqaDZmZ0l5SDJPMEFZeUtJbWstTXdXUl90dU91LU1iUVFkNXYyU1Y1M2NhOGpQY2Rqbw?oc=5\n\nThis video uses an AI-generated presenter and voice.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\n#Shorts #Zoho #AIAutomation #ZohoCRM #AIAgents",
+ "angle": {
+  "story_index": 8,
+  "pillar": "trending",
+  "region": "global",
+  "product": "Zoho Flow",
+  "app": "flow",
+  "problem": "Social engineering attacks targeting employee credentials mean automated notification flows need strict security validation checks.",
+  "fix_type": "flow_ai",
+  "solution": "Add an extra validation filter step in Zoho Flow before syncing external webhook data into customer records.",
+  "steps": [
+   "Open Zoho Flow and edit your active integration flow",
+   "Insert a Custom Function or validation check step before record creation",
+   "Test the flow to drop unverified or suspicious payloads automatically"
+  ],
+  "api": null,
+  "result": "Stop compromised data flows from injecting malicious records into your core business apps.",
+  "wow": "Add an automated security shield to every Zoho Flow integration instantly.",
+  "hook": "Zoho confirmed hackers stole records - secure your Zoho Flows right now!"
+ },
+ "story": {
+  "title": "Zoho confirms hackers stole customer records after social-engineering two employees",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHp1RXFtUGNlSzdnXy1NbUdGSnJMNlBqVzA2emFLTjV2THJuQUVPT3EtbzJWZ1ZNQ2oxRFBBbi0tWGFYcU1GWFFsQjdjRXdQVjBldzJHOERuS01BemU1QzB1OHlrV0c5OTVzY3RGU1E1WDZZVjhqaDZmZ0l5SDJPMEFZeUtJbWstTXdXUl90dU91LU1iUVFkNXYyU1Y1M2NhOGpQY2Rqbw?oc=5",
+  "summary": "Zoho confirms hackers stole customer records after social-engineering two employees MLQ.ai",
+  "source": "MLQ.ai",
+  "ts": 1798693425,
+  "type": "news",
+  "publishers": 1,
+  "trend": 36,
+  "age_hours": 3,
+  "score": 14,
+  "facts_checked": true
+ },
+ "script": {
+  "title": "Secure Zoho Flow: Stop Social Engineering Data Injections",
+  "hook_text": "Zoho records stolen!",
+  "thumb_text": "Secure *Zoho Flows* right now",
+  "app_label": "Zoho Flow Security",
+  "lines": [
+   {
+    "beat": "HOOK",
+    "say": "Zoho confirmed hackers stole customer records after social engineering two employees.",
+    "tts": "Zoho confirmed hackers stole customer records after social engineering two employees.",
+    "card": "Breach reported by Zoho",
+    "screen": null
+   },
+   {
+    "beat": "PROBLEM",
+    "say": "Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.",
+    "tts": "Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.",
+    "card": "Secure your data flows",
+    "screen": null
+   },
+   {
+    "beat": "FIX",
+    "say": "You can protect your system by adding a Decision logic gate or Custom Function validation step in Zoho Flow before creating CRM records.",
+    "tts": "You can protect your system by adding a Decision logic gate or Custom Function validation step in Zoho Flow before creating CRM records.",
+    "card": "Zoho Flow validation",
+    "screen": {
+     "app": "flow",
+     "view": "flow",
+     "path": [
+      "Flows",
+      "Active Integration"
+     ],
+     "heading": "Flow Builder",
+     "columns": null,
+     "rows": null,
+     "fields": null,
+     "toggles": null,
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": [
+      "Trigger: Webhook",
+      "Decision: Check Token",
+      "Action: Create Record"
+     ],
+     "real": "flow/create_flow",
+     "click": "Edit Flow",
+     "tip": "Filter unverified payloads"
+    }
+   },
+   {
+    "beat": "STEP 1",
+    "say": "Open Zoho Flow, navigate to My Flows in the dashboard, select your active integration, and click Edit Flow to enter the builder canvas.",
+    "tts": "Open Zoho Flow, navigate to My Flows in the dashboard, select your active integration, and click Edit Flow to enter the builder canvas.",
+    "card": "Edit integration flow",
+    "screen": {
+     "app": "flow",
+     "view": "flow",
+     "path": [
+      "Zoho Flow",
+      "My Flows"
+     ],
+     "heading": "Flows",
+     "columns": null,
+     "rows": null,
+     "fields": null,
+     "toggles": null,
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": [
+      "Trigger: Webhook",
+      "Action: Update CRM"
+     ],
+     "real": "flow/choose_trigger",
+     "click": "Edit",
+     "tip": "Select your active flow"
+    }
+   },
+   {
+    "beat": "STEP 2",
+    "say": "Drag a Decision block or Custom Deluge Function between your Webhook Trigger and CRM Action step to validate secret headers or signature tokens.",
+    "tts": "Drag a Decision block or Custom Deluge Function between your Webhook Trigger and CRM Action step to validate secret headers or signature tokens.",
+    "card": "Add validation step",
+    "screen": {
+     "app": "flow",
+     "view": "flow",
+     "path": [
+      "Flows",
+      "Builder"
+     ],
+     "heading": "Configure Logic",
+     "columns": null,
+     "rows": null,
+     "fields": null,
+     "toggles": null,
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": [
+      "Trigger: Webhook",
+      "Logic: Decision",
+      "Action: Create Record"
+     ],
+     "real": "flow/webhook_trigger",
+     "click": "Decision",
+     "tip": "Add check before CRM sync"
+    }
+   },
+   {
+    "beat": "STEP 3",
+    "say": "Click Test Flow, send a dummy payload with an invalid token, and verify that your logic path drops unauthorized requests instantly.",
+    "tts": "Click Test Flow, send a dummy payload with an invalid token, and verify that your logic path drops unauthorized requests instantly.",
+    "card": "Test payload filtering",
+    "screen": {
+     "app": "flow",
+     "view": "flow",
+     "path": [
+      "Flows",
+      "Test"
+     ],
+     "heading": "Test Execution",
+     "columns": null,
+     "rows": null,
+     "fields": null,
+     "toggles": null,
+     "messages": null,
+     "tool": null,
+     "method": null,
+     "url": null,
+     "headers": null,
+     "body": null,
+     "response": null,
+     "language": null,
+     "nodes": [
+      "Trigger: Webhook",
+      "Decision (Failed)",
+      "Drop Payload"
+     ],
+     "real": "flow/choose_trigger",
+     "click": "Test Run",
+     "tip": "Verify payload drops"
+    }
+   },
+   {
+    "beat": "RESULT",
+    "say": "This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.",
+    "tts": "This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.",
+    "card": "Secure integrations",
+    "screen": null
+   }
+  ],
+  "api": null,
+  "code": null,
+  "test_before_recording": [
+   "Verify your active Zoho Flows handling external webhooks",
+   "Ensure validation rules correctly catch bad payloads"
+  ],
+  "description": "Following Zoho's security advisory on social engineering, learn how to add validation filters in Zoho Flow to protect your core apps from malicious data injection.",
+  "tags": [
+   "ZohoFlow",
+   "ZohoSecurity",
+   "Integration",
+   "Automation",
+   "Cybersecurity",
+   "Zoho",
+   "Webhook",
+   "DataProtection",
+   "CloudSecurity",
+   "Workflow"
+  ]
+ },
+ "lines": [
+  {
+   "beat": "HOOK",
+   "say": "Zoho confirmed hackers stole customer records after social engineering two employees.",
+   "tts": "Zoho confirmed hackers stole customer records after social engineering two employees.",
+   "card": "Breach reported by Zoho",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "PROBLEM",
+   "say": "Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.",
+   "tts": "Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.",
+   "card": "Secure your data flows",
+   "screen": null,
+   "face": true
+  },
+  {
+   "beat": "FIX",
+   "say": "You can protect your system by adding a Decision logic gate or Custom Function validation step in Zoho Flow before creating CRM records.",
+   "tts": "You can protect your system by adding a Decision logic gate or Custom Function validation step in Zoho Flow before creating CRM records.",
+   "card": "Zoho Flow validation",
+   "screen": {
+    "app": "flow",
+    "view": "flow",
+    "path": [
+     "Flows",
+     "Active Integration"
+    ],
+    "heading": "Flow Builder",
+    "columns": null,
+    "rows": null,
+    "fields": null,
+    "toggles": null,
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": [
+     "Trigger: Webhook",
+     "Decision: Check Token",
+     "Action: Create Record"
+    ],
+    "real": "flow/create_flow",
+    "click": "Edit Flow",
+    "tip": "Filter unverified payloads"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 1",
+   "say": "Open Zoho Flow, navigate to My Flows in the dashboard, select your active integration, and click Edit Flow to enter the builder canvas.",
+   "tts": "Open Zoho Flow, navigate to My Flows in the dashboard, select your active integration, and click Edit Flow to enter the builder canvas.",
+   "card": "Edit integration flow",
+   "screen": {
+    "app": "flow",
+    "view": "flow",
+    "path": [
+     "Zoho Flow",
+     "My Flows"
+    ],
+    "heading": "Flows",
+    "columns": null,
+    "rows": null,
+    "fields": null,
+    "toggles": null,
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": [
+     "Trigger: Webhook",
+     "Action: Update CRM"
+    ],
+    "real": "flow/choose_trigger",
+    "click": "Edit",
+    "tip": "Select your active flow"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 2",
+   "say": "Drag a Decision block or Custom Deluge Function between your Webhook Trigger and CRM Action step to validate secret headers or signature tokens.",
+   "tts": "Drag a Decision block or Custom Deluge Function between your Webhook Trigger and CRM Action step to validate secret headers or signature tokens.",
+   "card": "Add validation step",
+   "screen": {
+    "app": "flow",
+    "view": "flow",
+    "path": [
+     "Flows",
+     "Builder"
+    ],
+    "heading": "Configure Logic",
+    "columns": null,
+    "rows": null,
+    "fields": null,
+    "toggles": null,
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": [
+     "Trigger: Webhook",
+     "Logic: Decision",
+     "Action: Create Record"
+    ],
+    "real": "flow/webhook_trigger",
+    "click": "Decision",
+    "tip": "Add check before CRM sync"
+   },
+   "face": false
+  },
+  {
+   "beat": "STEP 3",
+   "say": "Click Test Flow, send a dummy payload with an invalid token, and verify that your logic path drops unauthorized requests instantly.",
+   "tts": "Click Test Flow, send a dummy payload with an invalid token, and verify that your logic path drops unauthorized requests instantly.",
+   "card": "Test payload filtering",
+   "screen": {
+    "app": "flow",
+    "view": "flow",
+    "path": [
+     "Flows",
+     "Test"
+    ],
+    "heading": "Test Execution",
+    "columns": null,
+    "rows": null,
+    "fields": null,
+    "toggles": null,
+    "messages": null,
+    "tool": null,
+    "method": null,
+    "url": null,
+    "headers": null,
+    "body": null,
+    "response": null,
+    "language": null,
+    "nodes": [
+     "Trigger: Webhook",
+     "Decision (Failed)",
+     "Drop Payload"
+    ],
+    "real": "flow/choose_trigger",
+    "click": "Test Run",
+    "tip": "Verify payload drops"
+   },
+   "face": false
+  },
+  {
+   "beat": "RESULT",
+   "say": "This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.",
+   "tts": "This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.",
+   "card": "Secure integrations",
+   "screen": null,
+   "face": true
+  }
+ ],
+ "clips": [
+  {
+   "text": "Zoho confirmed hackers stole customer records after social engineering two employees.",
+   "lines": [
+    0
+   ],
+   "beat": "HOOK",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he stands with relaxed shoulders, shakes his head once with a half smile and holds up one hand as if saying stop. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera straight in front of him at eye level, static camera, sharp and well lit, wearing black henley t-shirt under an open dark blazer, in a calm library-style reading room with tall wooden shelves and green desk lamps; in this whole video he has a clean-shaven face with no beard, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Zoho confirmed hackers stole customer records after social engineering two employees.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.",
+   "lines": [
+    1
+   ],
+   "beat": "PROBLEM",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he counts the wasted hours on his fingers with a slightly annoyed face. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his left at a gentle three-quarter angle, static camera, sharp and well lit, wearing black henley t-shirt under an open dark blazer, in a calm library-style reading room with tall wooden shelves and green desk lamps; in this whole video he has a clean-shaven face with no beard, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"Credential theft means unverified webhooks and automated notification flows can inject malicious data into your business applications without proper security checks.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  },
+  {
+   "text": "This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.",
+   "lines": [
+    6
+   ],
+   "beat": "RESULT",
+   "prompt": "The man (my avatar) looks into the camera and talks to the viewer like a confident, friendly business tech explainer, smart and natural, not stiff; he relaxes his shoulders, smiles and gives a small satisfied nod with an open-hand gesture. Vertical 9:16 medium-wide shot from the knees up, camera about two metres away, his head in the upper third with space above it, both hands and all his gestures fully visible in the frame, camera slightly to his right at a gentle three-quarter angle, a little closer, static camera, sharp and well lit, wearing black henley t-shirt under an open dark blazer, in a calm library-style reading room with tall wooden shelves and green desk lamps; in this whole video he has a clean-shaven face with no beard, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video. He always has a full head of thick dark hair, never bald, never shaved, never thinning or receding. His face, hair, beard, glasses, clothes, skin tone, height and body build are IDENTICAL in every clip of this video, as if the same moment were filmed by several cameras - only the camera angle changes. His face, skin tone, height and body build stay exactly as in my avatar's reference photos - the same natural average build, never slimmer and never heavier. Clean professional business look: no tilak or any mark on his forehead, no necklace, mala, beads, thread or religious accessory, no earrings, no bracelets. He says, in clear natural English with a clear, neutral international accent, at a brisk, lively pace: \"This prevents compromised external webhooks from injecting corrupted leads or malicious scripts into core Zoho apps automatically.\" His lips match every word. He starts speaking in the very first frame, with no pause before the first word, and stops right after the last word. Audio: only his voice - no music, no sound effects. No subtitles, no captions, no text on screen."
+  }
+ ],
+ "look": "wearing black henley t-shirt under an open dark blazer, in a calm library-style reading room with tall wooden shelves and green desk lamps; in this whole video he has a clean-shaven face with no beard, thick neatly combed-back medium-length dark hair, thin black rectangular glasses - exactly the same in every shot of this video",
+ "issue": 306
+}

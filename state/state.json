@@ -1,5 +1,5 @@
 {
- "next_id": 83,
+ "next_id": 84,
  "covered_links": [
   "https://www.reddit.com/r/Zoho/comments/1wzd94y/sales_order_or_invoice/",
   "https://www.reddit.com/r/Zoho/comments/1wwjbbr/accounting_of_travel_agent/",
@@ -73,7 +73,8 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaVJMYlFvSFJJYWtYZFV5enBDcE9HYVdnUm9WelJQM0F1RFlTb2kwOGpBeVZhSnMyT28tenlUaDBSSm94V1ZaWlNwY3o5VURPdUd0YkdXMjZJa1Izd2p0NTdZM0xfYWhqMUxjcHZ1YWx1cHpCcmhUSmFrenVXeGJMY2JMS1lYdERKTF9hWjhWcWpOby1XU1FaTm1yRG9XYUxkV3FJazVoem4tZGNrWlFj?oc=5",
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczdwbFJMVVpnVVQ4Rk5KbDdma0RpWDFiaWVqemtwbXpBek5tYy1SYTdtWnAtVkNkSVJhMlUyUU5pWVhWbGVTZ05FXzNmZTVjVGRwbnAwdzFsay04UGFvMTlDZTNYaEgyeFU4NFpyaWEwT3B1eXpWUFMwbDZZTGNud1pBZw?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0dhVnRfaURoeWRwb1BIZHotZjJKVktUbmhLM2Z5elJOUVZlYTUzTmk5bkpqZ253bngtOGhHWlY4SWdxNFRSMWpQakFuYm1QZWdtcFJFZlBKaXE3RUE3dEJHQm1zSlZiWTI2N0doSUxrOXNJeW5ybUNKNFJsRkIyeHZwWG4wdEFsZmJ3djV3SUh5Z2xOMDc3SlpGN3M2MHR1eldqTjQzZ2pmMkl3WG5vTWh0TnRZekJvWGpDTw?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2p5cHdrQWxXRjFUYzFFZ3Y1NE9tYklKQzFPcC1qSjVZb0l4RHJSRGszRVRKOWNoWW9VVjJnb0hiT3FsbFMzZko0Z3BNbEJ2YzViZXNDZWg5WGpBWlpjNkp6MXBIWnNZTTlZVVVaNHhSRE5neFBBSGlCZ1hqNlVfaXUwbU1weGJJclh0Rk5DLVhQY3VyRXg1V2FjTTlUaUxQM1N6T0hqaElXNzA?oc=5"
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2p5cHdrQWxXRjFUYzFFZ3Y1NE9tYklKQzFPcC1qSjVZb0l4RHJSRGszRVRKOWNoWW9VVjJnb0hiT3FsbFMzZko0Z3BNbEJ2YzViZXNDZWg5WGpBWlpjNkp6MXBIWnNZTTlZVVVaNHhSRE5neFBBSGlCZ1hqNlVfaXUwbU1weGJJclh0Rk5DLVhQY3VyRXg1V2FjTTlUaUxQM1N6T0hqaElXNzA?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHp1RXFtUGNlSzdnXy1NbUdGSnJMNlBqVzA2emFLTjV2THJuQUVPT3EtbzJWZ1ZNQ2oxRFBBbi0tWGFYcU1GWFFsQjdjRXdQVjBldzJHOERuS01BemU1QzB1OHlrV0c5OTVzY3RGU1E1WDZZVjhqaDZmZ0l5SDJPMEFZeUtJbWstTXdXUl90dU91LU1iUVFkNXYyU1Y1M2NhOGpQY2Rqbw?oc=5"
  ],
  "problems": [
   "Zoho Books me online paid sales orders direct closed invoice me convert nahi hote.",
@@ -157,7 +158,8 @@
   "Indian businesses struggle to scale email marketing campaigns due to complex regional compliance and technical limits.",
   "Customer support teams risk losing their business WhatsApp number and chat history during INR billing migration.",
   "Marketing managers spend hours manually drafting segmented email follow-ups for different customer stages.",
-  "Paying vendor bills via ACH, wire, or virtual card requires logging into external banking portals separately from accounting"
+  "Paying vendor bills via ACH, wire, or virtual card requires logging into external banking portals separately from accounting",
+  "Social engineering attacks targeting employee credentials mean automated notification flows need strict security validation checks."
  ],
  "scripts": {
   "S0001": {
@@ -891,6 +893,14 @@
    "engine": "flow",
    "job": "20261225-1033-1",
    "created": "2026-12-25T10:37:10"
+  },
+  "S0083": {
+   "problem": "Social engineering attacks targeting employee credentials mean automated notification flows need strict security validation checks.",
+   "title": "Secure Zoho Flow: Stop Social Engineering Data Injections #Shorts",
+   "pillar": "trending",
+   "engine": "flow",
+   "job": "20261231-0921-5",
+   "created": "2026-12-31T09:25:17"
   }
  },
  "slots": [
@@ -1316,9 +1326,9 @@
  "last_photo": "1_jacket.jpg",
  "photo_scenes": [],
  "photo_agent_error": "RuntimeError: image model unavailable: 404 NOT_FOUND. {'error': {'code': 404, 'm",
- "look_index": 75,
- "status_issue": 300,
- "status_line": "PIPELINE ideas=3 clips=0 editing=0 qa_failed=0 scheduled=0 published=59 total=59 today=0 next=-",
+ "look_index": 76,
+ "status_issue": 307,
+ "status_line": "PIPELINE ideas=3 clips=1 editing=0 qa_failed=0 scheduled=0 published=59 total=59 today=0 next=-",
  "rotation": {
   "claude_wealth": 21,
   "claude_wealth_industry": 16,
@@ -1362,7 +1372,8 @@
   "Zoho announces India-wide availability of the enhanced version of Zoho Campaigns",
   "Zoho Desk WhatsApp INR migration: Who can keep their number?",
   "Beyond AI-generated content: Zoho brings agentic AI to multichannel marketing",
-  "Pay Zoho Books Bills in Zil Money by ACH, Wire or Virtual Card"
+  "Pay Zoho Books Bills in Zil Money by ACH, Wire or Virtual Card",
+  "Zoho confirms hackers stole customer records after social-engineering two employees"
  ],
  "used_outfits": [
   "teal henley t-shirt under an open dark blazer",
@@ -1387,7 +1398,8 @@
   "sky blue suit with a white shirt and no tie",
   "navy linen shirt with the top button open",
   "teal unstructured blazer over a plain white t-shirt",
-  "sky blue oxford shirt with the sleeves neatly rolled up"
+  "sky blue oxford shirt with the sleeves neatly rolled up",
+  "black henley t-shirt under an open dark blazer"
  ],
  "used_places": [
   29,
@@ -1412,11 +1424,12 @@
   33,
   3,
   19,
-  6
+  6,
+  15
  ],
  "last_grooming": [
-  2,
-  2,
-  1
+  4,
+  3,
+  2
  ]
 }
