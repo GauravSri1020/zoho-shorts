@@ -740,3 +740,6 @@ Backup branch backup-2026-12-27-daily-run (from main, created via API). Wrote vi
 - 29 Dec longform-daily for the calendar long uae-vat-return-zoho-books FAILED at validate (structure rapid-faq in last 4 longs; the 2 Jan CRM video also rapid-faq). Script rewritten as before-after-demo (9.1 min), re-dispatched 30 Dec 00:38Z via docs/longform/daily/<id>.json (note: `request` must be that request file, not the script path). Publish 30 Dec 13:00Z.
 - Fact-check 31 Dec - 2 Jan: Zoho AE e-invoicing dates + Books Transaction Locking page unchanged. 4 new doubts added.
 - Queue/long: 4 evergreen videos waiting. No new daily-lane video today (calendar long day; queue full).
+
+## 2026-12-31 daily run (brain)
+Fact-check of 1-2 Jan (UAE e-invoicing go-live long + 2 Shorts, CRM workflow-vs-Blueprint long + 2 Shorts): unchanged, plan.json checked 2026-12-31. 31 Dec long zoho-books-year-end-checklist uploaded (rUeaOMuScmM). Funnel Short w1230b FAILED on 30 Dec: runner had no `ffprobe` in the QA step (infra flake, not content) -> not uploaded, failed/ marker exists; weekly-dispatch should retry (brain never dispatches calendar videos). Queue/long 4 evergreen, so no new daily long. Doubts bank +4. Week 3-9 Jan has no plan yet: Saturday 2 Jan planner run must make it. No backup branch (daily run).

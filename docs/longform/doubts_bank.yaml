@@ -216,3 +216,10 @@ apps:
       - {q: "Can I unlock only part of a locked period in Zoho Books if I track inventory?", status: "long", video: "zoho-books-year-end-checklist", found: "Transaction Locking help: partial unlock not allowed with inventory-tracked items"}
       - {q: "If my UAE business is under AED 50M, by when must I appoint an e-invoicing provider (ASP)?", status: "short", video: "w0101b-uae-einvoicing-under-50m-deadline", found: "Zoho AE e-invoicing page: ASP by 31 March 2027, mandatory 1 July 2027"}
       - {q: "Is a UAE government entity e-invoicing date different from private companies?", status: "open", found: "Zoho AE e-invoicing page: ASP by 31 Mar 2027, mandatory 1 Oct 2027"}
+  added_2026_12_31:
+    found_in: [Zoho CRM comparison page + Zoho AE e-invoicing page opened 31 Dec 2026; derived from what the pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "Does the Zoho CRM Free edition have Blueprint or only basic workflow rules?", status: "long", video: "zoho-crm-workflow-rules-vs-blueprint", found: "Zoho CRM comparison page: Blueprint from Professional; Free/Standard not included"}
+      - {q: "My business is over AED 50M and I did not appoint an ASP by 30 Oct 2026 - what now?", status: "open", found: "RSM/Gulf News: 30 Oct date passed; go-live still 1 Jan 2027; Cabinet Decision 173/2026 penalties"}
+      - {q: "Does each Zoho Books e-invoice, credit note and fetched vendor bill count against the 100 free e-invoicing transactions?", status: "open", found: "Zoho AE e-invoicing page: each counts as one transaction"}
+      - {q: "Do purchased Zoho Books e-invoicing transaction packs expire?", status: "open", found: "Zoho AE e-invoicing page: never expire; AED 41 per 100"}
