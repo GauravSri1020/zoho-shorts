@@ -1,0 +1,966 @@
+{
+ "id": "zoho-books-uae-einvoicing-transactions-cost",
+ "title": "UAE E-Invoicing Cost 2027: 100 Free Transactions and Which Zoho Pack to Buy",
+ "structure": "comparison-verdict",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-uae-einvoicing-transactions-cost.md",
+ "intro_chapter": "The answer in 15 seconds",
+ "chapters": [
+  "What counts as a transaction",
+  "The 100 free",
+  "The packs, round by round",
+  "Worked example and verdict",
+  "Your checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "twenty twenty six",
+   "2026"
+  ],
+  [
+   "one thousand two hundred ninety eight dirhams",
+   "AED 1,298"
+  ],
+  [
+   "one thousand three hundred twenty",
+   "1,320"
+  ],
+  [
+   "one thousand five hundred dirhams",
+   "AED 1,500"
+  ],
+  [
+   "one thousand two hundred sixty",
+   "1,260"
+  ],
+  [
+   "three thousand eight hundred forty",
+   "3,840"
+  ],
+  [
+   "three thousand seven hundred forty",
+   "3,740"
+  ],
+  [
+   "four thousand three hundred twenty",
+   "4,320"
+  ],
+  [
+   "four thousand two hundred twenty",
+   "4,220"
+  ],
+  [
+   "forty one dirhams",
+   "AED 41"
+  ],
+  [
+   "twenty thousand dirhams",
+   "AED 20,000"
+  ],
+  [
+   "one hundred thousand",
+   "100,000"
+  ],
+  [
+   "seven hundred eighty",
+   "780"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ]
+ ],
+ "thumb": {
+  "chip": "UAE E-INVOICING",
+  "l1": "100 FREE",
+  "l2": "THEN WHICH",
+  "l3": "PACK?",
+  "pill": "EXAMPLE INSIDE",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "UAE e-invoicing cost",
+  "Zoho Books e-invoicing",
+  "e-invoicing transactions",
+  "Zoho Books UAE",
+  "e-invoicing 100 free transactions",
+  "e-invoicing packs",
+  "UAE e-invoicing 2027",
+  "Peppol UAE",
+  "Zoho Books credit note e-invoice",
+  "UAE e-invoicing ASP"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books UAE e-invoicing page",
+   "url": "https://www.zoho.com/ae/books/e-invoicing/"
+  },
+  {
+   "name": "UAE Ministry of Finance: e-invoicing",
+   "url": "https://mof.gov.ae/en/about-us/initiatives/einvoicing/"
+  }
+ ],
+ "description": "UAE e-invoicing in Zoho Books: what counts as one transaction (an e-invoice, a credit note, a vendor bill fetched), the first 100 free each year on Professional and higher plans, every pack price from AED 41 to AED 20,000, and a worked example with the arithmetic shown. Answers: does each invoice, credit note and fetched vendor bill count against the free 100, do packs expire, and which pack should I buy.\n\nChapters\n{chapters}\n\nSources (checked 2027-01-01)\n- Zoho Books UAE e-invoicing page (counting rule, 100 free, pack prices, no expiry, setup steps, dates): https://www.zoho.com/ae/books/e-invoicing/\n- UAE Ministry of Finance e-invoicing programme page (general reference): https://mof.gov.ae/en/about-us/initiatives/einvoicing/\n\nExamples A and B are my own illustrations with invented volumes; your numbers will differ. Price per transaction and the pack mix in Option B are my arithmetic, not Zoho's, and I did not test every mix. The pack rule of thumb is mine, not Zoho's. Prices and plan terms can change: check Zoho's page. Fine amounts are set by the Ministry of Finance and are not covered. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nHow many e-invoicing transactions does your business send and receive in a year? Tell me in the comments.\n\n#ZohoBooks #UAEeInvoicing #EInvoicing #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "einvoice",
+      "text": "1 e-invoice = 1 transaction",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "100 free",
+      "label": "first 100 transactions each year",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "AED 41 to 20,000",
+      "label": "packs of 100 to 100,000",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "UAE E-Invoicing Cost in Zoho",
+      "sub": "What counts, 100 free, which pack",
+      "chips": [
+       "Counts",
+       "100 free",
+       "Packs",
+       "Example"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "In Zoho Books, every e-invoice, every credit note and every vendor bill you fetch counts as one e-invoicing transaction. The first one hundred each year are free.",
+    "After that you buy packs, from forty one dirhams for one hundred, up to twenty thousand dirhams for one hundred thousand. This is from Zoho's UAE page, opened on the first of January, twenty twenty seven.",
+    "I will show what counts, how to work out your own number, and which pack to buy, with a worked example and the arithmetic on screen.",
+    "And one detail about the packs changes how much you should buy at once. It comes in chapter three."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "einvoice",
+      "text": "Live for big companies: 1 Jan 2027",
+      "stamp": "NOW",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Does every document count?"
+     },
+     {
+      "pose": "point",
+      "prop": "stack",
+      "text": "Which pack do I buy?"
+     }
+    ]
+   },
+   "lines": [
+    "E-invoicing is now live for the biggest businesses in the UAE, and the small ones follow this year. So the next question is money.",
+    "Does each e-invoice, credit note and fetched vendor bill count against the free one hundred? And do bought packs expire?",
+    "And the one I get asked most: how many will my business need, and which pack should I buy?"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "dates",
+    "title": "Zoho's UAE dates (page opened 1 Jan 2027)",
+    "items": [
+     {
+      "date": "30 Oct 2026",
+      "label": "ASP deadline, revenue AED 50M or more"
+     },
+     {
+      "date": "1 Jan 2027",
+      "label": "Mandatory, AED 50M or more",
+      "big": true
+     },
+     {
+      "date": "31 Mar 2027",
+      "label": "ASP deadline, under AED 50M"
+     },
+     {
+      "date": "1 Jul 2027",
+      "label": "Mandatory, under AED 50M",
+      "big": true
+     },
+     {
+      "date": "1 Oct 2027",
+      "label": "Mandatory, government entities"
+     }
+    ]
+   },
+   "lines": [
+    "First, where you stand. Zoho's page lists these dates. Revenue of fifty million dirhams or more: mandatory from the first of January, twenty twenty seven.",
+    "Under fifty million: appoint your provider by the thirty first of March, and it is mandatory from the first of July.",
+    "Government entities follow on the first of October. The cost question applies to all of them."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "What counts as a transaction"
+   },
+   "lines": [
+    "Chapter 1. What counts as a transaction."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "stat",
+    "title": "One document = one transaction",
+    "stats": [
+     {
+      "value": "1",
+      "label": "E-invoice",
+      "note": "each one",
+      "color": "teal"
+     },
+     {
+      "value": "1",
+      "label": "Credit note",
+      "note": "each one",
+      "color": "amber"
+     },
+     {
+      "value": "1",
+      "label": "Vendor bill fetched",
+      "note": "each one",
+      "color": "green"
+     }
+    ],
+    "footer": "Zoho AE e-invoicing page"
+   },
+   "lines": [
+    "Here is the rule, in Zoho's own words: each eInvoice, credit note, or vendor bill fetched counts as one transaction.",
+    "So a credit note is not free just because it cancels an invoice. It counts on its own.",
+    "And a vendor bill fetched counts too, so the bills coming in to you use up transactions, not only the invoices you send."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Sent vs received: both count",
+    "left": {
+     "title": "What you send",
+     "items": [
+      "E-invoice to a customer",
+      "Credit note to a customer",
+      "1 document = 1 transaction"
+     ]
+    },
+    "right": {
+     "title": "What you receive",
+     "items": [
+      "Vendor bill fetched",
+      "Counted like the others",
+      "1 bill = 1 transaction"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "On the sending side, an invoice is one, and a credit note is one, so an invoice you later credit has used two.",
+    "On the receiving side, each vendor bill you fetch is one. Think of the counter as running on both sides of your business."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho names three counted items"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Anything else: ask Zoho support"
+     }
+    ]
+   },
+   "lines": [
+    "Those are the three items Zoho names, and I will not guess beyond them. My rule is simple: count those three.",
+    "If you have an unusual document and you are unsure, ask Zoho support before you budget around it."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "The 100 free"
+   },
+   "lines": [
+    "Chapter 2. The 100 free."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "The free allowance",
+    "stats": [
+     {
+      "value": "100",
+      "label": "Free transactions",
+      "note": "each year",
+      "color": "green"
+     },
+     {
+      "value": "Professional+",
+      "label": "Plans that get it",
+      "note": "Professional and higher",
+      "color": "teal"
+     },
+     {
+      "value": "0",
+      "label": "Cost to start",
+      "note": "inside the 100",
+      "color": "amber"
+     }
+    ],
+    "footer": "Zoho AE e-invoicing page"
+   },
+   "lines": [
+    "Now the free part. The first one hundred transactions each year are free, on the Professional plan and higher.",
+    "Check your own plan first. The free hundred is tied to Professional and above, so look at which plan your organization is on.",
+    "Zoho says each year. To be sure when your year starts, confirm it with Zoho before you plan around a date."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Example A: a small shop (example only)",
+    "steps": [
+     [
+      "15 invoices a month",
+      "No credit notes"
+     ],
+     [
+      "15 x 12 = 180",
+      "Transactions a year"
+     ],
+     [
+      "180 - 100 free = 80",
+      "Left to buy"
+     ],
+     [
+      "Buy one pack of 100",
+      "AED 41"
+     ]
+    ],
+    "footer": "Example only: your numbers will differ"
+   },
+   "lines": [
+    "A quick example, and it is only an example. A small shop sends fifteen invoices a month and no credit notes.",
+    "Fifteen times twelve is one hundred eighty transactions a year.",
+    "Take off the free one hundred, and eighty are left to buy.",
+    "One pack of one hundred, for forty one dirhams, covers it, and twenty stay unused."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Quick test: do you pay at all?",
+    "stats": [
+     {
+      "value": "Under 100",
+      "label": "a year",
+      "note": "Free allowance covers you",
+      "color": "green"
+     },
+     {
+      "value": "Over 100",
+      "label": "a year",
+      "note": "You need a pack",
+      "color": "amber"
+     }
+    ],
+    "footer": "Count invoices + credit notes + fetched bills"
+   },
+   "lines": [
+    "Quick test. Add up a year of invoices, credit notes and fetched vendor bills. Under one hundred, the free allowance covers you.",
+    "Over one hundred, you need a pack. So the next question is which one. That is chapter three."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "The packs, round by round"
+   },
+   "lines": [
+    "Chapter 3. The packs, round by round."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "dates",
+    "title": "Packs: transactions and price in AED",
+    "items": [
+     {
+      "date": "100",
+      "label": "AED 41"
+     },
+     {
+      "date": "500",
+      "label": "AED 185"
+     },
+     {
+      "date": "1,000",
+      "label": "AED 330"
+     },
+     {
+      "date": "5,000",
+      "label": "AED 1,500",
+      "big": true
+     },
+     {
+      "date": "10,000",
+      "label": "AED 2,700"
+     },
+     {
+      "date": "50,000",
+      "label": "AED 11,500"
+     }
+    ],
+    "footer": "Zoho AE e-invoicing page"
+   },
+   "lines": [
+    "Here is the price list from Zoho's page. One hundred transactions: forty one dirhams. Five hundred: one hundred eighty five. One thousand: three hundred thirty.",
+    "Five thousand: one thousand five hundred dirhams. Ten thousand: two thousand seven hundred. Fifty thousand: eleven thousand five hundred."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "The top pack",
+    "stats": [
+     {
+      "value": "100,000",
+      "label": "Transactions",
+      "note": "AED 20,000",
+      "color": "teal"
+     },
+     {
+      "value": "Over 100,000",
+      "label": "Contact Zoho support",
+      "note": "No fixed price listed",
+      "color": "amber"
+     }
+    ],
+    "footer": "Zoho AE e-invoicing page"
+   },
+   "lines": [
+    "The biggest pack is one hundred thousand transactions, for twenty thousand dirhams.",
+    "Above one hundred thousand, Zoho's page says to contact support."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Small pack vs big pack (my division)",
+    "left": {
+     "title": "Pack of 100",
+     "items": [
+      "AED 41 for 100",
+      "41 / 100 = AED 0.41 each",
+      "Good for a few extras"
+     ]
+    },
+    "right": {
+     "title": "Pack of 5,000",
+     "items": [
+      "AED 1,500 for 5,000",
+      "1,500 / 5,000 = AED 0.30 each",
+      "Lower price each"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Round one, price for each transaction. My own division, not Zoho's. Forty one divided by one hundred is zero point four one dirhams each.",
+    "Fifteen hundred divided by five thousand is zero point three zero. The big pack costs less per transaction.",
+    "That is the general pattern, so the bigger the pack, the lower the price each. But cheaper each does not mean cheaper overall."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "Price each gets lower as packs grow",
+    "stats": [
+     {
+      "value": "AED 0.41",
+      "label": "Pack of 100",
+      "note": "41 / 100",
+      "color": "amber"
+     },
+     {
+      "value": "AED 0.33",
+      "label": "Pack of 1,000",
+      "note": "330 / 1,000",
+      "color": "teal"
+     },
+     {
+      "value": "AED 0.20",
+      "label": "Pack of 100,000",
+      "note": "20,000 / 100,000",
+      "color": "green"
+     }
+    ],
+    "footer": "My arithmetic from Zoho's prices"
+   },
+   "lines": [
+    "Same idea across the list. A pack of one thousand works out at thirty three fils each.",
+    "And the pack of one hundred thousand works out at twenty fils each.",
+    "Now the detail I promised. Purchased transactions never expire. That answers the second question."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "cheer",
+      "prop": "lock",
+      "text": "Bought packs never expire",
+      "stamp": "NO EXPIRY",
+      "stamp_color": "green"
+     },
+     {
+      "pose": "point",
+      "prop": "coins",
+      "text": "Leftovers stay in your account"
+     },
+     {
+      "pose": "present",
+      "prop": "chart_up",
+      "text": "Buying ahead is low risk"
+     }
+    ]
+   },
+   "lines": [
+    "Bought transactions never expire. That is stated on Zoho's page.",
+    "So if you buy too many this year, the leftovers stay with you. You do not lose them at year end.",
+    "That makes buying a bigger pack less risky than it sounds. Now let me put real numbers on it."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Worked example and verdict"
+   },
+   "lines": [
+    "Chapter 4. Worked example and verdict."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Example B: a busy business (example only)",
+    "steps": [
+     [
+      "300 invoices + 20 credit notes",
+      "Each month"
+     ],
+     [
+      "300 + 20 = 320",
+      "Transactions a month"
+     ],
+     [
+      "320 x 12 = 3,840",
+      "Transactions a year"
+     ],
+     [
+      "3,840 - 100 free = 3,740",
+      "Left to buy"
+     ],
+     [
+      "One pack of 5,000",
+      "AED 1,500, 1,260 left"
+     ]
+    ],
+    "footer": "Example only: your numbers will differ"
+   },
+   "lines": [
+    "Now the mid-size example, and again it is only an example. A business sends three hundred invoices and twenty credit notes every month.",
+    "Three hundred plus twenty is three hundred twenty transactions a month.",
+    "Times twelve months, that is three thousand eight hundred forty a year.",
+    "Minus the free one hundred leaves three thousand seven hundred forty to buy.",
+    "One five thousand pack covers it, for one thousand five hundred dirhams, with five thousand minus three thousand seven hundred forty, so one thousand two hundred sixty, left over."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Is the big pack the cheapest? Count it.",
+    "left": {
+     "title": "Option A: one pack",
+     "items": [
+      "1 x 5,000 = AED 1,500",
+      "1 purchase",
+      "1,260 left over"
+     ]
+    },
+    "right": {
+     "title": "Option B: mixed packs",
+     "items": [
+      "3 x 1,000 = 990, 1 x 500 = 185",
+      "3 x 100 = 123: total AED 1,298",
+      "7 purchases, 60 left over"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      2,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "lines": [
+    "Is the big pack really the cheapest way to cover three thousand seven hundred forty? Do not guess. Count.",
+    "Option A is one pack of five thousand. One purchase, one thousand five hundred dirhams, one thousand two hundred sixty left over.",
+    "Option B is three packs of one thousand, one of five hundred, and three of one hundred. Nine hundred ninety, plus one hundred eighty five, plus one hundred twenty three.",
+    "That is one thousand two hundred ninety eight dirhams, seven purchases, sixty left over, and two hundred two dirhams less than A.",
+    "A third option, four packs of one thousand, is four times three hundred thirty, so one thousand three hundred twenty. I did not test every mix, so I do not call B the cheapest possible."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Add fetched vendor bills (example only)",
+    "stats": [
+     {
+      "value": "4,320",
+      "label": "Transactions a year",
+      "note": "3,840 + 480 fetched bills",
+      "color": "teal"
+     },
+     {
+      "value": "4,220",
+      "label": "To buy",
+      "note": "after the free 100",
+      "color": "amber"
+     },
+     {
+      "value": "780",
+      "label": "Left in the 5,000 pack",
+      "note": "5,000 - 4,220",
+      "color": "green"
+     }
+    ],
+    "footer": "Example: 40 vendor bills a month"
+   },
+   "lines": [
+    "Now add the receiving side. Say the same business fetches forty vendor bills a month. Forty times twelve is four hundred eighty a year.",
+    "Three thousand eight hundred forty plus four hundred eighty is four thousand three hundred twenty. Minus the free one hundred is four thousand two hundred twenty.",
+    "The five thousand pack still covers it, with seven hundred eighty left. Do not forget the bills when you count."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "calendar",
+      "text": "Verdict by size of business"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Rule of thumb: mine, not Zoho's"
+     }
+    ]
+   },
+   "lines": [
+    "So which pack should you buy? Here is my verdict by size of business.",
+    "This is my rule of thumb, not Zoho's advice, and your own count should decide."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Which pack? My rule of thumb",
+    "items": [
+     "Under 100 a year: free, buy nothing",
+     "A few hundred a year: pack of 100 or 500",
+     "About 1,000 to 3,000: packs of 1,000",
+     "About 3,000 to 5,000: one pack of 5,000",
+     "Tens of thousands: 10,000 or 50,000 pack",
+     "Over 100,000: contact Zoho support"
+    ]
+   },
+   "lines": [
+    "Under one hundred a year: free, buy nothing.",
+    "A few hundred a year: a pack of one hundred or five hundred.",
+    "About one thousand to three thousand: packs of one thousand.",
+    "About three thousand to five thousand: one pack of five thousand, as in example B.",
+    "Tens of thousands: the ten thousand or fifty thousand pack.",
+    "Over one hundred thousand: contact Zoho support. And since packs never expire, round up a little, and count the bills too."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Your checklist"
+   },
+   "lines": [
+    "Chapter 5. Your checklist."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Setup, from Zoho's page",
+    "steps": [
+     [
+      "Tax IDs",
+      "In eInvoicing settings"
+     ],
+     [
+      "EmaraTax",
+      "Select Zoho Software Trading LLC as ASP"
+     ],
+     [
+      "Finish in Books",
+      "Connect to Peppol"
+     ]
+    ],
+    "footer": "Menu names can differ, check your screen"
+   },
+   "lines": [
+    "Counting is half the job. Zoho's page lists three setup steps.",
+    "Enter your Tax IDs in the eInvoicing settings. In EmaraTax, select Zoho Software Trading LLC as your provider.",
+    "Then finish the setup in Zoho Books to connect to Peppol."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "What I could not give you",
+    "items": [
+     {
+      "source": "Zoho AE e-invoicing page",
+      "date": "checked 2027-01-01",
+      "text": "Fine amounts are set by the Ministry of Finance",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "One more honest point. Zoho's page gives no penalty amounts, because those are set by the Ministry of Finance, so I give none here.",
+    "My budget advice is only about transaction packs, not fines."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Transactions checklist",
+    "items": [
+     "Count: invoices + credit notes + fetched bills",
+     "Take off the free 100 a year",
+     "Pick the pack, show the arithmetic",
+     "Packs never expire, so round up",
+     "Check your plan: Professional or higher"
+    ]
+   },
+   "lines": [
+    "One, count the invoices, credit notes and fetched vendor bills in a year.",
+    "Two, take off the free one hundred.",
+    "Three, compare the packs with real arithmetic, as in example B.",
+    "Four, remember packs never expire, so a little extra is low risk.",
+    "Five, check your plan is Professional or higher. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "UAE e-invoicing in Zoho",
+    "big": "Count. Subtract. Buy.",
+    "sub": "100 free, packs never expire"
+   },
+   "lines": [
+    "That is the whole cost picture: what counts, the free hundred, and the pack.",
+    "If this saved you a calculation, subscribe, so you do not miss the next UAE e-invoicing video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "UAE E-Invoicing Goes Live 1 January 2027: What Changes and What To Do This Week (Zoho Books)",
+    "badge": "UAE",
+    "badge_sub": "Go-live week",
+    "note": "Examples only. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. How many e-invoicing transactions do you think your business needs in a year? Tell me, and I will check your maths.",
+    "Next, watch what changes this week now that e-invoicing is live in the UAE."
+   ]
+  }
+ ]
+}

@@ -223,3 +223,11 @@ apps:
       - {q: "My business is over AED 50M and I did not appoint an ASP by 30 Oct 2026 - what now?", status: "open", found: "RSM/Gulf News: 30 Oct date passed; go-live still 1 Jan 2027; Cabinet Decision 173/2026 penalties"}
       - {q: "Does each Zoho Books e-invoice, credit note and fetched vendor bill count against the 100 free e-invoicing transactions?", status: "open", found: "Zoho AE e-invoicing page: each counts as one transaction"}
       - {q: "Do purchased Zoho Books e-invoicing transaction packs expire?", status: "open", found: "Zoho AE e-invoicing page: never expire; AED 41 per 100"}
+  added_2027_01_01:
+    found_in: [Zoho AE e-invoicing page + Clyde & Co / Deloitte opened 1 Jan 2027; derived from what the pages leave unclear, not confirmed PAA]
+    questions:
+      - {q: "Does each Zoho Books e-invoice, credit note and fetched vendor bill count against the 100 free e-invoicing transactions?", status: "long", video: "zoho-books-uae-einvoicing-transactions-cost", found: "Zoho AE e-invoicing page: each counts as one"}
+      - {q: "Do purchased Zoho Books e-invoicing transaction packs expire?", status: "long", video: "zoho-books-uae-einvoicing-transactions-cost", found: "Zoho AE page: never expire"}
+      - {q: "How many e-invoicing transactions will my UAE business need per year and which pack should I buy?", status: "long", video: "zoho-books-uae-einvoicing-transactions-cost", found: "Zoho AE page pack price table AED 41 to 20,000"}
+      - {q: "Is the 100 free e-invoicing transactions in Zoho Books per year or one-time, and does it reset?", status: "open", found: "Zoho AE page says 'every year' but not calendar vs subscription year"}
+      - {q: "Do e-invoices created manually outside the Peppol network count as transactions in Zoho Books?", status: "open", found: "Zoho AE page silent"}

@@ -196,7 +196,7 @@
     "note": "planned timeline-update; research ready (MD 244/2025, MD 66/2026, MD 269/2026)",
     "publish_at": "2027-01-01T13:00:00Z",
     "script": "docs/longform/scripts/uae-einvoicing-go-live-1-january.json",
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "dispatched": "2026-12-31T03:24:53Z"
    },
    "shorts": [
@@ -208,7 +208,7 @@
      "hook_clip": "flow/week/w0101a-uae-einvoicing-who-is-live_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
      "status": "uploaded",
-     "checked": "2026-12-31",
+     "checked": "2027-01-01",
      "dispatched": "2026-12-31T03:24:53Z"
     },
     {
@@ -219,7 +219,7 @@
      "hook_clip": "flow/week/w0101b-uae-einvoicing-under-50m-deadline_hook.mp4",
      "cta_clip": "flow/universal/cta-c.mp4",
      "status": "uploaded",
-     "checked": "2026-12-31",
+     "checked": "2027-01-01",
      "dispatched": "2026-12-31T03:24:53Z"
     }
    ]
@@ -233,7 +233,7 @@
     "note": "rapid-faq, 9.2 min, 3 real-screen scenes (crm/workflow_rules); Blueprint/Flow = boards",
     "publish_at": "2027-01-02T13:00:00Z",
     "script": "docs/longform/scripts/zoho-crm-workflow-rules-vs-blueprint.json",
-    "checked": "2026-12-31"
+    "checked": "2027-01-01"
    },
    "shorts": [
     {
@@ -244,7 +244,7 @@
      "hook_clip": "flow/week/w0102a-crm-workflow-rule-vs-blueprint_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
      "status": "needs clips",
-     "checked": "2026-12-31"
+     "checked": "2027-01-01"
     },
     {
      "id": "w0102b-crm-which-edition-blueprint",
@@ -254,7 +254,7 @@
      "hook_clip": "flow/week/w0102b-crm-which-edition-blueprint_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
      "status": "needs clips",
-     "checked": "2026-12-31"
+     "checked": "2027-01-01"
     }
    ]
   }

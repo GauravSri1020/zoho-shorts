@@ -1,5 +1,11 @@
 # Project history and current status
 
+## 1 Jan 2027 - daily brain run (backup branch backup-2027-01-01-daily-run, from main)
+- Fact-check 1-2 Jan (plan week 2026-12-27): Zoho AE e-invoicing page re-opened + search, no change -> checked 2027-01-01 in plan.json.
+  No long scripts "to write" (2 Jan ready; week 3 Jan is planned by the Saturday planner on 2 Jan). Nothing dispatched by the brain.
+- Daily-lane long: zoho-books-uae-einvoicing-transactions-cost (comparison-verdict, 7.1 min validator, boards only) -> queue/long (5 evergreen now).
+  Validator + thumbnail only (full renders stall). doubts_bank +5 (3 answered by it, 2 open).
+
 ## 29 Dec 2026 - daily brain run (backup branch backup-2026-12-29-daily-run, from main)
 - Fact-check 30 Dec / 31 Dec / 1 Jan (UAE e-invoicing dates, VAT return filing steps, Books UAE plans, transaction locking): unchanged -> checked 2026-12-29.
   MoF e-invoicing page and help.zoho.com vat-return-filing path (old URL) returned 404; used Zoho AE e-invoicing page + Clyde & Co (Dec 2026) for the date.
