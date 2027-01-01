@@ -229,7 +229,7 @@
    "long": {
     "id": "zoho-crm-workflow-rules-vs-blueprint",
     "title": "Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)",
-    "status": "in production",
+    "status": "uploaded",
     "note": "rapid-faq, 9.2 min, 3 real-screen scenes (crm/workflow_rules); Blueprint/Flow = boards",
     "publish_at": "2027-01-02T13:00:00Z",
     "script": "docs/longform/scripts/zoho-crm-workflow-rules-vs-blueprint.json",
@@ -244,7 +244,7 @@
      "publish_at": "2027-01-02T14:00:00Z",
      "hook_clip": "flow/week/w0102a-crm-workflow-rule-vs-blueprint_hook.mp4",
      "cta_clip": "flow/universal/cta-a.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2027-01-01",
      "dispatched": "2027-01-01T03:21:15Z"
     },
@@ -255,7 +255,7 @@
      "publish_at": "2027-01-02T16:00:00Z",
      "hook_clip": "flow/week/w0102b-crm-which-edition-blueprint_hook.mp4",
      "cta_clip": "flow/universal/cta-b.mp4",
-     "status": "in production",
+     "status": "uploaded",
      "checked": "2027-01-01",
      "dispatched": "2027-01-01T03:21:15Z"
     }
