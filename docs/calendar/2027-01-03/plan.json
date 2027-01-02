@@ -14,7 +14,7 @@
    "long": {
     "id": "zoho-books-autoscan-documents-inbox",
     "title": "Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)",
-    "status": "in production",
+    "status": "uploaded",
     "note": "step-by-step-tutorial, ~7.4 min, 5 real-screen scenes (documents_inbox, bills_list, bill_new)",
     "publish_at": "2027-01-03T13:00:00Z",
     "script": "docs/longform/scripts/zoho-books-autoscan-documents-inbox.json",
