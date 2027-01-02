@@ -1,0 +1,5 @@
+{
+ "id": "zoho-books-autoscan-documents-inbox",
+ "script": "docs/longform/scripts/zoho-books-autoscan-documents-inbox.json",
+ "publish_at": "2027-01-03T13:00:00Z"
+}
