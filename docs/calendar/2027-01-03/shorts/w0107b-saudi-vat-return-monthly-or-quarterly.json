@@ -1,0 +1,68 @@
+{
+ "id": "w0107b-saudi-vat-return-monthly-or-quarterly",
+ "format": "funnel-short",
+ "title": "Saudi VAT Return: Monthly or Quarterly? SAR 40 Million Rule and Due Date",
+ "hook_text": "MONTHLY OR QUARTERLY?",
+ "app_label": "Saudi VAT (ZATCA)",
+ "links_to": {
+  "id": "zoho-books-saudi-vat-return",
+  "title": "Saudi VAT Return in Zoho Books (ZATCA): Generate, File, Mark as Filed, Pay (2027)"
+ },
+ "publish_at": "2027-01-07T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Do I file my Saudi VAT return monthly or quarterly? It depends on one number.",
+   "gesture": "He raises one finger and looks at an imaginary calendar beside him"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "ZATCA says VAT-registered businesses with annual supplies above SAR 40 million file monthly.",
+   "card": "Above SAR 40M",
+   "tip": "Annual supplies > 40 million = monthly"
+  },
+  {
+   "say": "Businesses with annual supplies of SAR 40 million or less file quarterly.",
+   "card": "SAR 40M or less",
+   "tip": "40 million or less = quarterly"
+  },
+  {
+   "say": "Zoho's guide says file by the last day of the month after the period ends. ZATCA's own example: Q3 2026 was due by 31 October.",
+   "card": "Last day of next month",
+   "tip": "Period ends > next month-end"
+  },
+  {
+   "say": "By that rule, a quarter ending 31 December is due by 31 January. Late filing carries a fine of 5 to 25 percent of the tax to declare.",
+   "card": "Q4 ends 31 Dec",
+   "tip": "31 Dec > 31 Jan > fine 5-25%"
+  }
+ ],
+ "sources": [
+  {
+   "name": "ZATCA: Submit VAT Returns for September and Q3 2026",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Submit-VAT-Return-for-Oct-andQ3-2026.aspx"
+  },
+  {
+   "name": "Zoho Books: VAT return filing deadlines in Saudi Arabia",
+   "url": "https://www.zoho.com/sa/books/vat/faq/vat-filing"
+  },
+  {
+   "name": "Zoho Books help: Set up VAT (Saudi Arabia)",
+   "url": "https://www.zoho.com/sa/books/help/vat-sa/set-up.html"
+  }
+ ],
+ "tags": [
+  "saudi vat return due date",
+  "saudi vat return monthly or quarterly",
+  "zatca vat return deadline",
+  "sar 40 million vat monthly",
+  "ksa vat filing frequency",
+  "zoho books saudi vat",
+  "vat return quarterly saudi arabia",
+  "zatca late filing fine"
+ ],
+ "description": "Monthly or quarterly Saudi VAT return? ZATCA says VAT-registered businesses with annual supplies above SAR 40 million file monthly; those at SAR 40 million or less file quarterly. Returns are due by the last day of the month after the period ends (Q3 2026 was due 31 October). A late-filing fine of 5% to 25% of the tax to be declared applies.\n\nFull video: Saudi VAT Return in Zoho Books (ZATCA): Generate, File, Mark as Filed, Pay (2027)\n\nSources (checked 2 Jan 2027):\n- ZATCA: Submit VAT Returns for September and Q3 2026: https://zatca.gov.sa/en/MediaCenter/News/Pages/Submit-VAT-Return-for-Oct-andQ3-2026.aspx\n- Zoho Books: VAT return filing deadlines in Saudi Arabia: https://www.zoho.com/sa/books/vat/faq/vat-filing\n- Zoho Books help: Set up VAT (Saudi Arabia): https://www.zoho.com/sa/books/help/vat-sa/set-up.html\n\nGeneral information, not tax or legal advice. Check your own obligations with ZATCA or a licensed adviser.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you file monthly or quarterly? Tell us in the comments.\n\n#SaudiVAT #ZATCA #VATReturn #ZohoBooks #Shorts"
+}

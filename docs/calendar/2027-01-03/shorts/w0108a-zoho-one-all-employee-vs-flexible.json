@@ -1,0 +1,64 @@
+{
+ "id": "w0108a-zoho-one-all-employee-vs-flexible",
+ "format": "funnel-short",
+ "title": "Zoho One All-Employee vs Flexible User Pricing: Which One Should You Pick?",
+ "hook_text": "TWO PRICE MODELS",
+ "app_label": "Zoho One",
+ "links_to": {
+  "id": "zoho-one-worth-it",
+  "title": "Zoho One Review: Is It Worth It for a Small Business? Apps, Pricing, Who Needs It (2027)"
+ },
+ "publish_at": "2027-01-08T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Zoho One has two pricing models. Which one fits your team, and what is the catch?",
+   "gesture": "He holds up two fingers, then points at the camera"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "All Employee Pricing is the lower price per user, but you must buy a license for every employee in your company.",
+   "card": "All Employee",
+   "tip": "Every employee = one license"
+  },
+  {
+   "say": "Zoho's pricing page labels that price first year only, and Zoho can ask you to buy the missing licenses or switch plans.",
+   "card": "The catch",
+   "tip": "Not all licensed > buy or switch"
+  },
+  {
+   "say": "Flexible User Pricing costs more per user, but you buy only the number of licenses you need. Zoho states there is no minimum.",
+   "card": "Flexible",
+   "tip": "Any number of users"
+  },
+  {
+   "say": "Only some people need it, or you are one division of a franchise? Zoho says to use Flexible. Compare your own total before you pick.",
+   "card": "Which one?",
+   "tip": "Some staff > Flexible"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho One pricing (checked 2 Jan 2027)",
+   "url": "https://www.zoho.com/one/pricing/"
+  },
+  {
+   "name": "Zoho One pricing FAQ",
+   "url": "https://www.zoho.com/one/pricing/faq.html"
+  }
+ ],
+ "tags": [
+  "zoho one pricing",
+  "zoho one all employee pricing",
+  "zoho one flexible user pricing",
+  "zoho one cost",
+  "zoho one per user",
+  "zoho one vs zoho apps",
+  "is zoho one worth it",
+  "zoho one license"
+ ],
+ "description": "Zoho One has two pricing models. All Employee Pricing is the lower per-user price but needs a license for every employee, and the pricing page labels it first year only. Flexible User Pricing costs more per user, has no minimum, and lets you license only some people. Prices differ by region and exclude VAT, so check your own on Zoho's page.\n\nFull video: Zoho One Review: Is It Worth It for a Small Business? Apps, Pricing, Who Needs It (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho One pricing (checked 2 Jan 2027): https://www.zoho.com/one/pricing/\n- Zoho One pricing FAQ: https://www.zoho.com/one/pricing/faq.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWould you license your whole company or only a team? Tell us in the comments.\n\n#ZohoOne #Zoho #ZohoPricing #SmallBusiness #Shorts"
+}

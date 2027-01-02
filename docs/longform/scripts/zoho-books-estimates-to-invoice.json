@@ -1,0 +1,802 @@
+{
+ "id": "zoho-books-estimates-to-invoice",
+ "title": "Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)",
+ "structure": "myth-vs-fact",
+ "hook_type": "news",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-estimates-to-invoice.md",
+ "intro_chapter": "The answer in 15 seconds",
+ "chapters": [
+  "The name, and what a quote is",
+  "Sending the quote",
+  "How the customer says yes",
+  "Converting to an invoice",
+  "The hard question",
+  "Your quotes checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "second of January",
+   "2 January"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "ESTIMATES",
+  "l2": "= QUOTES",
+  "l3": "NOW",
+  "pill": "QUOTE > INVOICE",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "Zoho Books estimates",
+  "Zoho Books quotes",
+  "Zoho Books create estimate",
+  "Zoho Books convert estimate to invoice",
+  "Zoho Books convert quote to invoice",
+  "Zoho Books estimate renamed quotes",
+  "Zoho Books mark as accepted",
+  "Zoho Books send quote",
+  "Zoho Books customer portal quote",
+  "Zoho Books quote expiry date",
+  "Zoho Books tutorial 2027"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Quotes (formerly Estimates)",
+   "url": "https://www.zoho.com/us/books/help/estimate/"
+  },
+  {
+   "name": "Zoho Books help (India): Quotes (formerly Estimates)",
+   "url": "https://www.zoho.com/in/books/help/estimate/"
+  },
+  {
+   "name": "Zoho Books help: Convert a quote to an invoice",
+   "url": "https://www.zoho.com/us/books/help/quote/convert-to-inv.html"
+  },
+  {
+   "name": "Zoho Books help: Quote preferences",
+   "url": "https://www.zoho.com/us/books/help/quote/preferences.html"
+  },
+  {
+   "name": "Zoho Books help: Other actions for quotes",
+   "url": "https://www.zoho.com/us/books/help/quote/other-actions.html"
+  },
+  {
+   "name": "Zoho Books help: Customer Portal",
+   "url": "https://www.zoho.com/us/books/help/customer-portal/"
+  }
+ ],
+ "description": "Zoho Books Estimates are now called Quotes. Six myths, checked against Zoho's help pages: where Estimates went (Sales > Quotes), quote vs invoice, how to send (Save and Send, Send Quote, Mark as Sent), how the customer accepts (portal, public link, Mark as Accepted), how to convert a quote to an invoice, the auto-convert setting, and how to fix a wrong customer after converting. Real Zoho Books screens with sample data; the quote form is shown as a board.\n\nChapters\n{chapters}\n\nSources (checked 2 Jan 2027)\n- Zoho Books help: Quotes (formerly Estimates): https://www.zoho.com/us/books/help/estimate/\n- Zoho Books help (India): Quotes (formerly Estimates): https://www.zoho.com/in/books/help/estimate/\n- Zoho Books help: Convert a quote to an invoice: https://www.zoho.com/us/books/help/quote/convert-to-inv.html\n- Zoho Books help: Quote preferences: https://www.zoho.com/us/books/help/quote/preferences.html\n- Zoho Books help: Other actions for quotes: https://www.zoho.com/us/books/help/quote/other-actions.html\n- Zoho Books help: Customer Portal: https://www.zoho.com/us/books/help/customer-portal/\n\nMenu labels differ by region, version and plan. The New Quote form, quote details page, portal and quote settings are boards, not screens. The advice to start with draft invoices is mine, not Zoho's. Zoho's pages I opened do not say what happens after the Expiry Date, so the video does not say either. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nDid you still call them estimates, or do you already say quotes? Tell me in the comments.\n\n#ZohoBooks #ZohoQuotes #ZohoBooksEstimates #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "point_you",
+      "prop": "doc",
+      "text": "Where is Estimates in Zoho Books?",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "Renamed",
+      "label": "Estimates is now called Quotes",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "6 myths",
+      "label": "create, send, accept, convert",
+      "color": "green"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Quotes (Estimates)",
+      "sub": "Quote to invoice, checked 2 Jan 2027",
+      "chips": [
+       "Create",
+       "Send",
+       "Accept",
+       "Convert"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Looking for Estimates in Zoho Books? It is now called Quotes. Open Sales, then Quotes, click New, and when the customer says yes, open the quote and click Convert, then Convert to Invoice.",
+    "That is the whole path. But six things people believe about it are wrong.",
+    "I checked each one on Zoho's own help pages on the second of January, twenty twenty seven, so you get the current answer, not a guess from an old forum post.",
+    "The one that costs people time is the last. You converted the quote for the wrong customer. Can you fix it? Stay for that."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's help pages, checked 2 Jan 2027"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Screens: a sample organization"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Menu labels can differ by region",
+      "stamp": "BOARDS",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I opened on the second of January, twenty twenty seven.",
+    "Where I have a real screen of my sample organization, I show it. The quote form itself is not in my screens, so I show that part as a board, not a fake screenshot.",
+    "And menu labels can differ by region, so if yours looks different, check the help page in the description."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Myth 1 and 2: the basics"
+   },
+   "lines": [
+    "Chapter 1. The name, and what a quote is."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Sales",
+     "Quotes"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Sales menu",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Sales menu",
+      "zoom": 1.5
+     }
+    ]
+   },
+   "lines": [
+    "Myth one: Zoho Books has no estimates. Fact: it does. Zoho's help page says the Estimates module has been renamed to Quotes. India's help page says the same, Quotes, formerly Estimates.",
+    "Here is my sample organization. Open the Sales menu on the left, and Zoho's help page says you find Quotes there. Sales, then Quotes.",
+    "My sidebar shows Customers, Quotes, Sales Orders and Invoices under Sales, in that order. So quotes sit right above invoices, which is how the work flows."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Myth 2: a quote is an early invoice",
+    "left": {
+     "title": "Quote",
+     "items": [
+      "An offer to the customer",
+      "Has an Expiry Date",
+      "Customer accepts or rejects"
+     ]
+    },
+    "right": {
+     "title": "Invoice",
+     "items": [
+      "Asks for payment",
+      "Comes after the yes",
+      "Created by converting the quote"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Myth two: a quote and an invoice are the same thing. Fact: a quote is an offer. It carries an expiry date, and the customer accepts or rejects it.",
+    "The invoice comes after the yes, and Zoho lets you create it straight from the quote, so you do not retype a thing.",
+    "Why care? Because converting means less retyping, and less retyping means fewer typing mistakes."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "New Quote: the fields",
+    "items": [
+     "Customer Name",
+     "Quote# (auto-filled)",
+     "Quote Date + Expiry Date",
+     "Item Table",
+     "Customer Notes + Terms",
+     "Save as Draft / Save and Send"
+    ]
+   },
+   "lines": [
+    "To make one, click Sales, Quotes, then New at the top right. This form is a board, because I have no screen of it.",
+    "Pick the Customer Name. Quote number fills in by itself, and the settings icon lets you use your own numbering. Then the Quote Date, and the Expiry Date.",
+    "Zoho's help page says the expiry date is the last day the quote is valid, and the customer must accept or reject on or before it. Nothing more, so I will not guess what happens after.",
+    "Add your items in the item table. A new row can also insert a header, so you can group the lines for the customer.",
+    "Then the customer notes and the terms. Shipping charges and an adjustment are optional, and a negative adjustment lowers the total.",
+    "Last, the save buttons. Save as Draft, or Save and Send. I cover both in the next chapter."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Myth 3: sending"
+   },
+   "lines": [
+    "Chapter 2. Sending the quote."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Myth 3: Save and Send is the only way",
+    "steps": [
+     [
+      "Save as Draft",
+      "Stays with you"
+     ],
+     [
+      "Save and Send",
+      "Emails it now"
+     ],
+     [
+      "Details page",
+      "Send Quote, then Send"
+     ],
+     [
+      "Sent elsewhere",
+      "More > Mark as Sent"
+     ]
+    ],
+    "footer": "Optional: Attach Quote PDF"
+   },
+   "lines": [
+    "Myth three: the only way to send a quote is Save and Send. Fact: you have choices.",
+    "Save as Draft keeps it with you. Save and Send emails it now. Or open the draft later, click Send Quote on the details page, tick Attach Quote PDF if you want, and click Send.",
+    "Already sent it by WhatsApp or from your own mail? Open the quote, click More, and choose Mark as Sent."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Why Mark as Sent matters",
+    "stats": [
+     {
+      "value": "Draft",
+      "label": "Not in reports",
+      "note": "Until sent or marked as sent",
+      "color": "amber"
+     },
+     {
+      "value": "Sent",
+      "label": "Counted in reports",
+      "note": "Send Quote or Mark as Sent",
+      "color": "green"
+     }
+    ],
+    "footer": "Zoho's help page, checked 2 Jan 2027"
+   },
+   "lines": [
+    "Here is why it matters. Zoho's help page says drafts are left out of your reports until the quote is sent, or marked as sent.",
+    "So a quote you sent from outside Zoho and never marked will not show up in your numbers."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Myth 4: accepting"
+   },
+   "lines": [
+    "Chapter 3. How the customer says yes."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Myth 4: the customer must reply by email",
+    "steps": [
+     [
+      "Customer Portal",
+      "Quotes > Accept or Decline"
+     ],
+     [
+      "Public link",
+      "Off by default"
+     ],
+     [
+      "Mark as Accepted",
+      "You record the yes"
+     ]
+    ],
+    "footer": "Three ways to get a yes"
+   },
+   "lines": [
+    "Myth four: the customer has to reply by email and you retype the answer. Fact: there are three ways.",
+    "One, the customer portal. The customer opens Quotes in the left sidebar, selects the quote, and clicks Accept or Decline. They can also talk it over in the comments.",
+    "Two, a public link. In settings, there is an option to allow customers to accept or decline quotes via a public link. It is off by default.",
+    "Three, they said yes on the phone. Open the quote, click More, and choose Mark as Accepted.",
+    "There is also Mark as Declined in the same More menu, for when the answer is no."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Sales",
+     "Customers"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/customers_list",
+      "target": "Customers (sidebar)",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "New",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "To use the portal, you invite the customer. Zoho's help page says go to Sales, Customers, and open the customer. The customer needs an email address.",
+    "On the customer page, click Invite to Portal. That button is on the customer page, not on this list, so here I only show you where Customers lives. The customer clicks Accept Invitation and sets a password."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "magnifier",
+      "text": "Now the part nobody tells you"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "A setting can convert it for you"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Accepted quotes: edit or not?",
+      "stamp": "TWO SWITCHES",
+      "stamp_color": "teal"
+     }
+    ]
+   },
+   "lines": [
+    "Now the part nobody tells you. Next I show you a setting that turns accepted quotes into invoices for you.",
+    "And a second one most people miss, which decides whether an accepted quote can still be edited.",
+    "First, the convert steps themselves, because that is what the customer's yes is for."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Myth 5: converting"
+   },
+   "lines": [
+    "Chapter 4. Converting to an invoice."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Quote to invoice",
+    "steps": [
+     [
+      "Sales > Quotes",
+      "Open the quote"
+     ],
+     [
+      "Convert",
+      "Details page"
+     ],
+     [
+      "Convert to Invoice",
+      "Opens New Invoice"
+     ],
+     [
+      "Check",
+      "Customer, Invoice#, Date"
+     ],
+     [
+      "Save",
+      "Draft or Save and Send"
+     ]
+    ],
+    "footer": "After: the quote shows Invoiced"
+   },
+   "lines": [
+    "Myth five: converting means starting a new invoice from zero. Fact: it is one menu.",
+    "Go to Sales, Quotes, and open the quote. Zoho's help page says convert after the customer accepts, or after you marked it accepted and the work is complete.",
+    "On the Details page click Convert, then Convert to Invoice. The New Invoice page opens. Zoho's preferences page says the customer notes, the terms, and the billing and shipping addresses are kept."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Sales",
+     "Invoices",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoice_new",
+      "target": "Customer Name",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Invoice#",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Invoice Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Save and Send",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "This is my sample New Invoice form. The convert step opens this same New Invoice page, but my sample form is empty, because I have no quote on this screen.",
+    "Check the customer name first.",
+    "Then the invoice number, and the invoice date.",
+    "And click Save as Draft, or Save and Send. Once it is saved, Zoho's help page says the quote is marked Invoiced."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Can it convert by itself? Three choices",
+    "stats": [
+     {
+      "value": "1",
+      "label": "Don't convert",
+      "note": "You click Convert",
+      "color": "teal"
+     },
+     {
+      "value": "2",
+      "label": "Draft invoices",
+      "note": "Accepted quotes become drafts",
+      "color": "amber"
+     },
+     {
+      "value": "3",
+      "label": "Invoice and email",
+      "note": "Created and sent",
+      "color": "green"
+     }
+    ],
+    "footer": "Settings > Module Settings > Sales > Quotes"
+   },
+   "lines": [
+    "Myth six, part one: conversion is always by hand. Fact: there is a setting. Go to Settings, Module Settings, Sales, Quotes.",
+    "The option is called Automate accepted quotes to invoices conversion, and it has three choices. Do not convert. Convert accepted quotes to draft invoices. Or convert them to invoices and email them to the customer.",
+    "My advice: start with draft invoices, so you can still check each one before it goes out. That is my rule of thumb, not Zoho's."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Two more quote settings",
+    "items": [
+     {
+      "source": "Quote preferences",
+      "date": "checked 2 Jan 2027",
+      "text": "Public link to accept or decline: off by default",
+      "color": "teal"
+     },
+     {
+      "source": "Quote preferences",
+      "date": "checked 2 Jan 2027",
+      "text": "Allow editing of accepted quotes: off by default",
+      "color": "amber"
+     },
+     {
+      "source": "Quote preferences",
+      "date": "checked 2 Jan 2027",
+      "text": "Invoice keeps notes, terms and addresses",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "Two more switches live on that same page. The public link, off by default, and allow editing of accepted quotes, also off by default.",
+    "So if you cannot edit an accepted quote, that is why."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "The hard question"
+   },
+   "lines": [
+    "Chapter 5. The hard question, wrong customer."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Converted for the wrong customer",
+      "stamp": "HARD ONE",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Zoho's help gives a fix"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Three steps"
+     }
+    ]
+   },
+   "lines": [
+    "Myth six, the hard one: once converted, the customer is locked in, and you must start over. What if you picked the wrong customer?",
+    "It happens a lot: two customers with similar names, and you only notice on the invoice.",
+    "Zoho's convert page has a fix, and it is short."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Wrong customer after converting",
+    "steps": [
+     [
+      "1. Delete",
+      "The invoice"
+     ],
+     [
+      "2. Edit",
+      "The quote's customer"
+     ],
+     [
+      "3. Convert",
+      "Again"
+     ]
+    ],
+    "footer": "Zoho help: convert a quote to an invoice"
+   },
+   "lines": [
+    "Delete the invoice. Edit the quote and change the customer. Then convert it again.",
+    "Three steps. But do it before you send the invoice, because a sent invoice is a different problem, and I will not guess at it here."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "Other quote actions",
+    "items": [
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 2 Jan 2027",
+      "text": "Clone: More > Clone, then Save or Save and Send",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 2 Jan 2027",
+      "text": "PDF/Print at the top of the quote",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Other actions",
+      "date": "checked 2 Jan 2027",
+      "text": "Cannot delete a quote that has an invoice",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Three more quick actions. To reuse a quote, click More, then Clone, and save the copy. For a PDF, use PDF or Print at the top.",
+    "And you cannot delete a quote that already has an invoice or a retainer invoice. That is why the fix above starts by deleting the invoice."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Your quotes checklist"
+   },
+   "lines": [
+    "Chapter 6. Your quotes checklist."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "checklist",
+    "title": "Quote to invoice checklist",
+    "items": [
+     "Sales > Quotes > New",
+     "Set the Expiry Date",
+     "Save and Send, or Mark as Sent",
+     "Accepted: portal, link or Mark as Accepted",
+     "Convert > Convert to Invoice",
+     "Check customer, then save"
+    ]
+   },
+   "lines": [
+    "One, Sales, Quotes, New, and set the expiry date.",
+    "Two, Save and Send, or Mark as Sent if you sent it elsewhere.",
+    "Three, get the yes: portal, public link, or Mark as Accepted.",
+    "Four, Convert, then Convert to Invoice.",
+    "Five, check the customer, the invoice number and the date.",
+    "Six, save it, and check that the quote now shows Invoiced. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Books quotes",
+    "big": "Quote to invoice",
+    "sub": "One menu"
+   },
+   "lines": [
+    "That is the full path, from a quote to an invoice, without starting from zero.",
+    "If this cleared your doubt, subscribe, so you do not miss the next Zoho Books video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "How to Create an Invoice in Zoho Books: Customer, Item, Send, Get Paid (2026)",
+    "badge": "BOOKS",
+    "badge_sub": "First invoice",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Did you still call them estimates, or do you already say quotes? Tell me, and I will answer.",
+    "Next, watch how to create your first invoice in Zoho Books, the page your quote turns into.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

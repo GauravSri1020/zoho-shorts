@@ -1,0 +1,67 @@
+{
+ "id": "w0104a-crm-import-leads-csv",
+ "format": "funnel-short",
+ "title": "How to Import Leads into Zoho CRM from CSV or Excel (Step by Step)",
+ "hook_text": "IMPORT LEADS",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-import-leads-convert",
+  "title": "Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)"
+ },
+ "publish_at": "2027-01-04T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "How do you import leads into Zoho CRM from a CSV or Excel file?",
+   "gesture": "He holds up a spreadsheet gesture with both hands, then points at the camera"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Open the Leads module. Click the small down arrow next to Create Lead, then choose Import Leads.",
+   "card": "Open Import Leads",
+   "tip": "Leads > arrow by Create Lead > Import Leads",
+   "real": "crm/leads_list",
+   "click": "Create Lead"
+  },
+  {
+   "say": "Drag in your file or click Browse. CSV, XLS and XLSX work, up to 25 megabytes and 500 columns.",
+   "card": "Upload the file",
+   "tip": "CSV / XLS / XLSX | 25 MB"
+  },
+  {
+   "say": "Choose what to do: Add as new, Update existing records only, or Both.",
+   "card": "Pick the action",
+   "tip": "Add as new | Update | Both"
+  },
+  {
+   "say": "Map each column to a CRM field. Auto Map helps, but review it, and map Last Name.",
+   "card": "Map your columns",
+   "tip": "Auto Map > Save and Next"
+  },
+  {
+   "say": "Set the post-import options, accept the policy, and click Submit.",
+   "card": "Submit",
+   "tip": "Post-import actions > Submit"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: Import data into a CRM module",
+   "url": "https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data-into-a-crm-module"
+  }
+ ],
+ "tags": [
+  "import leads into zoho crm",
+  "zoho crm import csv",
+  "zoho crm import excel",
+  "zoho crm import leads",
+  "zoho crm bulk import",
+  "zoho crm field mapping",
+  "zoho crm tutorial",
+  "zoho crm for beginners"
+ ],
+ "description": "In Zoho CRM open Leads, click the arrow next to Create Lead and choose Import Leads. Upload a CSV, XLS or XLSX file (up to 25 MB, 500 columns), choose Add as new, Update existing only or Both, map the columns, and click Submit. Row limits depend on your edition.\n\nFull video: Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho CRM help: Import data into a CRM module: https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data-into-a-crm-module\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHow many leads are in your next import file? Tell us in the comments.\n\n#ZohoCRM #ImportLeads #ZohoCRMTutorial #Zoho #Shorts"
+}

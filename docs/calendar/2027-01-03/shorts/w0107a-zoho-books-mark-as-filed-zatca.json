@@ -1,0 +1,64 @@
+{
+ "id": "w0107a-zoho-books-mark-as-filed-zatca",
+ "format": "funnel-short",
+ "title": "Zoho Books Saudi VAT Return: Does Mark as Filed Submit It to ZATCA?",
+ "hook_text": "MARK AS FILED?",
+ "app_label": "Zoho Books KSA",
+ "links_to": {
+  "id": "zoho-books-saudi-vat-return",
+  "title": "Saudi VAT Return in Zoho Books (ZATCA): Generate, File, Mark as Filed, Pay (2027)"
+ },
+ "publish_at": "2027-01-07T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Does clicking Mark as Filed in Zoho Books submit your Saudi VAT return to ZATCA?",
+   "gesture": "He holds up one finger, then shakes his head slowly"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "In Zoho Books, open Reports, then Tax Returns. Click Generate VAT Return, pick a start and end date, and click Generate.",
+   "card": "Generate the return",
+   "tip": "Reports > Tax Returns > Generate VAT Return"
+  },
+  {
+   "say": "Open the return and check its three sections: VAT on Sales, VAT on Purchases, and Net VAT Due.",
+   "card": "Check 3 sections",
+   "tip": "VAT on Sales > VAT on Purchases > Net VAT Due"
+  },
+  {
+   "say": "Zoho's help says Mark as Filed only updates the status in Zoho Books. You must submit the return to the tax authority separately.",
+   "card": "Status only",
+   "tip": "Mark as Filed = status in Zoho"
+  },
+  {
+   "say": "So file with ZATCA first. Then click Mark as Filed and choose the filing date. You cannot generate the next return until you do.",
+   "card": "ZATCA first",
+   "tip": "ZATCA filing > Mark as Filed > Date of Filing"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Tax reports (Saudi Arabia)",
+   "url": "https://www.zoho.com/sa/books/help/vat-sa/vat-filing.html"
+  },
+  {
+   "name": "ZATCA: Submit VAT Returns for Q3 2026",
+   "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/Submit-VAT-Return-for-Oct-andQ3-2026.aspx"
+  }
+ ],
+ "tags": [
+  "zoho books saudi vat return",
+  "zoho books mark as filed",
+  "zoho books zatca vat",
+  "saudi vat return how to file",
+  "ksa vat return zoho books",
+  "zoho books saudi arabia",
+  "zatca vat return",
+  "zoho books vat filing ksa"
+ ],
+ "description": "Does Mark as Filed in Zoho Books file your Saudi VAT return with ZATCA? No. Zoho's help says it only updates the status in Zoho Books; you submit the return to the tax authority separately. Generate the return from Reports > Tax Returns, review VAT on Sales, VAT on Purchases and Net VAT Due, file with ZATCA, then mark it as filed.\n\nFull video: Saudi VAT Return in Zoho Books (ZATCA): Generate, File, Mark as Filed, Pay (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Tax reports (Saudi Arabia): https://www.zoho.com/sa/books/help/vat-sa/vat-filing.html\n- ZATCA: Submit VAT Returns for Q3 2026: https://zatca.gov.sa/en/MediaCenter/News/Pages/Submit-VAT-Return-for-Oct-andQ3-2026.aspx\n\nGeneral information, not tax or legal advice. Check your own obligations with ZATCA or a licensed adviser.\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you file your VAT return before or after you generate it in Zoho Books? Tell us in the comments.\n\n#ZohoBooks #ZATCA #SaudiVAT #VATReturn #Zoho #Shorts"
+}

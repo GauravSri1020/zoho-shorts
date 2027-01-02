@@ -1,0 +1,251 @@
+{
+ "week": "2027-01-03",
+ "name": "Week 3 Jan - 9 Jan 2027",
+ "made": "2 Jan 2027 (manual Saturday planner run, daily brain)",
+ "slots_ist": {
+  "long": "18:30",
+  "short_a": "19:30",
+  "short_b": "21:30"
+ },
+ "rule": "1 long + 2 Shorts a day; both Shorts of a day link to that day's long (funnel). Dispatcher (longform/weekly.py) makes each video the day before. Brain fact-checks the next 3 days every morning.",
+ "days": [
+  {
+   "date": "2027-01-03",
+   "long": {
+    "id": "zoho-books-autoscan-documents-inbox",
+    "title": "Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)",
+    "status": "script ready",
+    "note": "step-by-step-tutorial, ~7.4 min, 5 real-screen scenes (documents_inbox, bills_list, bill_new)",
+    "publish_at": "2027-01-03T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-autoscan-documents-inbox.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0103a-books-autoscan-how-to",
+     "title": "How to Scan Bills and Receipts in Zoho Books (Autoscan Step by Step)",
+     "spec": "docs/calendar/2027-01-03/shorts/w0103a-books-autoscan-how-to.json",
+     "publish_at": "2027-01-03T14:00:00Z",
+     "hook_clip": "flow/week/w0103a-books-autoscan-how-to_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0103b-books-autoscan-free-or-paid",
+     "title": "Is Zoho Books Autoscan Free? Limits and Add-on Price (UAE, Saudi)",
+     "spec": "docs/calendar/2027-01-03/shorts/w0103b-books-autoscan-free-or-paid.json",
+     "publish_at": "2027-01-03T16:00:00Z",
+     "hook_clip": "flow/week/w0103b-books-autoscan-free-or-paid_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "long": {
+    "id": "zoho-crm-import-leads-convert",
+    "title": "Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)",
+    "status": "script ready",
+    "note": "before-after-demo, ~9.5 min, 3 real-screen scenes (crm/leads_list); wizard/mapping/Convert = boards",
+    "publish_at": "2027-01-04T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-crm-import-leads-convert.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0104a-crm-import-leads-csv",
+     "title": "How to Import Leads into Zoho CRM from CSV or Excel (Step by Step)",
+     "spec": "docs/calendar/2027-01-03/shorts/w0104a-crm-import-leads-csv.json",
+     "publish_at": "2027-01-04T14:00:00Z",
+     "hook_clip": "flow/week/w0104a-crm-import-leads-csv_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0104b-crm-convert-lead-what-happens",
+     "title": "Zoho CRM Convert Lead: What Gets Created and Can You Undo It?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0104b-crm-convert-lead-what-happens.json",
+     "publish_at": "2027-01-04T16:00:00Z",
+     "hook_clip": "flow/week/w0104b-crm-convert-lead-what-happens_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "long": {
+    "id": "zoho-books-estimates-to-invoice",
+    "title": "Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)",
+    "status": "script ready",
+    "note": "myth-vs-fact, ~7.2 min, 3 real-screen scenes; Quotes = new name of Estimates; quote form = board",
+    "publish_at": "2027-01-05T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-estimates-to-invoice.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0105a-books-estimates-now-quotes",
+     "title": "Zoho Books Estimates: Where Are They? (Now Called Quotes) - Create and Send One",
+     "spec": "docs/calendar/2027-01-03/shorts/w0105a-books-estimates-now-quotes.json",
+     "publish_at": "2027-01-05T14:00:00Z",
+     "hook_clip": "flow/week/w0105a-books-estimates-now-quotes_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0105b-books-convert-quote-to-invoice",
+     "title": "Zoho Books: Convert a Quote (Estimate) to an Invoice After the Customer Accepts",
+     "spec": "docs/calendar/2027-01-03/shorts/w0105b-books-convert-quote-to-invoice.json",
+     "publish_at": "2027-01-05T16:00:00Z",
+     "hook_clip": "flow/week/w0105b-books-convert-quote-to-invoice_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "long": {
+    "id": "zoho-books-bank-reconciliation",
+    "title": "Zoho Books Bank Reconciliation: Add Account, Bank Feeds, Match, Reconcile (2027)",
+    "status": "script ready",
+    "note": "mistakes-to-avoid, ~9.0 min, 3 stand-in real-screen scenes (sidebar Banking, labelled on screen); rest boards",
+    "publish_at": "2027-01-06T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-bank-reconciliation.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0106a-books-bank-feeds-vs-import-statement",
+     "title": "Zoho Books Bank Feeds vs Import Bank Statement: Which Should You Use?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0106a-books-bank-feeds-vs-import-statement.json",
+     "publish_at": "2027-01-06T14:00:00Z",
+     "hook_clip": "flow/week/w0106a-books-bank-feeds-vs-import-statement_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0106b-books-reconcile-bank-account",
+     "title": "Zoho Books: How to Reconcile a Bank Account (Closing Balance Must Match)",
+     "spec": "docs/calendar/2027-01-03/shorts/w0106b-books-reconcile-bank-account.json",
+     "publish_at": "2027-01-06T16:00:00Z",
+     "hook_clip": "flow/week/w0106b-books-reconcile-bank-account_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "long": {
+    "id": "zoho-books-saudi-vat-return",
+    "title": "Saudi VAT Return in Zoho Books (ZATCA): Generate, File, Mark as Filed, Pay (2027)",
+    "status": "to write",
+    "note": "script to write; Saudi help pages, all boards; re-open Zoho KSA VAT help before writing (edition-specific labels)",
+    "publish_at": "2027-01-07T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-books-saudi-vat-return.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0107a-zoho-books-mark-as-filed-zatca",
+     "title": "Zoho Books Saudi VAT Return: Does Mark as Filed Submit It to ZATCA?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0107a-zoho-books-mark-as-filed-zatca.json",
+     "publish_at": "2027-01-07T14:00:00Z",
+     "hook_clip": "flow/week/w0107a-zoho-books-mark-as-filed-zatca_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0107b-saudi-vat-return-monthly-or-quarterly",
+     "title": "Saudi VAT Return: Monthly or Quarterly? SAR 40 Million Rule and Due Date",
+     "spec": "docs/calendar/2027-01-03/shorts/w0107b-saudi-vat-return-monthly-or-quarterly.json",
+     "publish_at": "2027-01-07T16:00:00Z",
+     "hook_clip": "flow/week/w0107b-saudi-vat-return-monthly-or-quarterly_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "long": {
+    "id": "zoho-one-worth-it",
+    "title": "Zoho One Review: Is It Worth It for a Small Business? Apps, Pricing, Who Needs It (2027)",
+    "status": "to write",
+    "note": "script to write; boards only; NO price numbers unless re-opened from a Gulf/India browser and dated (US$ page only so far)",
+    "publish_at": "2027-01-08T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-one-worth-it.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0108a-zoho-one-all-employee-vs-flexible",
+     "title": "Zoho One All-Employee vs Flexible User Pricing: Which One Should You Pick?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0108a-zoho-one-all-employee-vs-flexible.json",
+     "publish_at": "2027-01-08T14:00:00Z",
+     "hook_clip": "flow/week/w0108a-zoho-one-all-employee-vs-flexible_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0108b-zoho-one-how-many-apps",
+     "title": "How Many Apps Are in Zoho One? 45+ or 50+, and Do You Need Them All?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0108b-zoho-one-how-many-apps.json",
+     "publish_at": "2027-01-08T16:00:00Z",
+     "hook_clip": "flow/week/w0108b-zoho-one-how-many-apps_hook.mp4",
+     "cta_clip": "flow/universal/cta-c.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "long": {
+    "id": "zoho-flow-connect-apps",
+    "title": "Zoho Flow Tutorial: Connect Apps Without Code (CRM to Books Invoice, Free Plan)",
+    "status": "to write",
+    "note": "script to write; Flow has no real screen -> boards; polling: use the pricing page (help page contradicts it)",
+    "publish_at": "2027-01-09T13:00:00Z",
+    "script": "docs/longform/scripts/zoho-flow-connect-apps.json",
+    "checked": "2027-01-02"
+   },
+   "shorts": [
+    {
+     "id": "w0109a-zoho-flow-free-plan",
+     "title": "Zoho Flow Free Plan: How Many Flows and Tasks Do You Get?",
+     "spec": "docs/calendar/2027-01-03/shorts/w0109a-zoho-flow-free-plan.json",
+     "publish_at": "2027-01-09T14:00:00Z",
+     "hook_clip": "flow/week/w0109a-zoho-flow-free-plan_hook.mp4",
+     "cta_clip": "flow/universal/cta-a.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    },
+    {
+     "id": "w0109b-zoho-flow-crm-deal-books-invoice",
+     "title": "Zoho Flow: Create a Zoho Books Invoice From a Zoho CRM Deal (No Code)",
+     "spec": "docs/calendar/2027-01-03/shorts/w0109b-zoho-flow-crm-deal-books-invoice.json",
+     "publish_at": "2027-01-09T16:00:00Z",
+     "hook_clip": "flow/week/w0109b-zoho-flow-crm-deal-books-invoice_hook.mp4",
+     "cta_clip": "flow/universal/cta-b.mp4",
+     "status": "needs clips",
+     "checked": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}

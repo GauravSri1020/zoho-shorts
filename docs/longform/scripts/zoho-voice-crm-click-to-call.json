@@ -1,0 +1,988 @@
+{
+ "id": "zoho-voice-crm-click-to-call",
+ "title": "Zoho Voice + Zoho CRM: Click-to-Call and Call Logs Setup (Step by Step)",
+ "structure": "rapid-faq",
+ "hook_type": "number",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-voice-crm-click-to-call.md",
+ "intro_chapter": "Two ways, one answer",
+ "chapters": [
+  "Q1: How do I set up click to call?",
+  "Q2: Where do call logs show?",
+  "Q3: Telephony or ZDialer?",
+  "Q4: Which numbers, which countries?",
+  "Q5: Can I use it in India?",
+  "Q6: What does it cost?"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "second of January",
+   "2 January"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Question one",
+   "Question 1"
+  ],
+  [
+   "Question two",
+   "Question 2"
+  ],
+  [
+   "Question three",
+   "Question 3"
+  ],
+  [
+   "Question four",
+   "Question 4"
+  ],
+  [
+   "Question five",
+   "Question 5"
+  ],
+  [
+   "Question six",
+   "Question 6"
+  ],
+  [
+   "fifteen days",
+   "15 days"
+  ],
+  [
+   "two hundred fifty",
+   "250"
+  ],
+  [
+   "twenty five hundred",
+   "2,500"
+  ],
+  [
+   "one thousand",
+   "1,000"
+  ],
+  [
+   "five hundred",
+   "500"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO VOICE",
+  "l1": "CLICK TO",
+  "l2": "CALL",
+  "l3": "IN CRM",
+  "pill": "2 ROUTES",
+  "pose": "point_up",
+  "accent": "#e42527"
+ },
+ "tags": [
+  "Zoho Voice Zoho CRM",
+  "Zoho CRM click to call",
+  "Zoho Voice CRM integration",
+  "Zoho CRM call logs",
+  "Zoho Voice setup",
+  "ZDialer",
+  "Zoho CRM telephony",
+  "Zoho Telephony integration",
+  "Zoho Voice numbers",
+  "Zoho CRM tutorial 2027"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Voice home page",
+   "url": "https://www.zoho.com/voice/"
+  },
+  {
+   "name": "Zoho Voice help: Zoho CRM Telephony Integration",
+   "url": "https://www.zoho.com/voice/help/zoho-crm-telephony-integration.html"
+  },
+  {
+   "name": "Zoho Voice help: Zoho CRM Native Integration (ZDialer)",
+   "url": "https://www.zoho.com/voice/help/zoho-crm-native-integration.html"
+  },
+  {
+   "name": "Zoho Voice help: Numbers",
+   "url": "https://www.zoho.com/voice/help/numbers.html"
+  },
+  {
+   "name": "Zoho Voice help: Number purchase",
+   "url": "https://help.zoho.com/portal/en/kb/zoho-voice/setup/articles/number-purchase"
+  },
+  {
+   "name": "Zoho Voice FAQ",
+   "url": "https://help.zoho.com/portal/en/kb/zoho-voice/zoho-voice-faqs/articles/zoho-voice-frequently-asked-questions"
+  },
+  {
+   "name": "Zoho Voice pricing",
+   "url": "https://www.zoho.com/voice/pricing.html"
+  }
+ ],
+ "description": "Zoho Voice + Zoho CRM click to call and call logs, step by step: the two ways to connect them (Telephony Marketplace and the ZDialer native route), where call logs appear in CRM, which number types exist, what Zoho says about India, and how the plans and credits work. Six real questions, answered fast. Zoho Voice setup screens are shown as boards, not screens, and the Zoho CRM Leads list is a real sample screen used only to show where phone numbers live. No prices are quoted, because the pricing page shows credits, not money amounts.\n\nChapters\n{chapters}\n\nSources (checked 2 Jan 2027)\n- Zoho Voice: https://www.zoho.com/voice/\n- Help, Zoho CRM Telephony Integration: https://www.zoho.com/voice/help/zoho-crm-telephony-integration.html\n- Help, Zoho CRM Native Integration: https://www.zoho.com/voice/help/zoho-crm-native-integration.html\n- Help, Numbers: https://www.zoho.com/voice/help/numbers.html\n- Help, Number purchase: https://help.zoho.com/portal/en/kb/zoho-voice/setup/articles/number-purchase\n- Zoho Voice FAQ: https://help.zoho.com/portal/en/kb/zoho-voice/zoho-voice-faqs/articles/zoho-voice-frequently-asked-questions\n- Zoho Voice pricing: https://www.zoho.com/voice/pricing.html\n\nNot verified, so not covered: availability in any specific country other than what Zoho states, which Zoho CRM edition you need, and prices in any currency. Zoho's own pages differ on which Zoho Voice plan includes the Telephony integration, so check the pricing page and ask Zoho Voice support before you pay. Ask your admin or Zoho partner before changing production settings.\nNeed help with Zoho CRM phone setup? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich route would you pick, Telephony Marketplace or ZDialer, and which country do you need numbers in? Tell me in the comments.\n\n#ZohoVoice #ZohoCRM #ClickToCall #ZDialer #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "point",
+      "prop": "phone",
+      "text": "Click a number. Call. Logged.",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "2",
+      "label": "ways to connect Zoho Voice to CRM",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "15",
+      "label": "day free trial, no card",
+      "color": "teal"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Voice + Zoho CRM",
+      "sub": "Click-to-Call and Call Logs",
+      "chips": [
+       "2 routes",
+       "Call logs",
+       "Numbers",
+       "Plans"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "To get click to call in Zoho CRM with Zoho Voice, you connect the two in one of two ways. After that, a phone number in CRM becomes a button you click, and the call is logged in CRM.",
+    "I re-opened Zoho's official help pages on the second of January, twenty twenty seven, so these are the current steps.",
+    "I will show you both routes, where the call logs appear, and the country question everyone asks. And there is one setup step where calls do not work if you skip it.",
+    "Here are six real questions, answered fast."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "headline",
+    "title": "Where these facts come from",
+    "items": [
+     {
+      "source": "Zoho Voice help: CRM Telephony + Native Integration",
+      "date": "2 Jan 2027",
+      "text": "Both setup routes, call logs",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Voice: numbers, number purchase, FAQ",
+      "date": "2 Jan 2027",
+      "text": "Number types, documents, India rule",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho Voice: home and pricing pages",
+      "date": "2 Jan 2027",
+      "text": "Plans, credits, trial",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Every fact here comes from Zoho's own pages: the two CRM integration help articles, the numbers and number purchase pages, the Zoho Voice FAQ, and the home and pricing pages.",
+    "I quote no prices. Zoho's pricing page shows credits, not money amounts, so I only use the credit numbers.",
+    "And one honest note. Zoho Voice screens are not in this video, so those parts are boards. The only real screen is my sample Zoho CRM Leads list, and I use it only to show where phone numbers live."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "flow2",
+    "title": "Two routes from Zoho Voice to Zoho CRM",
+    "steps": [
+     [
+      "Zoho Voice",
+      "Cloud phone system"
+     ],
+     [
+      "Route 1",
+      "Telephony Marketplace"
+     ],
+     [
+      "Route 2",
+      "ZDialer native"
+     ],
+     [
+      "Zoho CRM",
+      "Click-to-call + logs"
+     ]
+    ],
+    "footer": "Board only, no Zoho Voice screen. Zoho help, checked 2 Jan 2027"
+   },
+   "lines": [
+    "First, what is Zoho Voice? Zoho describes it as a cloud phone system for small and mid sized businesses. You get business numbers on any device, extension calling, local and toll free numbers from several countries, and pay as you go voice credits.",
+    "Zoho says you can integrate it with CRM, and its help pages describe two routes. Route one goes through the Telephony Marketplace inside CRM. Route two is the native route with a browser extension called ZDialer.",
+    "Both end in the same place, a click to call button next to phone numbers and calls logged in CRM."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Q1: How do I set up click to call?"
+   },
+   "lines": [
+    "Chapter one. Question one. How do I set up click to call?"
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Route 1: Telephony Marketplace",
+    "items": [
+     "CRM: Setup > Channels > Telephony",
+     "Telephony Marketplace > Zoho Voice > Install",
+     "Choose all users or specific users",
+     "Zoho Voice: Settings > Zoho Telephony",
+     "Select CRM portal > Integrate Product",
+     "Import agents, then Call Config"
+    ]
+   },
+   "lines": [
+    "Route one. In Zoho CRM, open Setup, then Channels, then Telephony.",
+    "Click Telephony Marketplace, select Zoho Voice and click Install.",
+    "A prompt asks you to set up Zoho Voice for all users or specific users, then click Install again.",
+    "Now switch to Zoho Voice. Go to Settings, then Zoho Telephony.",
+    "Select your CRM portal and click Integrate Product. Only super admins and admins can configure this.",
+    "Then import your agents, and move on to the Call Config page."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "phone",
+      "text": "Assign outgoing numbers on the Call Config page",
+      "stamp": "CALL CONFIG",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "No number assigned = calls do not work in CRM",
+      "stamp": "THE CATCH",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Admins and telephony agents both need a number"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the step I promised. On the Call Config page you assign outgoing numbers.",
+    "Zoho says calls work in CRM only after numbers are assigned to the admins and the telephony agents. Skip it, and the button will not help you.",
+    "So after importing agents, always check that every person who should call has a number."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Route 2: ZDialer native integration",
+    "steps": [
+     [
+      "Install ZDialer",
+      "Chrome, Firefox or Edge"
+     ],
+     [
+      "Voice > Integration",
+      "Integrate under Zoho CRM"
+     ],
+     [
+      "Portals and users",
+      "Import, department, role"
+     ],
+     [
+      "Manage Numbers",
+      "Add Number, Submit"
+     ],
+     [
+      "Post Call Logs",
+      "Enabled, then Complete"
+     ]
+    ],
+    "footer": "Board only, no Zoho Voice screen. Zoho help, checked 2 Jan 2027"
+   },
+   "lines": [
+    "Route two, the native route. Install ZDialer in Chrome, Firefox or Edge.",
+    "In Zoho Voice, open the Integration module and click Integrate under Zoho CRM. Click Next, select your CRM portals, submit, then choose your users and click Import.",
+    "Set the department and role and save. Then open Manage Numbers, click Add Number and submit.",
+    "Finally, confirm that Post Call Logs to Zoho CRM is enabled, and click Complete Integration."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Leads",
+     "All Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Phone",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Lead Name",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Where does the button show up? On the phone numbers in CRM. Here is my sample Leads list, and this Phone column is where those numbers live.",
+    "I cannot show the icon itself, because I have no screen of it. Zoho says that after the native route, every phone number in the CRM web interface shows a click to call icon."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "ZDialer is required for click-to-call",
+      "stamp": "REQUIRED",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "present",
+      "prop": "phone",
+      "text": "Also for the dial pad and incoming call pop-ups"
+     },
+     {
+      "pose": "type",
+      "prop": "doc",
+      "text": "Optional: Post Call Summary to Zoho CRM",
+      "stamp": "OPTIONAL",
+      "stamp_color": "mute"
+     }
+    ]
+   },
+   "lines": [
+    "Two details on route two. ZDialer is required for click to call.",
+    "It is also needed for the dial pad and incoming call pop ups.",
+    "And there is an optional setting, Post Call Summary to Zoho CRM, if you use Zoho's call summaries. I only know its name from Zoho's page, so I will not explain it further."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Q2: Where do call logs show?"
+   },
+   "lines": [
+    "Chapter two. Question two. Where do call logs show?"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "dates",
+    "title": "Where a call ends up",
+    "items": [
+     {
+      "date": "CRM",
+      "label": "Calls module, updated automatically",
+      "big": true
+     },
+     {
+      "date": "Notes",
+      "label": "Call Disposition, saved to the log entry"
+     },
+     {
+      "date": "Native route",
+      "label": "Post Call Logs to Zoho CRM setting"
+     },
+     {
+      "date": "Zoho Voice",
+      "label": "Admin can download logs and reports"
+     }
+    ]
+   },
+   "lines": [
+    "Question two. Where do call logs show? On route one, in the Calls module in Zoho CRM, and Zoho says it updates automatically.",
+    "If you add notes under Call Disposition, they are saved to that call log entry.",
+    "On the native route, the switch that sends logs is Post Call Logs to Zoho CRM. That is the one you confirm before you complete the integration.",
+    "And there is a second place. Zoho's FAQ says an admin can download call logs and reports in the Zoho Voice admin portal, listed under the Enterprise Telephony Standard plan."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Zoho CRM",
+     "Contacts and Deals"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Contacts",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Deals",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Search records",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Remember that the click to call icon sits on phone numbers in the CRM web interface, so it follows your numbers into modules like Contacts.",
+    "And Deals, where your team often picks up the phone to chase a quote.",
+    "I cannot show the Calls module, because I have no screen of it. In your CRM, use search to find it, and open a record after a test call to check the entry is there."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Q3: Telephony or ZDialer?"
+   },
+   "lines": [
+    "Chapter three. Question three. Telephony or ZDialer?"
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Route 1 vs Route 2",
+    "left": {
+     "title": "Telephony Marketplace",
+     "items": [
+      "Install from CRM Setup",
+      "Import agents from Zoho Voice",
+      "Assign numbers in Call Config"
+     ]
+    },
+    "right": {
+     "title": "ZDialer native",
+     "items": [
+      "Install the browser extension",
+      "Integrate from the Integration module",
+      "Add numbers in Manage Numbers"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Question three. What is the difference between the two routes? Look at how you start.",
+    "Route one starts in CRM setup, with the Telephony Marketplace. You import agents from Zoho Voice, and assign numbers on Call Config.",
+    "Route two starts with the ZDialer extension. You integrate from the Zoho Voice Integration module, and add numbers under Manage Numbers.",
+    "Zoho's pages do not say one route is better. So pick one, finish it, and do not set up both for the same users."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "stack",
+      "text": "Basic plan: imported agents become licensed Zoho Voice users",
+      "stamp": "BASIC",
+      "stamp_color": "teal"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Standard or Contact Center: free Telephony users, no Voice web app, ZDialer instead",
+      "stamp": "STANDARD / CC",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "shrug",
+      "prop": "magnifier",
+      "text": "Which plan has the integration: Zoho's pages differ",
+      "stamp": "CHECK",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "cheer",
+      "prop": "chart_up",
+      "text": "Zoho lists no CRM edition requirement on that page",
+      "stamp": "NO EDITION CLAIM",
+      "stamp_color": "mute"
+     }
+    ]
+   },
+   "lines": [
+    "One more difference is licences on route one. On the Basic plan, imported agents become licensed Zoho Voice users, and they get an email invite.",
+    "On Standard and Contact Center, imported agents are free Telephony users. They do not get the Zoho Voice web app, they use the ZDialer mobile app and browser extensions.",
+    "Now a warning. Which plan includes the Telephony integration, Zoho's own pages do not agree. One help page says only Enterprise Telephony Standard, while the CRM help page describes Basic and Contact Center too.",
+    "So I will not guess. Check the pricing page and ask Zoho Voice support. Zoho also lists no required CRM edition on that page, so I cannot state one."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "What the integration covers",
+    "items": [
+     {
+      "source": "Zoho Voice FAQ",
+      "date": "2 Jan 2027",
+      "text": "Click-to-call",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho Voice FAQ",
+      "date": "2 Jan 2027",
+      "text": "Call pop-ups",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho Voice FAQ",
+      "date": "2 Jan 2027",
+      "text": "Call notes, described as limited features",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Zoho's FAQ is modest about what the CRM integration does. It says limited features like click to call, call pop ups and call notes.",
+    "So if you expect a full call centre inside CRM, read the help pages for your plan first.",
+    "Now the part nobody explains clearly. Can you even get a number in your country? That decides if any of this is usable for you."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Q4: Which numbers, which countries?"
+   },
+   "lines": [
+    "Chapter four. Question four. Which numbers, which countries?"
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "UAE and Saudi Arabia on Zoho's pages",
+    "stats": [
+     {
+      "value": "0",
+      "label": "pages that name UAE or Saudi Arabia",
+      "note": "Home, pricing, numbers, purchase, FAQ",
+      "color": "amber"
+     },
+     {
+      "value": "100+",
+      "label": "area codes worldwide",
+      "note": "Numbers page",
+      "color": "teal"
+     }
+    ],
+    "footer": "Availability not verified. Ask Zoho Voice support first."
+   },
+   "lines": [
+    "Question four. Does Zoho Voice work in the UAE or Saudi Arabia? I have to be honest. I opened the home page, the pricing page, the numbers page, the number purchase page and the FAQ, and none of them names the UAE or Saudi Arabia.",
+    "Zoho says it offers local and toll free numbers from multiple countries, and more than one hundred area codes worldwide. But that is not the same as a yes for your country.",
+    "So I will not promise it. Before you buy anything, contact Zoho Voice support and ask about your country."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "dates",
+    "title": "Number types on Zoho's numbers page",
+    "items": [
+     {
+      "date": "Personal",
+      "label": "One user, one call at a time"
+     },
+     {
+      "date": "Personal Unlimited",
+      "label": "Listed as a separate type"
+     },
+     {
+      "date": "Local",
+      "label": "Shareable, many calls at once",
+      "big": true
+     },
+     {
+      "date": "Toll-free",
+      "label": "Calls in, but no outbound calls"
+     }
+    ]
+   },
+   "lines": [
+    "Now the number types, because they matter for click to call. Zoho lists Personal, Personal Unlimited, Local and Toll free.",
+    "A Personal number belongs to one user and takes one call at a time. A Local number can be shared, and handles multiple calls at once.",
+    "And toll free has two limits. It is reachable inside its own country only, and Zoho says reachability from other countries is not guaranteed. Also, the pricing page says you cannot make outbound calls from toll free numbers.",
+    "Click to call is an outbound call. So a toll free number alone will not do it."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Buying a number",
+    "steps": [
+     [
+      "Numbers",
+      "Filter by type or country"
+     ],
+     [
+      "Search > Buy Number",
+      "Continue"
+     ],
+     [
+      "Display Name",
+      "Attach proof of address"
+     ],
+     [
+      "Buy with credits",
+      "Assign agents if you like"
+     ],
+     [
+      "Zoho Voice support",
+      "Verifies and approves"
+     ]
+    ],
+    "footer": "Board only, no Zoho Voice screen. Zoho help, checked 2 Jan 2027"
+   },
+   "lines": [
+    "How do you buy one? In Zoho Voice, open Numbers on the left menu, filter by type or country, and search. Click Buy Number, then Continue.",
+    "Enter a display name and attach a proof of address. You can assign agents now if you want, then buy with credits. After that Zoho Voice support verifies and approves it.",
+    "Zoho's numbers page says all number types need local address proof for the area code and a business registration letter. Some countries need extra documents, like an ID or passport.",
+    "One more trap. Numbers cannot be purchased while you are on the trial using free credits."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Q5: Can I use it in India?"
+   },
+   "lines": [
+    "Chapter five. Question five. Can I use it in India?"
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "Zoho Voice and India",
+    "stats": [
+     {
+      "value": "DoT",
+      "label": "restricts calls inside India from Zoho Voice",
+      "note": "Zoho Voice FAQ",
+      "color": "red"
+     },
+     {
+      "value": "0",
+      "label": "Indian numbers provided by Zoho Voice",
+      "note": "Zoho Voice FAQ",
+      "color": "amber"
+     }
+    ],
+    "footer": "Users outside India can use another country's number to call Indian numbers"
+   },
+   "lines": [
+    "Question five. Can I use Zoho Voice in India? Zoho's FAQ gives a direct answer.",
+    "It says you cannot use Zoho Voice from India to make calls inside India, because it is restricted by the DoT. And Zoho says it does not provide Indian numbers either.",
+    "People outside India can use another country's number to call Indian numbers. But that is the opposite direction, so check if it fits your case."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Q6: What does it cost?"
+   },
+   "lines": [
+    "Chapter six. Question six. What does it cost?"
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "compare",
+    "title": "The two plan families",
+    "left": {
+     "title": "Enterprise Telephony",
+     "items": [
+      "Solo: free base",
+      "Basic, Standard, Contact Center",
+      "Standard: per admin, 10 agents"
+     ]
+    },
+    "right": {
+     "title": "Business Phone",
+     "items": [
+      "Solo",
+      "Team: up to 10 users",
+      "Office 30, Corporate 100 users"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Last question. How much does it cost, and is there a free plan? Zoho has two plan families on its pricing page, and I will give you limits, not prices.",
+    "Enterprise Telephony lists Solo, which is a free base, then Basic, Standard and Contact Center. The Standard plan is priced per admin and includes ten telephony agents, who use Zoho apps.",
+    "Business Phone lists Solo, Team for up to ten users, Office for up to thirty, and Corporate for up to one hundred."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "stat",
+    "title": "Free minutes in Enterprise Telephony",
+    "stats": [
+     {
+      "value": "1,000",
+      "label": "incoming minutes per licence, Basic",
+      "note": "plus 250 outgoing",
+      "color": "teal"
+     },
+     {
+      "value": "2,500",
+      "label": "incoming per licence, Contact Center",
+      "note": "plus 500 outgoing, one free local number",
+      "color": "amber"
+     }
+    ],
+    "footer": "Free minutes vary by data centre. Pricing page, 2 Jan 2027"
+   },
+   "lines": [
+    "On the free minutes. Basic gives one thousand incoming and two hundred fifty outgoing minutes per licence.",
+    "Contact Center gives twenty five hundred incoming and five hundred outgoing, and one free local number per licence.",
+    "Zoho adds that free minutes vary by data centre, so read the numbers for your region."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "dates",
+    "title": "Number rental in credits per month",
+    "items": [
+     {
+      "date": "Local",
+      "label": "1 credit"
+     },
+     {
+      "date": "Toll-free",
+      "label": "2 credits"
+     },
+     {
+      "date": "Personal",
+      "label": "3 credits"
+     },
+     {
+      "date": "Mobile",
+      "label": "5 credits"
+     },
+     {
+      "date": "Unlimited",
+      "label": "10 credits",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Now the credits. The pricing page quotes number rental in credits per month. A local number is one credit, toll free two, personal three, mobile five, and unlimited ten.",
+    "The page text shows no currency amounts and the credit value is blank, so I cannot turn credits into money. Check the pricing page for your region.",
+    "Credits are non refundable, and Zoho Voice is not included in Zoho One."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Leads",
+     "All Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Create Lead",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Phone",
+      "zoom": 1.7
+     }
+    ]
+   },
+   "lines": [
+    "Before you pay for anything, use the fifteen day trial, which needs no card. Create a sample lead with your own phone number.",
+    "Then test a call from that Phone column, and check that the log appears. Remember, numbers cannot be bought during the trial, so ask support about your country while you test."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "CARTOON",
+   "chapter": 6,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Voice + Zoho CRM",
+    "big": "Connect. Assign. Call.",
+    "sub": "Then check the log"
+   },
+   "lines": [
+    "Connect with one of the two routes, assign outgoing numbers, and then click to call, and the log follows.",
+    "If this saved you some digging through Zoho's help pages, subscribe for more Zoho how tos."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 6,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+    "badge": "CRM",
+    "badge_sub": "Lead capture",
+    "note": "Check Zoho's pages for your plan and country"
+   },
+   "lines": [
+    "Here is my question for you. Which route would you pick, Telephony Marketplace or ZDialer, and which country do you need numbers in? Tell me in the comments.",
+    "Next, watch my video on capturing website leads in Zoho CRM with web forms, so the phone numbers you call come in automatically.",
+    "Plans, numbers and menus can differ by region, so confirm on your own account and ask Zoho Voice support or your Zoho partner before changing production. See you in the next one."
+   ]
+  }
+ ]
+}

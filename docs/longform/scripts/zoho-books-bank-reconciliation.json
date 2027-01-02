@@ -1,0 +1,1087 @@
+{
+ "id": "zoho-books-bank-reconciliation",
+ "title": "Zoho Books Bank Reconciliation: Add Account, Bank Feeds, Match, Reconcile (2027)",
+ "structure": "mistakes-to-avoid",
+ "hook_type": "mistake",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-bank-reconciliation.md",
+ "intro_chapter": "The answer in 15 seconds",
+ "chapters": [
+  "Add the account, and mistake one",
+  "Feeds or a statement file: mistakes two and three",
+  "Match, categorize, adjust: mistakes four and five",
+  "Reconcile to zero: mistake six",
+  "Undo, and the checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "second of January",
+   "2 January"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Mistake one",
+   "Mistake 1"
+  ],
+  [
+   "Mistake two",
+   "Mistake 2"
+  ],
+  [
+   "Mistake three",
+   "Mistake 3"
+  ],
+  [
+   "Mistake four",
+   "Mistake 4"
+  ],
+  [
+   "Mistake five",
+   "Mistake 5"
+  ],
+  [
+   "Mistake six",
+   "Mistake 6"
+  ],
+  [
+   "ninety days",
+   "90 days"
+  ],
+  [
+   "twenty four hours",
+   "24 hours"
+  ],
+  [
+   "M T nine forty",
+   "MT940"
+  ],
+  [
+   "N forty three",
+   "N43"
+  ],
+  [
+   "CAMT zero five three",
+   "CAMT.053"
+  ],
+  [
+   "one thousand dirhams",
+   "AED 1,000"
+  ],
+  [
+   "nine hundred seventy",
+   "AED 970"
+  ],
+  [
+   "thirty dirham",
+   "AED 30"
+  ],
+  [
+   "twelve thousand five hundred dirhams",
+   "AED 12,500"
+  ],
+  [
+   "one hundred fifty dirhams",
+   "AED 150"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "DIFFERENCE",
+  "l2": "NOT ZERO?",
+  "l3": "6 MISTAKES",
+  "pill": "BANKING 2027",
+  "pose": "point_you",
+  "accent": "#f5a623"
+ },
+ "tags": [
+  "Zoho Books bank reconciliation",
+  "how to reconcile in Zoho Books",
+  "Zoho Books bank feeds",
+  "Zoho Books import bank statement",
+  "Zoho Books add bank account",
+  "Zoho Books match transactions",
+  "Zoho Books reconcile difference",
+  "Zoho Books undo reconciliation",
+  "Zoho Books banking tutorial 2027"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Adding accounts",
+   "url": "https://www.zoho.com/us/books/help/banking/add-accounts.html"
+  },
+  {
+   "name": "Zoho Books help: Bank feeds",
+   "url": "https://www.zoho.com/us/books/help/banking/bank-feeds.html"
+  },
+  {
+   "name": "Zoho Books help: Adding transactions and importing statements",
+   "url": "https://www.zoho.com/us/books/help/banking/add-transactions.html"
+  },
+  {
+   "name": "Zoho Books help: Match and categorize transactions",
+   "url": "https://www.zoho.com/us/books/help/banking/match-and-categorize-transactions.html"
+  },
+  {
+   "name": "Zoho Books help: Reconciliation",
+   "url": "https://www.zoho.com/us/books/help/banking/reconciliation.html"
+  }
+ ],
+ "description": "Bank reconciliation in Zoho Books, checked against Zoho's help pages: add a bank or credit card account (Connect Now for bank feeds, or Add Account by hand), how often feeds refresh, importing a statement file, matching vs categorizing, adjusting for a fee, reconciling to a zero difference, and undoing a reconciliation. Six mistakes that keep the difference above zero. There is no real Zoho banking screen in this video: the steps are boards, and the few sidebar screens are stand-ins from a sample organization.\n\nChapters\n{chapters}\n\nSources (checked 2 Jan 2027)\n- Zoho Books help: Adding accounts: https://www.zoho.com/us/books/help/banking/add-accounts.html\n- Zoho Books help: Bank feeds: https://www.zoho.com/us/books/help/banking/bank-feeds.html\n- Zoho Books help: Adding transactions and importing statements: https://www.zoho.com/us/books/help/banking/add-transactions.html\n- Zoho Books help: Banking overview: https://www.zoho.com/us/books/help/banking/banking-overview.html\n- Zoho Books help: Match and categorize transactions: https://www.zoho.com/us/books/help/banking/match-and-categorize-transactions.html\n- Zoho Books help: Transaction rules: https://www.zoho.com/us/books/help/banking/transaction-rules.html\n- Zoho Books help: Reconciliation: https://www.zoho.com/us/books/help/banking/reconciliation.html\n- Zoho Books help (Kuwait edition): Bank feeds: https://www.zoho.com/kw/books/help/banking/feeds.html\n\nHelp pages are the US edition, so menu labels can differ by region, version and plan. Which banks support automatic feeds depends on your region: Zoho's help gives no Gulf bank list, so search your bank inside Add Bank Account or Credit Card. Plan requirements and file size limits are not covered because the pages I opened do not state them. The dirham amounts are my own examples. Checking closing balance and dates, and trying Match before Categorize, is my advice, not Zoho's wording. General information, not tax or legal advice: ask your accountant.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nWhich mistake got you first: a bank that was not in the list, or a difference that would not reach zero? Tell me in the comments.\n\n#ZohoBooks #BankReconciliation #Banking #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Reconcile a bank account in Zoho Books",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "Zero",
+      "label": "the difference to aim for",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "6 mistakes",
+      "label": "that keep it above zero",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Bank Reconciliation",
+      "sub": "Steps from Zoho's help, checked 2 Jan 2027",
+      "chips": [
+       "Add account",
+       "Feeds or file",
+       "Match",
+       "Reconcile"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "To reconcile a bank account in Zoho Books, open Banking, click your account, then More, Reconcile Account, and Initiate Reconciliation.",
+    "Enter the start date, the end date and the closing balance from your bank statement. Select the transactions that cleared, and click Reconcile when the difference is zero.",
+    "Most people get stuck before that last click. This is from Zoho's help pages, checked on the second of January, twenty twenty seven.",
+    "I show six mistakes that keep the difference above zero. The sixth one locks a number you cannot edit afterwards, so stay for it."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "BOARD",
+   "chapter": 0,
+   "visual": {
+    "kind": "stat",
+    "title": "Why reconcile: the Banking overview card",
+    "stats": [
+     {
+      "value": "In Bank",
+      "label": "Amount in Bank",
+      "note": "What the bank says",
+      "color": "teal"
+     },
+     {
+      "value": "In Books",
+      "label": "Amount in Zoho Books",
+      "note": "What you recorded",
+      "color": "amber"
+     },
+     {
+      "value": "To do",
+      "label": "Uncategorized count",
+      "note": "Lines waiting for you",
+      "color": "coral"
+     }
+    ],
+    "footer": "No real banking screen in my sample org: boards"
+   },
+   "lines": [
+    "Here is the problem this fixes. On the Banking overview, each account shows two numbers: Amount in Bank, and Amount in Zoho Books.",
+    "Next to them is a count of uncategorized transactions. Those are statement lines still waiting for you.",
+    "Reconciling is how you make the two agree, line by line. My sample organization has no real banking screen, so most of this video is boards built from Zoho's steps. Menu labels can differ by region."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Add the account, and mistake one"
+   },
+   "lines": [
+    "Chapter one. Add the account, and mistake one."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Add an account with bank feeds",
+    "steps": [
+     [
+      "1. Banking",
+      "Left sidebar"
+     ],
+     [
+      "2. Add Bank Account",
+      "Or Credit Card, top right"
+     ],
+     [
+      "3. Connect Now",
+      "Pick provider, accept terms"
+     ],
+     [
+      "4. Pick bank, log in",
+      "Select the account"
+     ],
+     [
+      "5. Start date",
+      "Then Continue"
+     ]
+    ],
+    "footer": "Zoho help: Adding accounts"
+   },
+   "lines": [
+    "To add an account with feeds, click Banking in the left sidebar, then Add Bank Account or Credit Card at the top right.",
+    "Click Connect Now, choose the bank feeds service provider, accept the terms, and click Proceed.",
+    "Pick your bank, enter your bank login, select the account, choose a start date, and click Continue."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Left sidebar",
+     "Banking"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/invoices_list",
+      "target": "Payments Received (sidebar)",
+      "zoom": 1.4
+     },
+     {
+      "cue": 1,
+      "target": "Payments Received (sidebar)",
+      "zoom": 1.6,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "A quick stand-in, because I have no real banking screen. This is my sample organization's invoices page, used only to show the left sidebar.",
+    "Banking sits in that sidebar, below Purchases and Time Tracking. I am not clicking it, and your own screen may look different."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "CARTOON",
+   "chapter": 1,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Your bank is not in the list",
+      "stamp": "MISTAKE 1",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Search it inside Add Bank Account"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Wio Bank PJSC: named by Zoho"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake one. You assume your bank supports feeds, follow every step, and your bank is simply not in the list.",
+    "I cannot give you a list of Gulf banks, because the Zoho help pages I opened do not give one. So type your bank's name in the search box inside Add Bank Account or Credit Card, and see.",
+    "One bank Zoho does name, on its Kuwait help page, is Wio Bank PJSC in the UAE. You choose it under partner banks, and it needs no third-party provider."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Two ways to create the account",
+    "left": {
+     "title": "Connect Now (feeds)",
+     "items": [
+      "Bank login, account selected",
+      "You choose a start date",
+      "Up to 90 days at connect"
+     ]
+    },
+    "right": {
+     "title": "Add Account (manual)",
+     "items": [
+      "Type Bank, name, code, currency",
+      "Account number, bank name, BIC",
+      "Then import statements"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Two ways to create the account. Connect Now uses feeds. Zoho's help says up to the last ninety days can be fetched when you connect, and older transactions must be imported as statements.",
+    "The other way is Add Account, by hand. Pick account type Bank, then fill Account Name, Account Code, Currency, Account Number, Bank Name and the Bank Identifier Code, like IFSC or IBAN. Add Location and Users, then Save.",
+    "A credit card uses the same form, without Account Number, Bank Identifier Code and Location."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "dates",
+    "title": "How far back feeds can reach",
+    "items": [
+     {
+      "date": "Today",
+      "label": "You connect the feed"
+     },
+     {
+      "date": "Up to 90 days back",
+      "label": "Start date you can choose"
+     },
+     {
+      "date": "Older than that",
+      "label": "Import as statements",
+      "big": true
+     }
+    ]
+   },
+   "lines": [
+    "Think of it as a timeline. You connect today.",
+    "The start date you choose can reach back, and Zoho's help says up to the last ninety days can be fetched.",
+    "Anything older you bring in as a statement file. That is the next chapter."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Feeds or a statement file: mistakes two and three"
+   },
+   "lines": [
+    "Chapter two. Feeds or a statement file: mistakes two and three."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "This morning's payment is missing",
+      "stamp": "MISTAKE 2",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "shrug",
+      "prop": "doc",
+      "text": "Usually not broken: timing"
+     },
+     {
+      "pose": "point",
+      "prop": "lock",
+      "text": "Password changed: Update Credentials"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake two. Feeds are connected, but the payment you received this morning is not there, and you decide the feed is broken.",
+    "Usually it is not broken. It is timing, and banks with multi-factor login follow a different rule.",
+    "If you change your bank password, open the account, click More, and choose Update Credentials. Deactivate Feeds is in the same menu."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "stat",
+    "title": "Feed timing, from Zoho's help",
+    "stats": [
+     {
+      "value": "24 hours",
+      "label": "Automatic fetch",
+      "note": "Banks without multi-factor login",
+      "color": "teal"
+     },
+     {
+      "value": "Once a day",
+      "label": "Manual refresh",
+      "note": "Banks with multi-factor login",
+      "color": "amber"
+     },
+     {
+      "value": "Yesterday",
+      "label": "What feeds cover",
+      "note": "Previous day",
+      "color": "coral"
+     }
+    ],
+    "footer": "Checked 2 Jan 2027"
+   },
+   "lines": [
+    "Zoho's help says feeds are fetched every twenty four hours, automatically, for banks without multi-factor authentication.",
+    "If your bank uses multi-factor login, you refresh by hand, and the manual refresh is limited to once a day.",
+    "And the feed covers the previous day, so today's payment will not be in it yet."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "CARTOON",
+   "chapter": 2,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Bank not supported: import a file",
+      "stamp": "MISTAKE 3",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Amount Column Type"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Read the Preview first"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake three. Your bank is not supported, so you import a statement file, click through the wizard fast, and the amounts land wrong.",
+    "One step in the wizard decides this. It is called Amount Column Type, and it tells Zoho how your file shows money.",
+    "That is why there is a Preview step before you click Import. Read it."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Import a bank statement",
+    "steps": [
+     [
+      "1. Import Statement",
+      "Banking > account > More"
+     ],
+     [
+      "2. Choose File",
+      "Pick your file"
+     ],
+     [
+      "3. Amount Column Type",
+      "Three layouts to pick from"
+     ],
+     [
+      "4. Map Fields",
+      "Then Next"
+     ],
+     [
+      "5. Preview, Import",
+      "Check before you click"
+     ]
+    ],
+    "footer": "Zoho help: Adding transactions"
+   },
+   "lines": [
+    "Here is the path. Banking, click the account, More at the top right, Import Statement, then Choose File.",
+    "Choose the Amount Column Type: Double Column, Single Column and Amount Type, or Single Column with Negative Values. Then set Character Encoding and File Delimiter, and click Next.",
+    "Map Fields, click Next, read the Preview, and only then click Import."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "headline",
+    "title": "Files, duplicates, undo",
+    "items": [
+     {
+      "source": "Zoho help: Adding transactions",
+      "date": "checked 2 Jan 2027",
+      "text": "CSV, TSV, XLS, OFX, QIF, MT940, N43, CAMT.053, CAMT.054; PDF for listed banks",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Adding transactions",
+      "date": "checked 2 Jan 2027",
+      "text": "Statement History: duplicates are excluded by default; Restore a line if needed",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Adding transactions",
+      "date": "checked 2 Jan 2027",
+      "text": "Wrong file? More > Undo Last Import > preview > Undo Import",
+      "color": "green"
+     }
+    ]
+   },
+   "lines": [
+    "Which files work? CSV, TSV, XLS, OFX, QIF, M T nine forty, N forty three, and CAMT zero five three and zero five four. PDF works for banks on Zoho's list, where you choose the Bank Name.",
+    "Under More, Statement History, duplicates are excluded by default. There are Excluded filters, and you can Restore a line.",
+    "And if you imported the wrong file, click More, Undo Last Import, check the preview, and click Undo Import."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Match, categorize, adjust: mistakes four and five"
+   },
+   "lines": [
+    "Chapter three. Match, categorize, adjust: mistakes four and five."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Halfway",
+    "big": "Lines are in",
+    "sub": "Now the part nobody tells you"
+   },
+   "lines": [
+    "Halfway. Your account is added, and the statement lines are in. Now the part nobody tells you.",
+    "The next two mistakes give no warning. You only notice them when the numbers will not agree."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "stack",
+      "text": "Categorized a line already in Books",
+      "stamp": "MISTAKE 4",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Match = link to an existing entry"
+     },
+     {
+      "pose": "shrug",
+      "prop": "warning",
+      "text": "Categorize creates a new entry"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake four. You open Uncategorized Transactions and categorize every line, even the ones you already recorded in Books.",
+    "Matching links a statement line to a transaction that already exists. Categorizing is for a line with nothing behind it: you pick the vendor or customer and the account, and Books creates the entry.",
+    "So categorizing a payment you already recorded makes a second entry. That is my reading, so check it on your own data, and try Match first."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "flow2",
+    "title": "Match a line",
+    "steps": [
+     [
+      "1. Open the account",
+      "Banking > your account"
+     ],
+     [
+      "2. Uncategorized",
+      "Transactions tab"
+     ],
+     [
+      "3. Best Matches",
+      "Filter"
+     ],
+     [
+      "4. Match",
+      "Or Match All"
+     ]
+    ],
+    "footer": "Nothing obvious? Find Other Matches"
+   },
+   "lines": [
+    "The fast way. Open the account, go to the Uncategorized Transactions tab, and choose the Best Matches filter.",
+    "Click Match on a line, or Match All to do the whole list.",
+    "Nothing obvious? Click Find Other Matches, open the Match tab, and look under Possible Matches. Select each one, and click Save when the amounts equal the statement line."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Match vs Categorize",
+    "left": {
+     "title": "Match",
+     "items": [
+      "Line already has a record",
+      "Best Matches or Possible Matches",
+      "Unmatch to undo"
+     ]
+    },
+    "right": {
+     "title": "Categorize",
+     "items": [
+      "Nothing behind the line",
+      "Vendor or customer + account",
+      "Uncategorize deletes it"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "L1",
+      "L2"
+     ],
+     [
+      1,
+      "R0",
+      "R1",
+      "R2"
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "lines": [
+    "Side by side. Match is for a line that already has a record in Books. Best Matches finds them, or you pick from Possible Matches.",
+    "Categorize is for a line with nothing behind it. Fill the vendor or customer and the expense or deposit account, then click Categorize. Add Details gives more fields.",
+    "Got it wrong? In All Transactions, select the line and click Unmatch or Uncategorize. Careful: Uncategorize deletes the transaction it created."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "doc",
+      "text": "Invoice 1,000, bank shows 970",
+      "stamp": "MISTAKE 5",
+      "stamp_color": "coral"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Create New Transaction for the fee"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake five. A customer pays an invoice, but the bank line is smaller. My example, with my numbers: the invoice is one thousand dirhams, and the bank shows nine hundred seventy, because the payment gateway kept a thirty dirham fee.",
+    "Do not force the match. In the Match tab, click Create New Transaction, and fill Apply To, Date, Account, Amount and Reference number for the fee. Then the amounts equal the line, and you can save the match. Zoho's help gives a gateway fee as its example."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Teaser: Transaction Rules",
+    "items": [
+     {
+      "source": "Zoho help: Transaction rules",
+      "date": "checked 2 Jan 2027",
+      "text": "Banking > Transaction Rules tab > + New Rule",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Transaction rules",
+      "date": "checked 2 Jan 2027",
+      "text": "A rule can mark a line as Recognized or Categorized",
+      "color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "One time saver, only a teaser. In Banking, open the Transaction Rules tab and click New Rule.",
+    "A rule can mark matching lines as Recognized or Categorized, so repeat lines, such as monthly bank charges in my example, stop eating your time."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 3,
+   "visual": {
+    "path": [
+     "Settings",
+     "Automation"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/settings_home",
+      "target": "Workflow Rules",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Workflow Rules",
+      "zoom": 1.9,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "A warning, and another stand-in. This is Settings home from my sample organization. It is not Banking.",
+    "Under Automation you see Workflow Rules. That is a different feature. Bank Transaction Rules are a tab inside Banking, so do not look for them in Settings."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Reconcile to zero: mistake six"
+   },
+   "lines": [
+    "Chapter four. Reconcile to zero: mistake six."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Left sidebar",
+     "Banking"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.4
+     },
+     {
+      "cue": 1,
+      "target": "Bills (sidebar)",
+      "zoom": 1.6,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "Back to a sidebar stand-in, this time from my sample bills page. Banking is in the same place, under Time Tracking.",
+    "Open Banking and click your account. The More menu there holds Reconcile Account. I am showing only the sidebar, not the real banking screen."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Reconcile the account",
+    "steps": [
+     [
+      "1. More",
+      "On the account"
+     ],
+     [
+      "2. Reconcile Account",
+      "Initiate Reconciliation"
+     ],
+     [
+      "3. Dates and balance",
+      "Start, End, Closing Balance"
+     ],
+     [
+      "4. Select",
+      "Transactions that cleared"
+     ],
+     [
+      "5. Reconcile",
+      "When difference is zero"
+     ]
+    ],
+    "footer": "Or: Save and Reconcile Later"
+   },
+   "lines": [
+    "On the account, click More, then Reconcile Account, then Initiate Reconciliation.",
+    "Enter the Start Date, the End Date and the Closing Balance. Click Start Reconciliation.",
+    "Select the transactions that cleared your bank. You can click Add Transaction if one is missing.",
+    "When the difference is zero, click Reconcile. The status becomes Reconciled. Not finished? Choose Save and Reconcile Later."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "CARTOON",
+   "chapter": 4,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Difference will not reach zero",
+      "stamp": "MISTAKE 6",
+      "stamp_color": "red"
+     },
+     {
+      "pose": "point",
+      "prop": "doc",
+      "text": "Dates and closing balance: from the statement"
+     },
+     {
+      "pose": "shrug",
+      "prop": "stack",
+      "text": "Only matched, categorized, added lines show"
+     },
+     {
+      "pose": "worried",
+      "prop": "lock",
+      "text": "Opening balance locks after reconciling"
+     }
+    ]
+   },
+   "lines": [
+    "Mistake six, the one I promised. You start reconciling with the wrong numbers, and the difference never reaches zero.",
+    "First, check the closing balance and the dates. They must come from the bank statement you are working from. That part is my advice.",
+    "Second, know what the window shows. Zoho's help says only matched, categorized and manually added transactions appear. A bank line you never cleared in Banking is not there, so match it first, or add it.",
+    "And here is the catch. Once transactions are reconciled, the opening balance can't be edited. So get the first period right before you move on."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "stat",
+    "title": "Example, my numbers",
+    "stats": [
+     {
+      "value": "AED 12,500",
+      "label": "Closing Balance you typed",
+      "note": "From the statement",
+      "color": "teal"
+     },
+     {
+      "value": "AED 150",
+      "label": "Difference shown",
+      "note": "Not zero, not ready",
+      "color": "coral"
+     },
+     {
+      "value": "1 line",
+      "label": "Likely missing",
+      "note": "Match it or Add Transaction",
+      "color": "amber"
+     }
+    ],
+    "footer": "Sample figures, not Zoho's"
+   },
+   "lines": [
+    "Here is how it looks, with example numbers of mine. You typed a closing balance of twelve thousand five hundred dirhams.",
+    "After you select what cleared, the difference still shows one hundred fifty dirhams. It is not zero, so it is not ready.",
+    "Look for a missing line first. Find it and match it, or add it, until the difference is zero."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Undo, and the checklist"
+   },
+   "lines": [
+    "Chapter five. Undo, and the checklist."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Undo a reconciliation",
+    "steps": [
+     [
+      "1. More",
+      "On the account"
+     ],
+     [
+      "2. Reconcile Account",
+      "Shows each period"
+     ],
+     [
+      "3. Hover the period",
+      "Open its More dropdown"
+     ],
+     [
+      "4. Undo Reconciliation",
+      "Or the Delete icon"
+     ],
+     [
+      "5. Proceed",
+      "Confirm"
+     ]
+    ],
+    "footer": "Not the latest? Delete later ones first"
+   },
+   "lines": [
+    "Good news. A reconciliation can be undone.",
+    "Click More, then Reconcile Account, hover over the period, open its More dropdown, and click Undo Reconciliation. The Delete icon is there too. Click Proceed.",
+    "If it is not the latest period, Zoho says delete the later reconciliations first. So work from newest to oldest."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Bank reconciliation checklist",
+    "items": [
+     "Search your bank inside Add Bank Account",
+     "Feeds: 24 hours, manual once a day",
+     "Import: Amount Column Type, Preview",
+     "Match first, categorize second",
+     "Fees: Create New Transaction",
+     "Reconcile: dates, closing balance, zero"
+    ]
+   },
+   "lines": [
+    "One, search your bank inside Add Bank Account or Credit Card before you plan around feeds.",
+    "Two, feeds fetch every twenty four hours, and multi-factor banks refresh by hand, once a day.",
+    "Three, when you import a file, check the Amount Column Type and read the Preview.",
+    "Four, match first, and categorize only what has nothing behind it.",
+    "Five, for a fee or a short payment, use Create New Transaction.",
+    "Six, reconcile with the statement's dates and closing balance, until the difference is zero. Screenshot this list."
+   ]
+  },
+  {
+   "id": "s23",
+   "type": "CARTOON",
+   "chapter": 5,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Zoho Books banking",
+    "big": "Match. Reconcile.",
+    "sub": "Difference: zero"
+   },
+   "lines": [
+    "That is the route: add the account, get the lines in, match, and reconcile.",
+    "If this cleared your doubt, subscribe, so you do not miss the next Zoho video."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 5,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho Books Year-End Closing Checklist: Lock Transactions, Reconcile, Reports (2026)",
+    "badge": "BOOKS",
+    "badge_sub": "Year-end",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Question for the comments. Which mistake got you first: a bank that was not in the list, or a difference that would not reach zero? Tell me, and I will answer.",
+    "Next, watch my Zoho Books year-end closing checklist, where reconciling is one of the steps.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": "w0106b-books-reconcile-bank-account",
+ "format": "funnel-short",
+ "title": "Zoho Books: How to Reconcile a Bank Account (Closing Balance Must Match)",
+ "hook_text": "RECONCILE IN BOOKS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-bank-reconciliation",
+  "title": "Zoho Books Bank Reconciliation: Add Account, Bank Feeds, Match, Reconcile (2027)"
+ },
+ "publish_at": "2027-01-06T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "How do you reconcile a bank account in Zoho Books so the difference shows zero?",
+   "gesture": "He points at the camera, then draws a zero in the air"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "First clear your statement lines. Open the account, go to Uncategorized Transactions, and Match or Categorize each line.",
+   "card": "Match or categorize",
+   "tip": "Banking > account > Uncategorized Transactions"
+  },
+  {
+   "say": "Then click More, Reconcile Account, and Initiate Reconciliation.",
+   "card": "Start reconciling",
+   "tip": "More > Reconcile Account > Initiate Reconciliation"
+  },
+  {
+   "say": "Enter the Start Date, the End Date, and the Closing Balance from your bank statement. Click Start Reconciliation.",
+   "card": "Dates and balance",
+   "tip": "Start Date > End Date > Closing Balance"
+  },
+  {
+   "say": "Select the transactions that cleared. Closing Balance and Cleared Amount must match, so the difference is zero.",
+   "card": "Difference = zero",
+   "tip": "Closing Balance = Cleared Amount"
+  },
+  {
+   "say": "Click Reconcile. The status shows Reconciled. Not finished? Save and Reconcile Later.",
+   "card": "Reconcile",
+   "tip": "Reconcile / Save and Reconcile Later"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Reconciliation",
+   "url": "https://www.zoho.com/us/books/help/banking/reconciliation.html"
+  },
+  {
+   "name": "Zoho Books help: Match and categorize transactions",
+   "url": "https://www.zoho.com/us/books/help/banking/match-and-categorize-transactions.html"
+  }
+ ],
+ "tags": [
+  "zoho books bank reconciliation",
+  "how to reconcile in zoho books",
+  "zoho books reconcile account",
+  "zoho books closing balance",
+  "zoho books undo reconciliation",
+  "zoho books match transactions",
+  "zoho books banking tutorial",
+  "zoho books for beginners"
+ ],
+ "description": "To reconcile a bank account in Zoho Books: match or categorize your statement lines first, then open Banking > your account > More > Reconcile Account > Initiate Reconciliation. Enter the Start Date, End Date and the Closing Balance from your bank, select the transactions that cleared until the difference is zero, then click Reconcile (or Save and Reconcile Later). Zoho's help says the opening balance can't be edited once transactions are reconciled. Menu labels can differ by region.\n\nFull video: Zoho Books Bank Reconciliation: Add Account, Bank Feeds, Match, Reconcile (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Reconciliation: https://www.zoho.com/us/books/help/banking/reconciliation.html\n- Zoho Books help: Match and categorize transactions: https://www.zoho.com/us/books/help/banking/match-and-categorize-transactions.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHow often do you reconcile, monthly or weekly? Tell us in the comments.\n\n#ZohoBooks #BankReconciliation #Accounting #Zoho #Shorts"
+}

@@ -1,0 +1,71 @@
+{
+ "id": "w0104b-crm-convert-lead-what-happens",
+ "format": "funnel-short",
+ "title": "Zoho CRM Convert Lead: What Gets Created and Can You Undo It?",
+ "hook_text": "CONVERT A LEAD",
+ "app_label": "Zoho CRM",
+ "links_to": {
+  "id": "zoho-crm-import-leads-convert",
+  "title": "Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)"
+ },
+ "publish_at": "2027-01-04T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "When you convert a lead in Zoho CRM, what gets created, and can you undo it?",
+   "gesture": "He points at a lead, then shakes his head once"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Open Leads, select the lead, and click Convert on the lead details page.",
+   "card": "Click Convert",
+   "tip": "Leads > lead > Convert",
+   "real": "crm/leads_list",
+   "click": "Lead Name"
+  },
+  {
+   "say": "You create a new account and contact, or add the lead to existing ones. The deal is optional.",
+   "card": "Account + Contact",
+   "tip": "New or existing records"
+  },
+  {
+   "say": "An account is created only if the lead has a Company Name.",
+   "card": "No company, no account",
+   "tip": "Company Name needed"
+  },
+  {
+   "say": "Need a deal? Fill the mandatory fields: Deal Name, Closing Date, Stage and Pipeline.",
+   "card": "Optional deal",
+   "tip": "Deal Name | Closing Date | Stage"
+  },
+  {
+   "say": "Careful. A converted lead cannot be reverted.",
+   "card": "No undo",
+   "tip": "Converted = permanent"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: Converting leads",
+   "url": "https://help.zoho.com/portal/en/kb/crm/sales-force-automation/leads/articles/convert-leads"
+  },
+  {
+   "name": "Zoho CRM help: FAQs on leads management",
+   "url": "https://help.zoho.com/portal/en/kb/crm/faqs/sales-force-automation/lead-management/articles/faqs-on-leads-management"
+  }
+ ],
+ "tags": [
+  "zoho crm convert lead",
+  "zoho crm convert lead to deal",
+  "zoho crm lead to contact",
+  "zoho crm undo convert lead",
+  "zoho crm lead conversion",
+  "zoho crm account contact deal",
+  "zoho crm tutorial",
+  "zoho crm for beginners"
+ ],
+ "description": "Converting a lead in Zoho CRM creates a contact and an account (the account only if the lead has a Company Name), and optionally a deal with Deal Name, Closing Date, Stage and Pipeline. Zoho says a converted lead cannot be reverted.\n\nFull video: Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho CRM help: Converting leads: https://help.zoho.com/portal/en/kb/crm/sales-force-automation/leads/articles/convert-leads\n- Zoho CRM help: FAQs on leads management: https://help.zoho.com/portal/en/kb/crm/faqs/sales-force-automation/lead-management/articles/faqs-on-leads-management\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you convert leads in bulk or one by one? Tell us in the comments.\n\n#ZohoCRM #LeadConversion #ZohoCRMTutorial #Zoho #Shorts"
+}

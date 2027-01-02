@@ -56,3 +56,8 @@ date | type | id | structure | hook_type | title
 2026-12-29 | long | zoho-books-crm-integration-sync | mistakes-to-avoid | contrarian | Zoho Books + Zoho CRM Integration: What Syncs, Setup and 5 Mistakes (2026)
 2027-01-02 | long | zoho-crm-workflow-rules-vs-blueprint | rapid-faq | question | Zoho CRM Workflow Rules vs Blueprint vs Flow: Which Automation Do You Need? (2026)
 2027-01-01 | long | zoho-books-uae-einvoicing-transactions-cost | comparison-verdict | number | UAE E-Invoicing Cost 2027: 100 Free Transactions and Which Zoho Pack to Buy
+2027-01-02 | long | zoho-books-autoscan-documents-inbox | step-by-step-tutorial | result-first | Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)
+2027-01-02 | long | zoho-books-estimates-to-invoice | myth-vs-fact | news | Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)
+2027-01-02 | long | zoho-crm-import-leads-convert | before-after-demo | result-first | Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)
+2027-01-02 | long | zoho-voice-crm-click-to-call | rapid-faq | number | Zoho Voice + Zoho CRM: Click-to-Call and Call Logs Setup (Step by Step)
+2027-01-02 | long | zoho-books-bank-reconciliation | mistakes-to-avoid | mistake | Zoho Books Bank Reconciliation: Add Account, Bank Feeds, Match, Reconcile (2027)

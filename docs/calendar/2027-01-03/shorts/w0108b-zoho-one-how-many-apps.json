@@ -1,0 +1,68 @@
+{
+ "id": "w0108b-zoho-one-how-many-apps",
+ "format": "funnel-short",
+ "title": "How Many Apps Are in Zoho One? 45+ or 50+, and Do You Need Them All?",
+ "hook_text": "HOW MANY APPS?",
+ "app_label": "Zoho One",
+ "links_to": {
+  "id": "zoho-one-worth-it",
+  "title": "Zoho One Review: Is It Worth It for a Small Business? Apps, Pricing, Who Needs It (2027)"
+ },
+ "publish_at": "2027-01-08T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "How many apps do you really get in Zoho One, and will you use them all?",
+   "gesture": "He spreads both hands wide, then tilts his head"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho One is Zoho's bundle of business apps: CRM, Books, Desk, Mail, People and more, under one login and one invoice.",
+   "card": "One bundle",
+   "tip": "Apps > one login > one invoice"
+  },
+  {
+   "say": "Zoho's home page says 45 plus apps. Its pricing page says 50 plus. So the honest answer is: more than 45.",
+   "card": "45+ or 50+",
+   "tip": "Home page 45+ > Pricing page 50+"
+  },
+  {
+   "say": "There is also a smaller Essentials edition. Zoho's pricing page lists it as 15 plus apps, and upgrading means moving all users.",
+   "card": "Essentials",
+   "tip": "15+ apps > all users move"
+  },
+  {
+   "say": "Quick check: list the apps you would really use, and how many people need each. Then price that against Zoho One.",
+   "card": "Count yours",
+   "tip": "Your apps x your users"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho One home",
+   "url": "https://www.zoho.com/one/"
+  },
+  {
+   "name": "Zoho One pricing (checked 2 Jan 2027)",
+   "url": "https://www.zoho.com/one/pricing/"
+  },
+  {
+   "name": "Zoho One applications",
+   "url": "https://www.zoho.com/one/applications/web.html"
+  }
+ ],
+ "tags": [
+  "how many apps in zoho one",
+  "zoho one apps list",
+  "zoho one 45 apps",
+  "zoho one 50 apps",
+  "zoho one essentials",
+  "zoho one vs individual apps",
+  "zoho one worth it",
+  "zoho one for small business"
+ ],
+ "description": "How many apps are in Zoho One? Zoho's home page says 45+ and its pricing page says 50+, so more than 45. There is also a smaller Essentials edition (15+ apps on the pricing page). The quick check: list the apps you would really use and how many people need each, then price that against Zoho One.\n\nFull video: Zoho One Review: Is It Worth It for a Small Business? Apps, Pricing, Who Needs It (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho One home: https://www.zoho.com/one/\n- Zoho One pricing (checked 2 Jan 2027): https://www.zoho.com/one/pricing/\n- Zoho One applications: https://www.zoho.com/one/applications/web.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhich Zoho apps would you actually use? Tell us in the comments.\n\n#ZohoOne #Zoho #ZohoApps #SmallBusiness #Shorts"
+}

@@ -1,0 +1,954 @@
+{
+ "id": "zoho-books-autoscan-documents-inbox",
+ "title": "Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)",
+ "structure": "step-by-step-tutorial",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-books-autoscan-documents-inbox.md",
+ "intro_chapter": "The result in 15 seconds",
+ "chapters": [
+  "Enable Autoscan",
+  "Three ways to get files in",
+  "Statuses and languages",
+  "Add to Bill and Expense",
+  "Inbox, folders, attach later",
+  "What it costs",
+  "Mistakes and checklist"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "second of January",
+   "2 January"
+  ],
+  [
+   "thirty six dirhams",
+   "AED 36"
+  ],
+  [
+   "thirty six riyals",
+   "SAR 36"
+  ],
+  [
+   "thirty a month",
+   "30 a month"
+  ],
+  [
+   "ten dollars",
+   "USD 10"
+  ],
+  [
+   "eight on annual",
+   "8 on annual"
+  ],
+  [
+   "fifty autoscans",
+   "50 autoscans"
+  ],
+  [
+   "fifteen languages",
+   "15 languages"
+  ],
+  [
+   "Fifteen are",
+   "15 are"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Chapter seven",
+   "Chapter 7"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO BOOKS",
+  "l1": "AUTOSCAN",
+  "l2": "BILLS",
+  "l3": "AUTO-FILL",
+  "pill": "ENABLE FIRST",
+  "pose": "point_you",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho Books Autoscan",
+  "Zoho Books documents",
+  "Zoho Books scan receipts",
+  "Zoho Books upload bill",
+  "Zoho Books upload bill button missing",
+  "Zoho Books auto fill bill",
+  "Zoho Books expense from receipt",
+  "Zoho Books documents inbox",
+  "Zoho Books email bills",
+  "Zoho Books autoscan price UAE",
+  "Zoho Books tutorial 2027",
+  "Zoho Books receipts"
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Documents",
+   "url": "https://www.zoho.com/us/books/help/documents/documents.html"
+  },
+  {
+   "name": "Zoho Books KB (Singapore): Upload Bill button not present",
+   "url": "https://www.zoho.com/en-sg/books/kb/bills/upload-bill-button-not-present.html"
+  },
+  {
+   "name": "Zoho Books help: Basic functions in bills",
+   "url": "https://www.zoho.com/us/books/help/bills/basic-functions.html"
+  }
+ ],
+ "description": "How to use Zoho Books Autoscan: enable it under Documents, upload bills and receipts or email them to your inbox address, let Autoscan read the date, merchant name and amount, then use Add to and choose Bill or Expense. Also: why the Upload Bills button is missing, the 15 languages on Zoho's list (Arabic is not listed), Inbox vs folders, attaching documents later, and the add-on price for the UAE and Saudi Arabia. Real Zoho Books screens, sample data.\n\nChapters\n{chapters}\n\nSources (checked 2 Jan 2027)\n- Zoho Books help: Documents: https://www.zoho.com/us/books/help/documents/documents.html\n- Zoho Books KB (Singapore): Upload Bill button not present: https://www.zoho.com/en-sg/books/kb/bills/upload-bill-button-not-present.html\n- Zoho Books help: Basic functions in bills: https://www.zoho.com/us/books/help/bills/basic-functions.html\n\nScreens are from a sample India organization; menu labels can differ by region and plan. The Add to view, upload and expense screens are shown as boards because I have no real screen of them. Add-on prices are from Zoho's Documents help page and can change: check it before you buy. The number of free scans is not stated there, so it is not given here. General information, not tax or legal advice.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nDo you still type your bills by hand, or do you scan them? Tell me in the comments.\n\n#ZohoBooks #Autoscan #ZohoBooksTutorial #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "doc",
+      "text": "Bill in, filled form out",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "3 fields",
+      "label": "date, merchant, amount pre-filled",
+      "color": "green"
+     },
+     {
+      "t": "stat",
+      "value": "1 switch",
+      "label": "Enable Autoscan, or no button",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Zoho Books Autoscan",
+      "sub": "Real screens, sample data",
+      "chips": [
+       "Enable",
+       "Upload",
+       "Add to",
+       "Save"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Upload a bill or a receipt to Zoho Books, and Autoscan fills in the date, the merchant name and the amount for you.",
+    "You turn it on once, under Documents, then choose Add to, and pick Bill or Expense.",
+    "If you cannot find the Upload Bills button, that switch is the reason, and I show it first.",
+    "Stay for chapter six, because Zoho's help page does not say how many scans are free, and I will show you what it does say."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "Zoho's own help pages, checked 2 Jan 2027"
+     },
+     {
+      "pose": "point",
+      "prop": "laptop",
+      "text": "Screens: a sample India organization"
+     },
+     {
+      "pose": "shrug",
+      "prop": "coins",
+      "text": "Gulf prices from Zoho's table",
+      "stamp": "AED + SAR",
+      "stamp_color": "amber"
+     }
+    ]
+   },
+   "lines": [
+    "Everything here comes from Zoho's own help pages, which I checked on the second of January, twenty twenty seven.",
+    "My screens are from a sample organization set up for India, so a label can differ in your country. Where I have no real screen, I use a board and I say so.",
+    "Gulf prices come from the price table on Zoho's Documents help page."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Enable Autoscan"
+   },
+   "lines": [
+    "Chapter 1. Enable Autoscan."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "flow2",
+    "title": "Autoscan in five steps",
+    "steps": [
+     [
+      "1. Enable",
+      "Documents > Enable Autoscan"
+     ],
+     [
+      "2. Get files in",
+      "Upload, email, app"
+     ],
+     [
+      "3. Scan",
+      "Scan in progress > Processed"
+     ],
+     [
+      "4. Add to",
+      "Bill or Expense"
+     ],
+     [
+      "5. Check, save",
+      "Draft or Open"
+     ]
+    ],
+    "footer": "Order from Zoho's Documents help page"
+   },
+   "lines": [
+    "Here is the whole road in five steps. One, enable Autoscan. Two, get a file in. Three, wait for the scan.",
+    "Four, use Add to and choose Bill or Expense. Five, check the fields and save.",
+    "Let us start with step one."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Documents",
+     "Files"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/documents_inbox",
+      "target": "All Documents",
+      "zoom": 1.6
+     },
+     {
+      "cue": 1,
+      "target": "Enable Autoscan",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Files inbox",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Step one. In the left sidebar, click Documents. This is the Documents module, with All Documents at the top of the left panel.",
+    "On your first visit Zoho Books asks you to enable Autoscan. Click the blue Enable Autoscan button. Zoho's knowledge base adds that you accept the terms and conditions first.",
+    "After that you land in the Files inbox. Remember this place, because every scanned file waits here."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "compare",
+    "title": "Upload Bills button: missing or there?",
+    "left": {
+     "title": "Autoscan not enabled",
+     "items": [
+      "No Upload Bills button",
+      "Bills module looks normal",
+      "Fix: Documents > Enable"
+     ]
+    },
+    "right": {
+     "title": "Autoscan enabled",
+     "items": [
+      "Upload Bills appears",
+      "In the Bills module",
+      "Files go to the Inbox"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Now the question people search for. Where is the Upload Bills button? Zoho's knowledge base says it is missing until Autoscan is enabled.",
+    "The Bills module itself looks normal, with no hint of what is wrong.",
+    "Enable Autoscan under Documents, and the button appears in Bills. The page does not say exactly where, so look around the top of the list."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 1,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bills_list",
+      "target": "Purchases menu",
+      "zoom": 1.7
+     },
+     {
+      "cue": 1,
+      "target": "Bills (sidebar)",
+      "zoom": 1.8
+     },
+     {
+      "cue": 2,
+      "target": "New",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "Here is the Bills list. Open Purchases, then Bills in the sidebar.",
+    "This is the list you will work from.",
+    "The New button is in the top right. On my sample screen Autoscan is not enabled, so I cannot show you the Upload Bills button. I only tell you what Zoho says."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Three ways to get files in"
+   },
+   "lines": [
+    "Chapter 2. Three ways to get files in."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "checklist",
+    "title": "Three ways into the Inbox",
+    "items": [
+     "Upload Files: drag and drop, or choose",
+     "Cloud: Drive, Dropbox, OneDrive, more",
+     "Email: send to your inbox address",
+     "Mobile app: photograph a receipt"
+    ]
+   },
+   "lines": [
+    "There are three ways to get a document in, and a fourth option, the mobile app. I have no real screen of this state, so here is a board.",
+    "First, the Upload Files button. Drag and drop files, or choose them. You can also pull them from Evernote, Dropbox, Box, Google Drive, OneDrive or Zoho Docs.",
+    "Second, email. Each account has an address you can send documents to.",
+    "And third, the Zoho Books mobile apps on Android and iPhone can photograph a receipt and upload it."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "Get your own email address for bills",
+    "steps": [
+     [
+      "Documents",
+      "Left sidebar"
+     ],
+     [
+      "Top message",
+      "Send your document(s) to"
+     ],
+     [
+      "System address",
+      "Or Choose your own"
+     ],
+     [
+      "Forward bills",
+      "They land in the Inbox"
+     ]
+    ],
+    "footer": "Zoho Books help: Documents"
+   },
+   "lines": [
+    "Email is the one I like for vendors who send bills by mail. Open Documents, and look at the message at the top, Send your documents to.",
+    "Zoho shows a system address there, or you can click Choose your own.",
+    "Forward a bill to that address, and it arrives in the same Inbox as your uploads."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Statuses and languages"
+   },
+   "lines": [
+    "Chapter 3. Statuses and languages."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "stat",
+    "title": "What Autoscan reads, and how",
+    "stats": [
+     {
+      "value": "3",
+      "label": "Fields captured",
+      "note": "Date, amount, merchant name",
+      "color": "teal"
+     },
+     {
+      "value": "3",
+      "label": "Statuses",
+      "note": "In progress, Processed, Unreadable",
+      "color": "green"
+     },
+     {
+      "value": "15",
+      "label": "Languages",
+      "note": "On Zoho's list",
+      "color": "amber"
+     }
+    ],
+    "footer": "Also line-item details"
+   },
+   "lines": [
+    "Autoscan captures the date, the amount and the merchant name from your files, and it extracts line item details too.",
+    "Each file shows one of three statuses. Scan in progress. Processed. Or Unreadable.",
+    "Unreadable means illegible data, an image Zoho cannot interpret, or an unsupported language. So a blurry photo can fail, not only a strange language."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "CARTOON",
+   "chapter": 3,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "point",
+      "prop": "magnifier",
+      "text": "Gulf tip: 15 languages on the list"
+     },
+     {
+      "pose": "shrug",
+      "prop": "doc",
+      "text": "Arabic is not on Zoho's list",
+      "stamp": "NOT LISTED",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Test one Arabic receipt first"
+     }
+    ]
+   },
+   "lines": [
+    "Here is a tip for the Gulf. Zoho lists fifteen languages, among them English, French, German, Spanish and Chinese.",
+    "Arabic is not on that list. I do not say it fails, because the page does not say so. I only say it is not listed.",
+    "So before you scan a whole folder of Arabic receipts, try one and look at its status."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Add to Bill and Expense"
+   },
+   "lines": [
+    "Chapter 4. Add to Bill and Expense."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "From Inbox file to bill",
+    "steps": [
+     [
+      "Select file(s)",
+      "In Inbox or folder"
+     ],
+     [
+      "Add to",
+      "Dropdown"
+     ],
+     [
+      "Choose type",
+      "Bill or Expense"
+     ],
+     [
+      "Form opens",
+      "Document beside it"
+     ]
+    ],
+    "footer": "No real screen of Add to: board"
+   },
+   "lines": [
+    "Step four is the payoff. Select the file, or several files, in the Inbox or in a folder.",
+    "Open the Add to dropdown, and choose the transaction type.",
+    "For bills and expenses, the form opens with your document beside it, so you see the paper while you type. I have no real screen of this view, so this is a board."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_new",
+      "target": "Vendor Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 1,
+      "target": "Bill Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Due Date",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Payment Terms",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "This is the New Bill form. On my screen it is empty, because I have no scanned document. With Add to, Zoho fills the date, the merchant name and the amount for you.",
+    "Look at Vendor Name. The merchant name from the scan goes into the form, and you check that it is the right vendor.",
+    "Check the bill date, too.",
+    "The fields Autoscan does not fill, like the due date and payment terms, are yours to complete."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "headline",
+    "title": "Check before you save",
+    "items": [
+     {
+      "source": "Zoho help: Documents",
+      "date": "Checked 2 Jan 2027",
+      "text": "Date, merchant name, amount: pre-filled",
+      "color": "teal"
+     },
+     {
+      "source": "Zoho help: Bills",
+      "date": "Checked 2 Jan 2027",
+      "text": "You complete Bill#, terms, due date",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help: Bills",
+      "date": "Checked 2 Jan 2027",
+      "text": "Save as Draft or Save as Open",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Pre-filled does not mean checked. Zoho says the date, merchant and amount arrive filled, and you complete the other fields.",
+    "On the Bills help page, the form also has a bill number, an order number and payment terms.",
+    "Then you choose, Save as Draft or Save as Open."
+   ]
+  },
+  {
+   "id": "p4",
+   "type": "PODCAST",
+   "chapter": 4,
+   "visual": {
+    "path": [
+     "Purchases",
+     "Bills",
+     "New"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/bill_new",
+      "target": "Save as Draft",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Save as Open",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "screen": "books/bills_list",
+      "target": "Bills (sidebar)",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Here are the two buttons at the bottom. Save as Draft keeps the bill for later.",
+    "Save as Open records it as an open bill, ready to be paid. The video I suggest at the end shows that part in detail.",
+    "After saving, the bill sits in your Bills list, and the document has left the Inbox."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "Mid-video check",
+    "big": "Bill done",
+    "sub": "Next: expenses, folders, cost"
+   },
+   "lines": [
+    "That is the core of it. But now the part nobody tells you, because it can cost you a document.",
+    "Once a file leaves the Inbox, you cannot get it back from there. I will show you how to keep a copy in a minute."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "compare",
+    "title": "Bill or Expense?",
+    "left": {
+     "title": "Add to > Bill",
+     "items": [
+      "Vendor invoice to pay later",
+      "Form opens, document beside",
+      "Draft or Open"
+     ]
+    },
+    "right": {
+     "title": "Add to > Expense",
+     "items": [
+      "Receipt already paid",
+      "Form opens, document beside",
+      "Same three fields pre-filled"
+     ]
+    },
+    "cues": [
+     [
+      0,
+      "L0",
+      "R0"
+     ],
+     [
+      1,
+      "L1",
+      "R1"
+     ],
+     [
+      2,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Bill or expense? My rule of thumb, not Zoho's rule, is this. A vendor invoice you pay later is a bill.",
+    "A receipt for something you already paid is an expense.",
+    "In both cases, the Add to route is the same, and the date, merchant and amount come in pre-filled. I have no expense screen, so I do not show the expense form."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Inbox, folders, attach later"
+   },
+   "lines": [
+    "Chapter 5. Inbox, folders and attaching later."
+   ]
+  },
+  {
+   "id": "p5",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Documents",
+     "Files"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "books/documents_inbox",
+      "target": "Files inbox",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Add folder",
+      "zoom": 2.0
+     },
+     {
+      "cue": 2,
+      "target": "Bank Statements",
+      "zoom": 1.8
+     }
+    ]
+   },
+   "lines": [
+    "Back on the Documents screen. A file stays in the Files inbox until you add it to a new transaction, match it to an existing bill or expense, or move it to a folder.",
+    "To keep a copy, create a folder with the plus next to Folders, and use the Move To dropdown. Folder documents can still be attached later. You need to be an admin, or have the Manage Folder permission.",
+    "You also see Bank Statements here, a separate inbox for statement files. That is another video."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "flow2",
+    "title": "Attach a document later",
+    "steps": [
+     [
+      "Open transaction",
+      "Bill or expense"
+     ],
+     [
+      "Paper-clip icon",
+      "Top right"
+     ],
+     [
+      "My Documents",
+      "Choose the file"
+     ],
+     [
+      "Attach File(s)",
+      "Done"
+     ]
+    ],
+    "footer": "Inbox: Merge attaches to an existing one"
+   },
+   "lines": [
+    "What if the bill already exists? Open it, click the paper clip icon in the top right, choose My Documents, pick the file, and click Attach Files.",
+    "On a new transaction, the same route is under Attach Files, Attach from My Documents.",
+    "In the Inbox, Zoho suggests matches by vendor name, date and amount, and Merge attaches the file to the existing transaction."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "What it costs"
+   },
+   "lines": [
+    "Chapter 6. What it costs."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "stat",
+    "title": "Autoscan add-on: 50 scans a month",
+    "stats": [
+     {
+      "value": "AED 36",
+      "label": "UAE, monthly",
+      "note": "AED 30 a month on annual billing",
+      "color": "teal"
+     },
+     {
+      "value": "SAR 36",
+      "label": "Saudi Arabia, monthly",
+      "note": "SAR 30 a month on annual billing",
+      "color": "green"
+     },
+     {
+      "value": "USD 10",
+      "label": "Global, US, Qatar and more",
+      "note": "USD 8 a month on annual billing",
+      "color": "amber"
+     }
+    ],
+    "footer": "Re-check Zoho's Documents help page before buying"
+   },
+   "lines": [
+    "Now the money. Zoho's help page says Autoscan is included by default on all plans.",
+    "After your free scans run out, you need the add-on, which gives fifty autoscans per month.",
+    "In the UAE it is thirty six dirhams a month, or thirty a month on annual billing. Saudi Arabia is thirty six riyals, or thirty.",
+    "Global, US, Qatar, Bahrain, Oman and Kuwait are ten dollars, or eight on annual billing.",
+    "And the open loop. How many scans are free? Zoho's help page does not say. Blogs give different numbers, so I use none. Check your own account, and check the price before you buy."
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "CHAPTER",
+   "chapter": 7,
+   "visual": {
+    "num": 7,
+    "title": "Mistakes and checklist"
+   },
+   "lines": [
+    "Chapter 7. Mistakes and your checklist."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "headline",
+    "title": "Three Autoscan mistakes",
+    "items": [
+     {
+      "source": "Zoho KB",
+      "date": "2 Jan 2027",
+      "text": "1. Hunting for Upload Bills before enabling Autoscan",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho help",
+      "date": "2 Jan 2027",
+      "text": "2. Saving without checking the pre-filled fields",
+      "color": "coral"
+     },
+     {
+      "source": "Zoho help",
+      "date": "2 Jan 2027",
+      "text": "3. No folder copy: the Inbox does not give it back",
+      "color": "teal"
+     }
+    ],
+    "footer": "Also: 15 languages, Arabic not listed"
+   },
+   "lines": [
+    "Three mistakes to avoid. One, looking for Upload Bills before you enable Autoscan.",
+    "Two, saving without checking the fields that were pre-filled.",
+    "Three, using up a document without a folder copy, when you want to keep it. And remember, fifteen languages are on the list, and Arabic is not."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "checklist",
+    "title": "Your Autoscan checklist",
+    "items": [
+     "Documents > Enable Autoscan",
+     "Upload or email a sample bill",
+     "Wait for Processed",
+     "Add to > Bill, check all fields",
+     "Save as Draft or Open",
+     "Folder copy if you need it"
+    ]
+   },
+   "lines": [
+    "Your checklist. One, enable Autoscan under Documents.",
+    "Two, upload or email one sample bill.",
+    "Three, wait for the status Processed.",
+    "Four, Add to Bill, and check every field.",
+    "Five, Save as Draft or Save as Open.",
+    "Six, move a copy to a folder if you need to keep it. Screenshot this and try it with a sample bill."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 7,
+   "visual": {
+    "kind": "outro",
+    "next": "How to Record and Pay a Vendor Bill in Zoho Books (Draft, Open, Part Payment, Import) 2026",
+    "badge": "BOOKS",
+    "badge_sub": "Vendor bills",
+    "note": "Sample data first. Not tax advice."
+   },
+   "lines": [
+    "Quick question for the comments. Do you still type your bills by hand, or do you scan them?",
+    "Next, watch my video on how to record and pay a vendor bill in Zoho Books. It picks up right where this one ends.",
+    "Subscribe for more Zoho Books how tos, and see you in the next one."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "id": "w0105a-books-estimates-now-quotes",
+ "format": "funnel-short",
+ "title": "Zoho Books Estimates: Where Are They? (Now Called Quotes) - Create and Send One",
+ "hook_text": "ESTIMATES = QUOTES",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-estimates-to-invoice",
+  "title": "Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)"
+ },
+ "publish_at": "2027-01-05T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can't find Estimates in Zoho Books? Zoho says it's now called Quotes. Here's how to make one.",
+   "gesture": "He shrugs with open palms, then points to the side as if showing a menu"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Zoho's help says the Estimates module was renamed Quotes. You find it under Sales, Quotes.",
+   "card": "Now called Quotes",
+   "tip": "Sales > Quotes",
+   "real": "books/invoices_list",
+   "click": "Sales menu"
+  },
+  {
+   "say": "Click New. Pick the customer, then set the Quote Date and the Expiry Date, the last day the quote is valid.",
+   "card": "Set the expiry date",
+   "tip": "Quotes > + New > Expiry Date"
+  },
+  {
+   "say": "Add your items in the item table, then add customer notes and terms.",
+   "card": "Add items and terms",
+   "tip": "Item Table > Customer Notes > Terms"
+  },
+  {
+   "say": "Click Save and Send to email it now, or Save as Draft to keep it. A draft stays out of reports until it is sent.",
+   "card": "Draft or send",
+   "tip": "Save as Draft / Save and Send"
+  },
+  {
+   "say": "Sent it outside Zoho? Open the quote, click More, then Mark as Sent.",
+   "card": "Sent it elsewhere",
+   "tip": "More > Mark as Sent"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Quotes (formerly Estimates)",
+   "url": "https://www.zoho.com/us/books/help/estimate/"
+  }
+ ],
+ "tags": [
+  "zoho books estimates",
+  "zoho books quotes",
+  "zoho books create estimate",
+  "zoho books estimate expiry date",
+  "zoho books send quote",
+  "zoho books estimate renamed quotes",
+  "zoho books tutorial",
+  "zoho books for beginners"
+ ],
+ "description": "In Zoho Books, the Estimates module was renamed Quotes. Open Sales > Quotes > + New, choose the customer, set the Quote Date and Expiry Date (the last day the quote is valid), add items, then Save as Draft or Save and Send. Drafts stay out of reports until sent or marked as sent. Menu labels can differ by region.\n\nFull video: Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Quotes (formerly Estimates): https://www.zoho.com/us/books/help/estimate/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDid you still call them estimates? Tell us in the comments.\n\n#ZohoBooks #ZohoQuotes #Invoicing #Zoho #Shorts"
+}

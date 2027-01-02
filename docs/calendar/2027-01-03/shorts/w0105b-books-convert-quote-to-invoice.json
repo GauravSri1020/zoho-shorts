@@ -1,0 +1,75 @@
+{
+ "id": "w0105b-books-convert-quote-to-invoice",
+ "format": "funnel-short",
+ "title": "Zoho Books: Convert a Quote (Estimate) to an Invoice After the Customer Accepts",
+ "hook_text": "QUOTE TO INVOICE",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-estimates-to-invoice",
+  "title": "Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)"
+ },
+ "publish_at": "2027-01-05T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Customer said yes to your quote. How do you turn it into an invoice in Zoho Books?",
+   "gesture": "He nods, then mimes turning a page"
+  },
+  "cta": "cta-c",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "First the quote must be accepted. The customer can accept in the portal, or you open the quote, click More, Mark as Accepted.",
+   "card": "Get it accepted",
+   "tip": "Quote > More > Mark as Accepted"
+  },
+  {
+   "say": "Go to Sales, Quotes, and open the quote. On the Details page, click Convert, then Convert to Invoice.",
+   "card": "Convert to invoice",
+   "tip": "Sales > Quotes > Convert > Convert to Invoice",
+   "real": "books/invoices_list",
+   "click": "Sales menu"
+  },
+  {
+   "say": "A New Invoice page opens. Check the customer, invoice number and invoice date, then Save as Draft or Save and Send.",
+   "card": "Check, then save",
+   "tip": "Invoice# > Invoice Date > Save and Send"
+  },
+  {
+   "say": "Once the invoice is saved, Zoho's help says the quote is marked Invoiced.",
+   "card": "Quote shows Invoiced",
+   "tip": "Quote status: Invoiced"
+  },
+  {
+   "say": "Want it automatic? In Quotes settings, choose how accepted quotes convert to invoices.",
+   "card": "Auto-convert option",
+   "tip": "Settings > Module Settings > Sales > Quotes"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Convert a quote to an invoice",
+   "url": "https://www.zoho.com/us/books/help/quote/convert-to-inv.html"
+  },
+  {
+   "name": "Zoho Books help: Quote preferences",
+   "url": "https://www.zoho.com/us/books/help/quote/preferences.html"
+  },
+  {
+   "name": "Zoho Books help: Quotes (formerly Estimates)",
+   "url": "https://www.zoho.com/us/books/help/estimate/"
+  }
+ ],
+ "tags": [
+  "zoho books convert estimate to invoice",
+  "zoho books convert quote to invoice",
+  "zoho books mark as accepted",
+  "zoho books quote accepted",
+  "zoho books quote settings",
+  "zoho books estimate to invoice",
+  "zoho books tutorial",
+  "zoho books for beginners"
+ ],
+ "description": "To convert a quote (formerly estimate) to an invoice in Zoho Books: after the customer accepts (or you use More > Mark as Accepted), open Sales > Quotes, open the quote, click Convert > Convert to Invoice, check the details on the New Invoice page, then Save as Draft or Save and Send. Zoho's help says the quote is then marked Invoiced. Settings > Module Settings > Sales > Quotes has an option to convert accepted quotes automatically. Menu labels can differ by region.\n\nFull video: Zoho Books Quotes (Estimates): Create, Send, Get Accepted, Convert to Invoice (2027)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Convert a quote to an invoice: https://www.zoho.com/us/books/help/quote/convert-to-inv.html\n- Zoho Books help: Quote preferences: https://www.zoho.com/us/books/help/quote/preferences.html\n- Zoho Books help: Quotes (formerly Estimates): https://www.zoho.com/us/books/help/estimate/\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you convert quotes by hand or automatically? Tell us in the comments.\n\n#ZohoBooks #ZohoQuotes #Invoicing #Zoho #Shorts"
+}

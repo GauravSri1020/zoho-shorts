@@ -1,0 +1,73 @@
+{
+ "id": "w0109b-zoho-flow-crm-deal-books-invoice",
+ "format": "funnel-short",
+ "title": "Zoho Flow: Create a Zoho Books Invoice From a Zoho CRM Deal (No Code)",
+ "hook_text": "CRM TO BOOKS",
+ "app_label": "Zoho Flow",
+ "links_to": {
+  "id": "zoho-flow-connect-apps",
+  "title": "Zoho Flow Tutorial: Connect Apps Without Code (CRM to Books Invoice, Free Plan)"
+ },
+ "publish_at": "2027-01-09T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can a Zoho CRM deal create a Zoho Books invoice on its own, with no code?",
+   "gesture": "He points to his left, then to his right, as if linking two things"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Open Zoho Flow, click Create Flow, give it a name, and click Create.",
+   "card": "Create a flow",
+   "tip": "My Flows > Create Flow"
+  },
+  {
+   "say": "In the trigger box click Configure, pick Zoho CRM, then the event Updated deal.",
+   "card": "Trigger: CRM deal",
+   "tip": "Configure > Zoho CRM > Updated deal"
+  },
+  {
+   "say": "Connect your CRM account with New, then add the Zoho Books action Create invoice, and fill in the deal fields.",
+   "card": "Action: Books invoice",
+   "tip": "App > Zoho Books > Create invoice"
+  },
+  {
+   "say": "Zoho even has a template for this. Updated deal fires on any edit, so add a Decision to check the deal stage.",
+   "card": "Only closed deals",
+   "tip": "Logic > Decision"
+  },
+  {
+   "say": "Click Test and Debug, then switch the flow on with the slider at the top.",
+   "card": "Test, then switch on",
+   "tip": "Test & Debug > slider on"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Flow help: Create a flow from scratch",
+   "url": "https://help.zoho.com/portal/en/kb/flow/user-guide/create-a-flow/building-a-flow/articles/create-a-flow-from-scratch"
+  },
+  {
+   "name": "Zoho Flow: Zoho CRM + Zoho Books integration",
+   "url": "https://zohoflow.com/en-eu/apps/zoho-crm/integrations/zoho-books"
+  },
+  {
+   "name": "Zoho Flow pricing (Decision step)",
+   "url": "https://www.zoho.com/flow/pricing.html"
+  }
+ ],
+ "tags": [
+  "zoho flow tutorial",
+  "zoho crm to zoho books",
+  "create invoice from deal zoho",
+  "zoho flow crm books",
+  "zoho flow no code",
+  "zoho crm deal to invoice",
+  "zoho flow triggers and actions",
+  "zoho automation"
+ ],
+ "description": "Can a Zoho CRM deal create a Zoho Books invoice automatically? Yes, with Zoho Flow. Create a flow, set the trigger to Zoho CRM > Updated deal, add the Zoho Books action Create invoice, map the deal fields, test it and switch it on. Zoho lists a ready template for it (Generate an invoice in Zoho Books for newly closed deals in Zoho CRM). Because Updated deal fires on any edit, add a Decision step so only closed deals create an invoice.\n\nFull video: Zoho Flow Tutorial: Connect Apps Without Code (CRM to Books Invoice, Free Plan)\n\nSources (checked 2 Jan 2027):\n- Zoho Flow help, create a flow from scratch: https://help.zoho.com/portal/en/kb/flow/user-guide/create-a-flow/building-a-flow/articles/create-a-flow-from-scratch\n- Zoho Flow, Zoho CRM + Zoho Books: https://zohoflow.com/en-eu/apps/zoho-crm/integrations/zoho-books\n- Zoho Flow pricing: https://www.zoho.com/flow/pricing.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nWhat would you automate between your CRM and your books? Tell us in the comments.\n\n#ZohoFlow #ZohoCRM #ZohoBooks #NoCode #Zoho #Shorts"
+}

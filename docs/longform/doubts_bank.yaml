@@ -231,3 +231,13 @@ apps:
       - {q: "How many e-invoicing transactions will my UAE business need per year and which pack should I buy?", status: "long", video: "zoho-books-uae-einvoicing-transactions-cost", found: "Zoho AE page pack price table AED 41 to 20,000"}
       - {q: "Is the 100 free e-invoicing transactions in Zoho Books per year or one-time, and does it reset?", status: "open", found: "Zoho AE page says 'every year' but not calendar vs subscription year"}
       - {q: "Do e-invoices created manually outside the Peppol network count as transactions in Zoho Books?", status: "open", found: "Zoho AE page silent"}
+  added_2027_01_02:
+    found_in: [Zoho Books / CRM / Flow / Voice help + KB titles and Zoho Community thread titles opened 2 Jan 2027 (PAA boxes could not be read by the search tool); each found= says where]
+    questions:
+      - {q: "Where is the Upload Bill button in Zoho Books? (it is missing)", status: "long", video: "zoho-books-autoscan-documents-inbox", found: "Zoho KB 'Upload Bill Button Not Present' - Autoscan must be enabled first"}
+      - {q: "Is Zoho Books Autoscan free, and what happens when the scans run out?", status: "long", video: "zoho-books-autoscan-documents-inbox", found: "Zoho Books help 'Documents' add-on table (free scan count not stated officially)"}
+      - {q: "Where are Estimates in Zoho Books now? (it says Quotes)", status: "long", video: "zoho-books-estimates-to-invoice", found: "Zoho help banner 'Quotes (Formerly Estimates)'"}
+      - {q: "Does 'Mark as Filed' in Zoho Books file my Saudi VAT return with ZATCA?", status: "open", found: "Zoho KSA VAT help note (no - it only marks it in Books); planned for 7 Jan long + Short"}
+      - {q: "Is Zoho Flow free? How many flows and tasks does the free plan include?", status: "open", found: "Zoho Flow pricing FAQ; planned for 9 Jan long + Short"}
+      - {q: "Does Zoho Voice work in the UAE / Saudi Arabia?", status: "open", found: "typed-query style; Zoho Voice pages do not name either country (not verified - video must say so)"}
+      - {q: "Bank feeds vs import statement in Zoho Books - which one should I use?", status: "long", video: "zoho-books-bank-reconciliation", found: "Zoho Community thread 'Direct Feed (Bank)'; planned for 6 Jan long + Short"}

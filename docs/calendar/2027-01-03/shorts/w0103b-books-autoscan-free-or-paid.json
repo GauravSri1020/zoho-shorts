@@ -1,0 +1,67 @@
+{
+ "id": "w0103b-books-autoscan-free-or-paid",
+ "format": "funnel-short",
+ "title": "Is Zoho Books Autoscan Free? Limits and Add-on Price (UAE, Saudi)",
+ "hook_text": "AUTOSCAN FREE?",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-autoscan-documents-inbox",
+  "title": "Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)"
+ },
+ "publish_at": "2027-01-03T16:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Is Zoho Books Autoscan free, or do you pay once your scans run out?",
+   "gesture": "He shrugs with open hands, then holds up a finger"
+  },
+  "cta": "cta-b",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Autoscan is included by default on every Zoho Books plan.",
+   "card": "On every plan",
+   "tip": "Documents > Autoscan",
+   "real": "books/documents_inbox",
+   "click": "Enable Autoscan"
+  },
+  {
+   "say": "Zoho's help page does not state how many free scans you get. So do not trust blog numbers.",
+   "card": "Free scans: not stated",
+   "tip": "Zoho help: Documents"
+  },
+  {
+   "say": "When your free scans run out, you need the add-on. It covers 50 autoscans per month.",
+   "card": "Then: add-on",
+   "tip": "Add-on = 50 scans / month"
+  },
+  {
+   "say": "For the UAE it is 36 dirhams a month, or 30 a month on annual billing. Saudi Arabia is 36 riyals, or 30.",
+   "card": "UAE AED 36 | KSA SAR 36",
+   "tip": "Annual billing: 30 per month"
+  },
+  {
+   "say": "Prices can change, so check Zoho's Documents help page before you buy.",
+   "card": "Check before buying",
+   "tip": "Zoho Books help > Documents"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Documents",
+   "url": "https://www.zoho.com/us/books/help/documents/documents.html"
+  }
+ ],
+ "tags": [
+  "zoho books autoscan free",
+  "zoho books autoscan limit",
+  "zoho books autoscan price",
+  "zoho books autoscan add-on",
+  "zoho books documents",
+  "zoho books uae",
+  "zoho books saudi",
+  "zoho books scan receipts"
+ ],
+ "description": "Autoscan is included by default on all Zoho Books plans. Zoho's help page does not state the number of free scans. After they run out you need the add-on, which covers 50 autoscans per month: AED 36 a month (AED 30 a month on annual billing) in the UAE, SAR 36 (SAR 30) in Saudi Arabia.\n\nFull video: Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Documents: https://www.zoho.com/us/books/help/documents/documents.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nHow many receipts do you scan each month? Tell us in the comments.\n\n#ZohoBooks #Autoscan #UAE #Zoho #Shorts"
+}

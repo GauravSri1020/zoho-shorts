@@ -1,0 +1,75 @@
+{
+ "id": "w0103a-books-autoscan-how-to",
+ "format": "funnel-short",
+ "title": "How to Scan Bills and Receipts in Zoho Books (Autoscan Step by Step)",
+ "hook_text": "AUTOSCAN BILLS",
+ "app_label": "Zoho Books",
+ "links_to": {
+  "id": "zoho-books-autoscan-documents-inbox",
+  "title": "Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)"
+ },
+ "publish_at": "2027-01-03T14:00:00Z",
+ "flow": {
+  "hook": {
+   "say": "Can Zoho Books read a bill or receipt for you and fill in the details?",
+   "gesture": "He points at the camera, then taps his palm like a scanner"
+  },
+  "cta": "cta-a",
+  "look": "wearing a plain light-blue oxford shirt with the sleeves neatly rolled up, in a bright modern office with a white wall and a green plant behind him; in this whole video he has a neat light stubble, thick short textured dark hair brushed slightly forward, no glasses - exactly the same in every shot of this video",
+  "locked": false
+ },
+ "steps": [
+  {
+   "say": "Click Documents in the left sidebar. On your first visit, Zoho Books asks you to enable Autoscan.",
+   "card": "Enable Autoscan",
+   "tip": "Documents > Enable Autoscan",
+   "real": "books/documents_inbox",
+   "click": "Enable Autoscan"
+  },
+  {
+   "say": "Now use Upload Files, or email the document to your own inbox address. Both land in the Documents Inbox.",
+   "card": "Upload or email",
+   "tip": "Documents > Upload Files"
+  },
+  {
+   "say": "Autoscan reads the date, amount and merchant name. A file shows Scan in progress, then Processed, or Unreadable.",
+   "card": "Autoscan reads it",
+   "tip": "Scan in progress > Processed"
+  },
+  {
+   "say": "Select the file, open the Add to dropdown, and choose Bill or Expense. Date, merchant and amount are already filled.",
+   "card": "Add to Bill",
+   "tip": "Inbox > Add to > Bill",
+   "real": "books/bill_new",
+   "click": "Vendor Name"
+  },
+  {
+   "say": "Check the rest, then save it. The document leaves the Inbox once it is used.",
+   "card": "Check and save",
+   "tip": "Save as Draft / Save as Open",
+   "real": "books/bill_new",
+   "click": "Save as Draft"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Zoho Books help: Documents",
+   "url": "https://www.zoho.com/us/books/help/documents/documents.html"
+  },
+  {
+   "name": "Zoho Books help: Basic functions in bills",
+   "url": "https://www.zoho.com/us/books/help/bills/basic-functions.html"
+  }
+ ],
+ "tags": [
+  "zoho books autoscan",
+  "zoho books documents",
+  "zoho books scan receipts",
+  "zoho books upload bill",
+  "zoho books auto fill bill",
+  "zoho books expense from receipt",
+  "zoho books tutorial",
+  "zoho books documents inbox"
+ ],
+ "description": "Yes. In Zoho Books, open Documents and enable Autoscan. Upload files or email them to your inbox address; Autoscan reads date, amount and merchant name. Select the file, use Add to, choose Bill or Expense, check the fields and save.\n\nFull video: Zoho Books Autoscan: Upload Bills and Receipts and Auto-Fill Them (2027 Guide)\n\nSources (checked 2 Jan 2027):\n- Zoho Books help: Documents: https://www.zoho.com/us/books/help/documents/documents.html\n- Zoho Books help: Basic functions in bills: https://www.zoho.com/us/books/help/bills/basic-functions.html\n\nThis video uses an AI-generated presenter (based on the creator), voice and animations. Facts are from the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation.\n\nDo you still type bills by hand, or do you scan them? Tell us in the comments.\n\n#ZohoBooks #Autoscan #ZohoBooksTutorial #Zoho #Shorts"
+}

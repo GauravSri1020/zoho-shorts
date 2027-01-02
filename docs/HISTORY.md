@@ -1,5 +1,14 @@
 # Project history and current status
 
+## 2 Jan 2027 - manual planner run (backup branch backup-2027-01-02-daily-planner-run, from main)
+- Planned week 3-9 Jan in docs/calendar/2027-01-03/: plan.json, PLAN.md, FLOW-CLIPS.md (14 hook clips = 336 Flow credits; CTA clips exist),
+  14 funnel Shorts in shorts/. Topics: 3 Books Autoscan, 4 CRM import + convert leads, 5 Books Quotes (Estimates renamed), 6 Books bank reconciliation,
+  7 Saudi VAT return (no ZATCA Wave 26 announced on 2 Jan), 8 Zoho One worth it, 9 Zoho Flow. Research files for all 7 + Voice in docs/longform/research/.
+- Long scripts written (validator OK, no render - stalls on the runner): 3 Jan 7.4 min, 4 Jan 9.5 min, 5 Jan 7.2 min, 6 Jan 9.0 min. 7-9 Jan = to write.
+- Daily-lane long: zoho-voice-crm-click-to-call (rapid-faq, 9.5 min) -> queue/long (5 evergreen). No Gulf promise (Zoho pages do not name UAE / KSA).
+- Open for Gaurav: Flow day for 14 clips; Zoho One prices were only readable as US$ (re-open from a Gulf / India browser before 8 Jan or drop numbers).
+- doubts_bank +7.
+
 ## 1 Jan 2027 - daily brain run (backup branch backup-2027-01-01-daily-run, from main)
 - Fact-check 1-2 Jan (plan week 2026-12-27): Zoho AE e-invoicing page re-opened + search, no change -> checked 2027-01-01 in plan.json.
   No long scripts "to write" (2 Jan ready; week 3 Jan is planned by the Saturday planner on 2 Jan). Nothing dispatched by the brain.

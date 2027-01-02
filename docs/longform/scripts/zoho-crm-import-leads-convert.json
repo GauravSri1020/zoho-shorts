@@ -1,0 +1,1060 @@
+{
+ "id": "zoho-crm-import-leads-convert",
+ "title": "Import Leads into Zoho CRM from CSV or Excel, Then Convert a Lead to a Deal (2027)",
+ "structure": "before-after-demo",
+ "hook_type": "result-first",
+ "voice": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "speed": 1.1
+ },
+ "research": "docs/longform/research/zoho-crm-import-leads-convert.md",
+ "intro_chapter": "The before and after",
+ "chapters": [
+  "Prepare the file",
+  "Start the import",
+  "Add, update or both",
+  "Map the fields",
+  "Limits and the result",
+  "Convert a lead",
+  "After the conversion",
+  "Recap"
+ ],
+ "caption_fix": [
+  [
+   "twenty twenty seven",
+   "2027"
+  ],
+  [
+   "second of January",
+   "2 January"
+  ],
+  [
+   "twenty five megabytes",
+   "25 MB"
+  ],
+  [
+   "five hundred columns",
+   "500 columns"
+  ],
+  [
+   "ten megabytes",
+   "10 MB"
+  ],
+  [
+   "Chapter one",
+   "Chapter 1"
+  ],
+  [
+   "Chapter two",
+   "Chapter 2"
+  ],
+  [
+   "Chapter three",
+   "Chapter 3"
+  ],
+  [
+   "Chapter four",
+   "Chapter 4"
+  ],
+  [
+   "Chapter five",
+   "Chapter 5"
+  ],
+  [
+   "Chapter six",
+   "Chapter 6"
+  ],
+  [
+   "Chapter seven",
+   "Chapter 7"
+  ],
+  [
+   "Chapter eight",
+   "Chapter 8"
+  ]
+ ],
+ "thumb": {
+  "chip": "ZOHO CRM",
+  "l1": "IMPORT LEADS",
+  "l2": "THEN CONVERT",
+  "l3": "NO UNDO",
+  "pill": "CSV + EXCEL",
+  "pose": "point_up",
+  "accent": "#2fbf71"
+ },
+ "tags": [
+  "Zoho CRM import leads",
+  "Zoho CRM import CSV",
+  "Zoho CRM import Excel",
+  "Zoho CRM convert lead to deal",
+  "Zoho CRM convert lead",
+  "Zoho CRM duplicate leads import",
+  "Zoho CRM field mapping",
+  "Zoho CRM import limits",
+  "Zoho CRM mass convert",
+  "Zoho CRM lead conversion mapping",
+  "Zoho CRM tutorial 2027"
+ ],
+ "sources": [
+  {
+   "name": "Zoho CRM help: Import data into a CRM module",
+   "url": "https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data-into-a-crm-module"
+  },
+  {
+   "name": "Zoho CRM help: Import data (classic tool)",
+   "url": "https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data"
+  },
+  {
+   "name": "Zoho CRM help: Converting leads",
+   "url": "https://help.zoho.com/portal/en/kb/crm/sales-force-automation/leads/articles/convert-leads"
+  },
+  {
+   "name": "Zoho CRM help: FAQs on leads management",
+   "url": "https://help.zoho.com/portal/en/kb/crm/faqs/sales-force-automation/lead-management/articles/faqs-on-leads-management"
+  }
+ ],
+ "description": "Import leads into Zoho CRM from a CSV or Excel file, then convert a lead to a contact, an account and a deal. This video follows Zoho's help pages step by step: Leads > arrow next to Create Lead > Import Leads, add as new vs update vs both, avoiding duplicates, field mapping, post-import options, import limits (new and classic tool), checking the result, the Convert Lead page, the optional deal, what cannot be undone, Lead Conversion Mapping and Mass Convert.\n\nChapters\n{chapters}\n\nSources (checked 2 Jan 2027)\n- Zoho CRM help: Import data into a CRM module: https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data-into-a-crm-module\n- Zoho CRM help: Import data (classic tool): https://help.zoho.com/portal/en/kb/crm/data-administration/import-data/articles/import-data\n- Zoho CRM help: Converting leads: https://help.zoho.com/portal/en/kb/crm/sales-force-automation/leads/articles/convert-leads\n- Zoho CRM help: FAQs on leads management: https://help.zoho.com/portal/en/kb/crm/faqs/sales-force-automation/lead-management/articles/faqs-on-leads-management\n\nMenus, labels and import limits differ by CRM version, edition and country (new and classic import tools): check the limit on your own import screen and ask your admin or Zoho partner before importing into production. Not verified, so not covered: the exact label of the skip-empty-values option and the deal checkbox wording.\nNeed help importing or cleaning CRM data? Message us through the channel About page for a consultation.\nThis video uses an AI-generated presenter, voice and animations; facts were checked against the sources above.\nIndependent channel. Not affiliated with or endorsed by Zoho Corporation. Zoho is a trademark of Zoho Corporation.\n\nHow many leads are in your next import file, and do you convert them one by one or in bulk? Tell me in the comments.\n\n#ZohoCRM #ImportLeads #ConvertLead #GSXAutomation",
+ "scenes": [
+  {
+   "id": "s01",
+   "type": "HOOK",
+   "chapter": 0,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "present",
+      "prop": "laptop",
+      "text": "Spreadsheet in. Leads out.",
+      "color": "teal"
+     },
+     {
+      "t": "stat",
+      "value": "5",
+      "label": "import steps",
+      "color": "amber"
+     },
+     {
+      "t": "stat",
+      "value": "3",
+      "label": "records one lead can become",
+      "color": "sky"
+     },
+     {
+      "t": "title",
+      "title": "Import + Convert",
+      "sub": "Zoho CRM leads, 2027",
+      "chips": [
+       "CSV",
+       "Excel",
+       "Deal"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Open Leads in Zoho CRM, click the small arrow next to Create Lead, and choose Import Leads. That is how a spreadsheet becomes leads.",
+    "Upload the file, map the columns, choose add, update or both, and click Submit.",
+    "Then open a lead, click Convert, and it becomes a contact, an account and, if you want, a deal. I checked every step on Zoho's help pages on the second of January, twenty twenty seven.",
+    "Stay to the end, because one of those steps cannot be undone."
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "CARTOON",
+   "chapter": 0,
+   "visual": {
+    "kind": "story",
+    "beats": [
+     {
+      "pose": "present",
+      "prop": "doc",
+      "text": "2,000 leads from an event",
+      "stamp": "EXAMPLE",
+      "stamp_color": "amber"
+     },
+     {
+      "pose": "worried",
+      "prop": "laptop",
+      "text": "Typed in by hand, the same person twice"
+     },
+     {
+      "pose": "thumbs_up",
+      "prop": "laptop",
+      "text": "One import, clean Leads list"
+     }
+    ]
+   },
+   "lines": [
+    "Here is the before. Picture a spreadsheet of two thousand leads from an event. That number is only an example.",
+    "Typing them into the CRM one by one takes days, and you still end up with the same person twice.",
+    "The after is one import, with a clear rule for duplicates, and every lead sitting in your Leads list, ready to convert."
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "CHAPTER",
+   "chapter": 1,
+   "visual": {
+    "num": 1,
+    "title": "Prepare the file"
+   },
+   "lines": [
+    "Chapter one. Prepare the file."
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "checklist",
+    "title": "Prepare your file",
+    "items": [
+     "First row = column names",
+     "Last Name filled on every row",
+     "Dropdown values already in CRM",
+     "No blank gaps in the rows",
+     "Right file type: CSV, XLS, XLSX"
+    ]
+   },
+   "lines": [
+    "Preparation decides whether the import goes smoothly. Here are five checks.",
+    "Put column names in the first row. Zoho's classic import page says so.",
+    "Fill Last Name on every row. For Leads it is a mandatory field, so it must be mapped and filled.",
+    "If a column feeds a dropdown, make sure those values already exist in the CRM.",
+    "Remove blank gaps. The classic page says more than ten blank rows in a row are treated as the end of the file. And save as CSV, XLS or XLSX."
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "BOARD",
+   "chapter": 1,
+   "visual": {
+    "kind": "headline",
+    "title": "Before you look for the button",
+    "items": [
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "Your profile needs Import permission",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "No permission: the import link is hidden",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "No script tags inside the file",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "One more thing before you hunt for the button.",
+    "Your profile needs the Import permission. If you cannot find the import link, that is the first place to look.",
+    "Zoho says without the permission the link is simply hidden, and that the file must not contain script tags. Ask your admin, and do not paste strange code into cells."
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "CHAPTER",
+   "chapter": 2,
+   "visual": {
+    "num": 2,
+    "title": "Start the import"
+   },
+   "lines": [
+    "Chapter two. Start the import."
+   ]
+  },
+  {
+   "id": "p1",
+   "type": "PODCAST",
+   "chapter": 2,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Create Lead",
+      "zoom": 1.6
+     },
+     {
+      "cue": 2,
+      "target": "Lead Name",
+      "zoom": 1.9
+     },
+     {
+      "cue": 3,
+      "target": "Company",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "This is the Leads module, the list of All Leads. Look at the Create Lead button at the top right. Zoho says to click the small down arrow next to it, and choose Import Leads.",
+    "I am telling you where the arrow is, not showing a menu, because I have no screenshot of that menu.",
+    "Whatever you import will appear in this list, one row per lead, with the name in the Lead Name column.",
+    "And the Company column matters later. Remember it, because it decides whether an account is created when you convert."
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "BOARD",
+   "chapter": 2,
+   "visual": {
+    "kind": "flow2",
+    "title": "The import wizard, new tool",
+    "steps": [
+     [
+      "Upload",
+      "drag or Browse"
+     ],
+     [
+      "Layout + action",
+      "Next"
+     ],
+     [
+      "Map fields",
+      "Save and Next"
+     ],
+     [
+      "Post-import",
+      "options"
+     ],
+     [
+      "Submit",
+      "accept policy"
+     ]
+    ],
+    "footer": "Zoho CRM help: Import data into a CRM module"
+   },
+   "lines": [
+    "The wizard has five stops. Zoho's screens may look slightly different on your account, because there is a new import tool and a classic one.",
+    "First, upload. Drag your file in or click Browse. The character set defaults to Auto Detect, and you can add an email address to be notified.",
+    "Second, choose the layout and the action. Third, map the fields.",
+    "Fourth, the post import options. And fifth, accept the anti spam policy and click Submit.",
+    "Three of those deserve their own chapter, so let us do the action first."
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "CHAPTER",
+   "chapter": 3,
+   "visual": {
+    "num": 3,
+    "title": "Add, update or both"
+   },
+   "lines": [
+    "Chapter three. Add, update or both."
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "compare",
+    "title": "Choose the action",
+    "left": {
+     "title": "Add as new",
+     "items": [
+      "Creates leads from rows",
+      "Pick a unique CRM field",
+      "Existing value: row skipped"
+     ]
+    },
+    "right": {
+     "title": "Update existing only",
+     "items": [
+      "Finds records by unique field",
+      "Changes matching records",
+      "Creates nothing new"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Here is where duplicates are decided. You have three actions, and the first two side by side.",
+    "Add as new creates leads from your rows. You choose a unique CRM field, such as email, and any row whose value already exists is skipped.",
+    "Update existing records only does the opposite. It uses the unique field to find existing records and updates them, and it creates nothing new.",
+    "The third option is Both. It adds the missing records and updates the ones that match. Zoho also lets you skip updating empty values, so data already in the CRM is kept."
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "BOARD",
+   "chapter": 3,
+   "visual": {
+    "kind": "headline",
+    "title": "Stop lead and contact duplicates",
+    "items": [
+     {
+      "source": "Zoho CRM FAQ",
+      "date": "Checked 2 Jan 2027",
+      "text": "Setup > Customization > Modules and Fields",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM FAQ",
+      "date": "Checked 2 Jan 2027",
+      "text": "Email on Leads: Do not allow duplicate values",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "Pick a unique field at import",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "Now a tip straight from Zoho's leads FAQ about avoiding duplicates between leads and contacts.",
+    "Go to Setup, Customization, Modules and Fields, open Leads, and set the Email field to Do not allow duplicate values.",
+    "Combine that with a unique field in the import, and the same email will not enter your CRM twice."
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "CHAPTER",
+   "chapter": 4,
+   "visual": {
+    "num": 4,
+    "title": "Map the fields"
+   },
+   "lines": [
+    "Chapter four. Map the fields."
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "flow2",
+    "title": "Mapping options",
+    "steps": [
+     [
+      "Auto Map",
+      "then review it"
+     ],
+     [
+      "Replace Empty Values",
+      "fill blanks"
+     ],
+     [
+      "Assign Default Value",
+      "one value for all"
+     ],
+     [
+      "Create New Fields",
+      "for extra columns"
+     ]
+    ],
+    "footer": "Zoho CRM help: Import data into a CRM module"
+   },
+   "lines": [
+    "On the mapping screen, each column in your file gets a dropdown, and you pick the CRM field it belongs to.",
+    "Auto Map does the first guess for you. Use it, but always review it. A column can land in the wrong field.",
+    "Replace Empty Values and Assign Default Value help when your file has blanks. Zoho lets you give one default value for a field.",
+    "And Create New Fields lets you add a field for a column that has no home yet. When you are happy, click Save and Next."
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "BOARD",
+   "chapter": 4,
+   "visual": {
+    "kind": "checklist",
+    "title": "Post-import options",
+    "items": [
+     "Assign owner by an assignment rule",
+     "Manual record approval",
+     "Trigger automation and processes",
+     "Follow-up tasks only if automation is off"
+    ]
+   },
+   "lines": [
+    "Then the post import options, and four are worth a look. You can assign the owner based on an assignment rule, and choose the rule. Handy when several salespeople share the new leads.",
+    "You can enable manual record approval, so someone checks the imported records first.",
+    "You can trigger automation and process management for the imported records, which means your workflow rules can run on them.",
+    "Zoho says follow up tasks are offered only when that automation box is unchecked. Then accept the policy and submit."
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "CHAPTER",
+   "chapter": 5,
+   "visual": {
+    "num": 5,
+    "title": "Limits and the result"
+   },
+   "lines": [
+    "Chapter five. Limits and the result."
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "HOOK",
+   "chapter": 5,
+   "visual": {
+    "kind": "hook2",
+    "beats": [
+     {
+      "t": "guy",
+      "pose": "worried",
+      "prop": "warning",
+      "text": "Your file may be too big",
+      "color": "coral"
+     },
+     {
+      "t": "stat",
+      "value": "2",
+      "label": "import tools, 2 sets of limits",
+      "color": "amber"
+     },
+     {
+      "t": "title",
+      "title": "Import limits",
+      "sub": "Trust your own screen",
+      "chips": [
+       "New tool",
+       "Classic",
+       "Edition"
+      ]
+     }
+    ]
+   },
+   "lines": [
+    "Now the part nobody tells you. Zoho has a new import tool and a classic one, and their limits are different.",
+    "So two people can read the same advice and get different numbers.",
+    "Next I give you the numbers I verified, and how to find the real one on your screen."
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "stat",
+    "title": "Limits, new import tool",
+    "stats": [
+     {
+      "value": "25 MB",
+      "label": "max file size",
+      "note": "CSV, XLS, XLSX",
+      "color": "teal"
+     },
+     {
+      "value": "500",
+      "label": "max columns",
+      "note": "new tool",
+      "color": "sky"
+     },
+     {
+      "value": "1,000",
+      "label": "rows on Free",
+      "note": "20,000 on Standard",
+      "color": "amber"
+     }
+    ],
+    "footer": "Zoho CRM help, checked 2 Jan 2027"
+   },
+   "lines": [
+    "Here are Zoho's limits for the new import tool.",
+    "The file can be up to twenty five megabytes, with up to five hundred columns.",
+    "Rows depend on your edition. Free allows one thousand. Standard allows twenty thousand, and so does Zoho One Standard.",
+    "Professional is fifty thousand. Enterprise is one hundred thousand. Ultimate and CRM Plus are two hundred thousand."
+   ]
+  },
+  {
+   "id": "s12",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "headline",
+    "title": "The classic tool is different",
+    "items": [
+     {
+      "source": "Zoho CRM help, classic",
+      "date": "Checked 2 Jan 2027",
+      "text": "CSV: Standard 10 MB, 10,000 rows",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM help, classic",
+      "date": "Checked 2 Jan 2027",
+      "text": "XLS, XLSX, VCF: 5,000 records a batch",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help, classic",
+      "date": "Checked 2 Jan 2027",
+      "text": "A started import cannot be cancelled",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "The classic import page gives other numbers. For CSV, Standard is ten megabytes and ten thousand rows.",
+    "For Excel and VCF files, it is five thousand records per batch.",
+    "And once an import has started, Zoho says it cannot be cancelled. So my advice is simple. Check the limit on your own import screen, and test with a small file first."
+   ]
+  },
+  {
+   "id": "p2",
+   "type": "PODCAST",
+   "chapter": 5,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Filter",
+      "zoom": 1.8
+     },
+     {
+      "cue": 1,
+      "target": "Sort",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Email",
+      "zoom": 1.9
+     }
+    ]
+   },
+   "lines": [
+    "After you submit, come back to the Leads list. Use Filter to narrow down to the leads you just brought in.",
+    "Use Sort to put the newest first, so the imported rows are together.",
+    "Then scan the Email column. Missing emails or odd values usually mean a mapping problem, and that is the time to fix it."
+   ]
+  },
+  {
+   "id": "s13",
+   "type": "BOARD",
+   "chapter": 5,
+   "visual": {
+    "kind": "checklist",
+    "title": "Check the import",
+    "items": [
+     "Count the new leads",
+     "Spot check name, email, phone",
+     "Look at Import History",
+     "Fix and import again"
+    ]
+   },
+   "lines": [
+    "Here is a simple routine for checking the result. Count the new leads against the rows in your file.",
+    "Spot check a few records for name, email and phone.",
+    "Zoho keeps an Import History, under Setup, Data Administration, Import. Open it to see what was imported.",
+    "If something is wrong, fix the file and import again with the right action and unique field, rather than typing corrections by hand."
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "CHAPTER",
+   "chapter": 6,
+   "visual": {
+    "num": 6,
+    "title": "Convert a lead"
+   },
+   "lines": [
+    "Chapter six. Convert a lead."
+   ]
+  },
+  {
+   "id": "s14",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "compare",
+    "title": "What conversion does",
+    "left": {
+     "title": "Before: a lead",
+     "items": [
+      "One lead record",
+      "Name, company, email",
+      "Not yet a customer"
+     ]
+    },
+    "right": {
+     "title": "After: convert",
+     "items": [
+      "Contact and account",
+      "Optional deal",
+      "Lead in My Converted Leads"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "Your leads are in. Now the second half of the video.",
+    "A lead is someone you have not qualified yet. It is a single record with a name, a company and an email.",
+    "When the lead is qualified, you convert it. Zoho creates a contact and an account, and, if you want, a deal.",
+    "Converted leads then show in the My Converted Leads view, so nothing disappears."
+   ]
+  },
+  {
+   "id": "p3",
+   "type": "PODCAST",
+   "chapter": 6,
+   "visual": {
+    "path": [
+     "Leads"
+    ],
+    "actions": [
+     {
+      "cue": 0,
+      "screen": "crm/leads_list",
+      "target": "Lead Name",
+      "zoom": 2.0
+     },
+     {
+      "cue": 1,
+      "target": "Phone",
+      "zoom": 1.9
+     },
+     {
+      "cue": 2,
+      "target": "Create Lead",
+      "zoom": 1.5,
+      "at": 0.4
+     }
+    ]
+   },
+   "lines": [
+    "To convert, open the Leads tab and click the lead name. That opens the lead details page, where the Convert button sits. You need the Convert Leads permission for it.",
+    "Before you click, check the lead itself. Is the email right, and is there a phone number? Those details feed the new records.",
+    "This screen is the starting point. The Convert page itself is not on my sample screens, so the next board shows it step by step."
+   ]
+  },
+  {
+   "id": "s15",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "flow2",
+    "title": "Convert one lead",
+    "steps": [
+     [
+      "Leads tab",
+      "select the lead"
+     ],
+     [
+      "Lead Details",
+      "click Convert"
+     ],
+     [
+      "Account + Contact",
+      "new or existing"
+     ],
+     [
+      "Deal (optional)",
+      "mandatory fields"
+     ],
+     [
+      "Convert",
+      "done"
+     ]
+    ],
+    "footer": "Zoho CRM help: Converting leads"
+   },
+   "lines": [
+    "Here are the steps in order.",
+    "Select the lead in the Leads tab, and on the lead details page click Convert.",
+    "On the Convert Lead page, create a new account and contact, or add the lead to existing ones.",
+    "Zoho searches for duplicates first. It looks at the unique fields on contacts and accounts, then at the lead's email, company name and name, so you can add to an existing record instead of creating another.",
+    "Then, if you want a deal, fill in its fields, and click Convert."
+   ]
+  },
+  {
+   "id": "s16",
+   "type": "BOARD",
+   "chapter": 6,
+   "visual": {
+    "kind": "headline",
+    "title": "Creating the deal is optional",
+    "items": [
+     {
+      "source": "Zoho CRM FAQ",
+      "date": "Checked 2 Jan 2027",
+      "text": "A lead can be converted without a deal",
+      "color": "sky"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "Deal Name, Closing Date, Stage, Pipeline",
+      "color": "amber"
+     },
+     {
+      "source": "Zoho CRM help",
+      "date": "Checked 2 Jan 2027",
+      "text": "Also the owner of the new records",
+      "color": "coral"
+     }
+    ]
+   },
+   "lines": [
+    "The deal is optional. Zoho's FAQ says you can convert a lead without one, using the checkbox on the Convert page. The label wording differs between Zoho pages, so look for the deal option on your screen.",
+    "If you do create a deal, fill the mandatory fields. That means Deal Name, Closing Date, Stage and Pipeline, plus a Contact Role or Lead Source if your setup requires them.",
+    "Also choose the owner of the new records."
+   ]
+  },
+  {
+   "id": "c7",
+   "type": "CHAPTER",
+   "chapter": 7,
+   "visual": {
+    "num": 7,
+    "title": "After the conversion"
+   },
+   "lines": [
+    "Chapter seven. After the conversion."
+   ]
+  },
+  {
+   "id": "s17",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "stat",
+    "title": "Conversion is permanent",
+    "stats": [
+     {
+      "value": "0",
+      "label": "undo buttons",
+      "note": "converted leads cannot be reverted",
+      "color": "coral"
+     }
+    ],
+    "footer": "Zoho CRM help + Leads FAQ"
+   },
+   "lines": [
+    "Now the warning I promised.",
+    "Zoho is clear. A converted lead cannot be reverted. There is no undo.",
+    "So check the company, the contact and the deal before you click Convert."
+   ]
+  },
+  {
+   "id": "s18",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "checklist",
+    "title": "What happens to your data",
+    "items": [
+     "Account only if Company Name exists",
+     "Notes go to the deal",
+     "Tags carry over",
+     "Lead values fill empty contact fields",
+     "Validation rules not checked"
+    ]
+   },
+   "lines": [
+    "Here is what happens to your data.",
+    "An account is created only if the lead has a Company Name. No company, no account.",
+    "Notes go to the deal, with a copy in the account and contact. Without a deal, they stay in the contact.",
+    "Tags carry over to the new records.",
+    "Lead values fill contact fields only when those are empty. And Zoho says validation rules are not checked during conversion, so review your data first."
+   ]
+  },
+  {
+   "id": "s19",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "flow2",
+    "title": "Lead Conversion Mapping",
+    "steps": [
+     [
+      "Setup",
+      "Customization"
+     ],
+     [
+      "Modules and Fields",
+      "Leads"
+     ],
+     [
+      "Layouts tab",
+      "More icon"
+     ],
+     [
+      "Lead Conversion Mapping",
+      "lead field to target"
+     ]
+    ],
+    "footer": "Zoho CRM help: Converting leads"
+   },
+   "lines": [
+    "You can control where lead fields go. Open Setup, Customization, Modules and Fields, then Leads.",
+    "Go to the Layouts tab, click the More icon, and choose Lead Conversion Mapping.",
+    "For each lead field, choose Account, Contact, Deal or None. Zoho says you can map only fields of a similar type and length."
+   ]
+  },
+  {
+   "id": "s20",
+   "type": "BOARD",
+   "chapter": 7,
+   "visual": {
+    "kind": "compare",
+    "title": "One by one or in bulk",
+    "left": {
+     "title": "Convert",
+     "items": [
+      "One lead at a time",
+      "Choose account and contact",
+      "Fill deal fields yourself"
+     ]
+    },
+    "right": {
+     "title": "Mass Convert",
+     "items": [
+      "Select many leads, More icon",
+      "Contact and Account ticked",
+      "Deal optional, Deal Name"
+     ]
+    },
+    "cues": [
+     [
+      1,
+      "L0",
+      "R0"
+     ],
+     [
+      2,
+      "L1",
+      "R1"
+     ],
+     [
+      3,
+      "L2",
+      "R2"
+     ]
+    ]
+   },
+   "lines": [
+    "You have a long list to convert? Compare the two ways.",
+    "Convert works lead by lead, with the control of the full page.",
+    "Mass Convert is for many leads. Select them in the Leads tab, click the More icon, and choose Mass Convert. Contact and Account are ticked by default, and the deal is optional.",
+    "The owner defaults to the lead owner, and Zoho says subform mapping is not applied. So for special cases, convert one by one."
+   ]
+  },
+  {
+   "id": "c8",
+   "type": "CHAPTER",
+   "chapter": 8,
+   "visual": {
+    "num": 8,
+    "title": "Recap"
+   },
+   "lines": [
+    "Chapter eight. Recap."
+   ]
+  },
+  {
+   "id": "s21",
+   "type": "BOARD",
+   "chapter": 8,
+   "visual": {
+    "kind": "checklist",
+    "title": "Import and convert: recap",
+    "items": [
+     "Prepare: headers, Last Name",
+     "Leads > arrow > Import Leads",
+     "Action + unique field",
+     "Map fields, review Auto Map",
+     "Check the limit on your screen",
+     "Convert: deal optional, no undo"
+    ]
+   },
+   "lines": [
+    "Here is your recap.",
+    "Prepare the file, with column names and Last Name.",
+    "Use the arrow next to Create Lead, and choose Import Leads.",
+    "Pick the action and a unique field, to avoid duplicates.",
+    "Map the fields, and review Auto Map.",
+    "Read the limit on your own screen. And remember, when you convert, the deal is optional and there is no undo."
+   ]
+  },
+  {
+   "id": "s22",
+   "type": "BOARD",
+   "chapter": 8,
+   "visual": {
+    "kind": "celebrate2",
+    "top": "LEADS",
+    "big": "IMPORTED",
+    "sub": "then converted, on purpose"
+   },
+   "lines": [
+    "That is how you get a spreadsheet into Zoho CRM, and turn a lead into a customer record, on purpose."
+   ]
+  },
+  {
+   "id": "o1",
+   "type": "OUTRO",
+   "chapter": 8,
+   "visual": {
+    "kind": "outro",
+    "next": "Zoho CRM Web Forms: Capture Website Leads Automatically (Step by Step 2026)",
+    "badge": "CRM",
+    "badge_sub": "Web forms",
+    "note": "Menus differ by version: check your account"
+   },
+   "lines": [
+    "Quick question for the comments. How many leads are in your next import file, and do you convert them one by one or in bulk?",
+    "Next, watch my Zoho CRM web forms video, where new leads arrive on their own, with no spreadsheet at all.",
+    "Subscribe for more Zoho how tos, and see you in the next one."
+   ]
+  }
+ ]
+}
